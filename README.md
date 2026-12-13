@@ -1,8 +1,9 @@
-# Two independently available shortcuts on a path
+# The First Change of Optimal Layout for Two Independently Available Shortcuts on a Path
 
-**Zijia Zhang** · [Preprint on alphaXiv](https://www.alphaxiv.org/abs/2611.stochastic-shortcuts-path-layout) · [Full proofs in English and Chinese](https://www.alphaxiv.org/pdf/2611.stochastic-shortcuts-path-layout)
+**Zijia Zhang** · [Preprint on alphaXiv](https://www.alphaxiv.org/abs/2611.stochastic-shortcuts-path-layout) · [Bilingual paper (PDF)](Two_Shortcuts_Zijia_Zhang_alphaXiv.pdf) · [中文网页证明](PROOF.md)
 
-*The First Change of Optimal Layout for Two Independently Available Shortcuts on a Path*  
+[Lean project](lean/) · [Proof entry point](lean/Paper.lean) · [Full verification ZIP](随机捷径_Lean4核验.zip) · [Build log](lean/build-log.txt) · [GitHub checks](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/actions/workflows/verify.yml)
+
 《路径图上两条独立随机捷径的首个最优布局转变》
 
 ## Main result
@@ -32,34 +33,37 @@ Take the lexicographically largest feasible $(S_0,T_0)$. A rival losing $L=S_0-S
 
 ## Reproduce the formal verification
 
-Use Lean 4.19.0 and Python 3.9 or later. In the paper supplement, extract `lean-proof.zip` into `lean/`. Run these commands in the project directory containing `lean-toolchain`, `Paper.lean` and `verify.py`.
+Use **Lean 4.19.0** and **Python 3.9+**. From the repository root run the first two commands for a full rebuild. If you downloaded only the verification ZIP, extract it, open the directory containing [Paper.lean](lean/Paper.lean) and skip `cd lean`. The formal check uses only Lean and the Python standard library.
 
-~~~sh
+```sh
+cd lean
 # Full verification, including all 57 table rows
 python verify.py
 
 # Faster check of the main results and the six examples in Table 1
 python verify.py --target MainExamples
-~~~
+```
 
-The archived `build-log.txt` records 936 modules and 129 axiom-dependency reports. The full check regenerates the table for $4 \le n \le 60$ from certified data and compares it character by character with the supplied CSV.
+The archived [build log](lean/build-log.txt) records 936 modules and 129 axiom-dependency reports. The full check regenerates the table for $4 \le n \le 60$ from certified data and compares it character by character with the [supplied CSV](lean/thresholds.csv). The [verification script](lean/verify.py) checks the reported dependencies against `propext`, `Classical.choice` and `Quot.sound`.
 
 | Result | Lean sources |
 | --- | --- |
-| Single-shortcut stability and endpoint limits | `EndpointSquare.lean`, `OptimumPosition.lean` |
-| Uniform bounds and subsequences | `UniformRates.lean`, `SlowThreshold.lean`, `FastThreshold.lean` |
-| Limit constant and exclusion of a single power law | `FastLimit.lean`, `NoPower.lean` |
-| Finite certificates and table | `LargeExamples.lean`, `Appendix/Index.lean` |
+| Single-shortcut stability and endpoint limits | [EndpointSquare.lean](lean/EndpointSquare.lean), [OptimumPosition.lean](lean/OptimumPosition.lean) |
+| Uniform bounds and subsequences | [UniformRates.lean](lean/UniformRates.lean), [SlowThreshold.lean](lean/SlowThreshold.lean), [FastThreshold.lean](lean/FastThreshold.lean) |
+| Limit constant and exclusion of a single power law | [FastLimit.lean](lean/FastLimit.lean), [NoPower.lean](lean/NoPower.lean) |
+| Finite certificates and table | [LargeExamples.lean](lean/LargeExamples.lean), [Appendix/Index.lean](lean/Appendix/Index.lean) |
 
 ## Independent numerical check
 
-From the separate `numerics` directory with NumPy installed, run `python verify.py 4 60` to enumerate the table and `python crosscheck.py` to compare the small cases with breadth-first search. CSV endpoints start at 1. The paper and Lean proofs count from 0.
+From [numerics/](numerics/) with NumPy installed, run `python verify.py 4 60` to print the [threshold table](numerics/thresholds.csv) as CSV. Run `python crosscheck.py` to check small cases by breadth-first search and the two largest exclusion certificates. CSV endpoints start at 1. The paper and Lean proofs count from 0.
+
+The [read-only workflow](.github/workflows/verify.yml) compares the archive with the published source files, rebuilds the full proof and runs the independent cross-check. [View the verification run for the initial release](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/actions/runs/49101080260).
 
 ## 中文说明
 
-双语 PDF 第 1–6 页为英文，第 7–12 页为中文。第 3 节证明首个转变概率的一致上下界，第 4–5 节构造两条达到不同量级的无限子序列，第 6 节给出有限算例。附录 A 列出了正文结论对应的 Lean 文件。
+[双语 PDF](Two_Shortcuts_Zijia_Zhang_alphaXiv.pdf) 第 1–6 页为英文，第 7–12 页为中文。第 3 节证明首个转变概率的一致上下界，第 4–5 节构造两条达到不同量级的无限子序列，第 6 节给出有限算例。附录 A 列出了正文结论对应的 Lean 文件。
 
-将论文补充材料中的 `lean-proof.zip` 解压至 `lean/`，在包含 `Paper.lean` 的目录运行 `python verify.py` 可核验完整证明及 57 行数据。仅核验正文定理和表 1 的六个算例时，运行 `python verify.py --target MainExamples`。`numerics/verify.py` 用于独立数值复算。CSV 中的顶点编号从 1 开始，正文与 Lean 证明中的编号从 0 开始。
+可以[在线阅读完整证明](PROOF.md)，也可以在 [lean/](lean/) 目录运行 `python verify.py` 可核验完整证明及 57 行数据。仅核验正文定理和表 1 的六个算例时，运行 `python verify.py --target MainExamples`。[数值复算程序](numerics/verify.py) 需要 NumPy。CSV 中的顶点编号从 1 开始，正文与 Lean 证明中的编号从 0 开始。
 
 ## AI assistance
 
