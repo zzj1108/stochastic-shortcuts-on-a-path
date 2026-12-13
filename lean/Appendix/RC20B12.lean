@@ -1,0 +1,23 @@
+import Appendix.RC20Data
+set_option autoImplicit false
+set_option exponentiation.threshold 100000
+set_option maxHeartbeats 0
+set_option maxRecDepth 12000
+namespace Shortcuts.Appendix.N20
+open Cert
+private theorem check12_0 : sample.check ((11,15),197) entries=true := by decide +kernel
+private theorem check12_1 : sample.check ((11,16),224) entries=true := by decide +kernel
+private theorem check12_2 : sample.check ((11,17),241) entries=true := by decide +kernel
+private theorem check12_3 : sample.check ((11,18),230) entries=true := by decide +kernel
+private theorem check12_4 : sample.check ((11,19),206) entries=true := by decide +kernel
+private theorem check12_5 : sample.check ((12,14),78) entries=true := by decide +kernel
+private theorem check12_6 : sample.check ((12,15),130) entries=true := by decide +kernel
+private theorem check12_7 : sample.check ((12,16),173) entries=true := by decide +kernel
+private theorem check12_8 : sample.check ((12,17),188) entries=true := by decide +kernel
+private theorem check12_9 : sample.check ((12,18),191) entries=true := by decide +kernel
+private theorem check12_10 : sample.check ((12,19),164) entries=true := by decide +kernel
+private theorem check12_11 : sample.check ((13,15),70) entries=true := by decide +kernel
+theorem block12 : group12.all (fun z=>sample.check z entries)=true := by
+  change (sample.check ((11,15),197) entries && (sample.check ((11,16),224) entries && (sample.check ((11,17),241) entries && (sample.check ((11,18),230) entries && (sample.check ((11,19),206) entries && (sample.check ((12,14),78) entries && (sample.check ((12,15),130) entries && (sample.check ((12,16),173) entries && (sample.check ((12,17),188) entries && (sample.check ((12,18),191) entries && (sample.check ((12,19),164) entries && (sample.check ((13,15),70) entries && (true)))))))))))))=true
+  simp only [check12_0,check12_1,check12_2,check12_3,check12_4,check12_5,check12_6,check12_7,check12_8,check12_9,check12_10,check12_11,Bool.true_and]
+end Shortcuts.Appendix.N20
