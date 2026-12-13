@@ -1,79 +1,63 @@
-name: Publish Lean sources
+name: Verify proofs
 on:
+  workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/verify.yml']
-permissions: {}
+    paths:
+      - 'lean/**'
+      - 'numerics/**'
+      - '*.zip'
+      - '.github/workflows/verify.yml'
+
+permissions:
+  contents: read
+
 jobs:
-  unpack:
-    if: github.repository == 'zzj1108/stochastic-shortcuts-on-a-path' && github.event.before == '191388579ee9f6e31fb3a4e8dac13bbd94d25d2f'
+  formal:
+    name: Lean 4.19.0 (Paper)
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
-    permissions:
-      contents: write
+    timeout-minutes: 240
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-      - name: Check the release archive and publish its source tree
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Compare the archived and browsable sources
         run: |
-          set -eu
           python3 - <<'PY'
-          import hashlib, io, re, zipfile, zlib
           from pathlib import Path, PurePosixPath
+          import zipfile, hashlib
           archive = Path("随机捷径_Lean4核验.zip")
-          paper = Path("Two_Shortcuts_Zijia_Zhang_alphaXiv.pdf")
-          digest = hashlib.sha256(archive.read_bytes()).hexdigest()
-          print("Lean ZIP", archive.stat().st_size, digest, flush=True)
-          print("PDF", paper.stat().st_size, hashlib.sha256(paper.read_bytes()).hexdigest(), flush=True)
-          assert digest == "da985b42d7fdc0b8c9e103096ac6653e84fe951a17db8bf7886e3790e647b915"
-          assert paper.read_bytes().startswith(b"%PDF-")
-          root = Path("lean")
-          root.mkdir()
-          with zipfile.ZipFile(archive) as src:
-              assert src.testzip() is None
-              files = [p for p in src.namelist() if not p.endswith("/")]
-              [entry] = [p for p in files if PurePosixPath(p).name == "Paper.lean"]
+          print("Archive SHA-256", hashlib.sha256(archive.read_bytes()).hexdigest())
+          with zipfile.ZipFile(archive) as z:
+              files = [n for n in z.namelist() if not n.endswith("/")]
+              [entry] = [n for n in files if PurePosixPath(n).name == "Paper.lean"]
               base = PurePosixPath(entry).parent
               for name in files:
-                  rel = PurePosixPath(name).relative_to(base)
-                  assert not rel.is_absolute() and all(not part.startswith(".") for part in rel.parts)
-                  dest = root / rel
-                  dest.parent.mkdir(parents=True, exist_ok=True)
-                  with dest.open("xb") as fh:
-                      fh.write(src.read(name))
-          for name in ["Paper.lean", "MainExamples.lean", "verify.py", "lean-toolchain", "Appendix/Index.lean", "build-log.txt"]:
-              assert (root / name).is_file(), name
-          print("Lean files", len(list(root.rglob("*.lean"))))
-          print("Toolchain", (root / "lean-toolchain").read_text())
-          print("Top-level files", sorted(p.name for p in root.iterdir()))
-          # Recover only the published numerical supplement if present.
-          pdf = paper.read_bytes()
-          for m in re.finditer(rb"\bstream\r?\n", pdf):
-              end = pdf.find(b"endstream", m.end())
-              if end < 0:
-                  continue
-              data = pdf[m.end():end]
-              try:
-                  data = zlib.decompress(data)
-              except zlib.error:
-                  pass
-              if not data.startswith(b"PK\x03\x04"):
-                  continue
-              try:
-                  with zipfile.ZipFile(io.BytesIO(data)) as sup:
-                      names = {"numerics/verify.py", "numerics/crosscheck.py", "numerics/thresholds.csv"}
-                      if not names.issubset(sup.namelist()):
-                          continue
-                      if "lean-proof.zip" in sup.namelist() and sup.read("lean-proof.zip") != archive.read_bytes():
-                          continue
-                      Path("numerics").mkdir()
-                      for n in sorted(names):
-                          Path(n).write_bytes(sup.read(n))
-                      print("Recovered independent numerical checks from PDF")
-                      break
-              except zipfile.BadZipFile:
-                  continue
+                  p = PurePosixPath(name).relative_to(base)
+                  assert not p.is_absolute() and ".." not in p.parts
+                  assert (Path("lean") / p).read_bytes() == z.read(name), name
+              print(len(files), "files compared byte for byte")
+          assert Path("lean/thresholds.csv").read_text().splitlines() == Path("numerics/thresholds.csv").read_text().splitlines()
           PY
-          git add -- lean/
-          if test -d numerics; then git add -- numerics/; fi
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -q -m "Publish browsable proof sources from the verified release"
-          git push origin HEAD:main
+      - name: Install the official Lean release
+        run: |
+          curl -fLsS --retry 3 https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst -o "$RUNNER_TEMP/lean.tar.zst"
+          tar --zstd -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/lean-4.19.0-linux/bin" >> "$GITHUB_PATH"
+      - name: Rebuild Paper and check axiom reports
+        working-directory: lean
+        run: |
+          python3 verify.py --target Paper --jobs 4 --build-dir "$RUNNER_TEMP/proof"
+          head -n 3 "$RUNNER_TEMP/proof/build-log.txt" >> "$GITHUB_STEP_SUMMARY"
+
+  numerical:
+    name: Independent BFS and exclusion certificates
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install numpy==2.2.6
+      - run: python3 crosscheck.py
+        working-directory: numerics
