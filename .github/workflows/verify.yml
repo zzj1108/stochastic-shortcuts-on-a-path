@@ -1,0 +1,79 @@
+name: Publish Lean sources
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/verify.yml']
+permissions: {}
+jobs:
+  unpack:
+    if: github.repository == 'zzj1108/stochastic-shortcuts-on-a-path' && github.event.before == '191388579ee9f6e31fb3a4e8dac13bbd94d25d2f'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Check the release archive and publish its source tree
+        run: |
+          set -eu
+          python3 - <<'PY'
+          import hashlib, io, re, zipfile, zlib
+          from pathlib import Path, PurePosixPath
+          archive = Path("随机捷径_Lean4核验.zip")
+          paper = Path("Two_Shortcuts_Zijia_Zhang_alphaXiv.pdf")
+          digest = hashlib.sha256(archive.read_bytes()).hexdigest()
+          print("Lean ZIP", archive.stat().st_size, digest, flush=True)
+          print("PDF", paper.stat().st_size, hashlib.sha256(paper.read_bytes()).hexdigest(), flush=True)
+          assert digest == "da985b42d7fdc0b8c9e103096ac6653e84fe951a17db8bf7886e3790e647b915"
+          assert paper.read_bytes().startswith(b"%PDF-")
+          root = Path("lean")
+          root.mkdir()
+          with zipfile.ZipFile(archive) as src:
+              assert src.testzip() is None
+              files = [p for p in src.namelist() if not p.endswith("/")]
+              [entry] = [p for p in files if PurePosixPath(p).name == "Paper.lean"]
+              base = PurePosixPath(entry).parent
+              for name in files:
+                  rel = PurePosixPath(name).relative_to(base)
+                  assert not rel.is_absolute() and all(not part.startswith(".") for part in rel.parts)
+                  dest = root / rel
+                  dest.parent.mkdir(parents=True, exist_ok=True)
+                  with dest.open("xb") as fh:
+                      fh.write(src.read(name))
+          for name in ["Paper.lean", "MainExamples.lean", "verify.py", "lean-toolchain", "Appendix/Index.lean", "build-log.txt"]:
+              assert (root / name).is_file(), name
+          print("Lean files", len(list(root.rglob("*.lean"))))
+          print("Toolchain", (root / "lean-toolchain").read_text())
+          print("Top-level files", sorted(p.name for p in root.iterdir()))
+          # Recover only the published numerical supplement if present.
+          pdf = paper.read_bytes()
+          for m in re.finditer(rb"\bstream\r?\n", pdf):
+              end = pdf.find(b"endstream", m.end())
+              if end < 0:
+                  continue
+              data = pdf[m.end():end]
+              try:
+                  data = zlib.decompress(data)
+              except zlib.error:
+                  pass
+              if not data.startswith(b"PK\x03\x04"):
+                  continue
+              try:
+                  with zipfile.ZipFile(io.BytesIO(data)) as sup:
+                      names = {"numerics/verify.py", "numerics/crosscheck.py", "numerics/thresholds.csv"}
+                      if not names.issubset(sup.namelist()):
+                          continue
+                      if "lean-proof.zip" in sup.namelist() and sup.read("lean-proof.zip") != archive.read_bytes():
+                          continue
+                      Path("numerics").mkdir()
+                      for n in sorted(names):
+                          Path(n).write_bytes(sup.read(n))
+                      print("Recovered independent numerical checks from PDF")
+                      break
+              except zipfile.BadZipFile:
+                  continue
+          PY
+          git add -- lean/
+          if test -d numerics; then git add -- numerics/; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -q -m "Publish browsable proof sources from the verified release"
+          git push origin HEAD:main
