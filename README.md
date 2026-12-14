@@ -6,6 +6,17 @@
 
 《路径图上两条独立随机捷径的首个最优布局转变》
 
+## Paper IX · 第九篇
+
+**Continuum limits and re-entry of optimal shortcut layouts on paths**  
+《路径上随机捷径的连续极限与最优布局回归》 · Zijia Zhang · 14 December 2026 · Working manuscript
+
+[English PDF](continuum/papers/Continuum_EN.pdf) · [中文 PDF](continuum/papers/Continuum_ZH.pdf) · [Proof guide / 核验说明](continuum/README.md) · [Lean entry point](continuum/ContinuumMain.lean) · [Build log](continuum/build-log.txt) · [Complete ZIP](continuum/Continuum_Lean4.zip)
+
+For every fixed number of shortcuts, the normalized minimum converges to the interval minimum at rate $O(1/n)$ uniformly in the availability probability. A fixed positive global re-entry gap in the interval model is equivalent to re-entry with vanishing tolerance along growing paths. Two shortcuts cannot exhibit this pattern. The three-shortcut case remains unresolved.
+
+对任意固定条数的独立随机捷径，给出全局最优值的显式误差界与近似最优布局的极限定理。第八篇的一格移动至多产生 $p/n$ 的归一化差距。第九篇区分了名次反超、固定幅度回归和有限图上精确的全局回归。
+
 ## Paper VIII · 第八篇
 
 **Pairwise reversals and global obstructions in an infinite family of three-shortcut paths**  
@@ -104,7 +115,7 @@ The first paper found two different rates for the first change of optimal layout
 
 第一篇论文给出了两种端点速率。后续论文证明，两者之间的每一个指数都可以实现。它还给出了 $n p_n$ 的极限分布，证明该分布在 $2+2\sqrt{2}$ 处有质量为 $(5-3\sqrt{2})/2$ 的原子，并推导出缩小窗口的计数公式。
 
-The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All eight manuscripts disclose the use of ChatGPT.
+The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All nine manuscripts disclose the use of ChatGPT.
 
 ## Main result of the first paper
 
