@@ -6,6 +6,19 @@
 
 《路径图上两条独立随机捷径的首个最优布局转变》
 
+## Paper V · 第五篇
+
+**Switch bounds and obstructions to re-entry for three stochastic shortcuts on a path**  
+《路径图上三条随机捷径的切换上界与回归障碍》 · Zijia Zhang · 14 December 2026 · Working manuscript
+
+[English PDF](returns/papers/Switches_EN.pdf) · [中文 PDF](returns/papers/Switches_ZH.pdf) · [Proof guide / 核验说明](returns/README.md) · [Lean entry point](returns/ReturnMain.lean) · [Build log](returns/build-log.txt) · [Complete ZIP](returns/Switches_Lean4.zip)
+
+**Two reversals can survive even when global re-entry disappears.** Extend the 18-vertex example of Paper IV at one or both ends, keeping the two layouts fixed on the original vertices. They still reverse rank twice, yet a third feasible layout beats both at every $0<p<1$. For any path on $n$ vertices there are at most $9\binom{n}{3}$ switches between strictly leading profiles and fewer than $3\binom{n}{3}$ global returns of one fixed layout.
+
+保留第四篇的 A、B，在路径任一端或两端增加顶点。两者仍会相互反超两次，但一个固定的第三布局能在整个概率区间同时击败它们。第五篇还证明了任意规模下的切换和回归上界，以及每条最优捷径跨度的线性下界。上界的数量级在抽象整数收益模型下可达，真实路径上能否达到仍待研究。
+
+The [standalone project](returns/) includes 15 Lean modules, 37 axiom reports and independent checks. The manuscript discloses AI assistance and has not been peer reviewed.
+
 ## Paper IV · 第四篇
 
 **Phase transitions and re-entry of optimal layouts for three stochastic shortcuts on a path**  
@@ -46,7 +59,7 @@ The first paper found two different rates for the first change of optimal layout
 
 第一篇论文给出了两种端点速率。后续论文证明，两者之间的每一个指数都可以实现。它还给出了 $n p_n$ 的极限分布，证明该分布在 $2+2\sqrt{2}$ 处有质量为 $(5-3\sqrt{2})/2$ 的原子，并推导出缩小窗口的计数公式。
 
-The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All four manuscripts disclose the use of ChatGPT.
+The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All five manuscripts disclose the use of ChatGPT.
 
 ## Main result of the first paper
 

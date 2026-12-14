@@ -1,0 +1,70 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Target ReturnMain
+15 modules, 37 axiom reports
+
+[Block] sha256-input-tree=e49bc8798eff232fbd6c4596d560b67ac1c00ae45501f69099410a5b668556f4
+'Reentry.Block.small' depends on axioms: [propext, Quot.sound]
+'Reentry.Block.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Budget] sha256-input-tree=92b640f3e4df842ed8dcdda8fc2a822ff969d391cefbb7ec6fa27bc102769c07
+'Reentry.change_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.return_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.return_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Comparison] sha256-input-tree=9af9220f10229145cd484cbfb7e02d828805425b8bd5dc941490845ca3318dfd
+'Reentry.Tail.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Tail.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Example] sha256-input-tree=5bffcb8f9628021a108f82f0c48a7b058ee91fc0af4a624af57b57684558a5ef
+'Reentry.Obstruction.realA' depends on axioms: [propext]
+'Reentry.Obstruction.realB' depends on axioms: [propext]
+'Reentry.Obstruction.realC' depends on axioms: [propext]
+'Reentry.Obstruction.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Obstruction.shield' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Extension] sha256-input-tree=9b95570f0eb9a43b4cf612da431262abac02b8cef2f874784a2da139033a395e
+'Reentry.Tail.drop_saving' depends on axioms: [propext, Quot.sound]
+'Reentry.Tail.extension' depends on axioms: [propext, Quot.sound]
+
+[Fractions] sha256-input-tree=7437f3a6f564327e8fea88259cf3af5e948d613d085b0418312dba1aa94b6fd3
+'Reentry.Fractions.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Integral] sha256-input-tree=9b9b3dc75dbc16b92bd1ebf11d3d045dbf7025ee407205ca3e8725c7acc4d9d4
+'Reentry.Quad.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Quad.excursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Lower] sha256-input-tree=2ab5e568442c81c191a43ae7aa8d40c401ba2d784c600aba8d37ed7922b96df0
+'Reentry.Fractions.Chain.inject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Fractions.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Order26] sha256-input-tree=b56cbc8ea9908d636d0a19e2681d9487e465104724f6780b7b4c57371a7eec6a
+'Reentry.Pair26.realV' depends on axioms: [propext]
+'Reentry.Pair26.realW' depends on axioms: [propext]
+'Reentry.Pair26.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Path] sha256-input-tree=721e86326511fee4b28576d961846d2eb49054b55aeeebf19a6808c882f58d34
+'Reentry.Path.shortest' depends on axioms: [propext, Quot.sound]
+'Reentry.Path.states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Path.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Path.switches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Path.returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ReturnMain] sha256-input-tree=f2fbd62e252eb41c721325e4d7beb610fceee4da701dc522f4df1f1d2259fe7d
+'Reentry.reversals_at_every_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.path_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Shortcuts] sha256-input-tree=4aa39ec0dff6f266d52c86edef28bb42e9a54b4341c3764374143b54cb716633
+'Shortcuts.twoChordShortest' depends on axioms: [propext, Quot.sound]
+
+[Span] sha256-input-tree=061e9ca54cd57556c7a89be6b0e8cff25557106fe54cc94328f9e1942748156c
+'Reentry.Block.all_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Block.linear_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[TailData] sha256-input-tree=fcdf3a9076ba108163fd3979381602aa05ea71c6a7bf75a55e298f7dd869e448
+'Reentry.Tail.realA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Tail.realB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Tail.realD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Tail.realE' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Windows] sha256-input-tree=e91123d7ca3d08b7da827af6d9cb0d98fb90a7ec7181bf98da1c6fe93dc2a336
