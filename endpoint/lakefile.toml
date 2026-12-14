@@ -1,0 +1,11 @@
+name = "stochasticSpectrum"
+defaultTargets = ["EndpointMain"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "EndpointMain"
+roots = ["Alternation", "Bands", "BaseProof", "BoundedPair", "BridgeBase", "Catalogue", "CellNorm", "CellPoint", "CellSum", "Coefficients", "CompareBridge", "Conclusions", "Continuum", "CountBridge", "Covering", "Density", "Discrepancy", "EdgeShape", "Endpoint", "EndpointBound", "EndpointMain", "EndpointSquare", "Envelope", "Equivalence", "ExactBridge", "Exclusion", "FastThreshold", "FiniteChecks", "FirstLevel", "FixedLaw", "Folded", "FourRows", "FrameBridge", "GainFormula", "GainRemainder", "Gap", "Gate", "GlobalMargin", "Inert", "Inversion", "JointEstimate", "JointGain", "JointGeometry", "LawCut", "LawData", "LawEnvelope", "LawInterval", "LawMixture", "LawOffsets", "LawReal", "LawTransfer", "LayoutBridge", "LimitSet", "LocalGate", "Localization", "MatchBridge", "Mobile", "Normalization", "Numerics", "OptimumPosition", "OrbitBounds", "Orders", "Packing", "PairProof", "PellCount", "Potential", "RankGeometry", "Ratios", "RealEnvelope", "Reciprocal", "RectTable", "Reduced", "Reflection", "Rotation", "RouteMin", "RoutePoint", "RouteSplit", "RouteTotal", "RouteZones", "ScaleAnalysis", "ScaledPell", "ScoreBridge", "Separation", "Shortcuts", "Sides", "SlowThreshold", "SoloBridge", "Spacing", "SpanRanks", "Stability", "Stripe", "SumBridge", "SwitchBands", "Thresholds", "Tickets", "TransferBridge", "Translation", "TripleGraph", "TripleLaw", "UniformRates", "VariableGap", "VolumeBridge", "Window", "Windows"]

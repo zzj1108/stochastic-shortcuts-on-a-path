@@ -1,0 +1,12 @@
+P7 layouts 455 distinct profiles 165
+(44, 56, 21) 1 layouts, first witness ((0, 5), (1, 5), (1, 6))
+(43, 58, 22) 2 layouts, first witness ((0, 4), (1, 5), (1, 6))
+(40, 57, 23) 2 layouts, first witness ((0, 4), (0, 5), (2, 6))
+Crossings 0.2928932188134524 0.6972243622680054
+Orbit terms only. The graph correspondence is eventual.
+0 11 21 55 1.909090909 2.619047619
+1 55 113 311 2.054545455 2.752212389
+2 311 649 1803 2.086816720 2.778120185
+4 10499 21981 61183 2.093627965 2.783449343
+10 411503399 861620761 2398417563 2.093836316 2.783611621
+Interlacing and integer recurrence agree over 100 steps.

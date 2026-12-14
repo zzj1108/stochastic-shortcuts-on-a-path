@@ -1,0 +1,10 @@
+BFS verified cells 420
+Norm counts verified for 2000 targets. First missing level 7
+Checked large-orbit signs for levels 1 through 100 (not a proof of optimality).
+case,n,z,w,a,b,old,new,h,H,p,n2p,side,margin
+A,1226,717,507,253,972,OU,UV,1,26670,1/26671,1503076/26671,above,8201457
+B,746,437,309,153,592,IU,UV,1,9855,1/9856,139129/2464,above,797007
+B,1562,915,647,322,1239,IU,UV,1,43281,1/43282,1219922/21641,above,13850061
+C,507,297,210,104,402,OI,OU,1,4514,1/4515,85683/1505,above,446976
+D,1803,1055,746,372,1430,OI,IU,1,57815,1/57816,361201/6424,below,24364907
+D,649,379,268,133,515,OI,IU,1,7504,1/7505,421201/7505,below,628260
