@@ -1,0 +1,73 @@
+import Set12
+set_option Elab.async false
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+namespace Packed
+theorem bound12_11_0 : part 12 L12 11 0 = true := by decide +kernel
+theorem bound12_11_1 : part 12 L12 11 1 = true := by decide +kernel
+theorem bound12_11_2 : part 12 L12 11 2 = true := by decide +kernel
+theorem bound12_12_0 : part 12 L12 12 0 = true := by decide +kernel
+theorem bound12_12_1 : part 12 L12 12 1 = true := by decide +kernel
+theorem bound12_12_2 : part 12 L12 12 2 = true := by decide +kernel
+theorem bound12_13_0 : part 12 L12 13 0 = true := by decide +kernel
+theorem bound12_13_1 : part 12 L12 13 1 = true := by decide +kernel
+theorem bound12_13_2 : part 12 L12 13 2 = true := by decide +kernel
+theorem bound12_14_0 : part 12 L12 14 0 = true := by decide +kernel
+theorem bound12_14_1 : part 12 L12 14 1 = true := by decide +kernel
+theorem bound12_14_2 : part 12 L12 14 2 = true := by decide +kernel
+theorem bound12_15_0 : part 12 L12 15 0 = true := by decide +kernel
+theorem bound12_15_1 : part 12 L12 15 1 = true := by decide +kernel
+theorem bound12_15_2 : part 12 L12 15 2 = true := by decide +kernel
+theorem bound12_16_0 : part 12 L12 16 0 = true := by decide +kernel
+theorem bound12_16_1 : part 12 L12 16 1 = true := by decide +kernel
+theorem bound12_16_2 : part 12 L12 16 2 = true := by decide +kernel
+theorem bound12_17_0 : part 12 L12 17 0 = true := by decide +kernel
+theorem bound12_17_1 : part 12 L12 17 1 = true := by decide +kernel
+theorem bound12_17_2 : part 12 L12 17 2 = true := by decide +kernel
+theorem bound12_18_0 : part 12 L12 18 0 = true := by decide +kernel
+theorem bound12_18_1 : part 12 L12 18 1 = true := by decide +kernel
+theorem bound12_18_2 : part 12 L12 18 2 = true := by decide +kernel
+theorem bound12_19_0 : part 12 L12 19 0 = true := by decide +kernel
+theorem bound12_19_1 : part 12 L12 19 1 = true := by decide +kernel
+theorem bound12_19_2 : part 12 L12 19 2 = true := by decide +kernel
+theorem bound12_20_0 : part 12 L12 20 0 = true := by decide +kernel
+theorem bound12_20_1 : part 12 L12 20 1 = true := by decide +kernel
+theorem bound12_20_2 : part 12 L12 20 2 = true := by decide +kernel
+theorem bound12_21_0 : part 12 L12 21 0 = true := by decide +kernel
+theorem bound12_21_1 : part 12 L12 21 1 = true := by decide +kernel
+theorem bound12_22_0 : part 12 L12 22 0 = true := by decide +kernel
+theorem bound12_22_1 : part 12 L12 22 1 = true := by decide +kernel
+theorem bound12_23_0 : part 12 L12 23 0 = true := by decide +kernel
+theorem bound12_23_1 : part 12 L12 23 1 = true := by decide +kernel
+theorem bound12_24_0 : part 12 L12 24 0 = true := by decide +kernel
+theorem bound12_24_1 : part 12 L12 24 1 = true := by decide +kernel
+theorem bound12_25_0 : part 12 L12 25 0 = true := by decide +kernel
+theorem bound12_25_1 : part 12 L12 25 1 = true := by decide +kernel
+theorem bound12_26_0 : part 12 L12 26 0 = true := by decide +kernel
+theorem bound12_26_1 : part 12 L12 26 1 = true := by decide +kernel
+theorem bound12_27_0 : part 12 L12 27 0 = true := by decide +kernel
+theorem bound12_27_1 : part 12 L12 27 1 = true := by decide +kernel
+theorem bound12_28_0 : part 12 L12 28 0 = true := by decide +kernel
+theorem bound12_28_1 : part 12 L12 28 1 = true := by decide +kernel
+theorem bound12_29_0 : part 12 L12 29 0 = true := by decide +kernel
+theorem bound12_29_1 : part 12 L12 29 1 = true := by decide +kernel
+theorem bound12_30_0 : part 12 L12 30 0 = true := by decide +kernel
+theorem bound12_30_1 : part 12 L12 30 1 = true := by decide +kernel
+theorem bound12_31_0 : part 12 L12 31 0 = true := by decide +kernel
+theorem bound12_31_1 : part 12 L12 31 1 = true := by decide +kernel
+theorem bound12_32_0 : part 12 L12 32 0 = true := by decide +kernel
+theorem bound12_32_1 : part 12 L12 32 1 = true := by decide +kernel
+theorem bound12_33_0 : part 12 L12 33 0 = true := by decide +kernel
+theorem bound12_33_1 : part 12 L12 33 1 = true := by decide +kernel
+theorem bound12_34_0 : part 12 L12 34 0 = true := by decide +kernel
+theorem bound12_34_1 : part 12 L12 34 1 = true := by decide +kernel
+theorem bound12_35_0 : part 12 L12 35 0 = true := by decide +kernel
+theorem bound12_35_1 : part 12 L12 35 1 = true := by decide +kernel
+theorem bound12_36_0 : part 12 L12 36 0 = true := by decide +kernel
+theorem bound12_36_1 : part 12 L12 36 1 = true := by decide +kernel
+theorem bound12_37_0 : part 12 L12 37 0 = true := by decide +kernel
+theorem bound12_38_0 : part 12 L12 38 0 = true := by decide +kernel
+theorem bound12_39_0 : part 12 L12 39 0 = true := by decide +kernel
+theorem bound12_40_0 : part 12 L12 40 0 = true := by decide +kernel
+theorem bound12_41_0 : part 12 L12 41 0 = true := by decide +kernel
+end Packed

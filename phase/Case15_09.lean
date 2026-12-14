@@ -1,0 +1,71 @@
+import Set15
+set_option Elab.async false
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+namespace Packed
+theorem bound15_51_1 : part 15 L15 51 1 = true := by decide +kernel
+theorem bound15_51_2 : part 15 L15 51 2 = true := by decide +kernel
+theorem bound15_52_0 : part 15 L15 52 0 = true := by decide +kernel
+theorem bound15_52_1 : part 15 L15 52 1 = true := by decide +kernel
+theorem bound15_52_2 : part 15 L15 52 2 = true := by decide +kernel
+theorem bound15_53_0 : part 15 L15 53 0 = true := by decide +kernel
+theorem bound15_53_1 : part 15 L15 53 1 = true := by decide +kernel
+theorem bound15_53_2 : part 15 L15 53 2 = true := by decide +kernel
+theorem bound15_54_0 : part 15 L15 54 0 = true := by decide +kernel
+theorem bound15_54_1 : part 15 L15 54 1 = true := by decide +kernel
+theorem bound15_54_2 : part 15 L15 54 2 = true := by decide +kernel
+theorem bound15_55_0 : part 15 L15 55 0 = true := by decide +kernel
+theorem bound15_55_1 : part 15 L15 55 1 = true := by decide +kernel
+theorem bound15_55_2 : part 15 L15 55 2 = true := by decide +kernel
+theorem bound15_56_0 : part 15 L15 56 0 = true := by decide +kernel
+theorem bound15_56_1 : part 15 L15 56 1 = true := by decide +kernel
+theorem bound15_56_2 : part 15 L15 56 2 = true := by decide +kernel
+theorem bound15_57_0 : part 15 L15 57 0 = true := by decide +kernel
+theorem bound15_57_1 : part 15 L15 57 1 = true := by decide +kernel
+theorem bound15_58_0 : part 15 L15 58 0 = true := by decide +kernel
+theorem bound15_58_1 : part 15 L15 58 1 = true := by decide +kernel
+theorem bound15_59_0 : part 15 L15 59 0 = true := by decide +kernel
+theorem bound15_59_1 : part 15 L15 59 1 = true := by decide +kernel
+theorem bound15_60_0 : part 15 L15 60 0 = true := by decide +kernel
+theorem bound15_60_1 : part 15 L15 60 1 = true := by decide +kernel
+theorem bound15_61_0 : part 15 L15 61 0 = true := by decide +kernel
+theorem bound15_61_1 : part 15 L15 61 1 = true := by decide +kernel
+theorem bound15_62_0 : part 15 L15 62 0 = true := by decide +kernel
+theorem bound15_62_1 : part 15 L15 62 1 = true := by decide +kernel
+theorem bound15_63_0 : part 15 L15 63 0 = true := by decide +kernel
+theorem bound15_63_1 : part 15 L15 63 1 = true := by decide +kernel
+theorem bound15_64_0 : part 15 L15 64 0 = true := by decide +kernel
+theorem bound15_64_1 : part 15 L15 64 1 = true := by decide +kernel
+theorem bound15_65_0 : part 15 L15 65 0 = true := by decide +kernel
+theorem bound15_65_1 : part 15 L15 65 1 = true := by decide +kernel
+theorem bound15_66_0 : part 15 L15 66 0 = true := by decide +kernel
+theorem bound15_66_1 : part 15 L15 66 1 = true := by decide +kernel
+theorem bound15_67_0 : part 15 L15 67 0 = true := by decide +kernel
+theorem bound15_67_1 : part 15 L15 67 1 = true := by decide +kernel
+theorem bound15_68_0 : part 15 L15 68 0 = true := by decide +kernel
+theorem bound15_68_1 : part 15 L15 68 1 = true := by decide +kernel
+theorem bound15_69_0 : part 15 L15 69 0 = true := by decide +kernel
+theorem bound15_69_1 : part 15 L15 69 1 = true := by decide +kernel
+theorem bound15_70_0 : part 15 L15 70 0 = true := by decide +kernel
+theorem bound15_70_1 : part 15 L15 70 1 = true := by decide +kernel
+theorem bound15_71_0 : part 15 L15 71 0 = true := by decide +kernel
+theorem bound15_71_1 : part 15 L15 71 1 = true := by decide +kernel
+theorem bound15_72_0 : part 15 L15 72 0 = true := by decide +kernel
+theorem bound15_72_1 : part 15 L15 72 1 = true := by decide +kernel
+theorem bound15_73_0 : part 15 L15 73 0 = true := by decide +kernel
+theorem bound15_74_0 : part 15 L15 74 0 = true := by decide +kernel
+theorem bound15_75_0 : part 15 L15 75 0 = true := by decide +kernel
+theorem bound15_76_0 : part 15 L15 76 0 = true := by decide +kernel
+theorem bound15_77_0 : part 15 L15 77 0 = true := by decide +kernel
+theorem bound15_78_0 : part 15 L15 78 0 = true := by decide +kernel
+theorem bound15_79_0 : part 15 L15 79 0 = true := by decide +kernel
+theorem bound15_80_0 : part 15 L15 80 0 = true := by decide +kernel
+theorem bound15_81_0 : part 15 L15 81 0 = true := by decide +kernel
+theorem bound15_82_0 : part 15 L15 82 0 = true := by decide +kernel
+theorem bound15_83_0 : part 15 L15 83 0 = true := by decide +kernel
+theorem bound15_84_0 : part 15 L15 84 0 = true := by decide +kernel
+theorem bound15_85_0 : part 15 L15 85 0 = true := by decide +kernel
+theorem bound15_86_0 : part 15 L15 86 0 = true := by decide +kernel
+theorem bound15_87_0 : part 15 L15 87 0 = true := by decide +kernel
+theorem bound15_88_0 : part 15 L15 88 0 = true := by decide +kernel
+end Packed

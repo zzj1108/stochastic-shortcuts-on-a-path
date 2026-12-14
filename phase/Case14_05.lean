@@ -1,0 +1,73 @@
+import Set14
+set_option Elab.async false
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+namespace Packed
+theorem bound14_34_0 : part 14 L14 34 0 = true := by decide +kernel
+theorem bound14_34_1 : part 14 L14 34 1 = true := by decide +kernel
+theorem bound14_34_2 : part 14 L14 34 2 = true := by decide +kernel
+theorem bound14_35_0 : part 14 L14 35 0 = true := by decide +kernel
+theorem bound14_35_1 : part 14 L14 35 1 = true := by decide +kernel
+theorem bound14_35_2 : part 14 L14 35 2 = true := by decide +kernel
+theorem bound14_36_0 : part 14 L14 36 0 = true := by decide +kernel
+theorem bound14_36_1 : part 14 L14 36 1 = true := by decide +kernel
+theorem bound14_36_2 : part 14 L14 36 2 = true := by decide +kernel
+theorem bound14_37_0 : part 14 L14 37 0 = true := by decide +kernel
+theorem bound14_37_1 : part 14 L14 37 1 = true := by decide +kernel
+theorem bound14_37_2 : part 14 L14 37 2 = true := by decide +kernel
+theorem bound14_38_0 : part 14 L14 38 0 = true := by decide +kernel
+theorem bound14_38_1 : part 14 L14 38 1 = true := by decide +kernel
+theorem bound14_38_2 : part 14 L14 38 2 = true := by decide +kernel
+theorem bound14_39_0 : part 14 L14 39 0 = true := by decide +kernel
+theorem bound14_39_1 : part 14 L14 39 1 = true := by decide +kernel
+theorem bound14_39_2 : part 14 L14 39 2 = true := by decide +kernel
+theorem bound14_40_0 : part 14 L14 40 0 = true := by decide +kernel
+theorem bound14_40_1 : part 14 L14 40 1 = true := by decide +kernel
+theorem bound14_40_2 : part 14 L14 40 2 = true := by decide +kernel
+theorem bound14_41_0 : part 14 L14 41 0 = true := by decide +kernel
+theorem bound14_41_1 : part 14 L14 41 1 = true := by decide +kernel
+theorem bound14_41_2 : part 14 L14 41 2 = true := by decide +kernel
+theorem bound14_42_0 : part 14 L14 42 0 = true := by decide +kernel
+theorem bound14_42_1 : part 14 L14 42 1 = true := by decide +kernel
+theorem bound14_42_2 : part 14 L14 42 2 = true := by decide +kernel
+theorem bound14_43_0 : part 14 L14 43 0 = true := by decide +kernel
+theorem bound14_43_1 : part 14 L14 43 1 = true := by decide +kernel
+theorem bound14_43_2 : part 14 L14 43 2 = true := by decide +kernel
+theorem bound14_44_0 : part 14 L14 44 0 = true := by decide +kernel
+theorem bound14_44_1 : part 14 L14 44 1 = true := by decide +kernel
+theorem bound14_45_0 : part 14 L14 45 0 = true := by decide +kernel
+theorem bound14_45_1 : part 14 L14 45 1 = true := by decide +kernel
+theorem bound14_46_0 : part 14 L14 46 0 = true := by decide +kernel
+theorem bound14_46_1 : part 14 L14 46 1 = true := by decide +kernel
+theorem bound14_47_0 : part 14 L14 47 0 = true := by decide +kernel
+theorem bound14_47_1 : part 14 L14 47 1 = true := by decide +kernel
+theorem bound14_48_0 : part 14 L14 48 0 = true := by decide +kernel
+theorem bound14_48_1 : part 14 L14 48 1 = true := by decide +kernel
+theorem bound14_49_0 : part 14 L14 49 0 = true := by decide +kernel
+theorem bound14_49_1 : part 14 L14 49 1 = true := by decide +kernel
+theorem bound14_50_0 : part 14 L14 50 0 = true := by decide +kernel
+theorem bound14_50_1 : part 14 L14 50 1 = true := by decide +kernel
+theorem bound14_51_0 : part 14 L14 51 0 = true := by decide +kernel
+theorem bound14_51_1 : part 14 L14 51 1 = true := by decide +kernel
+theorem bound14_52_0 : part 14 L14 52 0 = true := by decide +kernel
+theorem bound14_52_1 : part 14 L14 52 1 = true := by decide +kernel
+theorem bound14_53_0 : part 14 L14 53 0 = true := by decide +kernel
+theorem bound14_53_1 : part 14 L14 53 1 = true := by decide +kernel
+theorem bound14_54_0 : part 14 L14 54 0 = true := by decide +kernel
+theorem bound14_54_1 : part 14 L14 54 1 = true := by decide +kernel
+theorem bound14_55_0 : part 14 L14 55 0 = true := by decide +kernel
+theorem bound14_55_1 : part 14 L14 55 1 = true := by decide +kernel
+theorem bound14_56_0 : part 14 L14 56 0 = true := by decide +kernel
+theorem bound14_56_1 : part 14 L14 56 1 = true := by decide +kernel
+theorem bound14_57_0 : part 14 L14 57 0 = true := by decide +kernel
+theorem bound14_57_1 : part 14 L14 57 1 = true := by decide +kernel
+theorem bound14_58_0 : part 14 L14 58 0 = true := by decide +kernel
+theorem bound14_58_1 : part 14 L14 58 1 = true := by decide +kernel
+theorem bound14_59_0 : part 14 L14 59 0 = true := by decide +kernel
+theorem bound14_59_1 : part 14 L14 59 1 = true := by decide +kernel
+theorem bound14_60_0 : part 14 L14 60 0 = true := by decide +kernel
+theorem bound14_61_0 : part 14 L14 61 0 = true := by decide +kernel
+theorem bound14_62_0 : part 14 L14 62 0 = true := by decide +kernel
+theorem bound14_63_0 : part 14 L14 63 0 = true := by decide +kernel
+theorem bound14_64_0 : part 14 L14 64 0 = true := by decide +kernel
+end Packed

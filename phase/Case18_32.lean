@@ -1,0 +1,73 @@
+import Set18
+set_option Elab.async false
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+namespace Packed
+theorem bound18_92_0 : part 18 L18 92 0 = true := by decide +kernel
+theorem bound18_92_1 : part 18 L18 92 1 = true := by decide +kernel
+theorem bound18_92_2 : part 18 L18 92 2 = true := by decide +kernel
+theorem bound18_93_0 : part 18 L18 93 0 = true := by decide +kernel
+theorem bound18_93_1 : part 18 L18 93 1 = true := by decide +kernel
+theorem bound18_93_2 : part 18 L18 93 2 = true := by decide +kernel
+theorem bound18_94_0 : part 18 L18 94 0 = true := by decide +kernel
+theorem bound18_94_1 : part 18 L18 94 1 = true := by decide +kernel
+theorem bound18_94_2 : part 18 L18 94 2 = true := by decide +kernel
+theorem bound18_95_0 : part 18 L18 95 0 = true := by decide +kernel
+theorem bound18_95_1 : part 18 L18 95 1 = true := by decide +kernel
+theorem bound18_95_2 : part 18 L18 95 2 = true := by decide +kernel
+theorem bound18_96_0 : part 18 L18 96 0 = true := by decide +kernel
+theorem bound18_96_1 : part 18 L18 96 1 = true := by decide +kernel
+theorem bound18_96_2 : part 18 L18 96 2 = true := by decide +kernel
+theorem bound18_97_0 : part 18 L18 97 0 = true := by decide +kernel
+theorem bound18_97_1 : part 18 L18 97 1 = true := by decide +kernel
+theorem bound18_97_2 : part 18 L18 97 2 = true := by decide +kernel
+theorem bound18_98_0 : part 18 L18 98 0 = true := by decide +kernel
+theorem bound18_98_1 : part 18 L18 98 1 = true := by decide +kernel
+theorem bound18_98_2 : part 18 L18 98 2 = true := by decide +kernel
+theorem bound18_99_0 : part 18 L18 99 0 = true := by decide +kernel
+theorem bound18_99_1 : part 18 L18 99 1 = true := by decide +kernel
+theorem bound18_99_2 : part 18 L18 99 2 = true := by decide +kernel
+theorem bound18_100_0 : part 18 L18 100 0 = true := by decide +kernel
+theorem bound18_100_1 : part 18 L18 100 1 = true := by decide +kernel
+theorem bound18_100_2 : part 18 L18 100 2 = true := by decide +kernel
+theorem bound18_101_0 : part 18 L18 101 0 = true := by decide +kernel
+theorem bound18_101_1 : part 18 L18 101 1 = true := by decide +kernel
+theorem bound18_101_2 : part 18 L18 101 2 = true := by decide +kernel
+theorem bound18_102_0 : part 18 L18 102 0 = true := by decide +kernel
+theorem bound18_102_1 : part 18 L18 102 1 = true := by decide +kernel
+theorem bound18_103_0 : part 18 L18 103 0 = true := by decide +kernel
+theorem bound18_103_1 : part 18 L18 103 1 = true := by decide +kernel
+theorem bound18_104_0 : part 18 L18 104 0 = true := by decide +kernel
+theorem bound18_104_1 : part 18 L18 104 1 = true := by decide +kernel
+theorem bound18_105_0 : part 18 L18 105 0 = true := by decide +kernel
+theorem bound18_105_1 : part 18 L18 105 1 = true := by decide +kernel
+theorem bound18_106_0 : part 18 L18 106 0 = true := by decide +kernel
+theorem bound18_106_1 : part 18 L18 106 1 = true := by decide +kernel
+theorem bound18_107_0 : part 18 L18 107 0 = true := by decide +kernel
+theorem bound18_107_1 : part 18 L18 107 1 = true := by decide +kernel
+theorem bound18_108_0 : part 18 L18 108 0 = true := by decide +kernel
+theorem bound18_108_1 : part 18 L18 108 1 = true := by decide +kernel
+theorem bound18_109_0 : part 18 L18 109 0 = true := by decide +kernel
+theorem bound18_109_1 : part 18 L18 109 1 = true := by decide +kernel
+theorem bound18_110_0 : part 18 L18 110 0 = true := by decide +kernel
+theorem bound18_110_1 : part 18 L18 110 1 = true := by decide +kernel
+theorem bound18_111_0 : part 18 L18 111 0 = true := by decide +kernel
+theorem bound18_111_1 : part 18 L18 111 1 = true := by decide +kernel
+theorem bound18_112_0 : part 18 L18 112 0 = true := by decide +kernel
+theorem bound18_112_1 : part 18 L18 112 1 = true := by decide +kernel
+theorem bound18_113_0 : part 18 L18 113 0 = true := by decide +kernel
+theorem bound18_113_1 : part 18 L18 113 1 = true := by decide +kernel
+theorem bound18_114_0 : part 18 L18 114 0 = true := by decide +kernel
+theorem bound18_114_1 : part 18 L18 114 1 = true := by decide +kernel
+theorem bound18_115_0 : part 18 L18 115 0 = true := by decide +kernel
+theorem bound18_115_1 : part 18 L18 115 1 = true := by decide +kernel
+theorem bound18_116_0 : part 18 L18 116 0 = true := by decide +kernel
+theorem bound18_116_1 : part 18 L18 116 1 = true := by decide +kernel
+theorem bound18_117_0 : part 18 L18 117 0 = true := by decide +kernel
+theorem bound18_117_1 : part 18 L18 117 1 = true := by decide +kernel
+theorem bound18_118_0 : part 18 L18 118 0 = true := by decide +kernel
+theorem bound18_119_0 : part 18 L18 119 0 = true := by decide +kernel
+theorem bound18_120_0 : part 18 L18 120 0 = true := by decide +kernel
+theorem bound18_121_0 : part 18 L18 121 0 = true := by decide +kernel
+theorem bound18_122_0 : part 18 L18 122 0 = true := by decide +kernel
+end Packed

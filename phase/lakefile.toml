@@ -1,0 +1,11 @@
+name = "stochasticSpectrum"
+defaultTargets = ["PhaseMain"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "PhaseMain"
+roots = ["Case10_00", "Case11_00", "Case11_01", "Case12_00", "Case12_01", "Case12_02", "Case13_00", "Case13_01", "Case13_02", "Case13_03", "Case14_00", "Case14_01", "Case14_02", "Case14_03", "Case14_04", "Case14_05", "Case14_06", "Case15_00", "Case15_01", "Case15_02", "Case15_03", "Case15_04", "Case15_05", "Case15_06", "Case15_07", "Case15_08", "Case15_09", "Case16_00", "Case16_01", "Case16_02", "Case16_03", "Case16_04", "Case16_05", "Case16_06", "Case16_07", "Case16_08", "Case16_09", "Case16_10", "Case16_11", "Case16_12", "Case16_13", "Case16_14", "Case16_15", "Case17_00", "Case17_01", "Case17_02", "Case17_03", "Case17_04", "Case17_05", "Case17_06", "Case17_07", "Case17_08", "Case17_09", "Case17_10", "Case17_11", "Case17_12", "Case17_13", "Case17_14", "Case17_15", "Case17_16", "Case17_17", "Case17_18", "Case17_19", "Case17_20", "Case17_21", "Case17_22", "Case18_00", "Case18_01", "Case18_02", "Case18_03", "Case18_04", "Case18_05", "Case18_06", "Case18_07", "Case18_08", "Case18_09", "Case18_10", "Case18_11", "Case18_12", "Case18_13", "Case18_14", "Case18_15", "Case18_16", "Case18_17", "Case18_18", "Case18_19", "Case18_20", "Case18_21", "Case18_22", "Case18_23", "Case18_24", "Case18_25", "Case18_26", "Case18_27", "Case18_28", "Case18_29", "Case18_30", "Case18_31", "Case18_32", "Case18_33", "Case4_00", "Case5_00", "Case6_00", "Case7_00", "Case8_00", "Case9_00", "Coverage", "Diagram", "Digits", "Distance", "Envelope", "GraphModel", "Grid", "Hull10", "Hull11", "Hull12", "Hull13", "Hull14", "Hull15", "Hull16", "Hull17", "Hull18", "Hull4", "Hull5", "Hull6", "Hull7", "Hull8", "Hull9", "Join10", "Join11", "Join12", "Join13", "Join14", "Join15", "Join16", "Join17", "Join18", "Join4", "Join5", "Join6", "Join7", "Join8", "Join9", "Obstruction", "Packed", "PhaseMain", "Reduction", "Roots", "Set10", "Set11", "Set12", "Set13", "Set14", "Set15", "Set16", "Set17", "Set18", "Set4", "Set5", "Set6", "Set7", "Set8", "Set9", "Shortcuts"]

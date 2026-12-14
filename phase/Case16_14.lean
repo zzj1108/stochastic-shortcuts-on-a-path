@@ -1,0 +1,73 @@
+import Set16
+set_option Elab.async false
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+namespace Packed
+theorem bound16_61_0 : part 16 L16 61 0 = true := by decide +kernel
+theorem bound16_61_1 : part 16 L16 61 1 = true := by decide +kernel
+theorem bound16_61_2 : part 16 L16 61 2 = true := by decide +kernel
+theorem bound16_62_0 : part 16 L16 62 0 = true := by decide +kernel
+theorem bound16_62_1 : part 16 L16 62 1 = true := by decide +kernel
+theorem bound16_62_2 : part 16 L16 62 2 = true := by decide +kernel
+theorem bound16_63_0 : part 16 L16 63 0 = true := by decide +kernel
+theorem bound16_63_1 : part 16 L16 63 1 = true := by decide +kernel
+theorem bound16_63_2 : part 16 L16 63 2 = true := by decide +kernel
+theorem bound16_64_0 : part 16 L16 64 0 = true := by decide +kernel
+theorem bound16_64_1 : part 16 L16 64 1 = true := by decide +kernel
+theorem bound16_64_2 : part 16 L16 64 2 = true := by decide +kernel
+theorem bound16_65_0 : part 16 L16 65 0 = true := by decide +kernel
+theorem bound16_65_1 : part 16 L16 65 1 = true := by decide +kernel
+theorem bound16_65_2 : part 16 L16 65 2 = true := by decide +kernel
+theorem bound16_66_0 : part 16 L16 66 0 = true := by decide +kernel
+theorem bound16_66_1 : part 16 L16 66 1 = true := by decide +kernel
+theorem bound16_66_2 : part 16 L16 66 2 = true := by decide +kernel
+theorem bound16_67_0 : part 16 L16 67 0 = true := by decide +kernel
+theorem bound16_67_1 : part 16 L16 67 1 = true := by decide +kernel
+theorem bound16_67_2 : part 16 L16 67 2 = true := by decide +kernel
+theorem bound16_68_0 : part 16 L16 68 0 = true := by decide +kernel
+theorem bound16_68_1 : part 16 L16 68 1 = true := by decide +kernel
+theorem bound16_68_2 : part 16 L16 68 2 = true := by decide +kernel
+theorem bound16_69_0 : part 16 L16 69 0 = true := by decide +kernel
+theorem bound16_69_1 : part 16 L16 69 1 = true := by decide +kernel
+theorem bound16_69_2 : part 16 L16 69 2 = true := by decide +kernel
+theorem bound16_70_0 : part 16 L16 70 0 = true := by decide +kernel
+theorem bound16_70_1 : part 16 L16 70 1 = true := by decide +kernel
+theorem bound16_70_2 : part 16 L16 70 2 = true := by decide +kernel
+theorem bound16_71_0 : part 16 L16 71 0 = true := by decide +kernel
+theorem bound16_71_1 : part 16 L16 71 1 = true := by decide +kernel
+theorem bound16_72_0 : part 16 L16 72 0 = true := by decide +kernel
+theorem bound16_72_1 : part 16 L16 72 1 = true := by decide +kernel
+theorem bound16_73_0 : part 16 L16 73 0 = true := by decide +kernel
+theorem bound16_73_1 : part 16 L16 73 1 = true := by decide +kernel
+theorem bound16_74_0 : part 16 L16 74 0 = true := by decide +kernel
+theorem bound16_74_1 : part 16 L16 74 1 = true := by decide +kernel
+theorem bound16_75_0 : part 16 L16 75 0 = true := by decide +kernel
+theorem bound16_75_1 : part 16 L16 75 1 = true := by decide +kernel
+theorem bound16_76_0 : part 16 L16 76 0 = true := by decide +kernel
+theorem bound16_76_1 : part 16 L16 76 1 = true := by decide +kernel
+theorem bound16_77_0 : part 16 L16 77 0 = true := by decide +kernel
+theorem bound16_77_1 : part 16 L16 77 1 = true := by decide +kernel
+theorem bound16_78_0 : part 16 L16 78 0 = true := by decide +kernel
+theorem bound16_78_1 : part 16 L16 78 1 = true := by decide +kernel
+theorem bound16_79_0 : part 16 L16 79 0 = true := by decide +kernel
+theorem bound16_79_1 : part 16 L16 79 1 = true := by decide +kernel
+theorem bound16_80_0 : part 16 L16 80 0 = true := by decide +kernel
+theorem bound16_80_1 : part 16 L16 80 1 = true := by decide +kernel
+theorem bound16_81_0 : part 16 L16 81 0 = true := by decide +kernel
+theorem bound16_81_1 : part 16 L16 81 1 = true := by decide +kernel
+theorem bound16_82_0 : part 16 L16 82 0 = true := by decide +kernel
+theorem bound16_82_1 : part 16 L16 82 1 = true := by decide +kernel
+theorem bound16_83_0 : part 16 L16 83 0 = true := by decide +kernel
+theorem bound16_83_1 : part 16 L16 83 1 = true := by decide +kernel
+theorem bound16_84_0 : part 16 L16 84 0 = true := by decide +kernel
+theorem bound16_84_1 : part 16 L16 84 1 = true := by decide +kernel
+theorem bound16_85_0 : part 16 L16 85 0 = true := by decide +kernel
+theorem bound16_85_1 : part 16 L16 85 1 = true := by decide +kernel
+theorem bound16_86_0 : part 16 L16 86 0 = true := by decide +kernel
+theorem bound16_86_1 : part 16 L16 86 1 = true := by decide +kernel
+theorem bound16_87_0 : part 16 L16 87 0 = true := by decide +kernel
+theorem bound16_88_0 : part 16 L16 88 0 = true := by decide +kernel
+theorem bound16_89_0 : part 16 L16 89 0 = true := by decide +kernel
+theorem bound16_90_0 : part 16 L16 90 0 = true := by decide +kernel
+theorem bound16_91_0 : part 16 L16 91 0 = true := by decide +kernel
+end Packed
