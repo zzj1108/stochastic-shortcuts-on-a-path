@@ -1,0 +1,11 @@
+name = "stochasticSpectrum"
+defaultTargets = ["HubMain"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "HubMain"
+roots = ["Adaptive", "Alignment", "Anchor", "Axis", "AxisMove", "Bands12", "Chain", "Coefficients12", "Coeffs", "ContinuumMain", "Controls", "CrossArea", "Crossing", "Dispersion", "Energy", "EnergyMove", "Exclusion", "Expansion", "FiniteGap", "Forced", "Gain", "Gradient", "HubCases", "HubCost", "HubMain", "Hubs", "InnerLoss", "JointMain", "LastHub", "Limits", "Linearize", "LowOrbit", "Margin", "Metric", "Minimum", "Model", "Motion", "Moves", "NoReturn", "Normalize", "Optimum", "Orbit", "Outer", "Overlap", "Polar", "ProfileMain", "Projection", "Quad", "QuadraticLimit", "RecoveryHub", "Relative", "Return", "Rounding", "ScaleLaw", "Shape", "Shortcuts", "Single", "SingleMove", "SpreadMain", "SquaresHalf", "SquaresHigh", "SquaresLow", "SquaresMid", "SquaresTail", "StarCost", "States", "StrictSites", "Strips", "Tails", "Tangent", "TreeCost", "Trim", "Uniqueness", "Variation", "VariationHub", "Zones"]
