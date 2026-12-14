@@ -6,6 +6,21 @@
 
 《路径图上两条独立随机捷径的首个最优布局转变》
 
+## Paper VI · 第六篇
+
+**Optimal re-entry on the 26-vertex path and an exact sampling test for three stochastic shortcuts**  
+《26 点路径上的最优布局回归与精确采样判据》 · Zijia Zhang · 14 December 2026 · Working manuscript
+
+[English PDF](global/papers/Global_EN.pdf) · [中文 PDF](global/papers/Global_ZH.pdf) · [Proof guide / 核验说明](global/README.md) · [Lean entry point](global/GlobalMain.lean) · [Build log](global/build-log.txt) · [Complete ZIP](global/Global_Lean4.zip)
+
+**A layout can return to global optimality and then lose it permanently.** The 26-vertex path has 14 open phases and 13 distinct winning profiles. Only A's profile returns. For any path of order $n$, if the same layout wins at two known probabilities, a uniform grid of denominator $3\binom{n}{3}-2$ detects whether a strict loss occurs in between. In the abstract model of monotone integer payoffs a grid with one fewer division can miss a loss.
+
+在 26 点路径的 4,455,100 种合法布局中，A 在 $p=3/5$ 最优，在 $3/4$ 落败，在 $12/13$ 回归，到 $19/20$ 已再次落败，此后不再最优。下图仅展示相图的后半段。40 点例子只核验了两种指定布局的相对次序。
+
+![The 26-vertex path from p = 0.55 to 0.96 with global winners 7, A, B, A, 10](global/papers/intervals.svg)
+
+The [standalone project](global/) contains 131 Lean modules and 45 axiom reports. A separate breadth-first search checks all 4,455,100 layouts at order 26. The manuscript discloses AI assistance and has not been peer reviewed.
+
 ## Paper V · 第五篇
 
 **Switch bounds and obstructions to re-entry for three stochastic shortcuts on a path**  
@@ -59,7 +74,7 @@ The first paper found two different rates for the first change of optimal layout
 
 第一篇论文给出了两种端点速率。后续论文证明，两者之间的每一个指数都可以实现。它还给出了 $n p_n$ 的极限分布，证明该分布在 $2+2\sqrt{2}$ 处有质量为 $(5-3\sqrt{2})/2$ 的原子，并推导出缩小窗口的计数公式。
 
-The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All five manuscripts disclose the use of ChatGPT.
+The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All six manuscripts disclose the use of ChatGPT.
 
 ## Main result of the first paper
 

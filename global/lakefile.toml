@@ -1,0 +1,11 @@
+name = "stochasticSpectrum"
+defaultTargets = ["GlobalMain"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "GlobalMain"
+roots = ["Order40", "AllTests", "BoxProof", "Boxes", "Budget", "Check000", "Check001", "Check002", "Check003", "Check004", "Check005", "Check006", "Check007", "Check008", "Check009", "Check010", "Check011", "Check012", "Check013", "Check014", "Check015", "Check016", "Check017", "Check018", "Check019", "Check020", "Check021", "Check022", "Check023", "Check024", "Check025", "Check026", "Check027", "Check028", "Check029", "Check030", "Check031", "Check032", "Check033", "Check034", "Check035", "Check036", "Check037", "Check038", "Check039", "Check040", "Check041", "Check042", "Check043", "Check044", "Check045", "Check046", "Check047", "Check048", "Check049", "Check050", "Check051", "Check052", "Check053", "Check054", "Check055", "Check056", "Check057", "Check058", "Check059", "Check060", "Check061", "Check062", "Check063", "Check064", "Check065", "Check066", "Check067", "Check068", "Check069", "Check070", "Check071", "Check072", "Check073", "Check074", "Check075", "Check076", "Check077", "Check078", "Check079", "Check080", "Check081", "Check082", "Check083", "Check084", "Check085", "Check086", "Check087", "Check088", "Check089", "Check090", "Check091", "Check092", "Check093", "Check094", "Check095", "Check096", "Check097", "Check098", "Check099", "Check100", "Check101", "Check102", "Check103", "Check104", "Coverage", "Diagram", "Digits", "Distance", "Envelope", "Global26", "GlobalMain", "GraphModel", "Grid", "Hull26", "Integral", "Join26", "Mesh", "Packed", "Path", "Reduction", "Roots", "Sampling", "Set26", "Sharp", "Shortcuts"]
