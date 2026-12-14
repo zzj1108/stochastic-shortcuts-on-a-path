@@ -6,6 +6,21 @@
 
 《路径图上两条独立随机捷径的首个最优布局转变》
 
+## Paper VIII · 第八篇
+
+**Pairwise reversals and global obstructions in an infinite family of three-shortcut paths**  
+《路径上三条随机捷径的两次反超与全局最优性障碍》 · Zijia Zhang · 14 December 2026 · Working manuscript
+
+[English PDF](ladder/papers/Ladder_EN.pdf) · [中文 PDF](ladder/papers/Ladder_ZH.pdf) · [Proof guide / 核验说明](ladder/README.md) · [Lean entry point](ladder/LadderMain.lean) · [Build log](ladder/build-log.txt) · [Complete ZIP](ladder/Ladder_Lean4.zip)
+
+**The scaled layouts exchange rank twice for every order $n=8k+2$ with $k\ge2$.** After a strict loss to B, A cannot regain global optimality for $k\ge4$. For $k\ge21$ neither layout is ever globally optimal. A separate stability theorem excludes a fixed neighborhood of the limiting endpoint proportions for all sufficiently large path orders.
+
+![Each vertical span marks the probabilities where B strictly beats A. Dots are pairwise ties.](ladder/papers/reversal.svg)
+
+把 18 点和 26 点的两个布局按同一规则放大，仍会得到两次相互反超。但在这个数列中，A 从 50 点起无法全局最优，B 从 170 点起也无法全局最优。图中只比较 A 和 B。是否有无穷多个规模发生全局回归仍待证明。
+
+The [standalone project](ladder/) includes 67 Lean modules, 25 axiom reports, 50 verified partitions and an independent BFS audit. The manuscript discloses AI assistance and has not been peer reviewed.
+
 ## Paper VII · 第七篇
 
 **Global re-entry on the 40-vertex path and the critical odds ratio for moving one endpoint**  
@@ -89,7 +104,7 @@ The first paper found two different rates for the first change of optimal layout
 
 第一篇论文给出了两种端点速率。后续论文证明，两者之间的每一个指数都可以实现。它还给出了 $n p_n$ 的极限分布，证明该分布在 $2+2\sqrt{2}$ 处有质量为 $(5-3\sqrt{2})/2$ 的原子，并推导出缩小窗口的计数公式。
 
-The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All seven manuscripts disclose the use of ChatGPT.
+The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All eight manuscripts disclose the use of ChatGPT.
 
 ## Main result of the first paper
 

@@ -1,0 +1,11 @@
+name = "stochasticSpectrum"
+defaultTargets = ["LadderMain"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "LadderMain"
+roots = ["Crossing", "Chart00", "Chart01", "Chart02", "Chart03", "Chart04", "Chart05", "Chart06", "Chart07", "Chart08", "Chart09", "Chart10", "Chart11", "Chart12", "Chart13", "Chart14", "Chart15", "Chart16", "Chart17", "Chart18", "Chart19", "Chart20", "Chart21", "Chart22", "Chart23", "Chart24", "Chart25", "Chart26", "Chart27", "Chart28", "Chart29", "Chart30", "Chart31", "Chart32", "Chart33", "Chart34", "Chart35", "Chart36", "Chart37", "Chart38", "Chart39", "Chart40", "Chart41", "Chart42", "Chart43", "Chart44", "Chart45", "Chart46", "Chart47", "Chart48", "Chart49", "Charts", "Check", "Costs", "Cubic", "Ladder", "LadderMain", "Lines", "Model", "Scale", "Shortcuts", "Signs", "Sound", "Stability", "Sum", "Transfer", "Wide"]

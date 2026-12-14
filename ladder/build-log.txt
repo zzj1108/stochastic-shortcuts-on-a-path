@@ -1,0 +1,162 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Target LadderMain
+67 modules, 25 axiom reports
+
+[Chart00] sha256-input-tree=89604e7bb672ad4bff865fbc5326beef25488a2773428792a0524f07391a05f7
+
+[Chart01] sha256-input-tree=e8e5d37fe8111cdc367aeeb49017619191151a0134ab0acf151809775f8a0324
+
+[Chart02] sha256-input-tree=6e364cbf83ec1fc9b96e7012b17a95c834d78b0cfdf18fc1e0407c1d177be366
+
+[Chart03] sha256-input-tree=ad1a8addb090e99d34e40f4fc11a61b98ec2676820152a6952bed648833e47fb
+
+[Chart04] sha256-input-tree=ef3f04fc8da4fc1e101f20d67abea14f59d4edd0b6cc36c5c3828398fec6dc63
+
+[Chart05] sha256-input-tree=e314a63a8293cef17d64abd2726ab280cb20cd397da5a7c060eb45bf9d4f018e
+
+[Chart06] sha256-input-tree=9f0232e6923dff82a74f06f03bd42ac0cafdc438abf8649e75c731f308469390
+
+[Chart07] sha256-input-tree=997411dd9d33f0c00621449581f2b0c317045a8d59663e835c7c5be19c144373
+
+[Chart08] sha256-input-tree=29263e19d13612c8d7974f9b38070c96ef5b8e771f4b519b16444d4ee0b20d47
+
+[Chart09] sha256-input-tree=02732e3e6df0c06b2f189c88982505ae4fa1434ec42c513646f2fdb512c4a53b
+
+[Chart10] sha256-input-tree=377919fac0e59c116172d5114e5c5b70b794bb2f9268d5d447feae1800f146e4
+
+[Chart11] sha256-input-tree=a4f72187ff6329fdbd271cdd0f444cebf3ce5796383044a02967f413b16653a5
+
+[Chart12] sha256-input-tree=41b44154d92c3f3f0f33a783de262b3c4dbcf53dfb0b4d88de2062daa4059004
+
+[Chart13] sha256-input-tree=d6b2600603bdf6b3987bc453c0c2a6585a5d4b6e2cae10cbb29e2877fed220cc
+
+[Chart14] sha256-input-tree=260bd3723e6461e52a87ba1e61cb1d0feccdbca05fc0072bb1477aa5c050b00d
+
+[Chart15] sha256-input-tree=a4f92984390a82daac51a40dad12f08bef4a3b224d1cf20475ea68f9b5efd8e0
+
+[Chart16] sha256-input-tree=2f144990c21f54511bb9229c95359321cb31f27e824088e5fd552b62f7fbdafc
+
+[Chart17] sha256-input-tree=425f47dce3f9c702a2d7ad854bca9fc85533ef52e589b937a538a8c85e9506ab
+
+[Chart18] sha256-input-tree=266313085781198f77ca34bf1d2625fa3216ef9b854fc1e042e800c8594d2da9
+
+[Chart19] sha256-input-tree=e9a5128500d1d3b392e75a352122c168ccbf7dde2e062a747d18344cbb15ed5c
+
+[Chart20] sha256-input-tree=ca94ee561b28f9cd7dcdd1384a763484653fd4d32c476a2e28e13fa177e82de0
+
+[Chart21] sha256-input-tree=4fbc537a356823a24e7faf22f55ab18082a026b7210982f89126aae325ca9e0a
+
+[Chart22] sha256-input-tree=b8870c7e67bbf462743664097c3821b902f6024523c7f8462963bec9d0212320
+
+[Chart23] sha256-input-tree=dae6a7e864c71acce814dee717970153aaf5371527cd37b21d812599af451f4b
+
+[Chart24] sha256-input-tree=9928dd539f8d85419bb68016e57ff70f32e00acf39978f179920e6794caacf32
+
+[Chart25] sha256-input-tree=f3c9c374e141716c21ce7c4548ba696f56628d0679efe1bf61eefaf4f7a044b0
+
+[Chart26] sha256-input-tree=c7e48af56b1df29ae1f1b8376a8e6c05e45d08a12c3dd64ae835aa000053b392
+
+[Chart27] sha256-input-tree=7c9bf7e0e1a99d21d9c8706d0d55cd4f85d6b88930fbb68925461f9cde9d8ded
+
+[Chart28] sha256-input-tree=5e427ee7241285fcc072894e81671aeb605acce4d1676c85d6f6310bc8477efc
+
+[Chart29] sha256-input-tree=cbbb98c68fcff042a73896ac7c059e27c28c343021a89e102a630d8d974faf24
+
+[Chart30] sha256-input-tree=9caae8ebe0bcc7af6db1d117d212ee93e20e84d529a5e044c8440e3aeda3622e
+
+[Chart31] sha256-input-tree=7ee818c8e4a55cb55359f52a24cd98824590b052b6de4ffabbe0ad355c116e49
+
+[Chart32] sha256-input-tree=a46b81d4a66ba5cadb8036e1327168cd94b08e5a6f42dfd1796b94e78eab816d
+
+[Chart33] sha256-input-tree=228926ee2e4aa5b24120a6c627aab0bcfbba27f7b8ca7676e2aa0671e651d997
+
+[Chart34] sha256-input-tree=df73fc79f11ae39d41e6b421b22fd022c84ce38c3a6cc9c705d581f3127f6ca2
+
+[Chart35] sha256-input-tree=7926ae6a7108ff002eb60dbe4b332e382081aec69af433b9292935d42f22a726
+
+[Chart36] sha256-input-tree=03aa17035db222a1462d663f71b5289d1b3a1fe530b32160673b704ff7d38f08
+
+[Chart37] sha256-input-tree=684a06761822c1b846831a47f74896be9ece244e1db521ff2529368e7256d7a9
+
+[Chart38] sha256-input-tree=022a5ae2af386514bc3e0b72cfcf06b3c9531a879d829d57b8c8050aeffe1f32
+
+[Chart39] sha256-input-tree=45f85dd44fa6d02e2481ee439611d9010d43d6edca1086fbf80eea599e524ba9
+
+[Chart40] sha256-input-tree=edf0d17aeb2a2bd009f22ad81a14b9a3eaf1f21b32c2b1b55f6cad3220141216
+
+[Chart41] sha256-input-tree=a1f3ce277505aa183b273df81e52eabbd481dcf8a6eca1ebccb2b0a25f3f8a17
+
+[Chart42] sha256-input-tree=8e3786e046a7b3f6be8385d53a8a0f70ba4eaf4d80b66046c22ad4b170859054
+
+[Chart43] sha256-input-tree=134070b215d9804a7366c96afe6fdc1fa10c32f1be4b8107e6b9aae56e9cf670
+
+[Chart44] sha256-input-tree=e728747ae4a2c2b0b8d529fdc6a1bf9362bb4db018f17f5b0ad0f952476987df
+
+[Chart45] sha256-input-tree=82b2bca6bdda67a9987e49fe521c5230a7ad430e9f41476b43720c195d42e5d1
+
+[Chart46] sha256-input-tree=05661a63bd250ecec1ec0f2f842e60db38973fc499c7c50b758c20a11813f81e
+
+[Chart47] sha256-input-tree=0f002f8d23c21ea3c22f207749f2d10731cc91bb6d7be75f4bf38e06d66a027f
+
+[Chart48] sha256-input-tree=321af3d75f190a72c6c852d4bde5af95670b62225ab5c580dc761a1022a8941c
+
+[Chart49] sha256-input-tree=f23d467a993b79ef8f5547c76efc64006e4c933e68944bebe96b08576daa227c
+
+[Charts] sha256-input-tree=1363e5d72b06887567bc76be469127c6aec95fa3c8fd554c61872c027ae7344a
+
+[Check] sha256-input-tree=e70b6b3f26408b77fcd5e75184a76d75e6e88776954c17d039943062726e3018
+
+[Costs] sha256-input-tree=799936b0d2d2937cef2f29b41a6162e9a9044d89c4774f01bf80a2e901a01600
+
+[Crossing] sha256-input-tree=e23a11b833443f4430ded3a1346cdb2e991af79d6bcf9dd355d70abece61c0f0
+'Ladder.roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ladder.crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Cubic] sha256-input-tree=243c9be36edf2cf554a1dc5b30e5f006077b4fcd009d7703fcab5659a70f6ceb
+'Ladder.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Ladder] sha256-input-tree=4c25adf771cd2b7c91f3b7299fc91d520f44f1b1f6c05d2a40b0674f578fab88
+'Ladder.pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ladder.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ladder.no_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ladder.base_never' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ladder.slide_never' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[LadderMain] sha256-input-tree=6ac7c65837ec038d086b6088ab0c1d344c14f62b1dcc0693b625579b5c297f4f
+'Ladder.exclude_corridor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ladder.arbitrarily_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Lines] sha256-input-tree=9ca7577ef417db7f1c023fbd16907af53d246adeddc5956813bd1afe9125f522
+
+[Model] sha256-input-tree=1029608e1271e2f25822c25c1524e2051de09814b528a449000c008bc198c021
+'Ladder.graph' depends on axioms: [propext, Quot.sound]
+'Ladder.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Scale] sha256-input-tree=98432059ea7d1f09280cc68486937d21d13c1a848f9f39dd2ccf209c39bf98ec
+'Ladder.formula_slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ladder.formula_outward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ladder.formula_inward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ladder.formula_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Shortcuts] sha256-input-tree=4aa39ec0dff6f266d52c86edef28bb42e9a54b4341c3764374143b54cb716633
+'Shortcuts.twoChordShortest' depends on axioms: [propext, Quot.sound]
+
+[Signs] sha256-input-tree=061059ba60903fe4bdac5ee8cffb788b093af45d79b6ef7d99cebe922da957fb
+
+[Sound] sha256-input-tree=972f7c31c4d9f1b715ae33e6b5c8003dfd0ce8551f28698fb1b2a43bdd392f21
+
+[Stability] sha256-input-tree=4ccd88002219dbe038425eb957ef23fa9fe9a47b389b0cd4df9ce03188c675fc
+'Ladder.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ladder.extended' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Sum] sha256-input-tree=aad69e5f7cf42d18822a51be0d39123ee3c0e9b376a188816ff7f452fcb96470
+'Ladder.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Transfer] sha256-input-tree=f77972e421c143e87294cae5238a64a608319023b3fb817d05f6efa12f72387e
+'Ladder.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ladder.tube' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Wide] sha256-input-tree=302c4ec32705e8ac9680d4b7993264247dbd6c57ecd0ee30ee5f48735c55e4b6
+'Ladder.formula_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ladder.formula_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ladder.formula_high' depends on axioms: [propext, Classical.choice, Quot.sound]
