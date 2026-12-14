@@ -6,6 +6,17 @@
 
 《路径图上两条独立随机捷径的首个最优布局转变》
 
+## Paper X · 第十篇
+
+**Optimal spread and limits on re-entry for three stochastic shortcuts**  
+《三条随机捷径的最优分散尺度与回归限制》 · Zijia Zhang · 14 December 2026 · Working manuscript
+
+[English PDF](spread/papers/Spread_EN.pdf) · [中文 PDF](spread/papers/Spread_ZH.pdf) · [Proof guide / 核验说明](spread/README.md) · [Lean entry point](spread/SpreadMain.lean) · [Build log](spread/build-log.txt) · [Complete ZIP](spread/Spread_Lean4.zip)
+
+As availability $p$ tends to zero, the endpoint diameter of any globally optimal continuum triple is of order $p$, and its cost improvement over three copies of the best single shortcut is of order $p^3$. We give finite-path bounds and necessary tests for global re-entry. Existence of such continuum re-entry is unresolved.
+
+低概率下，全局最优布局会向单条捷径的最佳位置靠拢，同时保持与开通概率同阶的分散程度。第十篇给出显式误差界，并限制哪些布局和概率可能发生全局回归。
+
 ## Paper IX · 第九篇
 
 **Continuum limits and re-entry of optimal shortcut layouts on paths**  
@@ -115,7 +126,7 @@ The first paper found two different rates for the first change of optimal layout
 
 第一篇论文给出了两种端点速率。后续论文证明，两者之间的每一个指数都可以实现。它还给出了 $n p_n$ 的极限分布，证明该分布在 $2+2\sqrt{2}$ 处有质量为 $(5-3\sqrt{2})/2$ 的原子，并推导出缩小窗口的计数公式。
 
-The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All nine manuscripts disclose the use of ChatGPT.
+The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All ten manuscripts disclose the use of ChatGPT.
 
 ## Main result of the first paper
 

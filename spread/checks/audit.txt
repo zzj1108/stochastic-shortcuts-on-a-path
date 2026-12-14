@@ -1,0 +1,11 @@
+Grid denominator, all single edges, all triples with repetition: 8 45 16215
+Distinct profiles of triples with three different nonloops: 3237
+U and W integer endpoints to divide by n: ((0, 5), (0, 6), (3, 5)) ((0, 3), (0, 7), (3, 7))
+Profile denominator: 98304
+S,T,U numerators: (69392, 56272, 14144) (71584, 48720, 16240)
+p, E(U)-E(W), E(U)-grid minimum, E(W)-grid minimum
+1/5 -29/51200 2019/128000 4183/256000
+1/2 17/4096 673/24576 571/24576
+4/5 -23/12800 6461/192000 3403/96000
+K and matched motion: 185/1536 5/8
+All checks passed.
