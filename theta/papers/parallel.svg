@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="908" height="258" viewBox="0 0 908 258">
+<rect width="908" height="258" fill="#f0f5f8" rx="14"/>
+<path d="M42,126 H231" stroke="#658098" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M675,126 H866" stroke="#658098" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M231,126H675" stroke="#142e47" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M231,126 C292,5 614,5 675,126" stroke="#006f68" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M231,126 C292,247 614,247 675,126" stroke="#a23f1a" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="231" cy="126" r="7" fill="#142e47"/>
+<circle cx="675" cy="126" r="7" fill="#142e47"/>
+<circle cx="42" cy="126" r="5" fill="#658098"/>
+<circle cx="866" cy="126" r="5" fill="#658098"/>
+<text font-family="DejaVu Sans" fill="#142e47" x="42" y="157" font-size="19" font-weight="normal" text-anchor="middle">0</text>
+<text font-family="DejaVu Sans" fill="#142e47" x="866" y="157" font-size="19" font-weight="normal" text-anchor="middle">1</text>
+<text font-family="DejaVu Sans" fill="#142e47" x="201" y="110" font-size="21" font-weight="bold" text-anchor="middle">a = c</text>
+<text font-family="DejaVu Sans" fill="#142e47" x="705" y="110" font-size="21" font-weight="bold" text-anchor="middle">b = d</text>
+<text font-family="DejaVu Sans" fill="#658098" x="112" y="115" font-size="20" font-weight="normal" text-anchor="middle">X</text>
+<text font-family="DejaVu Sans" fill="#658098" x="797" y="115" font-size="20" font-weight="normal" text-anchor="middle">Y</text>
+<text font-family="DejaVu Sans" fill="#006f68" x="453" y="24" font-size="21" font-weight="bold" text-anchor="middle">L</text>
+<text font-family="DejaVu Sans" fill="#142e47" x="453" y="117" font-size="21" font-weight="bold" text-anchor="middle">M</text>
+<text font-family="DejaVu Sans" fill="#a23f1a" x="453" y="244" font-size="21" font-weight="bold" text-anchor="middle">R</text>
+</svg>

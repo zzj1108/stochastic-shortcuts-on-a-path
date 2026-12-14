@@ -6,6 +6,17 @@
 
 《路径图上两条独立随机捷径的首个最优布局转变》
 
+## Paper XV · 第十五篇
+
+**Symmetry breaking and a hub bound for three stochastic shortcuts**  
+《三条随机捷径的对称性破缺与共端点上界》 · Zijia Zhang · 14 December 2026 · Working manuscript
+
+[English PDF](theta/papers/Skew_EN.pdf) · [中文 PDF](theta/papers/Skew_ZH.pdf) · [Proof guide / 核验说明](theta/README.md) · [Lean entry point](theta/SkewMain.lean) · [Build log](theta/build-log.txt) · [Complete ZIP](theta/Skew_Lean4.zip)
+
+The symmetric crossing family in Paper XIV with middle gap at least as large as both outer gaps contains no global minimizer for any $0<p<1$. The last probability admitting an optimal hub lies strictly below $0.163550351077$. At the Paper XIV tie one explicit asymmetric layout beats both family minima by more than $0.000011$. The exact last probability and the global classification remain open.
+
+第十四篇的交点只刻画两类布局之间的竞争。本文给出一组严格改进和连续区间证书，证明共端点布局更早失去全局最优性。在有限路径上，$p=1/4$ 时，排除共端点最优布局的充分条件降至 $n\ge22876$。项目含中英文稿、135 个 Lean 模块及独立有理数复算程序。
+
 ## Paper XIV · 第十四篇
 
 **A single switch between hub and crossing layouts for three stochastic shortcuts**  
@@ -170,7 +181,7 @@ The first paper found two different rates for the first change of optimal layout
 
 第一篇论文给出了两种端点速率。后续论文证明，两者之间的每一个指数都可以实现。它还给出了 $n p_n$ 的极限分布，证明该分布在 $2+2\sqrt{2}$ 处有质量为 $(5-3\sqrt{2})/2$ 的原子，并推导出缩小窗口的计数公式。
 
-The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All fourteen manuscripts disclose the use of ChatGPT.
+The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All fifteen manuscripts disclose the use of ChatGPT.
 
 ## Main result of the first paper
 
