@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="140" viewBox="0 0 880 140">
+<defs>
+<g id="base">
+<path d="M 0,103 H 385" stroke="#96abb5" stroke-width="3"/>
+<g fill="#183148">
+<circle cx="49" cy="103" r="5"/><circle cx="104" cy="103" r="5"/>
+<circle cx="281" cy="103" r="5"/><circle cx="336" cy="103" r="5"/>
+</g>
+<g fill="#40556a" font-family="DejaVu Serif" font-size="17" text-anchor="middle">
+<text x="49" y="131">a</text><text x="104" y="131">a+1</text><text x="281" y="131">b−1</text><text x="336" y="131">b</text>
+</g>
+</g>
+<path id="u" d="M49,103 Q165,-10 281,103" stroke="#006f76" stroke-width="4" fill="none"/>
+</defs>
+<g transform="translate(24 0)">
+<path d="M49,103 Q193,-78 336,103" stroke="#294a78" stroke-width="4" fill="none"/><use href="#u"/><use href="#base"/>
+<g font-family="DejaVu Serif" font-size="20" font-style="italic"><text x="165" y="70" fill="#006f76">u</text><text x="195" y="35" fill="#294a78">q</text></g>
+</g>
+<g transform="translate(471 0)">
+<use href="#u"/><path d="M104,103 Q220,-10 336,103" stroke="white" stroke-width="11" fill="none"/><path d="M104,103 Q220,-10 336,103" stroke="#b65027" stroke-width="4" fill="none"/><use href="#base"/>
+<g font-family="DejaVu Serif" font-size="20" font-style="italic"><text x="151" y="37" fill="#006f76">u</text><text x="225" y="37" fill="#b65027">v</text></g>
+</g>
+</svg>

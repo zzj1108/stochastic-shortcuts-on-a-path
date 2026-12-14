@@ -1,0 +1,11 @@
+name = "stochasticSpectrum"
+defaultTargets = ["LawMain"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "LawMain"
+roots = ["BoundedPair", "CompareBridge", "Continuum", "Discrepancy", "EdgeShape", "EndpointBound", "EndpointSquare", "Envelope", "ExactBridge", "ExampleCert", "ExampleMargin", "ExampleTransport", "Exclusion", "FastThreshold", "FiniteChecks", "Folded", "FrameBridge", "FullLaw", "GainFormula", "GainRemainder", "GlobalMargin", "JointEstimate", "JointGain", "JointGeometry", "LawCut", "LawData", "LawEnvelope", "LawInterval", "LawMain", "LawMixture", "LawOffsets", "LawReal", "LawTransfer", "LayoutBridge", "Localization", "MatchBridge", "Normalization", "Numerics", "OptimumPosition", "OrbitBounds", "Orders", "Potential", "RankGeometry", "RareAll", "RareBlock", "RareCount", "RareLimit", "RareMass", "RarePowers", "RareSum", "RealEnvelope", "RectTable", "Reflection", "ResultBridge", "Rotation", "RouteMin", "RoutePoint", "RouteSplit", "RouteTotal", "RouteZones", "ScaleAnalysis", "ScaledPell", "ScoreBridge", "ShortcutSpectrum", "Shortcuts", "SlowThreshold", "SmallLaw", "SoloBridge", "SpanRanks", "Spectrum", "Stability", "Stripe", "SumBridge", "Thresholds", "TransferBridge", "Translation", "UniformRates", "VariableGap", "VolumeBridge", "Windows"]

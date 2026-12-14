@@ -1,0 +1,8 @@
+PASS even n (0, 0) (2, -1) F = (0, 1) + (2, 1) * x
+PASS even n (2, -1) (-2, 2) F = (4, 3) + (-10, -7) * x
+PASS even n (-2, 2) (7, -4) F = (0, 0) + (4, 3) * x
+PASS even n (7, -4) (2, 0) F = (6, -1) + (0, 1) * x
+PASS odd n (0, 0) (4, -2) F = (2, 2) + (0, 0) * x
+PASS odd n (4, -2) (-4, 4) F = (-6, -4) + (10, 7) * x
+PASS odd n (-4, 4) (2, 0) F = (2, 2) + (0, 0) * x
+181 points, 16290 pairs, 456120 exact weak inequalities

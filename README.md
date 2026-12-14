@@ -6,7 +6,20 @@
 
 《路径图上两条独立随机捷径的首个最优布局转变》
 
-## Main result
+## Follow-up paper · 后续论文
+
+**The exponent spectrum for two stochastic shortcuts on a path**  
+《路径图上两条随机捷径的临界指数谱》 · Zijia Zhang · 13 December 2026 · Working manuscript
+
+[English PDF](spectrum/papers/Shortcut_Spectrum_EN.pdf) · [中文 PDF](spectrum/papers/Shortcut_Spectrum_ZH.pdf) · [Proof guide / 核验报告](spectrum/README.md) · [Lean entry point](spectrum/LawMain.lean) · [Build log](spectrum/build-log.txt) · [Complete ZIP](spectrum/PathLaw_Lean4.zip)
+
+The first paper found two different rates for the first change of optimal layout. Which rates occur between them? The follow-up proves that the subsequential exponent spectrum is exactly $[1,2]$. For every $1<\alpha<2$ and every $C>0$, there is a strictly increasing sequence of path sizes along which $n^\alpha p_n \to C$. The paper also determines the limiting distribution of $n p_n$ and counts the sizes for which $n^\alpha p_n$ lies in a fixed interval.
+
+第一篇论文给出了两种端点速率。后续论文证明，两者之间的每一个指数都可以实现。它还给出了 $n p_n$ 的极限分布，证明该分布在 $2+2\sqrt{2}$ 处有质量为 $(5-3\sqrt{2})/2$ 的原子，并推导出缩小窗口的计数公式。
+
+The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. Both manuscripts disclose the use of ChatGPT.
+
+## Main result of the first paper
 
 Place two distinct unit-length shortcuts on an undirected path with $n$ vertices. Each is available independently with probability $p$. Once availability is known, journeys follow shortest paths. Which layout minimizes the expected sum of distances over all unordered vertex pairs?
 
