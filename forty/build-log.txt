@@ -1,0 +1,259 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Target FortyMain
+113 modules, 30 axiom reports
+
+[Batch] sha256-input-tree=e2a5e0c121a83e185ee8be3102a3cda71180949dd774f383990d2e8b85f61901
+'Packed.Fast.checked' depends on axioms: [propext, Quot.sound]
+
+[BoxProof] sha256-input-tree=d87d71f12b70d1dd2fb86820b53cf19f28975ee9e9a18339e026d4f61eebdb3d
+'Packed.Fast.encloses' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Boxes] sha256-input-tree=19a3d18b9e49eba97ca649d847808a7448cb961b484a88c340a1b56ad6f39ca1
+
+[Control] sha256-input-tree=3f0e42f854cc036d676a7df7b04bd0674b7cb030384d2f4b8861134010c3dc46
+'Packed.all_winners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Diagram] sha256-input-tree=4e01af8055ba5ea877065c0a74c41c54223664f2a10590d1a702ee84d40ec60c
+'Packed.diagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Digits] sha256-input-tree=3160e193b742a9729568d0b5868d125518850abe02988ba90b145db07eafb7ac
+
+[Distance] sha256-input-tree=43cb8cbed789fd587303f99ef235ec48d286ce68e3ddd0b1e35680af652537d0
+
+[FortyMain] sha256-input-tree=12d0bd2188d76f727422fc021225ecde47febc7e669a988e72f6aa3f3489ac44
+'Packed.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed.three_cutoffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed.sensitivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed.global_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[GraphModel] sha256-input-tree=956e5460fa663508ac481eb930536629b1db5ac33fb6eea2dbab0d2b83c29ca4
+'Packed.graph_exact' depends on axioms: [propext, Quot.sound]
+'Packed.cost_on_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed.packed_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Grid] sha256-input-tree=36fc782209ebd4c96aba60d85e9684b4601708b274e214d8fc0b6ca0e218e7f7
+
+[Mirror] sha256-input-tree=efb4fa52a7674110f5587d078d58fef9831d74a32a4c45cc5cc68e8addb8190a
+'Packed.mirrorScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed.swapLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed.swapRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Normalize] sha256-input-tree=36633fdb34765e835700bfccbc507a3427448389df4992ce17d1ff3dd34a82d5
+'Packed.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Packed] sha256-input-tree=68e90a9d2f9fe824807b84ec305602fc55a51e567ec3fedc5db29cbe2e062c77
+
+[Shortcuts] sha256-input-tree=4aa39ec0dff6f266d52c86edef28bb42e9a54b4341c3764374143b54cb716633
+'Shortcuts.twoChordShortest' depends on axioms: [propext, Quot.sound]
+
+[States] sha256-input-tree=0a5c2be2a3d53ffe81ba8895b89cba82c9d81c40e29cdc07c7d941b19eaaf65c
+'Packed.order18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed.order26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed.order40' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Test000] sha256-input-tree=06874db19897ee3d1c5ba48463ce9584c2cb36a13282e030c4c201eaab2eb092
+
+[Test001] sha256-input-tree=f8296d738e275e9a686f003c45d7a1480255e9beecc63449eba617f6edd282bf
+
+[Test002] sha256-input-tree=ced7e6ed4440d57e7f55e647481c6837d0ca3215b8565cc024f139ce29f59d40
+
+[Test003] sha256-input-tree=83728093ee6037a3c4340f6221f51db23321cf34a39f000964f20e563b769656
+
+[Test004] sha256-input-tree=e870cccfc847821067fba1fb2cfe46bdae9c37aa5682f0a6f86aa57dc919bfe3
+
+[Test005] sha256-input-tree=13d6f8f66a09cf6bb252321c1eabf3ebc43709e6ce1f04be9f95f7aa9eff667a
+
+[Test006] sha256-input-tree=d454c14aa5f5c3d482a394e3f66fb6453f1b1196a1ed81503f124f0ea44494b5
+
+[Test007] sha256-input-tree=9b59b8b1ab575b201b673c146ac83091aa33d8567506b9540fa9058bf15f37f2
+
+[Test008] sha256-input-tree=4ba38ee1332ce8613372f517155197727a2bfc41ea90ce3c0992e6682fcaa5f8
+
+[Test009] sha256-input-tree=bdbef57342eed8327fcf7d4a4a754e70dd246e390e433b2a9655549c701336fd
+
+[Test010] sha256-input-tree=ad062c3cf987f81a5f4866397319ba6c59438090bc22975838ab78b3ba72ffbb
+
+[Test011] sha256-input-tree=948adb5aa25e84f49c08d565bc11200ca1b8e1674650c5ea6ae2a60ed2d291a0
+
+[Test012] sha256-input-tree=022211f82084dbad497973bb0ac88097ccb5569e270cb0777bcd487f391c53f3
+
+[Test013] sha256-input-tree=42c223860bfbc23094b15003c6138e464936b7fe77191d2ac8b88c1cc12d500b
+
+[Test014] sha256-input-tree=754660c55f854975ec60b01ebe4303442b59e97e5412a9659cfecbb66d7e4492
+
+[Test015] sha256-input-tree=daa55c9841bdb3d3d93f1f5062e0014b2015ac36644ec5337b0163e9b724c1a6
+
+[Test016] sha256-input-tree=99a9e2f49aeb4768ee767e09af94c5140cc3f45d122df237a7f3339d05cde302
+
+[Test017] sha256-input-tree=3adbf6cd6a8e3210b5839e539e9f41bbbeb923f5224fc7a829532a04afd5fb0f
+
+[Test018] sha256-input-tree=c112c7b8ddffae3d6469873d60b1251a647d51b313dc512c97a7ef625cc8eafa
+
+[Test019] sha256-input-tree=400b70bb0812d75d1b9278fa5cc19de82308d5855e418073f4adb886ec39b46e
+
+[Test020] sha256-input-tree=c48e29658d705266e38f3c45b985f99229cd3fedf6e33075100020dbe30515b7
+
+[Test021] sha256-input-tree=7d52fe81a62bad6bf3fd43725fd346d8b4b5d3b3fe575c801083c194a9556997
+
+[Test022] sha256-input-tree=a1cf75fa3602e9485e8b7fb46eadb2a53bda0363a4b7fd96ba7f90660cad05fb
+
+[Test023] sha256-input-tree=dc29248b2f1ead0dc7f8b0b647436a7cf5507b034574ee5c55b2ed3b65941c71
+
+[Test024] sha256-input-tree=598b2d03b2b1df963f68efce33c6e24a28f7b5cdd8499d864fa659feb0ff21a5
+
+[Test025] sha256-input-tree=fb3bc5636f925ad401b3acc637b756e92fd7e870b39a7e3fded9bb615bf6309a
+
+[Test026] sha256-input-tree=4d9fc86281a102d40d6f7f4f0696aa1ce2e54390cbe2adcb5746ae9912d67b53
+
+[Test027] sha256-input-tree=e30534157305dbc2138df8f15dff884baaa0f51e7c44872c51c17935b91c8b70
+
+[Test028] sha256-input-tree=3b6415a08e0228cd9b567fe8b6f26f02683b50935fb9b1d59346551df3f71c06
+
+[Test029] sha256-input-tree=247a31decf2a858376298bfe8c27f346dea58fb2ffc73cad43fa5aabd4fb31f1
+
+[Test030] sha256-input-tree=30227040e74d5ab071a36ab5864ff4f2aec7d5e21984461760c4ae8fdcb592d2
+
+[Test031] sha256-input-tree=6729f896dade9d5c233e3627e54d7b893e2cdb7f618ff59729539ac3bd5edb7b
+
+[Test032] sha256-input-tree=af32061d657deaa02f486677ebc3f0af141fcc405454329aa9072de3e6f23e1c
+
+[Test033] sha256-input-tree=f061732e4004ff1396efee8c6c125a86301801cf011b749897137c65e09d0291
+
+[Test034] sha256-input-tree=eb1c90b16f008f2c023e9231153c70a64350d0a936ca8937e9a4ac84a54e9517
+
+[Test035] sha256-input-tree=42f66dfcdf608eaa43d4ca1811f124e53a380b0dfe87d3d89cadd4515b0c9970
+
+[Test036] sha256-input-tree=3fba0201eb5d3af21e34a64211702e7755996d18e8e32f7fe78ce7c074bd7f30
+
+[Test037] sha256-input-tree=87b7af4e521b495ac8cf1012866c9c544bfce7ca1564887da70bf8f7d24a3bbd
+
+[Test038] sha256-input-tree=f709e2ed1c177e5bf1e0585fe1c3a14f615309488e0d2c591b63458e1f1ded94
+
+[Test039] sha256-input-tree=6725b8460f2b0d87919abe6700c607ec8e43a496a3e67006d0fefcf73d49525a
+
+[Test040] sha256-input-tree=cb34523a661549c27fb063450db3e0b7441326c7e652591b226e6310699d14af
+
+[Test041] sha256-input-tree=fdd9f4bb5923fd077f958391ea9a286cf77dbcc99b3eeb33e3a25eff521bca65
+
+[Test042] sha256-input-tree=e8fe6120d36162571ef5f218fd6183b72b1a18e408f4921a7a7e14e26dc891b2
+
+[Test043] sha256-input-tree=ef82c9eac2e2d9db42d0f5c79839c037cd7df4815bbd8a5b8a61fe021d06bfe1
+
+[Test044] sha256-input-tree=93f9752e0a5880a6a2085199a5cb17e7eb94625d11701152829275d5cdcedc9f
+
+[Test045] sha256-input-tree=81a11e72ff60fab176de6d5ac811a2957dcc42555ddc36268b32684f40f8db28
+
+[Test046] sha256-input-tree=1f1367dc9548cf9fe168b8ae00227d2eb02a24fd9d905f6b13d52fd4c52e90b5
+
+[Test047] sha256-input-tree=7a75b1d99655f1e4974f1724ccb3462c66bb318549028588e98714ea52fe439c
+
+[Test048] sha256-input-tree=3ff11a4189eb705913db1bc590d199b852c6cc56275299c957dcda393873512d
+
+[Test049] sha256-input-tree=96ad049a519264c70719f969b27d8c3bcd65fec3446f7a4f6053a193e30b6cf2
+
+[Test050] sha256-input-tree=271c6a2e63f459215f29a211668b10d298989c642571a01616bf052b7599de15
+
+[Test051] sha256-input-tree=a1f801487bc51cb8bd0116b300ce559be8c1c091d9f5493dd6554f91004f8e33
+
+[Test052] sha256-input-tree=36191d83c162ca6f502811ab6af7cef345766cabeee457c3fdd9535d58b230bb
+
+[Test053] sha256-input-tree=1082770d3e93f5c49816fb2305e9fe09c3b41bd2bb2d3230c9f86cb1ba930c64
+
+[Test054] sha256-input-tree=b5cedc41e8f426f16c6878493c2b529cfbe6e014215e0d9524d6d5b86cbfd00d
+
+[Test055] sha256-input-tree=34f9cc76a88c0f998083c2878c0124571ab151776282973b3528adacbae88e96
+
+[Test056] sha256-input-tree=4eddf409b84fe20582b5a41ebd3ca63b957ca3511f6884e28109af64d6eb8d1c
+
+[Test057] sha256-input-tree=ed9a790c328b569febf06c999e5a44bd8a4bf279189aa0c7784476f50dc91633
+
+[Test058] sha256-input-tree=18801709996e7fe20750e495027c297649e262152d66c49b9b86f0e627162429
+
+[Test059] sha256-input-tree=ccde953e1210da6d7261aa4698b12c6d567de222a33a17bf6e7ebcf5675005db
+
+[Test060] sha256-input-tree=51f8eff0cfa5cf8f6fb086fe18376634bbac6167bc78080ed81d4b6be8be89df
+
+[Test061] sha256-input-tree=88fa3c6c77bd92d5c038da77f34d701f3db21902b89ac51f244a15150ec9efd1
+
+[Test062] sha256-input-tree=f8ba00c5d35e1487557fdb93213f733a66f02940727f6db01120066635313864
+
+[Test063] sha256-input-tree=77a06291bb69eddf13aaff0a4f654b6f5b228f44da84ee2b2ce6f9c061e34e8e
+
+[Test064] sha256-input-tree=8bc92814d0303035b979f098836589c32696a283eb6d6d5a4339f3b63b6e5077
+
+[Test065] sha256-input-tree=a62a59a6d70c1ca095186bbeec65a8eedf84e345938db9f8fd42a094a6bc165e
+
+[Test066] sha256-input-tree=4be4e68ecc9f15b65c3fa1febf9bc4c1493eb9b6794fecf75135695ac48d11f5
+
+[Test067] sha256-input-tree=58bd7c551c501be91a47c6d7effa853da9129bf7bea365c8e12ba614cf4aecd1
+
+[Test068] sha256-input-tree=31b3faaad1611b46ae79e9941eb63f130fd02ed3b5bd7939172d9ea84f85745d
+
+[Test069] sha256-input-tree=28ac929efab4a8b7fd9dcf159c1e4a034bed1fe91deb92977a0503bd88a4d7be
+
+[Test070] sha256-input-tree=f800fda543c2e2c9a6bcac24e5f88b175885279b11eb5113b3df16368632fec4
+
+[Test071] sha256-input-tree=86d288880dc00107cbaf12e75475b3118cd8210659f55b2f2c99edac8e344105
+
+[Test072] sha256-input-tree=4054730976877bcc0d7314fcd0d086b56114f4f10a7d2098e47967da1d38e3e9
+
+[Test073] sha256-input-tree=d83cd66af9701805794aebf9f3c896b9868efed91a5b67eff87396d1cffab82c
+
+[Test074] sha256-input-tree=b92c8cbef82a25236144deba6695261f8920b762ac83d852b48eb3d9df92048e
+
+[Test075] sha256-input-tree=dd81e8dbbf61db53c8657932ef3ba11f1e80582ed9e61b19758f78d4b420ba7a
+
+[Test076] sha256-input-tree=c8b87bc621a2b1c08cbc132aedefe2f2c51fbfad3489740b48783034fb35da47
+
+[Test077] sha256-input-tree=825104bf5b5713dd04da97b98a36702b13047db3d1ed43272dd9d4baccbc3f20
+
+[Test078] sha256-input-tree=5d0527ab65a6e87055bba64095bfe671129776118a2ec8756d0c69db55658570
+
+[Test079] sha256-input-tree=5c5e3191edcacda85613a02d8601f83e25c07c0862df14391c6939011aa689b5
+
+[Test080] sha256-input-tree=5e63f198e533622ce1e1ff1d0b002bcbfd1fecfd44680a0716c9b17c2146c9e8
+
+[Test081] sha256-input-tree=f7d3bded1fb788a30fb3d4b353577180372d5a74c3734cf0a4c69c51504f0049
+
+[Test082] sha256-input-tree=8be429ac83e0acf19124d1b870b3c28e16a4637d3db3a92346fc9449269f1e03
+
+[Test083] sha256-input-tree=40a80d6375dd3cc5b6a197dd3bc00bacf9abb14c2ed866c5de1d416efa9d3dc3
+
+[Test084] sha256-input-tree=d9db097025a4dba63e30640ca5278042ae8f6630955e57200bb8577d7913bfcf
+
+[Test085] sha256-input-tree=b76b77d6a457e760b12a2f4ab246ecfd4b45fc60d672df6a7297efb7767005d0
+
+[Test086] sha256-input-tree=4ef51f06cc63013b98e215b41b8bbfee40288647af52a5dd8202df469e09ae3c
+
+[Test087] sha256-input-tree=d7ca4bf8cb526618eb12c2018f9bbf03e5e5c77578302dc97c723cf0c069eae9
+
+[Test088] sha256-input-tree=cb3345fb87d20c82d28f845d5cc2ad432dbc835d092b17fb5a1a2cf2ab538020
+
+[Test089] sha256-input-tree=2ccd07521d81f51d6ff32d76b6a9f61297e81606987c718e425cb380ea143815
+
+[Test090] sha256-input-tree=9d9afa2a7afd5c7217a6cf5c0505c1418d3cfaa87507d83edfbf32f2fc285c04
+
+[Test091] sha256-input-tree=ad2519aa25e83cc98c36a57a3c07fc5a202f6f4d5976112d5172a88a85afc43c
+
+[Test092] sha256-input-tree=b31083b242992c42eee8cac8d09e763e9a52df80270fbd0aed2880fc8297d37c
+
+[Tests] sha256-input-tree=05364edd070e45ca60d8d17118174feaad911ee9e0e9afcf267ca00e3b2103e7
+
+[Tilt] sha256-input-tree=ca9d9bbfce14bc60dbbcc2ef86450f47c2c2a6cc2170eed2c2036ac3038912a9
+'Packed.conditioning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Tree] sha256-input-tree=0a599fbc1e99b003df55a6eead97904879cf6970119bb506cd81a4f9895c90b0
+
+[TreeProof] sha256-input-tree=2e95bf50ed8a66df022f905a25567275e85cd9ced1f0c753d072d5ccdf676d25
+'Packed.Fast.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Windows] sha256-input-tree=0e090036d40af9fe1f1cd5011e906bbb284542a8c57732d0f0d26ea3810867f9
+'Packed.by_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed.windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed.transition' depends on axioms: [propext, Classical.choice, Quot.sound]

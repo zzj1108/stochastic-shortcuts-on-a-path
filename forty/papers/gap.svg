@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="276" viewBox="0 0 920 276"><rect width="100%" height="100%" fill="white"/>
+<path d="M74.000 35.250L876.000 35.250" stroke="#d5e2e8" stroke-width="2"/>
+<text x="61.000" y="41.250" text-anchor="end" font-family="DejaVu Sans" font-weight="bold" font-size="18" fill="#476780">9/8</text>
+<path d="M74.000 177.000L876.000 177.000" stroke="#142e47" stroke-width="2"/>
+<text x="61.000" y="183.000" text-anchor="end" font-family="DejaVu Sans" font-weight="bold" font-size="18" fill="#476780">0</text>
+<path d="M74.000 224.250L876.000 224.250" stroke="#d5e2e8" stroke-width="2"/>
+<text x="61.000" y="230.250" text-anchor="end" font-family="DejaVu Sans" font-weight="bold" font-size="18" fill="#476780">−3/8</text>
+<path d="M74.000 33.000L74.000 233.000" stroke="#d5e2e8" stroke-width="2"/>
+<text x="74.000" y="260.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="19" fill="#142e47">4.25</text>
+<path d="M274.500 33.000L274.500 233.000" stroke="#d5e2e8" stroke-width="2"/>
+<text x="274.500" y="260.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="19" fill="#142e47">4.5</text>
+<path d="M475.000 33.000L475.000 233.000" stroke="#d5e2e8" stroke-width="2"/>
+<text x="475.000" y="260.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="19" fill="#142e47">4.75</text>
+<path d="M675.500 33.000L675.500 233.000" stroke="#d5e2e8" stroke-width="2"/>
+<text x="675.500" y="260.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="19" fill="#142e47">5</text>
+<path d="M876.000 33.000L876.000 233.000" stroke="#d5e2e8" stroke-width="2"/>
+<text x="876.000" y="260.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="19" fill="#142e47">5.25</text>
+<path d="M74.0 35.25 Q174.25 129.75 274.5 177.0" fill="none" stroke="#006f68" stroke-width="5"/>
+<path d="M274.5 177.0 Q475.0 271.5 675.5 177.0" fill="none" stroke="#a23f1a" stroke-width="5"/>
+<path d="M675.5 177.0 Q775.75 129.75 876.0 35.25" fill="none" stroke="#006f68" stroke-width="5"/>
+<circle cx="274.500" cy="177.000" r="6" fill="#142e47"/>
+<circle cx="475.000" cy="224.250" r="6" fill="#142e47"/>
+<circle cx="675.500" cy="177.000" r="6" fill="#142e47"/>
+<text x="475.000" y="68.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="23" fill="#142e47">F(C) − F(D)</text>
+<text x="910.000" y="227.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="21" fill="#476780">x</text>
+</svg>

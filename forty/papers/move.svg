@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="234" viewBox="0 0 920 234"><rect width="100%" height="100%" fill="white"/>
+<path d="M141 117 Q460.0 -83 779 117" fill="none" stroke="#476780" stroke-width="4"/>
+<path d="M141 117 Q339.0 17 537 117" fill="none" stroke="#476780" stroke-width="4"/>
+<path d="M339 117 Q559.0 283 779 117" fill="none" stroke="#006f68" stroke-width="4"/>
+<path d="M361 117 Q570.0 209 779 117" fill="none" stroke="#a23f1a" stroke-width="4" stroke-dasharray="9 6"/>
+<path d="M31.000 117.000L889.000 117.000" stroke="#142e47" stroke-width="3"/>
+<circle cx="31.000" cy="117.000" r="4" fill="#142e47"/>
+<text x="31.000" y="150.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="20" fill="#142e47">0</text>
+<circle cx="53.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="75.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="97.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="119.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="141.000" cy="117.000" r="7" fill="#476780"/>
+<text x="141.000" y="150.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="20" fill="#476780">5</text>
+<circle cx="163.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="185.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="207.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="229.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="251.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="273.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="295.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="317.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="339.000" cy="117.000" r="7" fill="#006f68"/>
+<text x="332.000" y="100.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="20" fill="#006f68">14</text>
+<circle cx="361.000" cy="117.000" r="7" fill="#a23f1a"/>
+<text x="368.000" y="100.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="20" fill="#a23f1a">15</text>
+<circle cx="383.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="405.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="427.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="449.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="471.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="493.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="515.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="537.000" cy="117.000" r="7" fill="#476780"/>
+<text x="537.000" y="150.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="20" fill="#476780">23</text>
+<circle cx="559.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="581.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="603.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="625.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="647.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="669.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="691.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="713.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="735.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="757.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="779.000" cy="117.000" r="7" fill="#476780"/>
+<text x="779.000" y="150.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="20" fill="#476780">34</text>
+<circle cx="801.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="823.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="845.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="867.000" cy="117.000" r="4" fill="#142e47"/>
+<circle cx="889.000" cy="117.000" r="4" fill="#142e47"/>
+<text x="889.000" y="150.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="20" fill="#142e47">39</text>
+<text x="603.000" y="150.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="21" fill="#a23f1a">D</text>
+<text x="559.000" y="226.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="21" fill="#006f68">C</text>
+</svg>

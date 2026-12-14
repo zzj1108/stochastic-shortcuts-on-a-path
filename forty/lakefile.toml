@@ -1,0 +1,11 @@
+name = "stochasticSpectrum"
+defaultTargets = ["FortyMain"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "FortyMain"
+roots = ["Diagram", "Batch", "BoxProof", "Boxes", "Control", "Digits", "Distance", "FortyMain", "GraphModel", "Grid", "Mirror", "Normalize", "Packed", "Shortcuts", "States", "Test000", "Test001", "Test002", "Test003", "Test004", "Test005", "Test006", "Test007", "Test008", "Test009", "Test010", "Test011", "Test012", "Test013", "Test014", "Test015", "Test016", "Test017", "Test018", "Test019", "Test020", "Test021", "Test022", "Test023", "Test024", "Test025", "Test026", "Test027", "Test028", "Test029", "Test030", "Test031", "Test032", "Test033", "Test034", "Test035", "Test036", "Test037", "Test038", "Test039", "Test040", "Test041", "Test042", "Test043", "Test044", "Test045", "Test046", "Test047", "Test048", "Test049", "Test050", "Test051", "Test052", "Test053", "Test054", "Test055", "Test056", "Test057", "Test058", "Test059", "Test060", "Test061", "Test062", "Test063", "Test064", "Test065", "Test066", "Test067", "Test068", "Test069", "Test070", "Test071", "Test072", "Test073", "Test074", "Test075", "Test076", "Test077", "Test078", "Test079", "Test080", "Test081", "Test082", "Test083", "Test084", "Test085", "Test086", "Test087", "Test088", "Test089", "Test090", "Test091", "Test092", "Tests", "Tilt", "Tree", "TreeProof", "Windows"]

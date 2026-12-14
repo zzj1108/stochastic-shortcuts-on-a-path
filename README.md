@@ -6,6 +6,21 @@
 
 《路径图上两条独立随机捷径的首个最优布局转变》
 
+## Paper VII · 第七篇
+
+**Global re-entry on the 40-vertex path and the critical odds ratio for moving one endpoint**  
+《40 点路径上的全局回归与单端点移动的临界赔率比》 · Zijia Zhang · 14 December 2026 · Working manuscript
+
+[English PDF](forty/papers/Forty_EN.pdf) · [中文 PDF](forty/papers/Forty_ZH.pdf) · [Proof guide / 核验说明](forty/README.md) · [Lean entry point](forty/FortyMain.lean) · [Build log](forty/build-log.txt) · [Complete ZIP](forty/Forty_Lean4.zip)
+
+**The order-40 reversal is global.** We compare all 67,537,210 layouts and determine the full winning sets for C and D. The figure shows every winning profile for $9/4\le x=p/(1-p)\le25/4$. In the unequal-probability model we also derive a pairwise reversal criterion for the examples at orders 18, 26 and 40.
+
+![Winning profiles L, C, D, C and R on the certified odds interval](forty/papers/phases.svg)
+
+40 点路径上，保留 $(5,23),(5,34)$，把第三条捷径从 $(14,34)$ 移至 $(15,34)$。移动后的 D 只在 $9/11\le p\le5/6$ 全局最优。原布局 C 在两个边界与 D 并列，在中间落败，到 $p=5/6$ 回归。不同开通概率下的结论限于两两比较。
+
+The [standalone project](forty/) contains 113 Lean modules and 30 axiom reports, plus a separate exhaustive BFS audit. The manuscript discloses AI assistance and has not been peer reviewed.
+
 ## Paper VI · 第六篇
 
 **Optimal re-entry on the 26-vertex path and an exact sampling test for three stochastic shortcuts**  
@@ -15,7 +30,7 @@
 
 **A layout can return to global optimality and then lose it permanently.** The 26-vertex path has 14 open phases and 13 distinct winning profiles. Only A's profile returns. For any path of order $n$, if the same layout wins at two known probabilities, a uniform grid of denominator $3\binom{n}{3}-2$ detects whether a strict loss occurs in between. In the abstract model of monotone integer payoffs a grid with one fewer division can miss a loss.
 
-在 26 点路径的 4,455,100 种合法布局中，A 在 $p=3/5$ 最优，在 $3/4$ 落败，在 $12/13$ 回归，到 $19/20$ 已再次落败，此后不再最优。下图仅展示相图的后半段。40 点例子只核验了两种指定布局的相对次序。
+在 26 点路径的 4,455,100 种合法布局中，A 在 $p=3/5$ 最优，在 $3/4$ 落败，在 $12/13$ 回归，到 $19/20$ 已再次落败，此后不再最优。下图仅展示相图的后半段。第六篇只核验了 40 点例子中两种指定布局的相对次序，完整的回归证明见[第七篇](forty/)。
 
 ![The 26-vertex path from p = 0.55 to 0.96 with global winners 7, A, B, A, 10](global/papers/intervals.svg)
 
@@ -74,7 +89,7 @@ The first paper found two different rates for the first change of optimal layout
 
 第一篇论文给出了两种端点速率。后续论文证明，两者之间的每一个指数都可以实现。它还给出了 $n p_n$ 的极限分布，证明该分布在 $2+2\sqrt{2}$ 处有质量为 $(5-3\sqrt{2})/2$ 的原子，并推导出缩小窗口的计数公式。
 
-The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All six manuscripts disclose the use of ChatGPT.
+The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All seven manuscripts disclose the use of ChatGPT.
 
 ## Main result of the first paper
 
