@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 259" width="1000" height="259">
+<rect width="1000" height="259" rx="14" fill="#f1f6f8"/>
+<text x="25" y="34" fill="#152f49" font-size="23" font-family="DejaVu Sans" text-anchor="middle">A</text>
+<path d="M 30 178 h 440" fill="none" stroke="#61778b" stroke-width="3" stroke-linecap="round"/>
+<path d="M99 178 C99 62 316 62 316 178" fill="none" stroke="#00776e" stroke-width="5" stroke-linecap="round"/>
+<path d="M178 178 C178 90 408 90 408 178" fill="none" stroke="#b34a29" stroke-width="5" stroke-linecap="round"/>
+<path d="M135 178 C135 1 370 1 370 178" fill="none" stroke="#152f49" stroke-width="5" stroke-linecap="round"/>
+<circle cx="99" cy="178" r="6.5" fill="#152f49"/>
+<text x="99" y="208" fill="#152f49" font-size="22" font-family="DejaVu Sans" text-anchor="middle">a</text>
+<circle cx="178" cy="178" r="6.5" fill="#152f49"/>
+<text x="178" y="208" fill="#152f49" font-size="22" font-family="DejaVu Sans" text-anchor="middle">b</text>
+<circle cx="316" cy="178" r="6.5" fill="#152f49"/>
+<text x="316" y="208" fill="#152f49" font-size="22" font-family="DejaVu Sans" text-anchor="middle">c</text>
+<circle cx="408" cy="178" r="6.5" fill="#152f49"/>
+<text x="408" y="208" fill="#152f49" font-size="22" font-family="DejaVu Sans" text-anchor="middle">d</text>
+<circle cx="135" cy="178" r="6.5" fill="#152f49"/>
+<text x="135" y="208" fill="#152f49" font-size="22" font-family="DejaVu Sans" text-anchor="middle">x</text>
+<circle cx="370" cy="178" r="6.5" fill="#152f49"/>
+<text x="370" y="208" fill="#152f49" font-size="22" font-family="DejaVu Sans" text-anchor="middle">y</text>
+<path d="M99 218 v 5 H135 v -5" fill="none" stroke="#00776e" stroke-width="2" stroke-linecap="round"/>
+<text x="117.0" y="244" fill="#00776e" font-size="18" font-family="DejaVu Sans" text-anchor="middle">s</text>
+<path d="M370 218 v 5 H408 v -5" fill="none" stroke="#00776e" stroke-width="2" stroke-linecap="round"/>
+<text x="389.0" y="244" fill="#00776e" font-size="18" font-family="DejaVu Sans" text-anchor="middle">t</text>
+<text x="525" y="34" fill="#152f49" font-size="23" font-family="DejaVu Sans" text-anchor="middle">B</text>
+<path d="M 530 178 h 440" fill="none" stroke="#61778b" stroke-width="3" stroke-linecap="round"/>
+<path d="M599 178 C599 62 816 62 816 178" fill="none" stroke="#00776e" stroke-width="5" stroke-linecap="round"/>
+<path d="M678 178 C678 90 908 90 908 178" fill="none" stroke="#b34a29" stroke-width="5" stroke-linecap="round"/>
+<path d="M599 178 C599 1 908 1 908 178" fill="none" stroke="#152f49" stroke-width="5" stroke-linecap="round"/>
+<circle cx="599" cy="178" r="6.5" fill="#152f49"/>
+<text x="599" y="208" fill="#152f49" font-size="22" font-family="DejaVu Sans" text-anchor="middle">a</text>
+<circle cx="678" cy="178" r="6.5" fill="#152f49"/>
+<text x="678" y="208" fill="#152f49" font-size="22" font-family="DejaVu Sans" text-anchor="middle">b</text>
+<circle cx="816" cy="178" r="6.5" fill="#152f49"/>
+<text x="816" y="208" fill="#152f49" font-size="22" font-family="DejaVu Sans" text-anchor="middle">c</text>
+<circle cx="908" cy="178" r="6.5" fill="#152f49"/>
+<text x="908" y="208" fill="#152f49" font-size="22" font-family="DejaVu Sans" text-anchor="middle">d</text>
+<text x="750" y="240" fill="#00776e" font-size="18" font-family="DejaVu Sans" text-anchor="middle">x = a      y = d</text>
+<path d="M 500 22 v 215" fill="none" stroke="#cbd9de" stroke-width="2" stroke-linecap="round"/>
+</svg>
