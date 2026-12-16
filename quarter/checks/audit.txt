@@ -1,0 +1,12 @@
+All 220 index sums distinct
+ABC coefficients 220 squares 124 products 312
+ACB coefficients 220 squares 97 products 330
+BAC coefficients 220 squares 110 products 317
+BCA coefficients 220 squares 97 products 321
+CAB coefficients 220 squares 79 products 339
+CBA coefficients 220 squares 78 products 331
+Oriented quarter-grid layouts checked 774
+Additional layouts checked 24
+Trial denominator 1000000 exact energy 11999607870396515401/48000000000000000000
+Trial denominator 1000000000000 exact energy 47998431481583441913928919278961370553/192000000000000000000000000000000000000
+All exact checks passed.
