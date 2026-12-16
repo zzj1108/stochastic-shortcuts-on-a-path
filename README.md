@@ -16,43 +16,43 @@ Select a title for the results, formalization scope, proof sources and citation.
 
 ## 01–03　两条捷径的首个转变 · Two shortcuts and the first transition
 
-| 编号 | 论文 · Paper | PDF | 核验 · Proofs |
-| --- | --- | --- | --- |
-| 01 | [路径图上两条独立随机捷径的首个最优布局转变](papers/01.md)<br>[The First Change of Optimal Layout for Two Independently Available Shortcuts on a Path](papers/01.md) | [双语 Bilingual](Two_Shortcuts_Zijia_Zhang_alphaXiv.pdf) | [Lean](lean/Paper.lean) · [ZIP](随机捷径_Lean4核验.zip) |
-| 02 | [路径图上两条随机捷径的临界指数谱](papers/02.md)<br>[The exponent spectrum for two stochastic shortcuts on a path](papers/02.md) | [中文](spectrum/papers/Shortcut_Spectrum_ZH.pdf) · [EN](spectrum/papers/Shortcut_Spectrum_EN.pdf) | [Lean](spectrum/LawMain.lean) · [ZIP](spectrum/PathLaw_Lean4.zip) |
-| 03 | [两条随机捷径的端点谱与对数计数](papers/03.md)<br>[The endpoint spectrum and logarithmic counts for two stochastic shortcuts](papers/03.md) | [中文](endpoint/papers/Endpoint_Verified_ZH.pdf) · [EN](endpoint/papers/Endpoint_Verified_EN.pdf) | [Lean](endpoint/EndpointMain.lean) · [ZIP](endpoint/Endpoint_Verified_Lean4.zip) |
+| 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
+| --- | --- | --- | --- | --- |
+| 01 | [路径图上两条独立随机捷径的首个最优布局转变](papers/01.md)<br>[The First Change of Optimal Layout for Two Independently Available Shortcuts on a Path](papers/01.md) | [双语 Bilingual](Two_Shortcuts_Zijia_Zhang_alphaXiv.pdf) | [Lean](lean/Paper.lean) · [ZIP](随机捷径_Lean4核验.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-01-v1) |
+| 02 | [路径图上两条随机捷径的临界指数谱](papers/02.md)<br>[The exponent spectrum for two stochastic shortcuts on a path](papers/02.md) | [中文](spectrum/papers/Shortcut_Spectrum_ZH.pdf) · [EN](spectrum/papers/Shortcut_Spectrum_EN.pdf) | [Lean](spectrum/LawMain.lean) · [ZIP](spectrum/PathLaw_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-02-v1) |
+| 03 | [两条随机捷径的端点谱与对数计数](papers/03.md)<br>[The endpoint spectrum and logarithmic counts for two stochastic shortcuts](papers/03.md) | [中文](endpoint/papers/Endpoint_Verified_ZH.pdf) · [EN](endpoint/papers/Endpoint_Verified_EN.pdf) | [Lean](endpoint/EndpointMain.lean) · [ZIP](endpoint/Endpoint_Verified_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-03-v1) |
 
 ## 04–08　有限路径上的最优回归 · Returns on finite paths
 
-| 编号 | 论文 · Paper | PDF | 核验 · Proofs |
-| --- | --- | --- | --- |
-| 04 | [路径图上三条随机捷径的最优布局相变与回归现象](papers/04.md)<br>[Phase transitions and re-entry of optimal layouts for three stochastic shortcuts on a path](papers/04.md) | [中文](phase/papers/Reentry_ZH.pdf) · [EN](phase/papers/Reentry_EN.pdf) | [Lean](phase/PhaseMain.lean) · [ZIP](phase/Reentry_Lean4.zip) |
-| 05 | [路径图上三条随机捷径的切换上界与回归障碍](papers/05.md)<br>[Switch bounds and obstructions to re-entry for three stochastic shortcuts on a path](papers/05.md) | [中文](returns/papers/Switches_ZH.pdf) · [EN](returns/papers/Switches_EN.pdf) | [Lean](returns/ReturnMain.lean) · [ZIP](returns/Switches_Lean4.zip) |
-| 06 | [26 点路径上的最优布局回归与精确采样判据](papers/06.md)<br>[Optimal re-entry on the 26-vertex path and an exact sampling test for three stochastic shortcuts](papers/06.md) | [中文](global/papers/Global_ZH.pdf) · [EN](global/papers/Global_EN.pdf) | [Lean](global/GlobalMain.lean) · [ZIP](global/Global_Lean4.zip) |
-| 07 | [40 点路径上的全局回归与单端点移动的临界赔率比](papers/07.md)<br>[Global re-entry on the 40-vertex path and the critical odds ratio for moving one endpoint](papers/07.md) | [中文](forty/papers/Forty_ZH.pdf) · [EN](forty/papers/Forty_EN.pdf) | [Lean](forty/FortyMain.lean) · [ZIP](forty/Forty_Lean4.zip) |
-| 08 | [路径上三条随机捷径的两次反超与全局最优性障碍](papers/08.md)<br>[Pairwise reversals and global obstructions in an infinite family of three-shortcut paths](papers/08.md) | [中文](ladder/papers/Ladder_ZH.pdf) · [EN](ladder/papers/Ladder_EN.pdf) | [Lean](ladder/LadderMain.lean) · [ZIP](ladder/Ladder_Lean4.zip) |
+| 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
+| --- | --- | --- | --- | --- |
+| 04 | [路径图上三条随机捷径的最优布局相变与回归现象](papers/04.md)<br>[Phase transitions and re-entry of optimal layouts for three stochastic shortcuts on a path](papers/04.md) | [中文](phase/papers/Reentry_ZH.pdf) · [EN](phase/papers/Reentry_EN.pdf) | [Lean](phase/PhaseMain.lean) · [ZIP](phase/Reentry_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-04-v1) |
+| 05 | [路径图上三条随机捷径的切换上界与回归障碍](papers/05.md)<br>[Switch bounds and obstructions to re-entry for three stochastic shortcuts on a path](papers/05.md) | [中文](returns/papers/Switches_ZH.pdf) · [EN](returns/papers/Switches_EN.pdf) | [Lean](returns/ReturnMain.lean) · [ZIP](returns/Switches_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-05-v1) |
+| 06 | [26 点路径上的最优布局回归与精确采样判据](papers/06.md)<br>[Optimal re-entry on the 26-vertex path and an exact sampling test for three stochastic shortcuts](papers/06.md) | [中文](global/papers/Global_ZH.pdf) · [EN](global/papers/Global_EN.pdf) | [Lean](global/GlobalMain.lean) · [ZIP](global/Global_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-06-v1) |
+| 07 | [40 点路径上的全局回归与单端点移动的临界赔率比](papers/07.md)<br>[Global re-entry on the 40-vertex path and the critical odds ratio for moving one endpoint](papers/07.md) | [中文](forty/papers/Forty_ZH.pdf) · [EN](forty/papers/Forty_EN.pdf) | [Lean](forty/FortyMain.lean) · [ZIP](forty/Forty_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-07-v1) |
+| 08 | [路径上三条随机捷径的两次反超与全局最优性障碍](papers/08.md)<br>[Pairwise reversals and global obstructions in an infinite family of three-shortcut paths](papers/08.md) | [中文](ladder/papers/Ladder_ZH.pdf) · [EN](ladder/papers/Ladder_EN.pdf) | [Lean](ladder/LadderMain.lean) · [ZIP](ladder/Ladder_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-08-v1) |
 
 ## 09–13　连续极限与共端点结构 · Continuum limits and shared endpoints
 
-| 编号 | 论文 · Paper | PDF | 核验 · Proofs |
-| --- | --- | --- | --- |
-| 09 | [路径上随机捷径的连续极限与最优布局回归](papers/09.md)<br>[Continuum limits and re-entry of optimal shortcut layouts on paths](papers/09.md) | [中文](continuum/papers/Continuum_ZH.pdf) · [EN](continuum/papers/Continuum_EN.pdf) | [Lean](continuum/ContinuumMain.lean) · [ZIP](continuum/Continuum_Lean4.zip) |
-| 10 | [三条随机捷径的最优分散尺度与回归限制](papers/10.md)<br>[Optimal spread and limits on re-entry for three stochastic shortcuts](papers/10.md) | [中文](spread/papers/Spread_ZH.pdf) · [EN](spread/papers/Spread_EN.pdf) | [Lean](spread/SpreadMain.lean) · [ZIP](spread/Spread_Lean4.zip) |
-| 11 | [低概率下三条随机捷径的最优排列与精确渐近系数](papers/11.md)<br>[Optimal triples of stochastic shortcuts at low availability](papers/11.md) | [中文](profile/papers/Profile_ZH.pdf) · [EN](profile/papers/Profile_EN.pdf) | [Lean](profile/ProfileMain.lean) · [ZIP](profile/Profile_Lean4.zip) |
-| 12 | [三条随机捷径的精确共端点结构与二阶渐近展开](papers/12.md)<br>[Exact endpoint sharing and second-order asymptotics for three stochastic shortcuts](papers/12.md) | [中文](joint/papers/Joint_ZH.pdf) · [EN](joint/papers/Joint_EN.pdf) | [Lean](joint/JointMain.lean) · [ZIP](joint/Joint_Lean4.zip) |
-| 13 | [三条随机捷径的共端点结构何时失效？](papers/13.md)<br>[When do three stochastic shortcuts lose their common endpoint?](papers/13.md) | [中文](hubgap/papers/Hub_ZH.pdf) · [EN](hubgap/papers/Hub_EN.pdf) | [Lean](hubgap/HubMain.lean) · [ZIP](hubgap/Hub_Lean4.zip) |
+| 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
+| --- | --- | --- | --- | --- |
+| 09 | [路径上随机捷径的连续极限与最优布局回归](papers/09.md)<br>[Continuum limits and re-entry of optimal shortcut layouts on paths](papers/09.md) | [中文](continuum/papers/Continuum_ZH.pdf) · [EN](continuum/papers/Continuum_EN.pdf) | [Lean](continuum/ContinuumMain.lean) · [ZIP](continuum/Continuum_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-09-v1) |
+| 10 | [三条随机捷径的最优分散尺度与回归限制](papers/10.md)<br>[Optimal spread and limits on re-entry for three stochastic shortcuts](papers/10.md) | [中文](spread/papers/Spread_ZH.pdf) · [EN](spread/papers/Spread_EN.pdf) | [Lean](spread/SpreadMain.lean) · [ZIP](spread/Spread_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-10-v1) |
+| 11 | [低概率下三条随机捷径的最优排列与精确渐近系数](papers/11.md)<br>[Optimal triples of stochastic shortcuts at low availability](papers/11.md) | [中文](profile/papers/Profile_ZH.pdf) · [EN](profile/papers/Profile_EN.pdf) | [Lean](profile/ProfileMain.lean) · [ZIP](profile/Profile_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-11-v1) |
+| 12 | [三条随机捷径的精确共端点结构与二阶渐近展开](papers/12.md)<br>[Exact endpoint sharing and second-order asymptotics for three stochastic shortcuts](papers/12.md) | [中文](joint/papers/Joint_ZH.pdf) · [EN](joint/papers/Joint_EN.pdf) | [Lean](joint/JointMain.lean) · [ZIP](joint/Joint_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-12-v1) |
+| 13 | [三条随机捷径的共端点结构何时失效？](papers/13.md)<br>[When do three stochastic shortcuts lose their common endpoint?](papers/13.md) | [中文](hubgap/papers/Hub_ZH.pdf) · [EN](hubgap/papers/Hub_EN.pdf) | [Lean](hubgap/HubMain.lean) · [ZIP](hubgap/Hub_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-13-v1) |
 
 ## 14–20　对称性与全局最优布局 · Symmetry and global minimizers
 
-| 编号 | 论文 · Paper | PDF | 核验 · Proofs |
-| --- | --- | --- | --- |
-| 14 | [三条随机捷径的单次交叉与最优四点间距](papers/14.md)<br>[A single switch between hub and crossing layouts for three stochastic shortcuts](papers/14.md) | [中文](braids/papers/Braid_ZH.pdf) · [EN](braids/papers/Braid_EN.pdf) | [Lean](braids/BraidMain.lean) · [ZIP](braids/Braid_Lean4.zip) |
-| 15 | [三条随机捷径的对称性破缺与共端点上界](papers/15.md)<br>[Symmetry breaking and a hub bound for three stochastic shortcuts](papers/15.md) | [中文](theta/papers/Skew_ZH.pdf) · [EN](theta/papers/Skew_EN.pdf) | [Lean](theta/SkewMain.lean) · [ZIP](theta/Skew_Lean4.zip) |
-| 16 | [三条随机捷径的端点分裂与严格局部最优性](papers/16.md)<br>[Endpoint splitting and strict local optimality for three stochastic shortcuts](papers/16.md) | [中文](split/papers/Split_ZH.pdf) · [EN](split/papers/Split_EN.pdf) | [Lean](split/SplitMain.lean) · [ZIP](split/Split_Lean4.zip) |
-| 17 | [三条随机捷径的公共交叠区间与双捷径精确下界](papers/17.md)<br>[A common interval for three stochastic shortcuts and a sharp two-shortcut bound](papers/17.md) | [中文](coregap/papers/Core_ZH.pdf) · [EN](coregap/papers/Core_EN.pdf) | [Lean](coregap/CoreMain.lean) · [ZIP](coregap/Core_Lean4.zip) |
-| 18 | [开通概率为四分之一时三条随机捷径的全局最优布局](papers/18.md)<br>[Global minimizers for three stochastic shortcuts at opening probability one quarter](papers/18.md) | [中文](quarter/papers/Quarter_ZH.pdf) · [EN](quarter/papers/Quarter_EN.pdf) | [Lean](quarter/Global18.lean) · [ZIP](quarter/Quarter_Lean4.zip) |
-| 19 | [三条随机捷径的全局稳定区间与最优站点的单调移动](papers/19.md)<br>[Global stability and monotone motion of optimal sites for three stochastic shortcuts](papers/19.md) | [中文](stability/papers/Stability_ZH.pdf) · [EN](stability/papers/Stability_EN.pdf) | [Lean](stability/MotionMain.lean) · [ZIP](stability/Stability_Lean4.zip) |
-| 20 | [三条随机捷径的最优布局何时无法回归？](papers/20.md)<br>[When can an optimal three-shortcut layout return?](papers/20.md) | [中文](isolation/papers/Isolation_ZH.pdf) · [EN](isolation/papers/Isolation_EN.pdf) | [Lean](isolation/IsolationMain.lean) · [ZIP](isolation/Isolation_Lean4.zip) |
+| 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
+| --- | --- | --- | --- | --- |
+| 14 | [三条随机捷径的单次交叉与最优四点间距](papers/14.md)<br>[A single switch between hub and crossing layouts for three stochastic shortcuts](papers/14.md) | [中文](braids/papers/Braid_ZH.pdf) · [EN](braids/papers/Braid_EN.pdf) | [Lean](braids/BraidMain.lean) · [ZIP](braids/Braid_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-14-v1) |
+| 15 | [三条随机捷径的对称性破缺与共端点上界](papers/15.md)<br>[Symmetry breaking and a hub bound for three stochastic shortcuts](papers/15.md) | [中文](theta/papers/Skew_ZH.pdf) · [EN](theta/papers/Skew_EN.pdf) | [Lean](theta/SkewMain.lean) · [ZIP](theta/Skew_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-15-v1) |
+| 16 | [三条随机捷径的端点分裂与严格局部最优性](papers/16.md)<br>[Endpoint splitting and strict local optimality for three stochastic shortcuts](papers/16.md) | [中文](split/papers/Split_ZH.pdf) · [EN](split/papers/Split_EN.pdf) | [Lean](split/SplitMain.lean) · [ZIP](split/Split_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-16-v1) |
+| 17 | [三条随机捷径的公共交叠区间与双捷径精确下界](papers/17.md)<br>[A common interval for three stochastic shortcuts and a sharp two-shortcut bound](papers/17.md) | [中文](coregap/papers/Core_ZH.pdf) · [EN](coregap/papers/Core_EN.pdf) | [Lean](coregap/CoreMain.lean) · [ZIP](coregap/Core_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-17-v1) |
+| 18 | [开通概率为四分之一时三条随机捷径的全局最优布局](papers/18.md)<br>[Global minimizers for three stochastic shortcuts at opening probability one quarter](papers/18.md) | [中文](quarter/papers/Quarter_ZH.pdf) · [EN](quarter/papers/Quarter_EN.pdf) | [Lean](quarter/Global18.lean) · [ZIP](quarter/Quarter_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-18-v1) |
+| 19 | [三条随机捷径的全局稳定区间与最优站点的单调移动](papers/19.md)<br>[Global stability and monotone motion of optimal sites for three stochastic shortcuts](papers/19.md) | [中文](stability/papers/Stability_ZH.pdf) · [EN](stability/papers/Stability_EN.pdf) | [Lean](stability/MotionMain.lean) · [ZIP](stability/Stability_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-19-v1) |
+| 20 | [三条随机捷径的最优布局何时无法回归？](papers/20.md)<br>[When can an optimal three-shortcut layout return?](papers/20.md) | [中文](isolation/papers/Isolation_ZH.pdf) · [EN](isolation/papers/Isolation_EN.pdf) | [Lean](isolation/IsolationMain.lean) · [ZIP](isolation/Isolation_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-20-v1) |
 
 ## 核验范围与署名 · Scope and authorship
 
