@@ -6,6 +6,17 @@
 
 《路径图上两条独立随机捷径的首个最优布局转变》
 
+## Paper XIV · 第十四篇
+
+**A single switch between hub and crossing layouts for three stochastic shortcuts**  
+《三条随机捷径的单次交叉与最优四点间距》 · Zijia Zhang · 14 December 2026 · Working manuscript
+
+[English PDF](braids/papers/Braid_EN.pdf) · [中文 PDF](braids/papers/Braid_ZH.pdf) · [Proof guide / 核验说明](braids/README.md) · [Lean entry point](braids/BraidMain.lean) · [Build log](braids/build-log.txt) · [Complete ZIP](braids/Braid_Lean4.zip)
+
+On the unit interval, the minimum over all hubs and the minimum over a symmetric crossing family with a wide middle gap switch order exactly once. The crossing satisfies $0.222276269517<\theta<0.222276269518$. A hub cannot minimize globally when $\theta<p<1$. Other layouts may win earlier. The optimal crossing parameters are unique and strictly interior for $0<p\le 1/2$.
+
+两类布局的最小成本只相交一次。共端点仍可能全局最优的最后一个概率至多为 $\theta$，全局转变点仍未确定。有限路径在 $p=1/4$ 且 $n\ge176250$ 时，任何最优布局都不共用同一顶点。
+
 ## Paper XIII · 第十三篇
 
 **When do three stochastic shortcuts lose their common endpoint?**  
@@ -159,7 +170,7 @@ The first paper found two different rates for the first change of optimal layout
 
 第一篇论文给出了两种端点速率。后续论文证明，两者之间的每一个指数都可以实现。它还给出了 $n p_n$ 的极限分布，证明该分布在 $2+2\sqrt{2}$ 处有质量为 $(5-3\sqrt{2})/2$ 的原子，并推导出缩小窗口的计数公式。
 
-The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All thirteen manuscripts disclose the use of ChatGPT.
+The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All fourteen manuscripts disclose the use of ChatGPT.
 
 ## Main result of the first paper
 

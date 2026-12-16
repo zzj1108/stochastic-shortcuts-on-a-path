@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="248" viewBox="0 0 920 248">
+<rect x="0" y="0" width="920" height="248" rx="12" fill="#f2f6f8"/>
+<text font-family="DejaVu Sans" x="226" y="34" font-size="22" font-weight="bold" fill="#00736c" text-anchor="middle">w(s)</text>
+<text font-family="DejaVu Sans" x="689" y="28" font-size="20" font-weight="bold" fill="#00736c" text-anchor="middle">2 min(w(s), w(1−t))</text>
+<path d="M42,193H417 M88,53V204" stroke="#6a8092" stroke-width="2"/>
+<path d="M88,193 L228,63 L368,193 Z" fill="#d6eeeb"/>
+<path d="M42,193 H88 L228,63 L368,193 H417" fill="none" stroke="#00736c" stroke-width="4"/>
+<path d="M88,63H228V193" fill="none" stroke="#6a8092" stroke-dasharray="6 5" stroke-width="1.6"/>
+<text font-family="DejaVu Sans" x="88" y="222" font-size="18" font-weight="normal" fill="#16364d" text-anchor="middle">b</text>
+<text font-family="DejaVu Sans" x="368" y="222" font-size="18" font-weight="normal" fill="#16364d" text-anchor="middle">m</text>
+<text font-family="DejaVu Sans" x="228" y="222" font-size="18" font-weight="normal" fill="#16364d" text-anchor="middle">(b+m)/2</text>
+<text font-family="DejaVu Sans" x="57" y="68" font-size="18" font-weight="normal" fill="#16364d" text-anchor="middle">e/2</text>
+<rect x="608.0" y="41.0" width="160.0" height="160.0" fill="rgb(214,238,235)"/>
+<rect x="611.2" y="44.2" width="153.6" height="153.6" fill="rgb(205,233,230)"/>
+<rect x="614.4" y="47.39999999999999" width="147.20000000000002" height="147.20000000000002" fill="rgb(197,228,225)"/>
+<rect x="617.6" y="50.599999999999994" width="140.8" height="140.8" fill="rgb(188,223,220)"/>
+<rect x="620.8" y="53.8" width="134.4" height="134.4" fill="rgb(180,218,215)"/>
+<rect x="624.0" y="57.0" width="128.0" height="128.0" fill="rgb(171,213,210)"/>
+<rect x="627.2" y="60.2" width="121.6" height="121.6" fill="rgb(163,208,205)"/>
+<rect x="630.4" y="63.400000000000006" width="115.19999999999999" height="115.19999999999999" fill="rgb(154,204,199)"/>
+<rect x="633.6" y="66.60000000000001" width="108.79999999999998" height="108.79999999999998" fill="rgb(146,199,194)"/>
+<rect x="636.8" y="69.8" width="102.4" height="102.4" fill="rgb(137,194,189)"/>
+<rect x="640.0" y="73.0" width="96.0" height="96.0" fill="rgb(128,189,184)"/>
+<rect x="643.2" y="76.19999999999999" width="89.60000000000001" height="89.60000000000001" fill="rgb(120,184,179)"/>
+<rect x="646.4" y="79.4" width="83.2" height="83.2" fill="rgb(111,179,174)"/>
+<rect x="649.6" y="82.6" width="76.8" height="76.8" fill="rgb(103,174,169)"/>
+<rect x="652.8" y="85.80000000000001" width="70.39999999999999" height="70.39999999999999" fill="rgb(94,169,164)"/>
+<rect x="656.0" y="89.0" width="64.0" height="64.0" fill="rgb(86,164,159)"/>
+<rect x="659.2" y="92.2" width="57.599999999999994" height="57.599999999999994" fill="rgb(77,159,154)"/>
+<rect x="662.4" y="95.4" width="51.19999999999999" height="51.19999999999999" fill="rgb(68,154,149)"/>
+<rect x="665.6" y="98.6" width="44.800000000000004" height="44.800000000000004" fill="rgb(60,149,144)"/>
+<rect x="668.8" y="101.8" width="38.4" height="38.4" fill="rgb(51,145,138)"/>
+<rect x="672.0" y="105.0" width="31.999999999999993" height="31.999999999999993" fill="rgb(43,140,133)"/>
+<rect x="675.2" y="108.2" width="25.600000000000005" height="25.600000000000005" fill="rgb(34,135,128)"/>
+<rect x="678.4" y="111.4" width="19.2" height="19.2" fill="rgb(26,130,123)"/>
+<rect x="681.6" y="114.60000000000001" width="12.799999999999994" height="12.799999999999994" fill="rgb(17,125,118)"/>
+<rect x="684.8" y="117.8" width="6.400000000000006" height="6.400000000000006" fill="rgb(9,120,113)"/>
+<text font-family="DejaVu Sans" x="688" y="129" font-size="19" font-weight="bold" fill="white" text-anchor="middle">e</text>
+<text font-family="DejaVu Sans" x="608" y="224" font-size="18" font-weight="normal" fill="#16364d" text-anchor="middle">b</text>
+<text font-family="DejaVu Sans" x="768" y="224" font-size="18" font-weight="normal" fill="#16364d" text-anchor="middle">m</text>
+<text font-family="DejaVu Sans" x="589" y="207" font-size="18" font-weight="normal" fill="#16364d" text-anchor="middle">b</text>
+<text font-family="DejaVu Sans" x="589" y="49" font-size="18" font-weight="normal" fill="#16364d" text-anchor="middle">m</text>
+<text font-family="DejaVu Sans" x="802" y="221" font-size="20" font-weight="normal" fill="#00736c" text-anchor="middle">s</text>
+<text font-family="DejaVu Sans" x="545" y="125" font-size="19" font-weight="normal" fill="#00736c" text-anchor="middle">1−t</text>
+</svg>
