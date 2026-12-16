@@ -1,0 +1,45 @@
+All 220 index sums distinct
+ABC 0 coefficients 220 squares 95 products 341
+ABC 1 coefficients 220 squares 108 products 328
+ABC 2 coefficients 220 squares 108 products 328
+ABC 3 coefficients 220 squares 116 products 320
+ABC 4 coefficients 220 squares 126 products 310
+ACB 0 coefficients 220 squares 105 products 322
+ACB 1 coefficients 220 squares 94 products 333
+ACB 2 coefficients 220 squares 115 products 312
+ACB 3 coefficients 220 squares 96 products 331
+ACB 4 coefficients 220 squares 121 products 306
+BAC 0 coefficients 220 squares 112 products 315
+BAC 1 coefficients 220 squares 105 products 322
+BAC 2 coefficients 220 squares 96 products 331
+BAC 3 coefficients 220 squares 117 products 310
+BAC 4 coefficients 220 squares 103 products 324
+BCA 0 coefficients 220 squares 90 products 328
+BCA 1 coefficients 220 squares 84 products 334
+BCA 2 coefficients 220 squares 85 products 333
+BCA 3 coefficients 220 squares 83 products 335
+BCA 4 coefficients 220 squares 84 products 334
+CAB 0 coefficients 220 squares 88 products 330
+CAB 1 coefficients 220 squares 85 products 333
+CAB 2 coefficients 220 squares 103 products 315
+CAB 3 coefficients 220 squares 84 products 334
+CAB 4 coefficients 220 squares 75 products 343
+CBA 0 coefficients 220 squares 76 products 333
+CBA 1 coefficients 220 squares 75 products 334
+CBA 2 coefficients 220 squares 85 products 324
+CBA 3 coefficients 220 squares 85 products 324
+CBA 4 coefficients 220 squares 82 products 327
+Oriented quarter-grid layouts checked 774
+Additional layouts checked 24
+Trial (175417, 279529, 682978, 832191) row 0 slack 29257959/39062500
+Trial (175417, 279529, 682978, 832191) row 1 slack 923853/6250000
+Trial (175417, 279529, 682978, 832191) row 2 slack 999529/1000000
+Trial (174129, 283047, 679428, 833181) row 2 slack 547492651001/40000
+Trial (174129, 283047, 679428, 833181) row 3 slack 3529221/12500000
+Trial (174129, 283047, 679428, 833181) row 4 slack 141094797/156250000
+p 6/25 max absolute preconditioned residual 1629420827929894333817/5000000000000000000000000000000000000
+p 49/200 max absolute preconditioned residual 652822213911891005793747/1600000000000000000000000000000000000000
+p 1/4 max absolute preconditioned residual 26623272155984908381/64000000000000000000000000000000000
+p 51/200 max absolute preconditioned residual 68110719066746728068741/200000000000000000000000000000000000000
+p 13/50 max absolute preconditioned residual 47129991842188871136551/100000000000000000000000000000000000000
+All 6600 coefficients, trial comparisons and five stationarity checks passed.
