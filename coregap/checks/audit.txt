@@ -1,0 +1,13 @@
+Ordered endpoint tuples 210 pair cases 630
+Crossing minimum gap, first in ties 105 66 39
+Three-site rational test near the optimum 0.14155728780219762
+Surviving orders after the overlap test ABCABC ABCACB ABCBAC ABCBCA ABCCAB ABCCBA
+Reference S T U 898707131441958581/1500000000000000000 61476156608435307/125000000000000000 197709919911732521/1500000000000000000
+Reference energy at one quarter 11999607870396515401/48000000000000000000
+Uniform width at p=2/5 1531/218430
+Three-chord checks, including ties 135
+Finite transfer at 600 upper bound for S 1806643/2700000
+Finite transfer at 1400 upper bound for S 193627/300000
+Finite transfer at 55000 upper bound for S 6218171/9900000
+Finite transfer at 335000 upper bound for S 4205723/6700000
+All checks passed.
