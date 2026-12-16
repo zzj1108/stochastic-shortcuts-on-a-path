@@ -1,0 +1,11 @@
+name = "stochasticSpectrum"
+defaultTargets = ["JointMain"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "JointMain"
+roots = ["Anchor", "Axis", "AxisMove", "Bands12", "Chain", "Coefficients12", "Coeffs", "ContinuumMain", "Controls", "Dispersion", "Energy", "EnergyMove", "Expansion", "Gain", "Gradient", "Hubs", "JointMain", "Limits", "Linearize", "Metric", "Minimum", "Model", "Motion", "Moves", "NoReturn", "Normalize", "Optimum", "Orbit", "Outer", "ProfileMain", "Projection", "Quad", "QuadraticLimit", "Relative", "Return", "Rounding", "ScaleLaw", "Shape", "Shortcuts", "Single", "SingleMove", "SpreadMain", "StarCost", "States", "Strips", "Tails", "Trim", "Uniqueness", "Variation", "Zones"]

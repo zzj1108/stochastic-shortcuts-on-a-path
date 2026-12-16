@@ -6,6 +6,17 @@
 
 《路径图上两条独立随机捷径的首个最优布局转变》
 
+## Paper XII · 第十二篇
+
+**Exact endpoint sharing and second-order asymptotics for three stochastic shortcuts**  
+《三条随机捷径的精确共端点结构与二阶渐近展开》 · Zijia Zhang · 14 December 2026 · Working manuscript
+
+[English PDF](joint/papers/Joint_EN.pdf) · [中文 PDF](joint/papers/Joint_ZH.pdf) · [Proof guide / 核验说明](joint/README.md) · [Lean entry point](joint/JointMain.lean) · [Build log](joint/build-log.txt) · [Complete ZIP](joint/Joint_Lean4.zip)
+
+For $0<p\le 10^{-16}$ every optimal continuum triple shares one endpoint exactly and is unique up to reflection and relabelling. It is strictly suboptimal at every other positive probability. We determine all four second-order coordinate corrections and show that the two outer gaps differ at second order.
+
+在上述低概率区间，三条捷径精确共用一个端点。对称性以外的最优布局只有一种，换到任何其他正概率都会严格失去最优性。本文还给出四个坐标的二阶系数。概率上界是充分条件，两个较大概率之间的回归问题仍待解决。
+
 ## Paper XI · 第十一篇
 
 **Optimal triples of stochastic shortcuts at low availability**  
@@ -137,7 +148,7 @@ The first paper found two different rates for the first change of optimal layout
 
 第一篇论文给出了两种端点速率。后续论文证明，两者之间的每一个指数都可以实现。它还给出了 $n p_n$ 的极限分布，证明该分布在 $2+2\sqrt{2}$ 处有质量为 $(5-3\sqrt{2})/2$ 的原子，并推导出缩小窗口的计数公式。
 
-The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All eleven manuscripts disclose the use of ChatGPT.
+The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All twelve manuscripts disclose the use of ChatGPT.
 
 ## Main result of the first paper
 
