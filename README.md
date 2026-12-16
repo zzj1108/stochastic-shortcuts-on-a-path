@@ -6,6 +6,17 @@
 
 《路径图上两条独立随机捷径的首个最优布局转变》
 
+## Paper XVIII · 第十八篇
+
+**Global minimizers for three stochastic shortcuts at opening probability one quarter**  
+《开通概率为四分之一时三条随机捷径的全局最优布局》 · Zijia Zhang · 16 December 2026 · Working manuscript
+
+[English PDF](quarter/papers/Quarter_EN.pdf) · [中文 PDF](quarter/papers/Quarter_ZH.pdf) · [Proof guide / 核验说明](quarter/README.md) · [Classification](quarter/Global18.lean) · [Count](quarter/QuarterMain.lean) · [Build log](quarter/build-log.txt) · [Complete ZIP](quarter/Quarter_Lean4.zip)
+
+At $p=1/4$ the continuous problem has a unique optimal layout up to relabelling and reflection. All optimizers use four sites with three chords $(a,c),(a,d),(b,d)$ or their mirror images. There are exactly two unlabelled orientations and twelve labelled minimizers. Six exact cubic certificates connect Paper XVII's order reduction to Paper XVI's local estimate.
+
+当三条免费双向捷径独立以四分之一的概率开通时，连续单位路径上的全局最优布局恰需四个站点。忽略编号后有两个互为镜像的最优布局，保留编号则恰有 12 个。Lean 证明包含全部端点重合情形。
+
 ## Paper XVII · 第十七篇
 
 **A common interval for three stochastic shortcuts and a sharp two-shortcut bound**  
@@ -13,9 +24,9 @@
 
 [English PDF](coregap/papers/Core_EN.pdf) · [中文 PDF](coregap/papers/Core_ZH.pdf) · [Proof guide / 核验说明](coregap/README.md) · [Lean entry point](coregap/CoreMain.lean) · [Build log](coregap/build-log.txt) · [Complete ZIP](coregap/Core_Lean4.zip)
 
-For $0<p\le 2/5$, every globally optimal triple has a positive common span. For $0<p\le 1/4$, its length exceeds $0.19$ and it contains $[0.499,0.501]$. This leaves six of fifteen endpoint pairings. The exact minimum with two always-open chords is $21/25-14\sqrt{14}/75$. The three-chord optimum remains open.
+For $0<p\le 2/5$, every globally optimal triple has a positive common span. For $0<p\le 1/4$, its length exceeds $0.19$ and it contains $[0.499,0.501]$. This leaves six of fifteen endpoint pairings. The exact minimum with two always-open chords is $21/25-14\sqrt{14}/75$. Paper XVIII resolves the continuous case at $p=1/4$.
 
-在整个单位区间上，全局最优的三条随机捷径必须在上述概率范围内覆盖同一段路径。由此将 15 种端点配对方式缩减为 6 种。本文也给出有限路径的充分条件。三条捷径的全局最优坐标仍未确定。
+在整个单位区间上，全局最优的三条随机捷径必须在上述概率范围内覆盖同一段路径。由此将 15 种端点配对方式缩减为 6 种。本文也给出有限路径的充分条件。第十八篇进一步解决了 $p=1/4$ 时的连续全局问题。
 
 ## Paper XVI · 第十六篇
 
@@ -24,9 +35,9 @@ For $0<p\le 2/5$, every globally optimal triple has a positive common span. For 
 
 [English PDF](split/papers/Split_EN.pdf) · [中文 PDF](split/papers/Split_ZH.pdf) · [Proof guide / 核验说明](split/README.md) · [Lean entry point](split/SplitMain.lean) · [Build log](split/build-log.txt) · [Complete ZIP](split/Split_Lean4.zip)
 
-Near the four-site trial of Paper XV, all six labelled endpoints may move independently by up to $0.001$. For $0.24\le p\le0.26$, restoring the shared sites saves at least $0.003p$ times the total separation. At $p=1/4$, this box has a unique minimizer using four distinct sites. The result proves strict local optimality. The global comparison is open.
+Near the four-site trial of Paper XV, all six labelled endpoints may move independently by up to $0.001$. For $0.24\le p\le0.26$, restoring the shared sites saves at least $0.003p$ times the total separation. At $p=1/4$, this box has a unique minimizer using four distinct sites. The result proves strict local optimality. See Paper XVIII for the global comparison at $p=1/4$.
 
-在第十五篇候选附近，即使六个端点独立移动，也能定量证明合回端点的收益。在 $p=1/4$ 时，给定六维区域内的唯一最优布局恰好使用四个不同的点。各坐标误差小于 $4\times10^{-12}$。区域外的全局比较仍未完成。
+在第十五篇候选附近，即使六个端点独立移动，也能定量证明合回端点的收益。在 $p=1/4$ 时，给定六维区域内的唯一最优布局恰好使用四个不同的点。各坐标误差小于 $4\times10^{-12}$。第十八篇完成了该概率下的全局比较。
 
 ## Paper XV · 第十五篇
 
@@ -203,7 +214,7 @@ The first paper found two different rates for the first change of optimal layout
 
 第一篇论文给出了两种端点速率。后续论文证明，两者之间的每一个指数都可以实现。它还给出了 $n p_n$ 的极限分布，证明该分布在 $2+2\sqrt{2}$ 处有质量为 $(5-3\sqrt{2})/2$ 的原子，并推导出缩小窗口的计数公式。
 
-The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All seventeen manuscripts disclose the use of ChatGPT.
+The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All eighteen manuscripts disclose the use of ChatGPT.
 
 ## Main result of the first paper
 
