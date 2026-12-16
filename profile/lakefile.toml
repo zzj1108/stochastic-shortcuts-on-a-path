@@ -1,0 +1,11 @@
+name = "stochasticSpectrum"
+defaultTargets = ["ProfileMain"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "ProfileMain"
+roots = ["Anchor", "Axis", "Coeffs", "ContinuumMain", "Controls", "Dispersion", "Energy", "Expansion", "Gain", "Hubs", "Limits", "Metric", "Minimum", "Model", "Motion", "Optimum", "Outer", "ProfileMain", "Quad", "Relative", "Return", "Rounding", "ScaleLaw", "Shape", "Shortcuts", "Single", "SpreadMain", "States", "Strips", "Tails", "Trim", "Zones"]
