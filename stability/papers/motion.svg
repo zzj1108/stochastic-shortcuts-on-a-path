@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="462" viewBox="0 0 1000 462">
+<path d="M92,405L885,405" fill="none" stroke="#c4d3da" stroke-width="1.5"/>
+<text x="66" y="413" text-anchor="end" fill="#173852" font-family="DejaVu Sans" font-size="22">−4</text>
+<path d="M92,313L885,313" fill="none" stroke="#c4d3da" stroke-width="1.5"/>
+<text x="66" y="321" text-anchor="end" fill="#173852" font-family="DejaVu Sans" font-size="22">−2</text>
+<path d="M92,221L885,221" fill="none" stroke="#173852" stroke-width="2"/>
+<text x="66" y="229" text-anchor="end" fill="#173852" font-family="DejaVu Sans" font-size="22">0</text>
+<path d="M92,129L885,129" fill="none" stroke="#c4d3da" stroke-width="1.5"/>
+<text x="66" y="137" text-anchor="end" fill="#173852" font-family="DejaVu Sans" font-size="22">2</text>
+<path d="M92,37L885,37" fill="none" stroke="#c4d3da" stroke-width="1.5"/>
+<text x="66" y="45" text-anchor="end" fill="#173852" font-family="DejaVu Sans" font-size="22">4</text>
+<path d="M92,37L92,405" fill="none" stroke="#c4d3da" stroke-width="1.4"/>
+<text x="92" y="444" text-anchor="middle" fill="#173852" font-family="DejaVu Sans" font-size="22">0.240</text>
+<path d="M290,37L290,405" fill="none" stroke="#c4d3da" stroke-width="1.4"/>
+<text x="290" y="444" text-anchor="middle" fill="#173852" font-family="DejaVu Sans" font-size="22">0.245</text>
+<path d="M488,37L488,405" fill="none" stroke="#c4d3da" stroke-width="1.4"/>
+<text x="488" y="444" text-anchor="middle" fill="#173852" font-family="DejaVu Sans" font-size="22">0.250</text>
+<path d="M686,37L686,405" fill="none" stroke="#c4d3da" stroke-width="1.4"/>
+<text x="686" y="444" text-anchor="middle" fill="#173852" font-family="DejaVu Sans" font-size="22">0.255</text>
+<path d="M884,37L884,405" fill="none" stroke="#c4d3da" stroke-width="1.4"/>
+<text x="884" y="444" text-anchor="middle" fill="#173852" font-family="DejaVu Sans" font-size="22">0.260</text>
+<text x="955" y="443" text-anchor="middle" fill="#173852" font-family="DejaVu Sans" font-size="22">p</text>
+<path d="M92,161.373754547374L290,191.285183867408" fill="none" stroke="#b34e21" stroke-width="4"/>
+<path d="M290,191.285183867408L488,221.0" fill="none" stroke="#b34e21" stroke-width="4"/>
+<path d="M488,221.0L686,250.509563285226" fill="none" stroke="#b34e21" stroke-width="4"/>
+<path d="M686,250.509563285226L884,279.80570605968603" fill="none" stroke="#b34e21" stroke-width="4"/>
+<circle cx="92" cy="161.373754547374" r="8" fill="#b34e21" stroke="#fff" stroke-width="2"/>
+<circle cx="290" cy="191.285183867408" r="8" fill="#b34e21" stroke="#fff" stroke-width="2"/>
+<circle cx="488" cy="221.0" r="8" fill="#b34e21" stroke="#fff" stroke-width="2"/>
+<circle cx="686" cy="250.509563285226" r="8" fill="#b34e21" stroke="#fff" stroke-width="2"/>
+<circle cx="884" cy="279.80570605968603" r="8" fill="#b34e21" stroke="#fff" stroke-width="2"/>
+<text x="923" y="288.80570605968603" text-anchor="middle" fill="#b34e21" font-family="DejaVu Sans" font-size="30">a</text>
+<path d="M92,382.876573026238L290,301.937680413094" fill="none" stroke="#007569" stroke-width="4"/>
+<path d="M290,301.937680413094L488,221.0" fill="none" stroke="#007569" stroke-width="4"/>
+<path d="M488,221.0L686,140.106762701266" fill="none" stroke="#007569" stroke-width="4"/>
+<path d="M686,140.106762701266L884,59.301120613376014" fill="none" stroke="#007569" stroke-width="4"/>
+<circle cx="92" cy="382.876573026238" r="8" fill="#007569" stroke="#fff" stroke-width="2"/>
+<circle cx="290" cy="301.937680413094" r="8" fill="#007569" stroke="#fff" stroke-width="2"/>
+<circle cx="488" cy="221.0" r="8" fill="#007569" stroke="#fff" stroke-width="2"/>
+<circle cx="686" cy="140.106762701266" r="8" fill="#007569" stroke="#fff" stroke-width="2"/>
+<circle cx="884" cy="59.301120613376014" r="8" fill="#007569" stroke="#fff" stroke-width="2"/>
+<text x="923" y="68.30112061337601" text-anchor="middle" fill="#007569" font-family="DejaVu Sans" font-size="30">b</text>
+<path d="M92,55.480794209192L290,138.78684468540598" fill="none" stroke="#173852" stroke-width="4"/>
+<path d="M290,138.78684468540598L488,221.0" fill="none" stroke="#173852" stroke-width="4"/>
+<path d="M488,221.0L686,302.107277531068" fill="none" stroke="#173852" stroke-width="4"/>
+<path d="M686,302.107277531068L884,382.09648875797" fill="none" stroke="#173852" stroke-width="4"/>
+<circle cx="92" cy="55.480794209192" r="8" fill="#173852" stroke="#fff" stroke-width="2"/>
+<circle cx="290" cy="138.78684468540598" r="8" fill="#173852" stroke="#fff" stroke-width="2"/>
+<circle cx="488" cy="221.0" r="8" fill="#173852" stroke="#fff" stroke-width="2"/>
+<circle cx="686" cy="302.107277531068" r="8" fill="#173852" stroke="#fff" stroke-width="2"/>
+<circle cx="884" cy="382.09648875797" r="8" fill="#173852" stroke="#fff" stroke-width="2"/>
+<text x="923" y="391.09648875797" text-anchor="middle" fill="#173852" font-family="DejaVu Sans" font-size="30">c</text>
+<path d="M92,267.146488058184L290,243.91654328803799" fill="none" stroke="#745399" stroke-width="4"/>
+<path d="M290,243.91654328803799L488,221.0" fill="none" stroke="#745399" stroke-width="4"/>
+<path d="M488,221.0L686,198.386853897364" fill="none" stroke="#745399" stroke-width="4"/>
+<path d="M686,198.386853897364L884,176.067450101678" fill="none" stroke="#745399" stroke-width="4"/>
+<circle cx="92" cy="267.146488058184" r="8" fill="#745399" stroke="#fff" stroke-width="2"/>
+<circle cx="290" cy="243.91654328803799" r="8" fill="#745399" stroke="#fff" stroke-width="2"/>
+<circle cx="488" cy="221.0" r="8" fill="#745399" stroke="#fff" stroke-width="2"/>
+<circle cx="686" cy="198.386853897364" r="8" fill="#745399" stroke="#fff" stroke-width="2"/>
+<circle cx="884" cy="176.067450101678" r="8" fill="#745399" stroke="#fff" stroke-width="2"/>
+<text x="923" y="185.067450101678" text-anchor="middle" fill="#745399" font-family="DejaVu Sans" font-size="30">d</text>
+</svg>

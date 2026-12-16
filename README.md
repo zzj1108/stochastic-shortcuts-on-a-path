@@ -6,6 +6,17 @@
 
 《路径图上两条独立随机捷径的首个最优布局转变》
 
+## Paper XIX · 第十九篇
+
+**Global stability and monotone motion of optimal sites for three stochastic shortcuts**  
+《三条随机捷径的全局稳定区间与最优站点的单调移动》 · Zijia Zhang · 16 December 2026 · Working manuscript
+
+[English PDF](stability/papers/Stability_EN.pdf) · [中文 PDF](stability/papers/Stability_ZH.pdf) · [Proof guide / 核验说明](stability/README.md) · [Classification and motion](stability/MotionMain.lean) · [Certified coordinates](stability/StabilityMain.lean) · [Lean log](stability/build-log.txt) · [Lean and sources ZIP](stability/Stability_Lean4.zip)
+
+For every real $p$ in $[0.24,0.26]$, the continuous problem has exactly 12 labelled minimizers. Up to reflection and relabelling they use one canonical four-site arrangement. As the common opening probability increases, the outer gaps grow and the common central span shrinks strictly. No two distinct parameters in this interval share an optimizer.
+
+对整个闭区间 $[0.24,0.26]$，最优布局的连接方式保持不变。选取 $b-a<d-c$ 的方向，$a,c$ 严格左移，$b,d$ 严格右移。本文给出任意两个概率之间的位移界，以及五组坐标的严格误差界。区间端点是否为相变点仍待研究。
+
 ## Paper XVIII · 第十八篇
 
 **Global minimizers for three stochastic shortcuts at opening probability one quarter**  
@@ -214,7 +225,7 @@ The first paper found two different rates for the first change of optimal layout
 
 第一篇论文给出了两种端点速率。后续论文证明，两者之间的每一个指数都可以实现。它还给出了 $n p_n$ 的极限分布，证明该分布在 $2+2\sqrt{2}$ 处有质量为 $(5-3\sqrt{2})/2$ 的原子，并推导出缩小窗口的计数公式。
 
-The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All eighteen manuscripts disclose the use of ChatGPT.
+The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All nineteen manuscripts disclose the use of ChatGPT.
 
 ## Main result of the first paper
 
