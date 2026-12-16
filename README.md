@@ -6,6 +6,17 @@
 
 《路径图上两条独立随机捷径的首个最优布局转变》
 
+## Paper XIII · 第十三篇
+
+**When do three stochastic shortcuts lose their common endpoint?**  
+《三条随机捷径的共端点结构何时失效？》 · Zijia Zhang · 14 December 2026 · Working manuscript
+
+[English PDF](hubgap/papers/Hub_EN.pdf) · [中文 PDF](hubgap/papers/Hub_ZH.pdf) · [Proof guide / 核验说明](hubgap/README.md) · [Lean entry point](hubgap/HubMain.lean) · [Build log](hubgap/build-log.txt) · [Complete ZIP](hubgap/Hub_Lean4.zip)
+
+On the unit interval, a unique hub orbit minimizes for $0<p\le 5\times 10^{-8}$. No hub minimizes for $0.38\le p<1$. A fixed layout with a hub can be globally optimal at most once on $(0,1]$. At $p=1/2$ no optimal triple shares a vertex on a finite path with at least 14,200 vertices.
+
+连续模型中，最后一个允许共端点最优解的概率（限于 $p<1$）存在，位于 $[5\times10^{-8},0.38)$。同一共端点布局不可能在两个不同正概率下最优。尚未确定临界值，也未证明四点竞争布局全局最优。
+
 ## Paper XII · 第十二篇
 
 **Exact endpoint sharing and second-order asymptotics for three stochastic shortcuts**  
@@ -148,7 +159,7 @@ The first paper found two different rates for the first change of optimal layout
 
 第一篇论文给出了两种端点速率。后续论文证明，两者之间的每一个指数都可以实现。它还给出了 $n p_n$ 的极限分布，证明该分布在 $2+2\sqrt{2}$ 处有质量为 $(5-3\sqrt{2})/2$ 的原子，并推导出缩小窗口的计数公式。
 
-The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All twelve manuscripts disclose the use of ChatGPT.
+The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All thirteen manuscripts disclose the use of ChatGPT.
 
 ## Main result of the first paper
 
