@@ -1,0 +1,643 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Target SplitMain
+164 modules, 312 axiom reports
+
+[Adaptive] sha256-input-tree=a8954943826491b44dfffec9891444610414d991f39d4c8f9d16df5031ab74da
+'LimitPath.fit_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.adapt' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Alignment] sha256-input-tree=af4e6281fe0db0cb70c649937df4a544b0ff225e068443bcd92fed9dca02c330
+'LimitPath.orient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.align_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Anchor] sha256-input-tree=c84a1496971aafa56e4211d0b07d321bccee60ce58bb21f5ec89dfa28dee30d2
+'LimitPath.gap_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.coercive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.unique_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.widen' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Arms] sha256-input-tree=4532482075160d622c832369ff2448ac8783b9939dd6c8a6a70b611ce805b2ea
+'LimitPath.Net.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Attained16] sha256-input-tree=bfa2a6ccad3ce0add1b46b94e0edc77869ab63f751cfc20fffe7788457289a66
+'LimitPath.core_exists16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Axis] sha256-input-tree=20d362de097585be0eeedd04ef42014ff7216fbc821dc6abc5ad89f791413837
+'LimitPath.sort_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[AxisMove] sha256-input-tree=74e2716e514e95665999b5d9fdd9e52051d4b0a052975ed3577fb416c3d8208d
+'LimitPath.err_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Bands12] sha256-input-tree=b6240bfb7e072d94e0a9c5f9a210559b331a0c71bfed1ebb788cf5ed0b3fb909
+
+[Barriers] sha256-input-tree=7ffada2ab0358a07eaf5184d610667bd1c27e2ab43ee0ea11c2dee7ec2edce3a
+'LimitPath.cap_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Base16] sha256-input-tree=ee7e53b20fa665addfd57c2ee28310bcf7443c1d21f6e19cf15fb28f60d2a011
+
+[Benchmarks] sha256-input-tree=7d53e39f2e2c47073e4f2c93d15abea23a5884cbb87050d6f52e99a361ee6d8e
+'LimitPath.cut_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[BraidMain] sha256-input-tree=4f1195c63d4af36a6674e510dad0e247ada0449a49c59a89a7468d55a1a4bc55
+'LimitPath.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.single_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.unique_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.last_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.unique_braid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.strict_braid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.unequal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.finite_quarter_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.coexistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.before_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[BridgeCost] sha256-input-tree=985509d1c42be23422c69322efa4adf7ad67622df7683898484d513d79ffa58f
+'LimitPath.Net.parallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[BridgeHub] sha256-input-tree=634eb3397fc8f0a9592914d2923d383c9df4b97600b1e3a1a21459f3ec96af00
+'LimitPath.companionBridgeHub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.checkBridgeHub' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Cells16] sha256-input-tree=e8356df30df097a150dfe2674ea066d8afd8389ea3ba2afa1711f43594d26c9e
+'LimitPath.area16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Chain] sha256-input-tree=167621f91e9f11a87556992bc23ae01f391e175d25d32d5ef68446f4cbed94d6
+'LimitPath.join_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.join_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Chain16] sha256-input-tree=ac6ef7e113b138a4a0d51389c8315c495aa0ab5a767a79d61252c27b1fa67468
+'LimitPath.fused16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.full16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Coefficients12] sha256-input-tree=7770a5e3e6bfb6982c91ced6894873c6675e708ec9fd372c60d46d0001c91802
+'LimitPath.coeff_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.coeff_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Coeffs] sha256-input-tree=5c50a6451c7afe1041a21a3892e978aa664e5d4dd5d9ce47223b69fb7cd586ad
+'LimitPath.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.fee_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.constant_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Comparisons15] sha256-input-tree=3d642550b2dcd986bd48a05252509256bb5577e1fd9dd8af0b24dbc9bdc3ab14
+'LimitPath.first_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.mid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.quarter_hubs15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.quarter_wide15' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ContinuumMain] sha256-input-tree=363974ece59e9376bb8763c866d27240c399323994a91f04615e100df0f13378
+'LimitPath.affine_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.no_two_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.collapsing' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Controls] sha256-input-tree=3f03707d1db02c1831ed4614f64b710cbf4d76dfcb1086efdc6391768d2816d9
+
+[ConvexB] sha256-input-tree=74536266decfd52a93fd20582f7902807daa08fc9b41adc2bc0086468f82afa5
+'LimitPath.midpoint_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Corrected] sha256-input-tree=6e5b81f59068cd927af4e10dfd1a92535a1a763d9bb6ed8e633b16ce479d31e2
+'LimitPath.cross_point_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CrossArea] sha256-input-tree=935ce8f6d0b6ea4a4583f08d22348078f8ce80fb678b43a8020b3b6bb68e5761
+'LimitPath.cross_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CrossMetric] sha256-input-tree=1ceba6101a314f6e338d389bbdefd65a3a93f206ce0b59f3ae1b090e39f272f2
+'LimitPath.cross_eq_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Crossing] sha256-input-tree=996717f6e15e8b129846d782ff0bed0196c1397207aedab8a9847912e1e625dc
+'LimitPath.cross_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Curvature16] sha256-input-tree=3fb3ed2cef38a88a27d759b57b43b65e1ff07a38c087a9ee2f257c9306b8353b
+'LimitPath.pos16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Diagonal] sha256-input-tree=91dcb3ca8636ef9052ea5ff9a0c8d4326663132b1aac015ec512a7cdcaf326f9
+'LimitPath.diagonal_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Dispersion] sha256-input-tree=ab5540b3e1a8ffb29c543f726d65473989cd1c6162a8db933bc8bdb1f60d877d
+'LimitPath.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.lower_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Dom16] sha256-input-tree=cd5715ca7deda4949f2f97b4c597018857934ff856482852d9fc52a3c757a028
+
+[Domain16] sha256-input-tree=34e50ebc689f5b409159258b2d364f2abe0be527c82411f33b63c7e95fc169b0
+
+[Edge16] sha256-input-tree=08e4a65318cdb71744b533928804998b8a6c56b220047969f3830e5ea41c63aa
+'LimitPath.cost16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.collapse16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[EdgeBraid] sha256-input-tree=aa8ccddcf30cfb280c77114ed742d20d7b3844d77bd74e09a7f6cf6bad8528a8
+'LimitPath.lowerEdgeBraid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[EdgeHub] sha256-input-tree=c7e7b1853c461d0f37d78e0d224a16a252d567107d0429c80bfb2aa10a11705e
+'LimitPath.lowerEdgeHub' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[EndBraid] sha256-input-tree=bc0b099e058b020aacf7c59945ebf8030db91728b92f2fbf959771bb01817cbe
+'LimitPath.lowerEndBraid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[EndHub] sha256-input-tree=a6ec11def1ef56b4673db8e37456273216edecc6310a2b53adb9d7f7a4e9c4c1
+'LimitPath.lowerEndHub' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Energy] sha256-input-tree=b5e8103ce5d4b6bbbe7da6b535ce84371bd61e678e6be545580b5aea27608f9f
+'LimitPath.mean_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.cont_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.grid_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.grid_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Energy16] sha256-input-tree=1977954e64c1261cf1badb4541cbb17dc9db0965b199d95885904601fd8f2b3c
+'LimitPath.quarter16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[EnergyMove] sha256-input-tree=39b1d58c3b0077875ec779148f098e3ae66c3c736a9db6b35b135f2d6be77d70
+'LimitPath.energy_slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.compare_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Exclusion] sha256-input-tree=412c4f790a574f28deb255320f4793116e6270a833c5666bcfd04e3f36c7feef
+'LimitPath.defeats_hubs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.no_hub' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Expansion] sha256-input-tree=a0974d60c5d02d4a0dff7eb6bcc97a5f1fc2f009c11ca9712ff6859077f392af
+'LimitPath.scaled_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Faces] sha256-input-tree=9110028acb88a5fa87e6336fe90ea99c17a7e69be949ed1a52dd90601ff7ea27
+'LimitPath.spacing_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.endpoint_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Factors16] sha256-input-tree=7a7d58c38bb871aa2e7388ea9fff317affad4bbd1256fe39546ac89924db5854
+
+[Families] sha256-input-tree=28ff312e28c74cd81908441cb38ef417c37cf694b0842241b1002658318c4829
+'LimitPath.wide_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.closed_race' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[FarHub] sha256-input-tree=9564aaf2dd04f2b4e79732d50defa4fe185bc8ab2c00934fef57efc87ba13340
+'LimitPath.lowerFarHub' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Fence] sha256-input-tree=6e254069f813e4b23ab2997df4277ec4764f7ad01c44c78f0abc32138062569e
+'LimitPath.ref_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Finite15] sha256-input-tree=dbf2fdc9c62c3ad8326a2b037ddd158c422af63a93ac46cc93929d501224f623
+'LimitPath.finite_window15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.finite_window_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.quarter_vertex_hub15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.quarter_vertex_wide15' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[FiniteGap] sha256-input-tree=e60d81598f5a2e32729b6da96e2931a82e7c866bf41e8475dfe41e380b882f2c
+'LimitPath.finite_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.half_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.finite_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Fold16] sha256-input-tree=05ad5024fcbeb7a3be02cf0c55497de8eec7ce416a1c5692e69f76b69e979294
+'LimitPath.saves16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.force16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[FoldIntegral] sha256-input-tree=2d200e30475a240c37e0ae19f50a707d105429a3c1d98fd331e1a0ac00ec3112
+'LimitPath.peak_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.ribbon_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Forced] sha256-input-tree=1ab64b5de70f902d689e55c3270de91797f1919e624be22cca1b28e5096db4e7
+'LimitPath.strong_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.strong_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Gain] sha256-input-tree=9faec0bbc3ad33903b6e11c0b79492dd055b2a54150581b4a1e6bc81b16325a7
+
+[Global15] sha256-input-tree=6572bc917c9a1f9c02b36da4a5c266fcadd957ade1eb51994a500817151d4392
+'LimitPath.early_beats_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.strict_trial15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.no_hub15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.after15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.no_label_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.at_old_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.new_last_hub' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Gradient] sha256-input-tree=3b120b985fa8ae43b0dbe2a68b959417418d593d0e39839bc9e2544e794c4a7d
+'LimitPath.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[GridShape] sha256-input-tree=2fcc1b8d2c9f1ba83d3a022a814ebec6c7c988b46829f6efd3955bf08132cb84
+'LimitPath.centered15' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[GridTransfer] sha256-input-tree=ebba353a62ab66fad49dca9429e40d764c1e46b240e07f17bc5c8d58927079e4
+'LimitPath.improved_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.not_vertex_hub15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.not_vertex_wide15' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[HubCases] sha256-input-tree=759f394dc2cdae3da4432a1cde58f534917647768e0555c0117886ca02c9f416
+'LimitPath.hub_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[HubCost] sha256-input-tree=2fdb7d9f9233137d56a983eb6d1586c97d8685ab36643068a7933445843cdbb4
+'LimitPath.outer_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.inner_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[HubMain] sha256-input-tree=fe67cf30cd90fed0dd7ebcfe90489afd8ef0034728952ca7ccca0774643ab38a
+'LimitPath.hub_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.hub_strict_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.orbit_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.last_hub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.defeats_hubs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.finite_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Hubs] sha256-input-tree=133f6e04769832f206e3d54699e75d05c32cc9dcfd02b69aceb47966184a4381
+
+[InnerLoss] sha256-input-tree=8093baec387895dabb43def4925ee94bdfcd3b50d21804fe20f3bcc0d1e8cc8c
+'LimitPath.mixed_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[InsideHub] sha256-input-tree=23848c2bd8f8b6667145253d26a2220d3098d256b48c7b9082554630b1b9fe0e
+'LimitPath.companionInsideHub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.checkInsideHub' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[InsideWide] sha256-input-tree=b474d6bdac0ab5958b81817909677f6493d6f030ef98e354b2fea1efe7cfec66
+'LimitPath.checkInsideWide' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[InteriorB] sha256-input-tree=3832c7fc3d1dc4faf09e4f255568d2be3d3ba4ae17741a2bd29947fa25e58307
+'LimitPath.off_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.strict_braid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.unique_braid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.unequal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Intervals] sha256-input-tree=8af79f279faf49c9e864d0e462823f013010c1281adb1a7064a47c1e924a802f
+'LimitPath.early_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.exclude_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[JointMain] sha256-input-tree=c474779a766cf02465a44828efc4e0098a8d99968afa5fc8b101d8571eab481b
+'LimitPath.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.gap_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[LastHub] sha256-input-tree=0053c0c392261222542329a30f46ba80ff94a0389525c4974cb5b86952f4e0f5
+'LimitPath.range_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.last_hub' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[LeftHub] sha256-input-tree=4907e2addda287ecacf1623b1f64da94b617ef192065f779e158fd45d1ff6586
+'LimitPath.companionLeftHub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.checkLeftHub' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[LeftWide] sha256-input-tree=f0882ab9ef2613b38a9512a19f65bbdfb53868754ee18a2313c42013f61171ae
+'LimitPath.checkLeftWide' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Limits] sha256-input-tree=653fe5e9cf1c0207fd32edc2703d35213ee6a831fbef75b40da65931839ebeea
+'LimitPath.cost_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.cluster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.optimum_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Linearize] sha256-input-tree=ae90a73ede4b46c1b77f38b675f28113d0437f7aa5c8ec1259e4e60ba29d5c7f
+'LimitPath.lin_crit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.second_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Locate16] sha256-input-tree=ee51b0ee5fcd49583b20feee8ffd380a2956a9483a6d6be9974ef11f2f4948e2
+'LimitPath.locate16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[LowOrbit] sha256-input-tree=39737e3ae6015322af13a8162ce47943a4e4a5ecaa9b655eae36c3df57d59027
+'LimitPath.locate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.orbit_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Margin] sha256-input-tree=f1e14c125cf00a2bbfe3fce09252f8348f7b746527c2b929db35a943446fa136
+'LimitPath.interpolateGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[MarkBraid] sha256-input-tree=91f5902488adc959f827a5041d318db1bb67b8ac01d33deaf4662e96358eed18
+'LimitPath.lowerMarkBraid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[MarkHub] sha256-input-tree=400b04158e16f6a59e3018f9398898cfb8f41b2aaa757b3d1aae1f448f9976fc
+'LimitPath.lowerMarkHub' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Metric] sha256-input-tree=7421da5060042765f23332d5d39633d78b753755cf631569f8e6f79d99f29603
+'LimitPath.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Minimum] sha256-input-tree=3c7c709346b3921f8428e4c22c1a0b29223b79fae154269a8ae021b4f3a8fc5e
+'LimitPath.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.fan_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.optimized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.opt_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[MixBraid] sha256-input-tree=6183235613e704e09663e29331b4db8eadf3ed985c1b86f7c97012ccd1bd0a16
+'LimitPath.lowerMixBraid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[MixHub] sha256-input-tree=b64d84a222b8c4813cf8095e4ea6952f2859ffb9dfebd89102c1d41cf0c693ee
+'LimitPath.lowerMixHub' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Model] sha256-input-tree=bd53f6b1c1c801caec98402183d69b831efdbd386f6dd886b0a9ab14d0150b60
+'LimitPath.compact_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.graph' depends on axioms: [propext, Quot.sound]
+'LimitPath.ordered_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Motion] sha256-input-tree=2e2b2d823e6336e3e1393cbb3f5f113be68112c7bbe3ceaf3c94c7911062200f
+'LimitPath.finite_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.continuum_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Moves] sha256-input-tree=886848cc1b6b40eb1366f98f1fccc010d1d5151f652199065b9c900e22aa4c1a
+
+[NewQuarterHub] sha256-input-tree=1b1fcbc5426c9c50dd3905e03a289c5458d2322b1b945320c56197843362a284
+'LimitPath.companionNewQuarterHub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.checkNewQuarterHub' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[NewQuarterWide] sha256-input-tree=aad2b108d4ee4977c189bfeb158f06502f74ca0b14486b1dd54356849af77681
+'LimitPath.checkNewQuarterWide' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[NoReturn] sha256-input-tree=ade61484bedf26cf86a8486b4af75c3c395f15b3f111761663b95440166ffeaa
+'LimitPath.probability_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.strict_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[NoWide] sha256-input-tree=68c14538df37e4417b6956764e2208893bfc8befa86259049c0650a363b0abf3
+'LimitPath.corner_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.no_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.strict_against_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.tie_loses' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Normalize] sha256-input-tree=fb887ce90a5b359d93267c8875861e23f28732bc445038e0f3db0e761525aa46
+'LimitPath.normalize_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.Represents.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Optimum] sha256-input-tree=a649875be952df887ad1c838990eccfc0509455dbbe5603ef304a883f6e3ec4f
+'LimitPath.best_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.finite_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.optimal_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.near_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Orbit] sha256-input-tree=370bd1c8b2a09396e88bfce2ddcbb249f60b287c1becd3a36955c6b4a4d73f80
+'LimitPath.flip_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.matched_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Outer] sha256-input-tree=ae51f012adbb91f727ede2010159fe93638863ef75e36007a93e6ad44dd28093
+'LimitPath.pair_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Overlap] sha256-input-tree=afdf818aeec22e63dc4427f543eb37a199cfd2f9398e56713e3bbf7689e4c37f
+'LimitPath.cap_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.slab_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[OverlapDefect] sha256-input-tree=d16f6664c4b9f86f277fcde59f07b2f8471c7ca2a262745db7680a9297359d1c
+'LimitPath.fold_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[PairDefs] sha256-input-tree=ffe8ba660d61450f2d1dde57145df6e2bbfa01ac5dd512d30e87b5d87f291150
+
+[PairSites] sha256-input-tree=b86ffc48cf3c133203a226d698bc7ae2173c076faaa35db1c4e18ee2e9b211c2
+'LimitPath.cross_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.nest_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Polar] sha256-input-tree=4573f22f5526af5e34334ff9900992aad3b23b069e0d67ca9bc7e91ac5018f12
+'LimitPath.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[PolyIn] sha256-input-tree=83b572b6324c5203bcd072bf16abfdd88ccdae60a6943a45505bebf20dfe6b38
+'LimitPath.cellsIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[PolyOut] sha256-input-tree=67a62fd3427e463f53e3bc9e9e5ee00bd9969cd30b20c9d07a9bcee6f28cdd4a
+'LimitPath.cellsOut' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ProfileMain] sha256-input-tree=9eb4cfc887ad49070702fa5022f18b2de199eb622e71acfe7c21474d2169fb52
+'LimitPath.tight_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.endpoint_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.coeffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.same_optimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.profile_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Projection] sha256-input-tree=c309495c5e90ebb523286c986bcb29b23c860d59eb072600cdd139d6d22dffb2
+'LimitPath.flatten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.exact_hub' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Quad] sha256-input-tree=b9726d7c95003ae4ad543ef50528a479c576239725434d070e8805b1bb98b4e0
+'LimitPath.quadrature' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[QuadraticLimit] sha256-input-tree=34bd1bd9281f8549e34a5d4b27cc4dd5fe917964559a6d010c0889d8ce9468f6
+'LimitPath.predicted_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.second_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Quarter] sha256-input-tree=0e1942a9697322d4bcbfcb496657d528bca013b3adf8fa28eacc63ef273ebe6e
+'LimitPath.quarter_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.finite_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.finite_quarter_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[QuarterHub] sha256-input-tree=5e438b1303972404dac2189b151c59ebef0f6e92811218b395f5b6f291969de5
+'LimitPath.lowerQuarterHub' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[RateLIn] sha256-input-tree=a2ce71f6560ccd80afde7421a207aa99d7c29fb4aa7a8107baf5aefbe7b7c53d
+'LimitPath.rateLIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[RateLOut] sha256-input-tree=8c7240189774ca35a787374f21c62a674387d0cafebe397637250f43e2f5f7d9
+'LimitPath.rateLOut' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[RateRIn] sha256-input-tree=8ff0d7b5384ab761fd26f4879815f66354251c446e2d2d7d5bfd43a27c537c87
+'LimitPath.rateRIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[RateROut] sha256-input-tree=2a899e4c136f54f640044d29c21f218744f7a73c558cbc20b3db9b0f590a507f
+'LimitPath.rateROut' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[RecoveryHub] sha256-input-tree=4f8205a3689edafb9555464a0896557534a308ade9a4370d1a3ab2d336c52d4b
+'LimitPath.recover_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.no_return_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Rect16] sha256-input-tree=1dc2068da4a4bebd24e1688209ffa57568aa649d7d218cd556dde19e08030fde
+'LimitPath.Net.cross16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Relative] sha256-input-tree=f2636fab623ec682c1b46fa2654a30992bfb52a92e5dac92a2355172b273e6d2
+'LimitPath.relative_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.scaled_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Return] sha256-input-tree=22dc2e04e62c4db37604d8712d78c535f8e58429531dfd4e4e98e9cb0c9ae5e2
+'LimitPath.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.iff_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[RightHub] sha256-input-tree=dab959af53feb272b4750833822d05f4efe442c63a2e3359564b780d710d2d5b
+'LimitPath.companionRightHub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.checkRightHub' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[RightWide] sha256-input-tree=9e7fc36245b95819a90fd49d1f884c9cbfdce521681a8d32f6da9942cec2da34
+'LimitPath.checkRightWide' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Rigid16] sha256-input-tree=2aea8bbcfac72aaf66762d08b97577d959067f0f43d7b57ee03049dbf496e81b
+'LimitPath.rigid16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Rounding] sha256-input-tree=f8ef0876476e7b3f46dbf31b65cebb283b8feace78354e06c00191cf480cc122
+'LimitPath.representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.distinct_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Rounding15] sha256-input-tree=b117866ff2101cd4c48732b84ecf97381bd95a6ccb215df695c24dd67dcfabb1
+'LimitPath.rounded15' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ScaleLaw] sha256-input-tree=d97f6dec3135621f4793c00a14146e88994591d0e7119f54327b85012335cdca
+'LimitPath.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.tolerant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.grid_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.common_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.grid_common_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.excludes_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Shape] sha256-input-tree=31c824f6c65bd30e83459d9f428c5380e38b7549bbc6a997f2dab66942b8ff8f
+'LimitPath.diameter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Sharp16] sha256-input-tree=738b368eca822c2093c1b1cd4afb1f85b4166b17fd8788b35570051e103629da
+'LimitPath.sharp16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Shortcuts] sha256-input-tree=4aa39ec0dff6f266d52c86edef28bb42e9a54b4341c3764374143b54cb716633
+'Shortcuts.twoChordShortest' depends on axioms: [propext, Quot.sound]
+
+[SideCost] sha256-input-tree=9a91b1744ab23fcb1bfaf2566fe23207ff82c21e75b9f2eec1ffa9a9bbdbb7da
+'LimitPath.Net.tail_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.Net.tail_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.Net.arm_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Single] sha256-input-tree=f475540c3debd56a00df9775fd0320d1e4ccd563e3137031937cac38606568e5
+'LimitPath.single_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[SingleMove] sha256-input-tree=de46820cdad6af257a17bd8a229a618b9063fcdb98c2e377df025eb22f139a7b
+'LimitPath.one_slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[SkewCost] sha256-input-tree=bd3810bd5771d9a15571dd5e8ea0cd3121edb0d8f6e24b2a8d9f8341a8c11ced
+'LimitPath.skew_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.skew_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[SkewDelta] sha256-input-tree=d3b7b72ed3e509abd881c3fe3f00cbfa5970ba66e9f024adbe58d3c5141d886f
+'LimitPath.skew_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[SkewMain] sha256-input-tree=d16ad57e4bc0d37d2c93f761493a644689c7db232fe755984bac08724550a4a3
+'LimitPath.Net.theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.skew_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.skew_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.no_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.no_label_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.after15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.interval_outside15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.quarter_vertex_hub15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.quarter_vertex_wide15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.finite_window_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[SplitMain] sha256-input-tree=bbfa1130dc0ac0e069c163a3408df65f557a38d5ba25398cce83396c838c1b04
+'LimitPath.Net.cross16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.collapse16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.saves16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.force16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.strong16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.local16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.improved16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.endpoint_split16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[SpreadMain] sha256-input-tree=d0ecdef6d4e63ebb5da6969169d789bd0011f991b716c220fdb06d10c183c118
+'LimitPath.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.bend_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.losses' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[SquaresHalf] sha256-input-tree=e10159bf9986c246d942a84ed44afcfda4a35d862b4c59ec74d413339bde79f2
+'LimitPath.certHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[SquaresHigh] sha256-input-tree=b1715b98466a9327d1f5738a680df858207336d954930c180c9cc211496e5868
+'LimitPath.certHigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[SquaresLow] sha256-input-tree=18c6be785222adb07347dec4859e1c7c151b3c1f0afaaf7b92955dab876525e0
+'LimitPath.certLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[SquaresMid] sha256-input-tree=ca9eb79184b59406adfd9792c2f030d4f12b2ae6246e80940bd9737a1abfe81c
+'LimitPath.certMid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[SquaresTail] sha256-input-tree=3a4e46c3119d26019d7fdb72ad7c415611cc5cffd4a067d8bdeb8e48ad9c30a4
+'LimitPath.certTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[StarCost] sha256-input-tree=d0874d637cd6e57a9ed2729b7f2012f6845522deb30c1dafcc9056e1d7cc1357
+'LimitPath.closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.star_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Start] sha256-input-tree=2ed53765dd7e81b7865201907f5d3337cb0018dd50ddbf2e23a4a6e7da4a52fe
+'LimitPath.small_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.small_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.small_dom' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[StartHub] sha256-input-tree=2e6da4752ddd56fa85bd10a0aeeb201f079a50f64e4f07190f852637c284ea66
+'LimitPath.companionStartHub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.checkStartHub' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[States] sha256-input-tree=bad8092b51527ae14ec64c7b62e5a88a2dd1ff78c49e34e80dd563a3ade421ea
+'LimitPath.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.advantage' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Strict16] sha256-input-tree=19f7aa8ad45134f1c6eef75b522edfdb94e883895b3c9c3891e120a80c509826
+'LimitPath.local16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[StrictSites] sha256-input-tree=4b5b6303a0b4dc7c85478bada2e8d9f040a58f7ff6c5631ed86ccf8346f70f05
+'LimitPath.strict_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Strips] sha256-input-tree=5765c3e868afc9bce78f4fff8555ec9c18d6ce29b3944e25553e694641b68bad
+
+[Support] sha256-input-tree=5c3ac876488d8e329ab1b05b460a417f91c981816db300c158d5bb82267248d4
+'LimitPath.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Switch] sha256-input-tree=9665c6acf741be70c085199352f108bb62bb09bd28464818cf699a46ac0c73f5
+'LimitPath.no_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.exists_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Tails] sha256-input-tree=a42b3b04ae6e475a5d34be159b00390d7152e648e4b51f19bd17bd222dbd0f6f
+'LimitPath.rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Tangent] sha256-input-tree=b65454794f5003bfd1d118a9386cf7894408bd31f229f1dfbd8414841a36857c
+'LimitPath.certOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.last_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Taylor16] sha256-input-tree=262d0ced5d702490050e3abde93a56cf487f51a62a98994dc7e8e36d43bb873a
+'LimitPath.strong16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.middle16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[TentCost] sha256-input-tree=e95723b5d7acdf750e60914bdbf2a979837682fcadb64599eaf28b3ada3bf7dd
+'LimitPath.Net.tent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Tents16] sha256-input-tree=3ebb7ae20900fe2407b158daa8922193a3047476d8d6bd4500a2c169393b8711
+'LimitPath.same16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ThetaBound] sha256-input-tree=840922c2810a0be289df961d863d33dd7766133d00c90f877786286072a7ad24
+'LimitPath.Net.theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Threshold] sha256-input-tree=6e4b5d9f17ab1ef8fb1cd6b36396edba4c83026ca3f5c2eae38d4af2674a50be
+'LimitPath.single_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.unique_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.no_late_hub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.last_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Tiling] sha256-input-tree=daa62f173223dc1007faf0746c8f79f9188368a32e928bb8c0029797e21445a7
+'LimitPath.straight_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.Net.area_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[TreeCost] sha256-input-tree=fe8af42503fcf078312a01ff475ac7d9d997f06acff9657736a43c26d9bece0e
+'LimitPath.braid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Trials] sha256-input-tree=be11f825e43e0bcd4a79477bcbdb51ab6c8ffa51d9751334483ab2412559ea0a
+'LimitPath.outer_interp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.inner_interp' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Trim] sha256-input-tree=fccb6df894fbc2a14c824404dc5b9e4d7a2c298192368bc9d4324d0694c4de40
+
+[TurnHub] sha256-input-tree=262ed9a1606df1f2aa1a24c235f59a00cac51dd1bfdc3da5c26777386e970adf
+'LimitPath.companionTurnHub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.checkTurnHub' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Uniqueness] sha256-input-tree=1c5db4001c1f4721f5dfd972c9b5a5df04477fa1f5c7ebe5d1b88b36cf1d8263
+'LimitPath.unique_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.canonical_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Vacant] sha256-input-tree=57fb7efe4e73508ab37ed2bd1c2df8d43d076e7981080d31d5c784437eb53f25
+'LimitPath.vacant16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Value16] sha256-input-tree=849f0a6d6b292fc56334e686f0160c95ffd3c72ef44d2d306991b7fdb83b20fd
+'LimitPath.bounds16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.improved16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.wins16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Variation] sha256-input-tree=a136287863e0f0a57a48d9db1a1bccfbdea5b29c0a9f47e39d0b3246b0fe5408
+'LimitPath.pair_slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[VariationHub] sha256-input-tree=17334c07c3ed32d421b4a33a6eb7e35b6f2ac4f72ecf3e6c05b2544928e15bee
+'LimitPath.variation_hub' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[WideArea] sha256-input-tree=776c48090e3fe902263e06335f7c5d1b05d4778f761f99224bca2c04294f0bc2
+'LimitPath.area_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.all_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[WideFormula] sha256-input-tree=b7c7f0e1c0a3f861452332031d19754e1d88ee6096cf79684b6207d905295c42
+'LimitPath.wide_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitPath.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Zones] sha256-input-tree=c48f5b8227c1959c8e07e1c36b9569e646572e6aacd63898ce165e0337127659

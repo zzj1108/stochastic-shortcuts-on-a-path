@@ -6,6 +6,17 @@
 
 《路径图上两条独立随机捷径的首个最优布局转变》
 
+## Paper XVI · 第十六篇
+
+**Endpoint splitting and strict local optimality for three stochastic shortcuts**  
+《三条随机捷径的端点分裂与严格局部最优性》 · Zijia Zhang · 16 December 2026 · Working manuscript
+
+[English PDF](split/papers/Split_EN.pdf) · [中文 PDF](split/papers/Split_ZH.pdf) · [Proof guide / 核验说明](split/README.md) · [Lean entry point](split/SplitMain.lean) · [Build log](split/build-log.txt) · [Complete ZIP](split/Split_Lean4.zip)
+
+Near the four-site trial of Paper XV, all six labelled endpoints may move independently by up to $0.001$. For $0.24\le p\le0.26$, restoring the shared sites saves at least $0.003p$ times the total separation. At $p=1/4$, this box has a unique minimizer using four distinct sites. The result proves strict local optimality. The global comparison is open.
+
+在第十五篇候选附近，即使六个端点独立移动，也能定量证明合回端点的收益。在 $p=1/4$ 时，给定六维区域内的唯一最优布局恰好使用四个不同的点。各坐标误差小于 $4\times10^{-12}$。区域外的全局比较仍未完成。
+
 ## Paper XV · 第十五篇
 
 **Symmetry breaking and a hub bound for three stochastic shortcuts**  
@@ -181,7 +192,7 @@ The first paper found two different rates for the first change of optimal layout
 
 第一篇论文给出了两种端点速率。后续论文证明，两者之间的每一个指数都可以实现。它还给出了 $n p_n$ 的极限分布，证明该分布在 $2+2\sqrt{2}$ 处有质量为 $(5-3\sqrt{2})/2$ 的原子，并推导出缩小窗口的计数公式。
 
-The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All fifteen manuscripts disclose the use of ChatGPT.
+The [standalone project](spectrum/) uses Lean 4.19.0 and Mathlib. Its archived build records 80 modules and 108 axiom reports covering 95 distinct declarations. See the [reproduction instructions](spectrum/README.md) and [independent checks](spectrum/checks/). The original paper and its separate verification project remain below. All sixteen manuscripts disclose the use of ChatGPT.
 
 ## Main result of the first paper
 
