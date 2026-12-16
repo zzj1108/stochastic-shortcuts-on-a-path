@@ -1,0 +1,10 @@
+Control 0 terms 36 lower bound 1330232684441177/307200000000000000 approx 0.0043301845
+Control 1 terms 36 lower bound 3735850104453731/921600000000000000 approx 0.0040536568
+Control 2 terms 36 lower bound 3376406999608931/921600000000000000 approx 0.0036636361
+Control 3 terms 36 lower bound 907636630946377/307200000000000000 approx 0.0029545463
+Opposed displacement identity matches in all 136 nonzero monomials.
+Direct polygon checks 54
+BFS 18 integer profile difference -48 32 -4 curvature 84 discriminant 256
+BFS 26 integer profile difference -102 68 -6 curvature 176 discriminant 2176
+BFS 40 integer profile difference -270 114 -12 curvature 396 discriminant 36
+All independent checks passed.
