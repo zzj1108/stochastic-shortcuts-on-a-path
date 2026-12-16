@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="199" viewBox="0 0 920 199"><rect width="100%" height="100%" fill="white"/>
+<path d="M112 105 Q387.5 -75 663 105" fill="none" stroke="#476780" stroke-width="4"/>
+<path d="M112 105 Q286.0 13 460 105" fill="none" stroke="#476780" stroke-width="4"/>
+<path d="M286 105 Q474.5 265 663 105" fill="none" stroke="#006f68" stroke-width="4"/>
+<path d="M315 105 Q489.0 203 663 105" fill="none" stroke="#a23f1a" stroke-width="4" stroke-dasharray="10 6"/>
+<path d="M25.000 105.000L750.000 105.000" stroke="#142e47" stroke-width="3"/>
+<circle cx="25.000" cy="105.000" r="4" fill="#142e47"/>
+<text x="25.000" y="137.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="21" fill="#142e47">0</text>
+<circle cx="54.000" cy="105.000" r="4" fill="#142e47"/>
+<circle cx="83.000" cy="105.000" r="4" fill="#142e47"/>
+<circle cx="112.000" cy="105.000" r="7" fill="#476780"/>
+<text x="112.000" y="137.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="21" fill="#476780">3</text>
+<circle cx="141.000" cy="105.000" r="4" fill="#142e47"/>
+<circle cx="170.000" cy="105.000" r="4" fill="#142e47"/>
+<circle cx="199.000" cy="105.000" r="4" fill="#142e47"/>
+<circle cx="228.000" cy="105.000" r="4" fill="#142e47"/>
+<circle cx="257.000" cy="105.000" r="4" fill="#142e47"/>
+<circle cx="286.000" cy="105.000" r="7" fill="#006f68"/>
+<text x="281.000" y="87.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="21" fill="#006f68">9</text>
+<circle cx="315.000" cy="105.000" r="7" fill="#a23f1a"/>
+<text x="321.000" y="87.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="21" fill="#a23f1a">10</text>
+<circle cx="344.000" cy="105.000" r="4" fill="#142e47"/>
+<circle cx="373.000" cy="105.000" r="4" fill="#142e47"/>
+<circle cx="402.000" cy="105.000" r="4" fill="#142e47"/>
+<circle cx="431.000" cy="105.000" r="4" fill="#142e47"/>
+<circle cx="460.000" cy="105.000" r="7" fill="#476780"/>
+<text x="460.000" y="137.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="21" fill="#476780">15</text>
+<circle cx="489.000" cy="105.000" r="4" fill="#142e47"/>
+<circle cx="518.000" cy="105.000" r="4" fill="#142e47"/>
+<circle cx="547.000" cy="105.000" r="4" fill="#142e47"/>
+<circle cx="576.000" cy="105.000" r="4" fill="#142e47"/>
+<circle cx="605.000" cy="105.000" r="4" fill="#142e47"/>
+<circle cx="634.000" cy="105.000" r="4" fill="#142e47"/>
+<circle cx="663.000" cy="105.000" r="7" fill="#476780"/>
+<text x="663.000" y="137.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="21" fill="#476780">22</text>
+<circle cx="692.000" cy="105.000" r="4" fill="#142e47"/>
+<circle cx="721.000" cy="105.000" r="4" fill="#142e47"/>
+<circle cx="750.000" cy="105.000" r="4" fill="#142e47"/>
+<text x="750.000" y="137.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="21" fill="#142e47">25</text>
+<path d="M788.000 78.000L839.000 78.000" stroke="#006f68" stroke-width="5"/>
+<text x="873.000" y="85.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="24" fill="#006f68">A</text>
+<path d="M788.000 124.000L801.000 124.000" stroke="#a23f1a" stroke-width="5"/>
+<path d="M807.000 124.000L820.000 124.000" stroke="#a23f1a" stroke-width="5"/>
+<path d="M826.000 124.000L839.000 124.000" stroke="#a23f1a" stroke-width="5"/>
+<text x="873.000" y="132.000" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="24" fill="#a23f1a">B</text>
+</svg>
