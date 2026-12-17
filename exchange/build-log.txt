@@ -1,0 +1,99 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Target ExchangeMain
+22 modules, 52 axiom reports
+
+[Bands22] sha256-input-tree=1da9df433078fc7658dc6eb88741d0af3f2bfd33c3ed35c8e09b44e9ad068dcc
+'Reentry.Exchange.no_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Blocks22] sha256-input-tree=ccf81c47ed4c73d99fc5cb9415f57b1ea07d71daf822b3c976674355db6b7609
+'Reentry.Exchange.protected_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Bridge22] sha256-input-tree=a3515e07d127bd92f046076666ef05c20e146a91d38287d8e8037a8e8fa5ba2e
+'Reentry.Exchange.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Exchange.refined_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Budget] sha256-input-tree=3c8142a3e277b66fdaff9222a1e6d8548a37ce170f780ebbb71ce5902fc25512
+'Reentry.change_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.return_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.return_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Cone22] sha256-input-tree=91ef873bee72256b3cb1f1dec154fbffa24bc5d38acfe267931a5ce75b2ed16e
+'Reentry.Exchange.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Exchange.cubic_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Cost22] sha256-input-tree=a1bb9d8b7291ed832966e8d820accac3a7d876ddc83e894630a43000277e7271
+'Reentry.Exchange.strict_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Exchange.high_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Exchange.long' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Cuts22] sha256-input-tree=1f37cc505b55d77ca6814cb277445b079b7f21fe64e9ab6c191335354f082ba6
+'Reentry.Exchange.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Exchange.cut_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Exchange.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Detour22] sha256-input-tree=a85bce08ff5d3b71dba6a93111beabc0a7da3e274287cedee955410679a8b541
+'Reentry.Exchange.bypass_one' depends on axioms: [propext, Quot.sound]
+'Reentry.Exchange.route' depends on axioms: [propext, Quot.sound]
+'Reentry.Exchange.exclude_parallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Exchange.exclude_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ExchangeMain] sha256-input-tree=c78c7303c8e341ab43abd737446ab9c897ac1aad5656b17f65a349eb926c5e1a
+'Reentry.Exchange.cutoff_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Exchange.replace_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Exchange.no_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Exchange.all_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Exchange.four_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Exchange.return_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Extension] sha256-input-tree=e6761800554e678db17d72c89ac283d0f40bb91bb6c13ef2d0073e6dbc24a4a0
+'Reentry.Tail.drop_saving' depends on axioms: [propext, Quot.sound]
+'Reentry.Tail.extension' depends on axioms: [propext, Quot.sound]
+
+[Integral] sha256-input-tree=f552519c341f771a38d95bec70a10bae4d9eb0d48cb35816a611d03c245a628b
+'Reentry.Quad.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Quad.excursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Interior22] sha256-input-tree=a86a8a7ca63f065269594cb2c797b7b344e4eefa00606166961f31fc1411578b
+'Reentry.Exchange.insert_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Kernel22] sha256-input-tree=4fad8099e1c26e35de68c4e368f086bfd6f772675a0ec9e0a646a603430ec38f
+'Reentry.Exchange.annihilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Law22] sha256-input-tree=b8ac6577e72294008b6d94035cf445508d935723063245fd3fb8a5d5a0db2251
+'Reentry.Exchange.room_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Exchange.reply_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Exchange.improve' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Margin22] sha256-input-tree=1fd40c2cb11c0456f0c665a1b5950e78756d2a6c72b972a6974d453a6fc0c8c7
+'Reentry.Exchange.lower' depends on axioms: [propext, Quot.sound]
+'Reentry.Exchange.sharp_lower' depends on axioms: [propext, Quot.sound]
+'Reentry.Exchange.guaranteed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Exchange.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Path] sha256-input-tree=0198fb1e189783d8a4eda862a5e21b1ced8e6e98fd8ab43f88fe8135c4d1676e
+'Reentry.Path.shortest' depends on axioms: [propext, Quot.sound]
+'Reentry.Path.states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Path.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Path.switches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Path.returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Rounds22] sha256-input-tree=e321fe90e72a9fe87dd476476ac8e6eab49fb72c811df03b67f7932352e4e6be
+'Reentry.Exchange.check30' depends on axioms: [propext]
+'Reentry.Exchange.check_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Shortcuts] sha256-input-tree=97f42d4e94450985240296594e4cc3d41904e9f6c5e399f8e87e0eb1eb044d26
+'Shortcuts.twoChordShortest' depends on axioms: [propext, Quot.sound]
+
+[Slopes22] sha256-input-tree=afde878af9f2bb76b44776c4437d6a6b789872183bfe91e6a29ff3125079a679
+
+[Spread22] sha256-input-tree=14525acb52244868d49d67d6656883ca489ea43983a801951ca36136a568239d
+'Reentry.Exchange.greedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Exchange.four_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Trial22] sha256-input-tree=243de3b098a46381d6cff8cf9a51c61475bf7c1d97875fa1aab73e8a4a450410
+'Reentry.Exchange.trial_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Exchange.trial_reply' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Triple22] sha256-input-tree=8824969dade8bf0da1eaa2fca600f0a4dad4bd7e71aae5a7e03a02214dd305ce
+'Reentry.Exchange.exchange_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Exchange.optimal_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
