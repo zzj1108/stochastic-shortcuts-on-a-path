@@ -1,0 +1,6 @@
+Exact coefficient audit from the ordered cost
+order 1 gap = -12/7 + 11*sqrt(2)/7 ~ 0.508049883729149
+order 2 gap = 1642/343 - 1546*sqrt(2)/343 ~ -1.58709669804316
+order 3 gap = 1417292/50421 - 518849*sqrt(2)/33614 ~ 6.28006309007007
+order 4 gap = -238712377/2470629 + 125267168*sqrt(2)/2470629 ~ -24.9158611407585
+All coefficients agree. The all-orders theorem and optimizer limits are proved in Lean.
