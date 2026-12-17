@@ -42,7 +42,7 @@
   ])
   #b([在两类布局的并集内，最优值在交点不可导。固定住交点的两种获胜布局，其期望代价对 $p$ 的导数相差超过 $0.0007$。],[Over the union of the two families the minimum is nondifferentiable at the switch. With the two winning layouts held fixed, their expected costs have derivatives differing by more than $0.0007$.])
   #sub([全局问题],[The unrestricted problem])
-  #b([若交点处存在全局最优的共端点布局，则全局最优值也不可导。否则有一个固定布局在交点附近始终严格胜过这两类。本文未判定哪个情形发生。],[If a hub is globally optimal at the switch, the unrestricted minimum is also nondifferentiable. Otherwise a single fixed layout beats both families throughout a neighborhood. Which case occurs remains open here.])
+  #b([若交点处存在全局最优的共端点布局，则全局最优值也不可导。否则有一个固定布局在交点附近始终严格胜过这两类。第 XV 篇已证明后一种情形发生。],[If a hub is globally optimal at the switch, the unrestricted minimum is also nondifferentiable. Otherwise a single fixed layout beats both families throughout a neighborhood. Paper XV establishes this latter case.])
 
   #pagebreak()
   #top([01],[问题与结论],[Problem and results])
@@ -269,6 +269,9 @@
   #sub([全局二择一],[Global alternative])
   #b([若 $V(theta)=U(theta)$，两类同时全局最优，且定理 F 适用于 $V$。若严格小于，取交点处的任一全局最优布局并固定。它在某邻域内仍严格胜过整个并集，因为竞争集紧，代价联合连续。于是该邻域内每个全局最优布局都在并集之外。],[If $V(theta)=U(theta)$ both families win globally and Theorem F applies to $V$. Otherwise fix a global winner at $theta$. It beats the whole union on a neighborhood by compactness of the competitors and joint continuity of cost. All global winners there lie outside the union.])
 
+  #sub([第 XV 篇已确定实际情形],[Resolution by Paper XV])
+  #b([第 XV 篇在交点给出一个非对称布局，比两族最优值低超过 $0.000011$。故后一种情形成立。该篇还证明共端点最后全局最优的概率严格小于 $0.163550351077$。这里引用该篇单独核验的结果。],[Paper XV exhibits an asymmetric layout beating both minima by more than $0.000011$ at the switch. The second case therefore holds. The last probability of global hub optimality lies strictly below $0.163550351077$. These inputs use the separate verification in Paper XV.])
+
   #pagebreak()
   #top([15],[交点处的精确包围],[Enclosure at the switch])
   #b([取固定有理向量 $u$，四个分量的分母均为 $10^15$，分子依次为],[Use a rational vector $u$ with common denominator $10^15$ and successive numerators])
@@ -304,6 +307,8 @@
     [#link("https://github.com/zzj1108/stochastic-shortcuts-on-a-path/blob/main/papers/13.md",text(fill:teal)[XIII]) #h(4pt) #b([三条随机捷径的共端点结构何时失效？],[When do three stochastic shortcuts lose their common endpoint?])
 
     #link("https://github.com/zzj1108/stochastic-shortcuts-on-a-path/blob/main/papers/14.md",text(fill:teal)[XIV]) #h(4pt) #b([三条随机捷径的单次交叉与最优四点间距。],[A single switch between hub and crossing layouts for three stochastic shortcuts.])
+
+    #link("https://github.com/zzj1108/stochastic-shortcuts-on-a-path/blob/main/papers/15.md",text(fill:teal)[XV]) #h(4pt) #b([三条随机捷径的对称性破缺与共端点上界。],[Symmetry breaking and a hub bound for three stochastic shortcuts.])
 
     #link("https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/beb169051bfaefa747146eae0fecc954e870e576/disk",text(fill:teal)[XXIX]) #h(4pt) #b([三条随机捷径共端点最优布局的解析展开与稳定性。],[Analytic expansion and stability of optimal hubs for three stochastic shortcuts.])]
   })

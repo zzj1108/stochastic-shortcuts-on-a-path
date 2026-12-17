@@ -12,7 +12,7 @@ The three shortcuts on the unit interval are free when open, with independent co
 
 The second family uses $(c,1-d),(c,1-c),(d,1-c)$ with $0\le c\le d$ and $3d\le 1+c$. Paper XIV locates their single switch. The minimum on the union is nondifferentiable there. The derivative gap exceeds $7/10000$ for the two layouts frozen at the switch.
 
-在共端点族与指定对称交叉族的交点，若共端点布局全局最优，则两族同时全局最优，全局最优值不可导。否则，某个固定布局在交点的整个邻域内严格胜过两族。本文尚未判定哪个情形发生。第 XIII 篇提供的无条件全局区间仍为 $0<p\le1/20000000$。
+在共端点族与指定对称交叉族的交点，若共端点布局全局最优，则两族同时全局最优，全局最优值不可导。否则，某个固定布局在交点的整个邻域内严格胜过两族。第 XV 篇已单独证明后一种情形发生，非对称布局在交点的优势超过 0.000011。Paper XV settles this alternative via a separately verified asymmetric witness.第 XIII 篇提供的无条件全局区间仍为 $0<p\le1/20000000$。
 
 ## Lean proof map · 形式化索引
 
