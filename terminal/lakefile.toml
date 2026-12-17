@@ -1,0 +1,11 @@
+name = "terminalProofs"
+defaultTargets = ["TerminalMain"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "TerminalMain"
+roots = ["Budget", "Ceiling21", "Count21", "Extension", "Integral", "Layers21", "Odds21", "Path", "Seven21", "Shortcuts", "Steps21", "Sweep21", "TerminalMain", "Tight21"]

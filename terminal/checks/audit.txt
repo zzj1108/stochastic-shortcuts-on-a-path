@@ -1,0 +1,20 @@
+V ((35, 53, 21), (21, 29, 11), (17, 26, 10), (9, 13, 5))
+W ((31, 52, 20), (18, 29, 11), (16, 27, 10), (8, 13, 5))
+J ((33, 51, 19), (20, 29, 11), (20, 31, 11), (10, 14, 5))
+Extended paths checked for L = 0,...,18
+Prior comparison 18 (896, 1287, 505) (872, 1303, 503) (24, 16, 2)
+Prior comparison 26 (2861, 4125, 1632) (2810, 4159, 1629) (51, 34, 3)
+Prior comparison 40 (10881, 15805, 6289) (10746, 15862, 6283) (135, 57, 6)
+n, integer cutoff, one-step probability ceiling: 18 36 8/9
+n, integer cutoff, one-step probability ceiling: 26 63 12/13
+n, integer cutoff, one-step probability ceiling: 40 123 19/20
+n, integer cutoff, one-step probability ceiling: 100 495 49/50
+n, integer cutoff, one-step probability ceiling: 1000 15799 499/500
+Abstract constructions checked for k = 1,...,500
+n, layouts, profiles, returning profile pairs, returning neighbor moves: 4 1 1 0 0
+n, layouts, profiles, returning profile pairs, returning neighbor moves: 5 20 8 0 0
+n, layouts, profiles, returning profile pairs, returning neighbor moves: 6 120 44 0 0
+n, layouts, profiles, returning profile pairs, returning neighbor moves: 7 455 165 7 0
+n, layouts, profiles, returning profile pairs, returning neighbor moves: 8 1330 484 181 0
+n, layouts, profiles, returning profile pairs, returning neighbor moves: 9 3276 1263 1842 0
+All checks passed.

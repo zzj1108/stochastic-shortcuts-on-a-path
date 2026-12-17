@@ -1,0 +1,78 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Target TerminalMain
+14 modules, 47 axiom reports
+
+[Budget] sha256-input-tree=fadcaa6b9628a0d80450d10fb2cb2ae4fb52ce7950479385d9297a4b7e8430ac
+'Reentry.change_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.return_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.return_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Ceiling21] sha256-input-tree=1bbaa0bf3c0121728c93dd05c5e33a10a28755ae31a9c71d9a54b2e2955b32aa
+'Reentry.Terminal.path_table' depends on axioms: [propext, Quot.sound]
+'Reentry.Terminal.base_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Terminal.strict_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Count21] sha256-input-tree=d4dc7144a8ece606a340ee56cff19e5c5e3a45478406a735c0c48b92d42b4701
+'Reentry.Terminal.accumulate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Terminal.high_switches' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Extension] sha256-input-tree=d6ea3122437cc3c855cfa3f5a9ef9e9a6b921c47c50c0dbdccbcd99b0ed6dee3
+'Reentry.Tail.drop_saving' depends on axioms: [propext, Quot.sound]
+'Reentry.Tail.extension' depends on axioms: [propext, Quot.sound]
+
+[Integral] sha256-input-tree=61e7b176c3d2240ebf587491e4af31f42ab29da1fa90b97ef469dd35c17dfd28
+'Reentry.Quad.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Quad.excursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Layers21] sha256-input-tree=ac9989e9f0ac2191c4fef0c97b2062cd70e6020cef48f2a89e2b3d423a90a2eb
+'Reentry.Terminal.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Terminal.one_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Terminal.single_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Terminal.path_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Odds21] sha256-input-tree=a9cb549cf139f091c34730d5355e97da719dace926bccb57347eddf66779130f
+'Reentry.Terminal.win_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Terminal.integer_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Terminal.cost_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Path] sha256-input-tree=4a7d9d95bb617c23b04011a29cc3e0508b8417df3536c9fed531246a3ef9ee0c
+'Reentry.Path.shortest' depends on axioms: [propext, Quot.sound]
+'Reentry.Path.states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Path.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Path.switches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Path.returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Seven21] sha256-input-tree=238d1e079d4b0a67896db1c0108c7307651a350c885c07a1cf5541fad807ce14
+'Reentry.Tail.Small.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Tail.Small.parabola' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Tail.Small.competitor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Shortcuts] sha256-input-tree=1cf91dca32c8c6fd94a299c2b3eb70d8603b9615f59ff033e944d402a028834e
+'Shortcuts.twoChordShortest' depends on axioms: [propext, Quot.sound]
+
+[Steps21] sha256-input-tree=429aaffa679fa6db6ae86802f3ae08a5065cd820a52cd0566b597758996181a4
+'Reentry.Terminal.move_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Terminal.move_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Terminal.terminal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Terminal.discrete_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Terminal.no_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Sweep21] sha256-input-tree=9183fc703415026b309afc21e2312014aa02c92f159f1424753eaa0ccbc9146f
+'Reentry.Terminal.Swap.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Terminal.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Terminal.pair_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[TerminalMain] sha256-input-tree=9553d17076e0e5d3b9dbf2401cdc889612aa084bbd71be7984aa6194cfe12aaa
+'Reentry.Terminal.step_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Terminal.global_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Terminal.one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Terminal.late_changes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Terminal.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Terminal.last_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Terminal.endpoint_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Tail.Small.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Tight21] sha256-input-tree=87c85a18baf2cb5a58c10e8e7fc108fe6429f1c3fe577c156e6e2ce632c8aefe
+'Reentry.Terminal.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Terminal.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reentry.Terminal.last_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
