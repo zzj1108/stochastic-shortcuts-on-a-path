@@ -6,9 +6,9 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 22 working papers study how the optimum changes with availability and when a layout can lose and regain first place.
+Where should shortcuts be placed before we know which will open? These 23 working papers study how the optimum changes with availability and when a layout can lose and regain first place.
 
-**阅读建议**　首次了解回归现象可从 [第 4 篇的 18 点例子](papers/04.md) 读起。[第 18 篇](papers/18.md) 给出开通概率为 1/4 时的完整分类。[第 20 篇](papers/20.md) 研究哪些回归可以排除。[第 21 篇](papers/21.md) 给出高开通概率下的回归起点和切换次数上界。[第 22 篇](papers/22.md) 说明怎样只换一条边就排除一类布局。
+**阅读建议**　首次了解回归现象可从 [第 4 篇的 18 点例子](papers/04.md) 读起。[第 18 篇](papers/18.md) 给出开通概率为 1/4 时的完整分类。[第 20 篇](papers/20.md) 研究哪些回归可以排除。[第 21 篇](papers/21.md) 给出高开通概率下的回归起点和切换次数上界。[第 22 篇](papers/22.md) 说明怎样只换一条边就排除一类布局。[第 23 篇](papers/23.md) 证明了对所有正开通概率，四个端点能分开多远。
 
 点击标题可查看摘要、主要结论、证明、核验日志和引用信息。第 1 篇为双语合订本。其余各篇提供中英文分册。
 
@@ -42,7 +42,7 @@ Select a title for the results, formalization scope, proof sources and citation.
 | 12 | [三条随机捷径的精确共端点结构与二阶渐近展开](papers/12.md)<br>[Exact endpoint sharing and second-order asymptotics for three stochastic shortcuts](papers/12.md) | [中文](joint/papers/Joint_ZH.pdf) · [EN](joint/papers/Joint_EN.pdf) | [Lean](joint/JointMain.lean) · [ZIP](joint/Joint_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-12-v1) |
 | 13 | [三条随机捷径的共端点结构何时失效？](papers/13.md)<br>[When do three stochastic shortcuts lose their common endpoint?](papers/13.md) | [中文](hubgap/papers/Hub_ZH.pdf) · [EN](hubgap/papers/Hub_EN.pdf) | [Lean](hubgap/HubMain.lean) · [ZIP](hubgap/Hub_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-13-v1) |
 
-## 14–22　对称性与全局最优布局 · Symmetry and global minimizers
+## 14–23　对称性与全局最优布局 · Symmetry and global minimizers
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
@@ -55,6 +55,7 @@ Select a title for the results, formalization scope, proof sources and citation.
 | 20 | [三条随机捷径的最优布局何时无法回归？](papers/20.md)<br>[When can an optimal three-shortcut layout return?](papers/20.md) | [中文](isolation/papers/Isolation_ZH.pdf) · [EN](isolation/papers/Isolation_EN.pdf) | [Lean](isolation/IsolationMain.lean) · [ZIP](isolation/Isolation_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-20-v1) |
 | 21 | [高开通概率下三条随机捷径的回归与切换上界](papers/21.md)<br>[High-probability re-entry and switch bounds for three stochastic shortcuts](papers/21.md) | [中文](terminal/papers/Terminal_ZH.pdf) · [EN](terminal/papers/Terminal_EN.pdf) | [Lean](terminal/TerminalMain.lean) · [ZIP](terminal/Terminal_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-21-v1) |
 | 22 | [路径上随机捷径的替换判据与最优端点分离界](papers/22.md)<br>[Exchange bounds and endpoint separation for stochastic shortcuts on a path](papers/22.md) | [中文](exchange/papers/Exchange_ZH.pdf) · [EN](exchange/papers/Exchange_EN.pdf) | [Lean](exchange/ExchangeMain.lean) · [ZIP](exchange/Exchange_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-22-v1) |
+| 23 | [三条随机捷径的四端点分离尺度与三点布局代价](papers/23.md)<br>[Four-endpoint separation and the cost of three-site layouts for stochastic shortcuts](papers/23.md) | [中文](packing/papers/Packing_ZH.pdf) · [EN](packing/papers/Packing_EN.pdf) | [Lean](packing/Finite23.lean) · [ZIP](packing/Packing_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-23-v1) |
 
 ## 核验范围与署名 · Scope and authorship
 
