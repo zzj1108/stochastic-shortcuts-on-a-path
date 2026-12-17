@@ -1,0 +1,11 @@
+name = "stochasticSpectrum"
+defaultTargets = ["Threshold24"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "Threshold24"
+roots = ["Anchor", "Axis", "Axis24", "AxisMove", "Bands12", "Cap24", "Chain", "Coeffs", "ContinuumMain", "Controls", "Cover24", "Curves23", "Dispersion", "Energy", "EnergyMove", "Expansion", "Fee24", "FrontierMain", "Gain", "Greedy23", "Hubs", "Limits", "Limits17", "Metric", "Minimum", "Model", "Motion", "Moves", "Optimum", "Orbit", "Outer", "ProfileMain", "Projection", "Quad", "Relative", "Return", "Rounding", "ScaleLaw", "Separate17", "Shape", "Shape17", "Shortcuts", "Single", "SingleMove", "Spans17", "Split23", "Spokes23", "SpreadMain", "StarCost", "States", "Strips", "Support17", "Support23", "Tails", "Threshold24", "Trial24", "Trim", "Variation", "Zones"]

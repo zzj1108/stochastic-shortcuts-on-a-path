@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="305" viewBox="0 0 900 305">
+<rect width="900" height="305" rx="8" fill="#f2f7f8"/>
+<g stroke="#c3d8db" fill="none" stroke-width="1.4">
+<path d="M106 34 H840 M106 84 H840 M106 134 H840 M106 184 H840 M106 234 H840"/>
+<path d="M246 34V234 M386 34V234 M526 34V234 M666 34V234 M806 34V234" stroke-dasharray="5 4"/>
+</g>
+<path fill="#cde9e5" d="M106 234V34 Q386 234 666 234Z"/>
+<path d="M106 24V234H855" stroke="#173552" stroke-width="2.3" fill="none"/>
+<path d="M106 34 Q386 234 666 234H840" fill="none" stroke="#00756d" stroke-width="5.6"/>
+<path d="M106 184H386V234" fill="none" stroke="#ac552b" stroke-width="2" stroke-dasharray="6 5"/>
+<g fill="#00756d"><circle cx="106" cy="34" r="7"/><circle cx="666" cy="234" r="7"/></g>
+<circle cx="386" cy="184" r="7" fill="#ac552b"/>
+<g font-family="Liberation Sans" font-size="21" fill="#132f48">
+<g text-anchor="end"><text x="91" y="41">25%</text><text x="91" y="191">6.25%</text><text x="91" y="240">0</text></g>
+<g text-anchor="middle"><text x="106" y="263">0</text><text x="246" y="263">0.25</text><text x="386" y="263">0.5</text><text x="526" y="263">0.75</text><text x="666" y="263">1</text><text x="806" y="263">1.25</text>
+<text x="458" y="292" font-style="italic">s / V</text></g>
+<text x="465" y="66" font-size="26" font-family="Liberation Serif" font-style="italic">F(s) / W = ¼ max(0, 1 − s / V)²</text>
+<text x="412" y="173" fill="#974120">( ½ , 1/16 )</text>
+</g></svg>

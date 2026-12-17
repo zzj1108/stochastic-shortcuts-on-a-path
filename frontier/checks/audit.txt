@@ -1,0 +1,11 @@
+unconstrained gain coefficient at p^3 = -(-148 + 103*sqrt(2))/7
+cap penalty coefficient at p^3 = -(-148 + 103*sqrt(2))*(t - 1)**2/28
+V = 0.508049883729149
+Three-site coefficient = 0.0834286812704004
+t = cap/(V p), price coefficient, fraction of unconstrained gain
+0 0.0834286812704 1/4
+1/4 0.0469286332146 9/64
+1/2 0.0208571703176 1/16
+3/4 0.00521429257940 1/64
+1 0 0
+Both cubic coefficients agree. The lower bound is proved separately in Lean.
