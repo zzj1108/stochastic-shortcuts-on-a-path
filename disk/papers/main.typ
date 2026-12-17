@@ -53,8 +53,8 @@
   #b([从六个端点中选四个，取其最小相邻间距，再对选择取最大值，所得的 $rho$ 恰为 $z-y$。因为共端点出现三次，要取得正间距只能每个位置选一次。],[Select four of the six endpoints and maximize the smallest adjacent gap. The resulting spacing $rho$ equals $z-y$. The hub occurs three times, so a positive gap requires selecting each distinct site once.])
   #sub([定理 B　全域稳定性],[Theorem B. Global growth in the hub family])
   #b([任意外侧竞争布局 $w'=(b,l,m,n)$ 记 $Delta=w'-w$。则],[For any ordered outer competitor $w'=(b,l,m,n)$ put $Delta=w'-w$. Then])
-  $ E_p(w')-E_p(w) >= p/40 (3Delta_a^2+Delta_x^2+Delta_y^2+Delta_z^2). $
-  #b([任意内侧布局的期望代价严格大于 $E_p(w)+p/250$。因此若共端点布局的损失不超过 $epsilon<=p/250$，它有外侧表示，且 $norm(Delta)_infinity<=sqrt((40epsilon)/p)$。],[Every inner layout has cost strictly above $E_p(w)+p/250$. Hence a hub with excess at most $epsilon<=p/250$ has an outer representation with $norm(Delta)_infinity<=sqrt((40epsilon)/p)$.])
+  $ E_(p) (w')-E_(p) (w) >= p/40 (3Delta_a^2+Delta_x^2+Delta_y^2+Delta_z^2). $
+  #b([任意内侧布局的期望代价严格大于 $E_(p) (w)+p/250$。因此若共端点布局的损失不超过 $epsilon<=p/250$，它有外侧表示，且 $norm(Delta)_infinity<=sqrt((40epsilon)/p)$。],[Every inner layout has cost strictly above $E_(p) (w)+p/250$. Hence a hub with excess at most $epsilon<=p/250$ has an outer representation with $norm(Delta)_infinity<=sqrt((40epsilon)/p)$.])
 
   #pagebreak()
   #top([02],[有序目标与定常方程],[Ordered cost and stationarity])
@@ -83,7 +83,7 @@
   $ b(p)=(A,B-V p,B,B+V p), quad H=mat(3d,-m,-m,-m;-m,d,0,0;-m,0,d,0;-m,0,0,d). $
   #b([将外侧目标按多项式延拓到所有坐标。$H$ 是在 $(0,b(0))$ 处的海森矩阵，其行列式 $3d^2(d^2-m^2)>0$。定义],[Extend the outer objective polynomially to all coordinates. Its Hessian at $(0,b(0))$ is $H$ with determinant $3d^2(d^2-m^2)>0$. Define])
   $ P(p,u)=u-H^(-1) (g(p,b(p)+p^2 u))/p^2. $
-  #b([这一定义可多项式延拓到 $p=0$。常数项 $g(0,b(0))=0$，而梯度的一次项为 $H b'(0)+(0,1-tau^2,0,tau^2-1)=0$，因为 $d V=1-tau^2$。这里 $g(p,w)=nabla J_p(w)$。],[This extends polynomially to $p=0$. The constant term $g(0,b(0))$ vanishes, and the linear coefficient of the gradient is $H b'(0)+(0,1-tau^2,0,tau^2-1)=0$ since $d V=1-tau^2$. Here $g(p,w)=nabla J_p(w)$.])
+  #b([这一定义可多项式延拓到 $p=0$。常数项 $g(0,b(0))=0$，而梯度的一次项为 $H b'(0)+(0,1-tau^2,0,tau^2-1)=0$，因为 $d V=1-tau^2$。这里 $g(p,w)=nabla J_(p) (w)$。],[This extends polynomially to $p=0$. The constant term $g(0,b(0))$ vanishes, and the linear coefficient of the gradient is $H b'(0)+(0,1-tau^2,0,tau^2-1)=0$ since $d V=1-tau^2$. Here $g(p,w)=nabla J_(p) (w)$.])
   #sub([定理 C　显式误差界],[Theorem C. Explicit error bound])
   #b([从 $u_0=0$ 开始，令 $u_(n+1)=P(p,u_n)$，$w_n=b(p)+p^2 u_n$。等价地，直接对实际端点作迭代],[Start with $u_0=0$ and set $u_(n+1)=P(p,u_n)$ and $w_n=b(p)+p^2 u_n$. Equivalently, iterate directly in the physical coordinates,])
   #boxy([
@@ -94,7 +94,7 @@
   #pagebreak()
   #top([04],[复圆盘上的收缩证书],[Contraction on a complex disk])
   #b([取 $R_0=251/2000$。在 $|p|<=R_0$ 上，将多项式 $P$ 复化，取闭集 $cal(B)$，其四个坐标的模依次至多为 $r=(1,2,1,4)$。用最大范数。写],[Set $R_0=251/2000$. Complexify $P$ on $|p|<=R_0$. Let $cal(B)$ be the closed box with coordinate moduli at most $r=(1,2,1,4)$ and use the max norm. Write])
-  $ P_i(p,u)=C_i+p Q_i(p,u), quad Q_i=sum_(j=1)^4 p^(j-1) P_(i j)(u). $
+  $ P_(i) (p,u)=C_i+p Q_(i) (p,u), quad Q_i=sum_(j=1)^4 p^(j-1) P_(i j)(u). $
   #b([每个 $P_(i j)$ 至多二次。单项式 $c u^alpha$ 对函数值和利普希茨常数分别贡献下列上界，第二式由逐个替换乘积中的因子得到。],[Each $P_(i j)$ has degree at most two. A monomial $c u^alpha$ contributes the following bounds for magnitude and Lipschitz constant. The second follows by replacing one factor at a time.])
   $ M=|c|product_i r_i^(alpha_i), quad L=M sum_i alpha_i/r_i. $
   #b([合并同类项后，每个系数的绝对值向上取至 $10^(-5)$，再加 $10^(-5)$。按行、按次求和再向上舍入至 $10^(-3)$。下表每格依次列出 $1000 M$ 和 $1000 L$ 的上界。],[Collect like terms. Round each coefficient magnitude upward to a multiple of $10^(-5)$ and add $10^(-5)$. Sum within each row and degree and round upward to a multiple of $10^(-3)$. Entries bound $1000 M$ and $1000 L$, respectively.])
@@ -164,17 +164,17 @@
   #pagebreak()
   #top([08],[三次目标的精确余项],[Exact remainder of the cubic cost])
   #b([为把驻点与所有外侧竞争者比较，设 $w'=(b,l,m,n)$，其中 $0<=b<=l<=m<=n<=1$。本节的 $l,m,n$ 表示竞争坐标。定义],[To compare with every outer competitor take $w'=(b,l,m,n)$ with $0<=b<=l<=m<=n<=1$. Here $l,m,n$ denote competing coordinates. Define])
-  $ B_(s,t)(a,x;b,l)=A_0 h^2+B_0 k^2+C_0(k-h)^2, $
+  $ B_(s,t)(a,x;b,l)=A_0 h^2+B_0 k^2+C_(0) (k-h)^2, $
   $ h=b-a, quad k=l-x, $
   $ A_0=s (3-4a-2b)/3, quad B_0=t (4x+2l-3)/3, $
   $ C_0=s (2-2(x-a)-(l-b))/4, $
-  $ D_0(x,y;l,m)=(2-2(y-x)-(m-l))/4 ((m-y)-(l-x))^2. $
+  $ D_(0) (x,y;l,m)=(2-2(y-x)-(m-l))/4 ((m-y)-(l-x))^2. $
   #b([注意 $s,t$ 是两个权重。对第 2 节目标中的 $T,G$ 分别作精确三次展开，扣掉一阶项后得],[Here $s,t$ are two weights. Expand each cubic $T,G$ of Section 2 about the original coordinates and subtract the linear term. The result is])
   #boxy([
-    $ &J_p(w')-J_p(w)-g(p,w) dot Delta \
+    $ &J_(p) (w')-J_(p) (w)-g(p,w) dot Delta \
       &= B_(1,q^2)(a,x;b,l) + B_(q,q)(a,y;b,m) \
-      &quad + B_(q^2,1)(a,z;b,n) + p D_0(x,y;l,m) \
-      &quad + p q D_0(x,z;l,n) + p D_0(y,z;m,n). $
+      &quad + B_(q^2,1)(a,z;b,n) + p D_(0) (x,y;l,m) \
+      &quad + p q D_(0) (x,z;l,n) + p D_(0) (y,z;m,n). $
   ])
   #b([例如，三个长段的权重为 $1,q,q^2$。由 $T(1-u)=1/3-T(u)$，三个叶端点右尾的净权重恰为 $q^2,q,1$。这说明为什么同一块中的权重可以不同。],[For instance, the long intervals have weights $1,q,q^2$. Since $T(1-u)=1/3-T(u)$, the three right tails at the leaves have net weights $q^2,q,1$. This accounts for the unequal weights within a block.])
 
@@ -205,7 +205,7 @@
   $ J_p^"in"=J_(p_0)^"in"+(p_0-p)(F(x,z)-F(y,z)) $
   $ > -0.30295-0.15(p_0-p) >= -0.35995. $
   #b([取三条重合的外侧边 $(1/5,4/5)$ 作比较。单条边对应 $F=-69/500$，故由外侧最优性],[Compare with three copies of the outer edge $(1/5,4/5)$. Its single-edge contribution is $F=-69/500$. Outer optimality gives])
-  $ J_p(w)<=-69/500(1+q+q^2)<=-91/250. $
+  $ J_(p) (w)<=-69/500(1+q+q^2)<=-91/250. $
   #b([两者之差严格大于 $1/250$。乘以 $p$ 即得内侧代价界。这完成了定理 A 和 B 的证明，也确定了定理 C 迭代极限的最优性。],[The difference exceeds $1/250$. Multiplying by $p$ proves the inner cost bound. This completes Theorems A and B and identifies the limit of Theorem C as the minimizing hub.])
   #sub([任意布局的严格推论],[Consequence for unrestricted layouts])
   #b([第 XIII 篇的共端点定理保证，若 $0<p<=1/20000000$，则每个全局最优布局都有共端点。全局最优解存在，故定理 A 的代表此时也是全局最优解，且所有最优解都由它镜像和重编号得到。第 5 节的误差界因而同样适用。],[Paper XIII proves that for $0<p<=1/20000000$ every unrestricted optimum has a shared endpoint. A global minimizer exists. Thus the representative of Theorem A is globally optimal there, and its orbit accounts for all global minimizers. The estimates in Section 5 apply unchanged.])
