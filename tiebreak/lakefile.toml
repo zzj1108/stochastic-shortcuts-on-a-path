@@ -1,0 +1,11 @@
+name = "stochasticSpectrum"
+defaultTargets = ["TieBreakMain"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "TieBreakMain"
+roots = ["Adaptive", "Alignment", "Anchor", "Axis", "Axis24", "AxisMove", "Bands12", "Barriers", "Benchmarks", "BraidMain", "Branches25", "Cap24", "Chain", "Class25", "Coefficient25", "Coefficients12", "Coeffs", "ContinuumMain", "Controls", "ConvexB", "Corrected", "Cover24", "CrossArea", "CrossMetric", "Crossing", "Curves23", "Diagonal", "Dispersion", "EdgeBraid", "EdgeHub", "EndBraid", "EndHub", "Energy", "EnergyMove", "Exclusion", "Expansion", "Expansion25", "Faces", "Families", "FarHub", "Fee24", "Fence", "FiniteGap", "FoldIntegral", "Forced", "FrontierMain", "Gain", "Gradient", "Greedy23", "HubCases", "HubCost", "HubMain", "Hubs", "InnerLoss", "InteriorB", "Intervals", "JointMain", "LastHub", "Limits", "Limits17", "Linearize", "LowOrbit", "Margin", "MarkBraid", "MarkHub", "Metric", "Minimum", "MixBraid", "MixHub", "Model", "Motion", "Moves", "NoReturn", "Normalize", "Optimum", "Orbit", "Outer", "Overlap", "OverlapDefect", "Polar", "ProfileMain", "Projection", "Quad", "QuadraticLimit", "Quarter", "QuarterHub", "RecoveryHub", "Relative", "Return", "Rounding", "ScaleLaw", "Sector25", "Selection25", "Separate17", "Shape", "Shape17", "Shortcuts", "Single", "SingleMove", "Spans17", "Split23", "Spokes23", "SpreadMain", "SquaresHalf", "SquaresHigh", "SquaresLow", "SquaresMid", "SquaresTail", "StarCost", "Start", "States", "StrictSites", "Strips", "Support", "Support17", "Support23", "Switch", "Tails", "Tangent", "TentCost", "Threshold", "Threshold24", "TieBreakMain", "Tiling", "TreeCost", "Trial24", "Trim", "Uniqueness", "Variation", "VariationHub", "WideArea", "WideFormula", "Zones"]
