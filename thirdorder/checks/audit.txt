@@ -1,0 +1,4 @@
+Orders 0, 1, 2 of the gradient difference vanish.
+Order 3 is exactly (1 + tau/2) * (b3 - b2 - mu).
+V = 0.508049883729149 lambda = -1.58709669804316 mu = 6.28006309007007
+The existence of the gap limit is proved in Lean without assuming third-order endpoint series.

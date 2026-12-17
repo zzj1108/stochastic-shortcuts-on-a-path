@@ -1,0 +1,11 @@
+name = "stochasticSpectrum"
+defaultTargets = ["ThirdMain"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "ThirdMain"
+roots = ["Adaptive", "Alignment", "Anchor", "Axis", "Axis24", "AxisMove", "Bands12", "Barriers", "Benchmarks", "Boundary26", "BraidMain", "Cap24", "Chain", "Class25", "Coefficient27", "Coefficients12", "Coeffs", "Constants26", "ContinuumMain", "Controls", "ConvexB", "Corrected", "Correction26", "Cover24", "CrossArea", "CrossMetric", "Crossing", "Curves23", "Diagonal", "Dispersion", "EdgeBraid", "EdgeHub", "EndBraid", "EndHub", "Energy", "EnergyMove", "Exclusion", "Expansion", "Faces", "Families", "FarHub", "Fee24", "Fence", "FiniteGap", "Fit26", "FoldIntegral", "Forced", "FrontierMain", "Gain", "Gap26", "Gradient", "Greedy23", "HubCases", "HubCost", "HubMain", "Hubs", "InnerLoss", "InteriorB", "Intervals", "JointMain", "LastHub", "Limits", "Limits17", "Linearize", "LowOrbit", "Margin", "MarkBraid", "MarkHub", "Metric", "Minimum", "MixBraid", "MixHub", "Model", "Motion", "Moves", "NoReturn", "Normalize", "Optimum", "Orbit", "Outer", "Overlap", "OverlapDefect", "Polar", "Polynomial26", "ProfileMain", "Projection", "Proximity26", "Quad", "QuadraticLimit", "Quarter", "QuarterHub", "RecoveryHub", "Relative", "Remainder26", "Return", "Rounding", "Sandwich26", "ScaleLaw", "Sector25", "Separate17", "Shape", "Shape17", "Shortcuts", "Single", "SingleMove", "Spans17", "Split23", "Spokes23", "SpreadMain", "SquaresHalf", "SquaresHigh", "SquaresLow", "SquaresMid", "SquaresTail", "StarCost", "Start", "States", "StrictSites", "Strips", "Support", "Support17", "Support23", "Switch", "Tails", "Tangent", "TentCost", "ThirdMain", "Threshold", "Threshold24", "Tiling", "TreeCost", "Trial24", "Trim", "Uniqueness", "Variation", "VariationHub", "WideArea", "WideFormula", "Wings26", "Zones"]
