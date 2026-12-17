@@ -6,9 +6,9 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 27 working papers study how the optimum changes with availability and when a layout can lose and regain first place.
+Where should shortcuts be placed before we know which will open? These 28 working papers study how the optimum changes with availability and when a layout can lose and regain first place.
 
-**阅读建议**　首次了解回归现象可从 [第 4 篇的 18 点例子](papers/04.md) 读起。[第 18 篇](papers/18.md) 给出开通概率为 1/4 时的完整分类。[第 20 篇](papers/20.md) 研究哪些回归可以排除。[第 21 篇](papers/21.md) 给出高开通概率下的回归起点和切换次数上界。[第 22 篇](papers/22.md) 说明怎样只换一条边就排除一类布局。[第 23 篇](papers/23.md) 证明了对所有正开通概率，四个端点能分开多远。[第 24 篇](papers/24.md)给出限制端点间距所付出的精确首项代价。[第 25 篇](papers/25.md)说明为什么最优三点布局重复较长边。[第 26 篇](papers/26.md)解决三次容差在临界等号处的判定。[第 27 篇](papers/27.md)判定最优间距二阶边界处的等号。
+**阅读建议**　首次了解回归现象可从 [第 4 篇的 18 点例子](papers/04.md) 读起。[第 18 篇](papers/18.md) 给出开通概率为 1/4 时的完整分类。[第 20 篇](papers/20.md) 研究哪些回归可以排除。[第 21 篇](papers/21.md) 给出高开通概率下的回归起点和切换次数上界。[第 22 篇](papers/22.md) 说明怎样只换一条边就排除一类布局。[第 23 篇](papers/23.md) 证明了对所有正开通概率，四个端点能分开多远。[第 24 篇](papers/24.md)给出限制端点间距所付出的精确首项代价。[第 25 篇](papers/25.md)说明为什么最优三点布局重复较长边。[第 26 篇](papers/26.md)解决三次容差在临界等号处的判定。[第 27 篇](papers/27.md)判定最优间距二阶边界处的等号。[第 28 篇](papers/28.md) 给出收敛的最优布局算法、任意有限阶近似和四阶间距系数。
 
 点击标题可查看摘要、主要结论、证明、核验日志和引用信息。第 1 篇为双语合订本。其余各篇提供中英文分册。
 
@@ -42,7 +42,7 @@ Select a title for the results, formalization scope, proof sources and citation.
 | 12 | [三条随机捷径的精确共端点结构与二阶渐近展开](papers/12.md)<br>[Exact endpoint sharing and second-order asymptotics for three stochastic shortcuts](papers/12.md) | [中文](joint/papers/Joint_ZH.pdf) · [EN](joint/papers/Joint_EN.pdf) | [Lean](joint/JointMain.lean) · [ZIP](joint/Joint_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-12-v1) |
 | 13 | [三条随机捷径的共端点结构何时失效？](papers/13.md)<br>[When do three stochastic shortcuts lose their common endpoint?](papers/13.md) | [中文](hubgap/papers/Hub_ZH.pdf) · [EN](hubgap/papers/Hub_EN.pdf) | [Lean](hubgap/HubMain.lean) · [ZIP](hubgap/Hub_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-13-v1) |
 
-## 14–27　对称性与全局最优布局 · Symmetry and global minimizers
+## 14–28　对称性与全局最优布局 · Symmetry and global minimizers
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
@@ -60,6 +60,7 @@ Select a title for the results, formalization scope, proof sources and citation.
 | 25 | [三点布局中为何应重复较长的捷径](papers/25.md)<br>[Why the longer shortcut is repeated in optimal three-site layouts](papers/25.md) | [中文](tiebreak/papers/TieBreak_ZH.pdf) · [EN](tiebreak/papers/TieBreak_EN.pdf) | [Lean](tiebreak/TieBreakMain.lean) · [ZIP](tiebreak/TieBreak_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/b77ec67a64e32779c3db725e3f2269edd75e3579/tiebreak) |
 | 26 | [三条随机捷径的间距代价修正与临界等号](papers/26.md)<br>[A fourth-order spacing law and its equality case for three stochastic shortcuts](papers/26.md) | [中文](spacing/papers/Spacing_ZH.pdf) · [EN](spacing/papers/Spacing_EN.pdf) | [Lean](spacing/SpacingMain.lean) · [ZIP](spacing/Spacing_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/c6c07583c113d37b7aaeee55291c58fd9dfe565c/spacing) |
 | 27 | [三条随机捷径的最优间距三阶展开](papers/27.md)<br>[Third-order optimal spacing for three stochastic shortcuts](papers/27.md) | [中文](thirdorder/papers/ThirdOrder_ZH.pdf) · [EN](thirdorder/papers/ThirdOrder_EN.pdf) | [Lean](thirdorder/ThirdMain.lean) · [ZIP](thirdorder/ThirdOrder_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/6e1b13c84e05cfa9d2d6e883624f74bb6aefcdee/thirdorder) |
+| 28 | [三条随机捷径的最优布局递推与四阶间距](papers/28.md)<br>[A convergent iteration and fourth-order spacing for three stochastic shortcuts](papers/28.md) | [中文](recurrence/papers/Recurrence_ZH.pdf) · [EN](recurrence/papers/Recurrence_EN.pdf) | [Lean](recurrence/RecurrenceMain.lean) · [ZIP](recurrence/Recurrence_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/a0bb34ad0e79519fd771638cbd8d2a81377d3b15/recurrence) |
 
 ## 核验范围与署名 · Scope and authorship
 
