@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="904" height="200" viewBox="0 0 904 200">
+<rect width="904" height="200" rx="9" fill="#f2f7f8"/>
+<g fill="none" stroke-width="3.5">
+<path stroke="#7192a0" d="M23 147H399M505 147H881"/>
+<path stroke="#8099af" d="M72 144Q206 -93 340 144 M554 144Q688 -93 822 144"/>
+<path stroke="#006f69" d="M72 144Q160 8 248 144 M554 144Q621 23 688 144"/>
+<path stroke="#ca673b" d="M72 144Q160 -39 248 144 M554 144Q664 -30 774 144" stroke-dasharray="8 5"/>
+<path stroke="#334f65" d="M420 99H481M467 87L482 99L467 111"/>
+<path stroke="#769dab" stroke-width="2" d="M731 116V151M692 128H770" stroke-dasharray="4 3"/>
+</g>
+<g fill="#132f48">
+<circle cx="72" cy="147" r="7"/><circle cx="248" cy="147" r="7"/><circle cx="340" cy="147" r="7"/>
+<circle cx="554" cy="147" r="7"/><circle cx="688" cy="147" r="7" fill="#006f69"/><circle cx="774" cy="147" r="7" fill="#ca673b"/><circle cx="822" cy="147" r="7"/>
+<g text-anchor="middle" font-family="Liberation Serif" font-size="25" font-style="italic">
+<text x="72" y="180">a</text><text x="248" y="180">x</text><text x="340" y="180">y</text>
+<text x="554" y="180">a</text><text x="684" y="180">x − t</text><text x="769" y="180">x + t</text><text x="829" y="180">y</text>
+</g></g></svg>
