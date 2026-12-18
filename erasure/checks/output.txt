@@ -1,0 +1,3 @@
+2 8 degree identities checked
+3 123 degree identities checked
+7 65 degree identities checked
