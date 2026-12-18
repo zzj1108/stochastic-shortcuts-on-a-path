@@ -1,0 +1,5 @@
+Reference swap margins 3.612897517512458E-4 3.638351211556523E-3
+Clearance below cutoff 6.675290669828688E-11
+Labelled minima at the reference on the 27-point probability grid {2: 6, 4: 18, 12: 3}
+Checked 16 directions and 128 exact identities by polygon integration.
+These are tests at selected sites. The full classification is in ChambersMain.lean.
