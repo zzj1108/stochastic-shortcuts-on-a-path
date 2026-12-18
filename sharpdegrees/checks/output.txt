@@ -1,0 +1,7 @@
+after 57 choices [(57, 105, 1, 49)]
+after 105 choices [(105, 147, 1, 43)]
+after 147 choices [(147, 180, 3, 36)]
+after 180 choices [(180, 207, 4, 31)]
+after 207 choices []
+degree 7 example of a reduced closed walk
+[0, 1, 3, 2, 0]
