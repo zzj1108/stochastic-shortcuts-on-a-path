@@ -1,0 +1,4 @@
+k=2 roots=5 ordered_squares=10 rows=10 cells=10
+k=3 roots=10 ordered_squares=60 rows=120 cells=240
+k=7 roots=50 ordered_squares=2100 rows=12600 cells=75600
+All models: 2170 squares, 75850 cells
