@@ -1,0 +1,4 @@
+labeled_graphs=32768 without_isolated_edge=31883 equality=151
+HS root=0 d=2 marked_leaves=8820 edge_histogram=[(9, 840), (10, 2100), (11, 840), (12, 5040)] ordered_leaf_pairs=[('different', 840)]
+HS root=0 d=3 marked_leaves=3780 edge_histogram=[(11, 1260), (12, 2520)] ordered_leaf_pairs=[]
+complementary_rectangles=340
