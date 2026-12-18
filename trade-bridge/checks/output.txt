@@ -1,0 +1,2 @@
+relaxed maxima by number of extendible neighbors (0,1,2+) {0: 401, 1: 763, 2: 763}
+degree seven radius two sizes [(58, 100)]

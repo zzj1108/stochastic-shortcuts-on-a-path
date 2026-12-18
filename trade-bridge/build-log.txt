@@ -1,0 +1,183 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Target BridgeMain
+26 modules, 128 axiom reports
+
+[BridgeMain] sha256-input-tree=e4c20a3420d802feb613e86e91251b6352ac6e5b8516e0c0eac2bda9b95b5d18
+'Shortcuts.Horizon.Trade.layers90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.radius90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.center90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.component90' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CeilingMain] sha256-input-tree=21a3810fc18ad6e69e65f837f9936a6a9a7499df46b91897725803cc538960eb
+'Shortcuts.Horizon.Trade.deletion89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.arms89' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CellsMain] sha256-input-tree=65e1f0b3922773ac74f5c7d462df4d170d0877d549f422e98a4f01085fdf5e70
+'Shortcuts.Horizon.Trade.balance82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.Three.tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.Three.cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ClosureMain] sha256-input-tree=1fc582afa68f151402f6a868f19b10c2673801f8d69656735b946342947a380a
+'Shortcuts.Horizon.Trade.forced81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.closure81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.pencil81' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CocliqueMain] sha256-input-tree=29f997dc7f2e0cbe3f1a084405fa36f061bca9cf924630e41a280fd469ee30f0
+'Shortcuts.Horizon.Moore.coclique_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.coclique400' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.coclique_defects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.gap_row399' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.negative_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.no_negatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.weighted57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.negative_budget399' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.negative_step399' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.nonnegative399' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.gap_values399' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.available399' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.insert_hit_zero' depends on axioms: [propext, Quot.sound]
+'Shortcuts.Horizon.Moore.unique_extension399' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.excess_moments401' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.excess_row401' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.nonnegative401' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.center401' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.star401' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.inside_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.supersaturation401' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ControlMain] sha256-input-tree=f9be0610c11fc730fe7b4d6fe16555381f575cb876db70580122e65e625d1c1c
+'Shortcuts.Horizon.Trade.row105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.row147' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.row180' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.row207' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[DefectMain] sha256-input-tree=05a67aa0a1556349986957ed5dc2a3a993b92d3a94aace091e4f63afb066d2d2
+'Shortcuts.Horizon.test57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.cover_of_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[DesignMain] sha256-input-tree=0e62c0264620504b70d8dbcce53a8d2aa78fca170eca994537795d1fad6bde1a
+'Shortcuts.Horizon.Design.design' depends on axioms: [propext, Quot.sound]
+'Shortcuts.Horizon.Design.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Design.card_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Design.parallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Design.touches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Design.nonadjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Design.disjoint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Design.pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Design.transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Design.row57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Design.local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Design.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Design.footprint_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Design.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Design.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Design.exchange_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Design.overlap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ExchangeMain] sha256-input-tree=f7126ea4123cb56a6fafa0ffbced4dc0b541d46002e83557ba8a9dfb4c63a006
+'Shortcuts.Horizon.Trade.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[FacesMain] sha256-input-tree=27687eeae4dae7a24c1a6f1230d84c7db981b37bd175bae15a06ab2db04e06d3
+'Shortcuts.Horizon.Trade.slope77' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[FaultMain] sha256-input-tree=3cbeed93902667118cc4138249a44e0176db3225ee5b70908d2d0283459014f1
+'Shortcuts.Horizon.Moore.via' depends on axioms: [propext, Quot.sound]
+'Shortcuts.Horizon.Moore.only' depends on axioms: [propext, Quot.sound]
+'Shortcuts.Horizon.Moore.turn' depends on axioms: [propext, Quot.sound]
+'Shortcuts.Horizon.Moore.no_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.single_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[GridMain] sha256-input-tree=6f630e1c1beef1513c4f97693f0a6e65211cb9ca3b9a9197a2c666b94aba13d3
+'Shortcuts.Horizon.Trade.Four.len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.Four.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.Four.repeatPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[HingeMain] sha256-input-tree=18be46991a9f7d97cb1f74fe13f935d95aef8c70ed75b67490f50ea8bbfaa11f
+'Shortcuts.Horizon.Trade.change83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.loss83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.collision83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.overlap83' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[LinksMain] sha256-input-tree=2089f3d68a88561464e66a3e50f78c51844c4ff52d752613cefb652f64ee2d93
+'Shortcuts.Horizon.Trade.common88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.inner88' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[MomentsMain] sha256-input-tree=209f1765961a2c19dababe1a1f8e657968b4363185211083b1c74e645d0fad1d
+'Shortcuts.Horizon.Moore.hits_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.order_from_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.hits_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.hits_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.cut_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.hits_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.shifted_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.shifted_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.cut57_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.cut57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.residue_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.rounded_cut57' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[OverlapMain] sha256-input-tree=1570a64e5102cfe80e192fdae7c6bb6574665fc11a043f6c9dc20e7fa6c18a9d
+'Shortcuts.Horizon.Overlap.outer_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Overlap.outer_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Overlap.outer_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Overlap.integer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Overlap.overlap_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Overlap.at_300' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Overlap.weighted_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Overlap.nested_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Overlap.union_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Overlap.no_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[PackingMain] sha256-input-tree=b7f5ea6492f00373f678e39c24461826d78e4396fd79e1982088fe7637400425
+'Shortcuts.Horizon.Trade.matching76' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.unique76' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[PinsMain] sha256-input-tree=8162956a9dc28159e775a63ac768d2fd0bde32cda1a536d2af86bc0c4072f170
+'Shortcuts.Horizon.Trade.Five.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.Five.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.noFive86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.fourSteps86' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[RadiusMain] sha256-input-tree=514529b3692fa8c5c355e587d7b079ad0e1bec1df759bc0908c3b38f33ce9813
+'Shortcuts.Horizon.Trade.shared87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.eight87' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ResponseMain] sha256-input-tree=8bf2b69228e03213ffa005c455e1291307969893c9069fcca119409f88379e4a
+'Shortcuts.Horizon.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.characterize' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[SharpMain] sha256-input-tree=c18e9e0ba25d0e001fdf24112c0a5065f2900474ac798dcbf1bf839c3268b8ec
+'Shortcuts.Horizon.Trade.profile79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.forest79' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Shortcuts] sha256-input-tree=4aa39ec0dff6f266d52c86edef28bb42e9a54b4341c3764374143b54cb716633
+'Shortcuts.twoChordShortest' depends on axioms: [propext, Quot.sound]
+
+[SpectrumMain] sha256-input-tree=0e910e60a6771cf37c36ba0131754eba8e6a86db8368c979b325f7f49127a337
+'Shortcuts.Horizon.Trade.parity75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.endpoint75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.color75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.closed75' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[SpineMain] sha256-input-tree=2ff8af48f94a4fa6e5898a4a67b49089c8816802c895412bc12be6687e146948
+'Shortcuts.Horizon.Trade.single84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.Three.far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.Three.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.Three.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[SynthesisMain] sha256-input-tree=3ef7eebd32c30356c15478296920eaa0509774bd4d313d9747508e0d17a65dec
+'Shortcuts.Horizon.Trade.moments80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.degree80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.branching80' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[TripleMain] sha256-input-tree=d14e5f059793bafc117308e4a89dab2c08c86d71526ee1a3f69e2431b183ce61
+'Shortcuts.Horizon.Trade.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Trade.wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
