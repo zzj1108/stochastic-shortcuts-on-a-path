@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 90 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 91 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -170,6 +170,12 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 88 | [四步路径内侧顶点的度数界](papers/88.md)<br>[Degree bounds at the inner vertices of a four-step path](papers/88.md) | [中文](trade-links/papers/Links_ZH.pdf) · [EN](trade-links/papers/Links_EN.pdf) | [Lean](trade-links/LinksMain.lean) · [ZIP](trade-links/Links_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/a15e2a3f9d764eb3bb555e57a51d3cb04d77dc49/trade-links) |
 | 89 | [从中心还能继续延伸的紧交换](papers/89.md)<br>[Tight neighbors admitting a further step](papers/89.md) | [中文](trade-ceiling/papers/Ceiling_ZH.pdf) · [EN](trade-ceiling/papers/Ceiling_EN.pdf) | [Lean](trade-ceiling/CeilingMain.lean) · [ZIP](trade-ceiling/Ceiling_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/1b4e239b12bdb3128bb29f6e736908b5b16ba3f6/trade-ceiling) |
 | 90 | [紧交换森林的分量规模上界](papers/90.md)<br>[A size bound for components of the tight exchange forest](papers/90.md) | [中文](trade-bridge/papers/Bridge_ZH.pdf) · [EN](trade-bridge/papers/Bridge_EN.pdf) | [Lean](trade-bridge/BridgeMain.lean) · [ZIP](trade-bridge/Bridge_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/52dbf8e4ccd3efec47f4a03b1b7d3e6e2b346de7/trade-bridge) |
+
+## 91　四步路径与分支计数 · Four-step paths and branching bounds
+
+| 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
+| --- | --- | --- | --- | --- |
+| 91 | [四步紧交换的两个回归点](papers/91.md)<br>[Two returning vertices along four tight exchanges](papers/91.md) | [中文](exchange-return/papers/Return_ZH.pdf) · [EN](exchange-return/papers/Return_EN.pdf) | [Lean](exchange-return/ReturnMain.lean) · [ZIP](exchange-return/Return_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/b0a4dfab877e708d7bf8ac849b4c35903ae412fe/exchange-return) |
 
 ## 核验范围与署名 · Scope and authorship
 
