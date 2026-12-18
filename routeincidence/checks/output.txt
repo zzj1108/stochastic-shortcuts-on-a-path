@@ -1,0 +1,4 @@
+Hoffman-Singleton roots=50 ordered_tables=2100
+d=2 independent_block_pairs=472500 direct_returns=4200
+d=3 independent_block_pairs=840000 direct_returns=7600
+total_pairs=1312500 total_returns=11800
