@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 59 working papers study changes in optimal layouts, returns to first place the effects of edge failures and the structural constraints on Moore graphs.
+Where should shortcuts be placed before we know which will open? These 60 working papers study changes in optimal layouts, returns to first place the effects of edge failures and the structural constraints on Moore graphs.
 
 **阅读建议**　首次了解回归现象可从 [第 4 篇的 18 点例子](papers/04.md) 读起。[第 18 篇](papers/18.md) 给出开通概率为 1/4 时的完整分类。[第 20 篇](papers/20.md) 研究哪些回归可以排除。[第 21 篇](papers/21.md) 给出高开通概率下的回归起点和切换次数上界。[第 22 篇](papers/22.md) 说明怎样只换一条边就排除一类布局。[第 23 篇](papers/23.md) 证明了对所有正开通概率，四个端点能分开多远。[第 24 篇](papers/24.md)给出限制端点间距所付出的精确首项代价。[第 25 篇](papers/25.md)说明为什么最优三点布局重复较长边。[第 26 篇](papers/26.md)解决三次容差在临界等号处的判定。[第 27 篇](papers/27.md)判定最优间距二阶边界处的等号。[第 28 篇](papers/28.md) 给出收敛的最优布局算法、任意有限阶近似和四阶间距系数。[第 29 篇](papers/29.md) 给出绝对收敛的端点级数、显式误差界和共端点布局稳定性。[第 30 篇](papers/30.md) 把共端点最优分支延伸到 1/4，并证明两族最优值在交点不可导。[第 31 篇](papers/31.md) 确定共端点布局最后一次全局最优的概率，给出切换附近的完整分类。[第 32 篇](papers/32.md) 允许三条开通概率不同，证明何时可以排除所有共端点布局。[第 33 篇](papers/33.md) 在四分之一附近完整分类三条概率可各自变化时的最优布局，并确定最优值的不可微边界。[第 34 篇](papers/34.md) 把分类延伸至 0.24 至 0.26 的整个等概率区间附近。[第 35 篇](papers/35.md) 解决概率总和不超过 1 时的全局分配极值问题。
 
@@ -103,7 +103,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 49 | [摩尔图匹配故障下的全距离分布](papers/49.md)<br>[Distance distributions after matching failures in Moore graphs](papers/49.md) | [中文](matchingloss/papers/Matching_ZH.pdf) · [EN](matchingloss/papers/Matching_EN.pdf) | [Lean](matchingloss/MatchingMain.lean) · [ZIP](matchingloss/Matching_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/6513a6d38f04ed1093bb91b68ff17dbe71ac504d/matchingloss) |
 | 50 | [摩尔图的距离增量极值与双边故障重构](papers/50.md)<br>[Distance sums and reconstruction from edge failures in Moore graphs](papers/50.md) | [中文](shock/papers/Shock_ZH.pdf) · [EN](shock/papers/Shock_EN.pdf) | [Lean](shock/ShockMain.lean) · [ZIP](shock/Shock_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/11c987238672f307a9e9ac2d7c0fe1a738a22dde/shock) |
 
-## 51–59　摩尔图的结构约束 · Structural constraints on Moore graphs
+## 51–60　摩尔图的结构约束 · Structural constraints on Moore graphs
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
@@ -116,6 +116,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 57 | [摩尔子图的外部分层与嵌入约束](papers/57.md)<br>[Distance layers and constraints on embedded Moore graphs](papers/57.md) | [中文](embeddedmoore/papers/Embedded_ZH.pdf) · [EN](embeddedmoore/papers/Embedded_EN.pdf) | [Lean](embeddedmoore/EmbeddedMain.lean) · [ZIP](embeddedmoore/Embedded_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/b7b9fc38032fe0594b64e5196908c1ee8b5264c8/embeddedmoore) |
 | 58 | [57 度摩尔图的不变子空间与迹整除条件](papers/58.md)<br>[Invariant subspaces and trace divisibility in degree-57 Moore graphs](papers/58.md) | [中文](branchsymmetry/papers/Symmetry_ZH.pdf) · [EN](branchsymmetry/papers/Symmetry_EN.pdf) | [Lean](branchsymmetry/SymmetryMain.lean) · [ZIP](branchsymmetry/Symmetry_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/c8c627f9c51eaf2c7843e8b9f37612f95eaf356a/branchsymmetry) |
 | 59 | [57 度摩尔图不存在相容的非平凡分支分块](papers/59.md)<br>[No nontrivial compatible branch partitions in a degree-57 Moore graph](papers/59.md) | [中文](branchparity/papers/Parity_ZH.pdf) · [EN](branchparity/papers/Parity_EN.pdf) | [Lean](branchparity/ParityMain.lean) · [ZIP](branchparity/Parity_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/2696bb3266b54354e4e411fdbf3567e79b0c4149/branchparity) |
+| 60 | [57 度摩尔图分支分块的局部失配下界](papers/60.md)<br>[Local bounds on incompatible branch partitions in degree-57 Moore graphs](papers/60.md) | [中文](branchobstruction/papers/Obstruction_ZH.pdf) · [EN](branchobstruction/papers/Obstruction_EN.pdf) | [Lean](branchobstruction/ObstructionMain.lean) · [ZIP](branchobstruction/Obstruction_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/f79d75ef9a539da82d87594cbb0c7748aa8529b5/branchobstruction) |
 
 ## 核验范围与署名 · Scope and authorship
 
