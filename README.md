@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 65 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 66 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 51–60 篇 · 摩尔图**　[第 51 篇](papers/51.md)介绍根分支与匹配。[第 55 篇](papers/55.md)研究独立集能否唯一扩充。[第 59 篇](papers/59.md)排除相容的非平凡等分块，[第 60 篇](papers/60.md)进一步给出失配分支对数的下界。有关 57 度摩尔图的结论均保留存在前提。
 
@@ -122,7 +122,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 59 | [57 度摩尔图不存在相容的非平凡分支分块](papers/59.md)<br>[No nontrivial compatible branch partitions in a degree-57 Moore graph](papers/59.md) | [中文](branchparity/papers/Parity_ZH.pdf) · [EN](branchparity/papers/Parity_EN.pdf) | [Lean](branchparity/ParityMain.lean) · [ZIP](branchparity/Parity_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/2696bb3266b54354e4e411fdbf3567e79b0c4149/branchparity) |
 | 60 | [57 度摩尔图分支分块的局部失配下界](papers/60.md)<br>[Local bounds on incompatible branch partitions in degree-57 Moore graphs](papers/60.md) | [中文](branchobstruction/papers/Obstruction_ZH.pdf) · [EN](branchobstruction/papers/Obstruction_EN.pdf) | [Lean](branchobstruction/ObstructionMain.lean) · [ZIP](branchobstruction/Obstruction_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/f79d75ef9a539da82d87594cbb0c7748aa8529b5/branchobstruction) |
 
-## 61–65　分支失配与极值结构 · Branch mismatches and extremal structures
+## 61–66　分支失配与极值结构 · Branch mismatches and extremal structures
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
@@ -131,6 +131,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 63 | [57 度摩尔图中九个活跃分支的排除](papers/63.md)<br>[Excluding nine active branches in degree-57 Moore graphs](papers/63.md) | [中文](ninesupport/papers/Saturation_ZH.pdf) · [EN](ninesupport/papers/Saturation_EN.pdf) | [Lean](ninesupport/SaturationMain.lean) · [ZIP](ninesupport/Saturation_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/583fc318af2257287fe189d720b58e0dad199841/ninesupport) |
 | 64 | [57 度摩尔图中 398 点独立集的扩充问题](papers/64.md)<br>[Extending independent sets of size 398 in degree-57 Moore graphs](papers/64.md) | [中文](nearindependence/papers/Extension_ZH.pdf) · [EN](nearindependence/papers/Extension_EN.pdf) | [Lean](nearindependence/ExtensionMain.lean) · [ZIP](nearindependence/Extension_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/35c9453eab6f5b96f18eab114d486b83b0a57b7c/nearindependence) |
 | 65 | [57 度摩尔图中 400 点独立集的交集间隙](papers/65.md)<br>[An intersection gap for 400-cocliques in degree-57 Moore graphs](papers/65.md) | [中文](overlapprofiles/papers/Overlap_ZH.pdf) · [EN](overlapprofiles/papers/Overlap_EN.pdf) | [Lean](overlapprofiles/OverlapMain.lean) · [ZIP](overlapprofiles/Overlap_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/660a2fb57814f63f582d3b0e6b12a31333f8a432/overlapprofiles) |
+| 66 | [从正交阵与十五个覆盖构造 57 度摩尔图的充要条件](papers/66.md)<br>[A criterion for building a degree-57 Moore graph from an orthogonal array and fifteen covers](papers/66.md) | [中文](simultaneouscovers/papers/Array_ZH.pdf) · [EN](simultaneouscovers/papers/Array_EN.pdf) | [Lean](simultaneouscovers/ArrayMain.lean) · [ZIP](simultaneouscovers/Array_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/ff0d68b9efc9f55e17f4bb6aef69c0eeef8b96c4/simultaneouscovers) |
 
 ## 核验范围与署名 · Scope and authorship
 
