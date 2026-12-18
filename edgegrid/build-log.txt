@@ -1,0 +1,42 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Target GridMain
+5 modules, 29 axiom reports
+
+[DefectMain] sha256-input-tree=05a67aa0a1556349986957ed5dc2a3a993b92d3a94aace091e4f63afb066d2d2
+'Shortcuts.Horizon.test57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.cover_of_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[FaultMain] sha256-input-tree=3cbeed93902667118cc4138249a44e0176db3225ee5b70908d2d0283459014f1
+'Shortcuts.Horizon.Moore.via' depends on axioms: [propext, Quot.sound]
+'Shortcuts.Horizon.Moore.only' depends on axioms: [propext, Quot.sound]
+'Shortcuts.Horizon.Moore.turn' depends on axioms: [propext, Quot.sound]
+'Shortcuts.Horizon.Moore.no_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.single_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[GridMain] sha256-input-tree=7ec7c8036a89c8a0665732c01c0e2c428a771e0526b25938c7e0546804a61863
+'Shortcuts.Horizon.EdgeGrid.column_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.EdgeGrid.hidden_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.EdgeGrid.arm_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.EdgeGrid.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.EdgeGrid.pair_to_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.EdgeGrid.cell_to_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.EdgeGrid.different_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.EdgeGrid.foreign_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.EdgeGrid.row_derangement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.EdgeGrid.cross_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.EdgeGrid.actual_passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.EdgeGrid.wrong_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.EdgeGrid.one_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.EdgeGrid.recover_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ResponseMain] sha256-input-tree=8bf2b69228e03213ffa005c455e1291307969893c9069fcca119409f88379e4a
+'Shortcuts.Horizon.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.characterize' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Shortcuts] sha256-input-tree=4aa39ec0dff6f266d52c86edef28bb42e9a54b4341c3764374143b54cb716633
+'Shortcuts.twoChordShortest' depends on axioms: [propext, Quot.sound]

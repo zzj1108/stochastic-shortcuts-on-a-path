@@ -1,0 +1,3 @@
+k=2 oriented_edges=10 erasures=10 source_rows=0 vectors=0 bits=0
+k=3 oriented_edges=30 erasures=60 source_rows=60 vectors=120 bits=0
+k=7 oriented_edges=350 erasures=2100 source_rows=10500 vectors=63000 bits=1260000
