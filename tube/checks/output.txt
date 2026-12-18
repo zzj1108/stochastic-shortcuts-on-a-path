@@ -1,0 +1,7 @@
+240 of 1000, swap gaps at upper endpoint 3.268326704024976E-4 3.345452703662446E-3
+245 of 1000, swap gaps at upper endpoint 3.443534462498391E-4 3.490817316496058E-3
+250 of 1000, swap gaps at upper endpoint 3.612896254545613E-4 3.638351270030006E-3
+255 of 1000, swap gaps at upper endpoint 3.775788673447004E-4 3.787931123096661E-3
+260 of 1000, swap gaps at upper endpoint 3.931631762651880E-4 3.939430008648332E-3
+40 state costs and 135 rate vectors checked, with reflection {2: 30, 4: 90, 12: 15}
+Fixed rational sites only. Universal results are in TubeMain.lean.
