@@ -1,0 +1,14 @@
+k=2 m=0 cases=1 min=0 max=0 nonstar_min=-
+k=2 m=1 cases=5 min=10 max=10 nonstar_min=-
+k=3 m=0 cases=1 min=0 max=0 nonstar_min=-
+k=3 m=1 cases=15 min=14 max=14 nonstar_min=-
+k=3 m=2 cases=105 min=26 max=28 nonstar_min=28
+105 double failures recovered 10 vertices and 15 edges
+k=7 m=0 cases=1 min=0 max=0 nonstar_min=-
+k=7 m=1 cases=175 min=30 max=30 nonstar_min=-
+k=7 m=2 cases=15225 min=58 max=60 nonstar_min=60
+k=7 m=3 cases=343 min=84 max=90 nonstar_min=86
+k=7 m=4 cases=349 min=108 max=120 nonstar_min=112
+k=7 m=5 cases=349 min=130 max=150 nonstar_min=136
+k=7 m=6 cases=350 min=150 max=180 nonstar_min=158
+15225 double failures recovered 50 vertices and 175 edges

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="114" viewBox="0 0 480 114">
+<rect x="0.5" y="0.5" width="479" height="113" rx="6" fill="#f3f8f8"/>
+<line x1="60" y1="57" x2="240" y2="57" stroke="#00766c" stroke-width="2.2"/>
+<line x1="240" y1="57" x2="420" y2="57" stroke="#00766c" stroke-width="2.2"/>
+<line x1="60" y1="57" x2="173" y2="24" stroke="#335f89" stroke-width="2.2"/>
+<line x1="173" y1="24" x2="307" y2="24" stroke="#335f89" stroke-width="2.2"/>
+<line x1="307" y1="24" x2="420" y2="57" stroke="#335f89" stroke-width="2.2"/>
+<line x1="60" y1="57" x2="173" y2="90" stroke="#335f89" stroke-width="2.2"/>
+<line x1="173" y1="90" x2="307" y2="90" stroke="#335f89" stroke-width="2.2"/>
+<line x1="307" y1="90" x2="420" y2="57" stroke="#335f89" stroke-width="2.2"/>
+<circle cx="60" cy="57" r="4" stroke="white" stroke-width="1.2" fill="#122f48"/>
+<text x="45" y="61" font-family="Liberation Sans" font-style="italic" text-anchor="middle" font-size="14" fill="#132f48">x</text>
+<circle cx="420" cy="57" r="4" stroke="white" stroke-width="1.2" fill="#122f48"/>
+<text x="435" y="61" font-family="Liberation Sans" font-style="italic" text-anchor="middle" font-size="14" fill="#132f48">y</text>
+<circle cx="173" cy="24" r="4" stroke="white" stroke-width="1.2" fill="#122f48"/>
+<text x="173" y="15" font-family="Liberation Sans" font-style="italic" text-anchor="middle" font-size="14" fill="#132f48">a</text>
+<circle cx="307" cy="24" r="4" stroke="white" stroke-width="1.2" fill="#122f48"/>
+<text x="307" y="15" font-family="Liberation Sans" font-style="italic" text-anchor="middle" font-size="14" fill="#132f48">b</text>
+<circle cx="240" cy="57" r="4" stroke="white" stroke-width="1.2" fill="#122f48"/>
+<text x="240" y="48" font-family="Liberation Sans" font-style="italic" text-anchor="middle" font-size="14" fill="#132f48">c</text>
+<circle cx="173" cy="90" r="4" stroke="white" stroke-width="1.2" fill="#122f48"/>
+<text x="173" y="106" font-family="Liberation Sans" font-style="italic" text-anchor="middle" font-size="14" fill="#132f48">u</text>
+<circle cx="307" cy="90" r="4" stroke="white" stroke-width="1.2" fill="#122f48"/>
+<text x="307" y="106" font-family="Liberation Sans" font-style="italic" text-anchor="middle" font-size="14" fill="#132f48">v</text>
+</svg>

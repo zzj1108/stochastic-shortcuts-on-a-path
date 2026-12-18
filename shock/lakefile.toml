@@ -1,0 +1,11 @@
+name = "stochasticSpectrum"
+defaultTargets = ["ShockMain"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "ShockMain"
+roots = ["Attain50", "Broom50", "DefectMain", "DetoursMain", "Distance50", "ErasureMain", "Extremes50", "FailuresMain", "FaultMain", "Gap50", "Incidence50", "MatchingMain", "ResponseMain", "ShockMain", "Shortcuts", "StarIndex50"]
