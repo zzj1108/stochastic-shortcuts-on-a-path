@@ -1,0 +1,13 @@
+Admissible cell sizes by largest odd-row candidate:
+325 [75, 325]
+330 [15, 70, 330]
+350 [50, 175, 350]
+375 [25, 150, 250, 375]
+399 [1, 57, 399]
+400 [50, 100, 150, 200, 250, 300, 350, 400]
+Signed lists with integral pair entries and total size 3250: 40
+Survivors after row sums and full quotient checks: 4
+Signed sizes and multiplicities: [((1, 1), 1), ((57, 1), 1), ((399, -1), 8)]
+Signed sizes and multiplicities: [((250, -1), 2), ((250, 1), 2), ((375, -1), 3), ((375, 1), 3)]
+Signed sizes and multiplicities: [((250, -1), 1), ((250, 1), 3), ((375, -1), 5), ((375, 1), 1)]
+Signed sizes and multiplicities: [((325, -1), 5), ((325, 1), 5)]
