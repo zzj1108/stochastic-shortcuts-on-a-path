@@ -1,0 +1,10 @@
+k=7: selected splits (b,active) counts [((2, 7), 50), ((3, 7), 50)]
+k=7: connected bipartite four-branch sets with full -3 eigenvector 1750
+k=7: ordered cross pairs tested for local right eigenvalue 1 756000
+k=57: b d min_active lower_pairs lower_pairs_if_isolated
+2 28 10 25 25
+4 14 10 29 30
+7 8 10 29 40
+8 7 10 29 45
+14 4 16 29 54
+28 2 30 29 56
