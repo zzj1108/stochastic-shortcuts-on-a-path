@@ -1,0 +1,3 @@
+degree 2 matching cases 6
+degree 3 matching cases 91
+degree 7 matching cases 41
