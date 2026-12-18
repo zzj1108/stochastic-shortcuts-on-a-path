@@ -6,7 +6,11 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 60 working papers study changes in optimal layouts, returns to first place the effects of edge failures and the structural constraints on Moore graphs.
+Where should shortcuts be placed before we know which will open? These 60 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+
+**第 51–60 篇 · 摩尔图**　[第 51 篇](papers/51.md)介绍根分支与匹配。[第 55 篇](papers/55.md)研究独立集能否唯一扩充。[第 59 篇](papers/59.md)排除相容的非平凡等分块，[第 60 篇](papers/60.md)进一步给出失配分支对数的下界。有关 57 度摩尔图的结论均保留存在前提。
+
+**Papers 51–60 · Moore graphs**　Start with [rooted matchings](papers/51.md), [unique extension of independent sets](papers/55.md), or [bounds on incompatible branch pairs](papers/60.md). The degree-57 results are conditional and leave the existence question open.
 
 **阅读建议**　首次了解回归现象可从 [第 4 篇的 18 点例子](papers/04.md) 读起。[第 18 篇](papers/18.md) 给出开通概率为 1/4 时的完整分类。[第 20 篇](papers/20.md) 研究哪些回归可以排除。[第 21 篇](papers/21.md) 给出高开通概率下的回归起点和切换次数上界。[第 22 篇](papers/22.md) 说明怎样只换一条边就排除一类布局。[第 23 篇](papers/23.md) 证明了对所有正开通概率，四个端点能分开多远。[第 24 篇](papers/24.md)给出限制端点间距所付出的精确首项代价。[第 25 篇](papers/25.md)说明为什么最优三点布局重复较长边。[第 26 篇](papers/26.md)解决三次容差在临界等号处的判定。[第 27 篇](papers/27.md)判定最优间距二阶边界处的等号。[第 28 篇](papers/28.md) 给出收敛的最优布局算法、任意有限阶近似和四阶间距系数。[第 29 篇](papers/29.md) 给出绝对收敛的端点级数、显式误差界和共端点布局稳定性。[第 30 篇](papers/30.md) 把共端点最优分支延伸到 1/4，并证明两族最优值在交点不可导。[第 31 篇](papers/31.md) 确定共端点布局最后一次全局最优的概率，给出切换附近的完整分类。[第 32 篇](papers/32.md) 允许三条开通概率不同，证明何时可以排除所有共端点布局。[第 33 篇](papers/33.md) 在四分之一附近完整分类三条概率可各自变化时的最优布局，并确定最优值的不可微边界。[第 34 篇](papers/34.md) 把分类延伸至 0.24 至 0.26 的整个等概率区间附近。[第 35 篇](papers/35.md) 解决概率总和不超过 1 时的全局分配极值问题。
 
