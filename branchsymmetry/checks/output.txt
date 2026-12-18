@@ -1,0 +1,4 @@
+Petersen partitions: 115975 equitable: 93 independent equitable: 21 counts: [4, 7, 10]
+Hoffman-Singleton: 50 distance partitions and one partition into ten cycles
+k=57 independent-cell trace tests passed: 217 of 3250 counts
+k=57 balanced signs: 252 labeled quotient matrices: 126

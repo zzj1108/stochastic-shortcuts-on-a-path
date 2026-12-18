@@ -1,0 +1,45 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Target SymmetryMain
+6 modules, 30 axiom reports
+
+[DefectMain] sha256-input-tree=05a67aa0a1556349986957ed5dc2a3a993b92d3a94aace091e4f63afb066d2d2
+'Shortcuts.Horizon.test57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.cover_of_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[FaultMain] sha256-input-tree=3cbeed93902667118cc4138249a44e0176db3225ee5b70908d2d0283459014f1
+'Shortcuts.Horizon.Moore.via' depends on axioms: [propext, Quot.sound]
+'Shortcuts.Horizon.Moore.only' depends on axioms: [propext, Quot.sound]
+'Shortcuts.Horizon.Moore.turn' depends on axioms: [propext, Quot.sound]
+'Shortcuts.Horizon.Moore.no_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.single_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ResponseMain] sha256-input-tree=8bf2b69228e03213ffa005c455e1291307969893c9069fcca119409f88379e4a
+'Shortcuts.Horizon.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.characterize' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Shortcuts] sha256-input-tree=4aa39ec0dff6f266d52c86edef28bb42e9a54b4341c3764374143b54cb716633
+'Shortcuts.twoChordShortest' depends on axioms: [propext, Quot.sound]
+
+[SymmetryMain] sha256-input-tree=556e3bd012fd85eea23521b97a2b5caddef950c700d0e69d970b506176dc6a88
+'Shortcuts.Horizon.Cells.row_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Cells.sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Cells.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Cells.commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Cells.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Cells.independent_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Cells.count_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Cells.color_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Trace58] sha256-input-tree=66081883c8a308655770d748cfba94cf0d7ba65585ce8ea1d46e98a16fe91f3d
+'Shortcuts.Horizon.Net.adj_symm' depends on axioms: [propext, Quot.sound]
+'Shortcuts.Horizon.Net.mul_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.walk_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.matrix_proj_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.on_zero_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.spectral_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.Horizon.Moore.trace_test' depends on axioms: [propext, Classical.choice, Quot.sound]
