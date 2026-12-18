@@ -1,0 +1,7 @@
+b= 2 d=28 max_loss=392 general=23 isolated=23
+b= 4 d=14 max_loss=146 general=27 isolated=27
+b= 7 d= 8 max_loss= 54 general=29 isolated=40
+b= 8 d= 7 max_loss= 42 general=29 isolated=45
+b=14 d= 4 max_loss= 12 general=29 isolated=54
+b=28 d= 2 max_loss=  2 general=29 isolated=56
+degree 7, transported partitions 8750 split-block tests 378000
