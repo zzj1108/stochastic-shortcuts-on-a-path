@@ -1,0 +1,2 @@
+maximum overlap 8, required 11
+degree 7 from first base [(False, 38640), (True, 2520)]
