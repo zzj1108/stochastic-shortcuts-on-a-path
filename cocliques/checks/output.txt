@@ -1,0 +1,6 @@
+Degree-57 arithmetic checked at all 3251 sizes and all negative-mass cases.
+Profiles satisfying the two raw moments: 3225
+Profiles left after excluding negatives: 66
+Profiles left after local neighbor test: 1
+Forced outside counts by d=8-b: {0: 2793, 1: 57, 8: 1}
+Size 401, feasible (edges <= 8, deviation >= 2): [(8, 8)]
