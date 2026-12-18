@@ -1,0 +1,2 @@
+exclusive X= 0 J= 293/1500
+overlap X= 1/3 J= 181/750
