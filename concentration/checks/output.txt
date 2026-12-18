@@ -1,0 +1,2 @@
+Exact rate vectors: 792
+Four-edge example: fee, expected extra openings, guaranteed gap: 1294381/5040000 79/420 179/37800
