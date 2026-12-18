@@ -1,0 +1,5 @@
+OA(25,5,5,2) labelled inputs: 248832
+Admissible row pairs -> number of inputs: [(0, 50580), (1, 79000), (2, 71250), (3, 34250), (4, 9000), (5, 2150), (6, 2000), (9, 500), (10, 50), (15, 50), (25, 2)]
+Survivors with 25 row edges: 2. Both pass every route and cover test.
+Degree 57 arithmetic only. Row spectrum: [(42, 1), (7, 980), (2, 315), (-3, 420), (-8, 784)]
+Traces of powers 0 through 4: [2500, 0, 105000, 0, 8715000]
