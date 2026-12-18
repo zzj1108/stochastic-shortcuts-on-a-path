@@ -1,0 +1,10 @@
+H all 8 state costs checked by polygon integration
+W all 8 state costs checked by polygon integration
+Base gap H-W 4.15231181407509E-34
+H derivatives -1.02328702382942E-1 -1.02619888358054E-1 -1.02817954650076E-1
+W derivatives -1.02288183841366E-1 -1.03795928609217E-1 -1.02329529120739E-1
+Minimum frozen slope gap over 6 permutations and 4 vertices 4.05185415765221E-5
+h 1.00000000000000E-30 uniform W-H 2.31864998841929E-34 split best frozen H-W 5.36786806137076E-34
+h 1.00000000000000E-12 uniform W-H 6.47096180243995E-16 split best frozen H-W 1.21555624729566E-16
+h 3.33333333333333E-11 uniform W-H 2.15698726689328E-14 split best frozen H-W 4.05185415765221E-15
+Frozen-site audit passed. Reoptimizing the hub is handled in Lean.
