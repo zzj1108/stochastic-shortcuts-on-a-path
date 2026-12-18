@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 101 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 102 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -186,11 +186,12 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 99 | [从局部补块到第 57 个紧邻集](papers/99.md)<br>[From a local block to a 57th tight neighbor](papers/99.md) | [中文](exchange-packinglimit/papers/PackingLimit_ZH.pdf) · [EN](exchange-packinglimit/papers/PackingLimit_EN.pdf) | [Lean](exchange-packinglimit/PackingLimitMain.lean) · [ZIP](exchange-packinglimit/PackingLimit_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/60bf117ebbb16aefbb68026bbf0fe22f993e23a4/exchange-packinglimit) |
 | 100 | [紧交换森林的 457 上界与中心度数缺口](papers/100.md)<br>[A 457 bound and a gap in central degrees](papers/100.md) | [中文](exchange-hundred/papers/Hundred_ZH.pdf) · [EN](exchange-hundred/papers/Hundred_EN.pdf) | [Lean](exchange-hundred/HundredMain.lean) · [ZIP](exchange-hundred/Hundred_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/29169284df88998f8264671ccf3ce482c5013544/exchange-hundred) |
 
-## 101　饱和交换与有限几何 · Saturated exchanges and finite geometry
+## 101–102　饱和交换与有限几何 · Saturated exchanges and finite geometry
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
 | 101 | [饱和紧交换族中的七阶射影平面](papers/101.md)<br>[A plane of order seven from saturated exchanges](papers/101.md) | [中文](saturation-plane/papers/Plane_ZH.pdf) · [EN](saturation-plane/papers/Plane_EN.pdf) | [Lean](saturation-plane/PlaneMain.lean) · [ZIP](saturation-plane/Plane_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/34c939bf751c86e5acad6b913544d135e1aab6f4/saturation-plane) |
+| 102 | [平面之外的 2793 点分拆](papers/102.md)<br>[Partitioning the 2793 exterior vertices](papers/102.md) | [中文](saturation-exterior/papers/Exterior_ZH.pdf) · [EN](saturation-exterior/papers/Exterior_EN.pdf) | [Lean](saturation-exterior/ExteriorMain.lean) · [ZIP](saturation-exterior/Exterior_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/c131407d37e7903bd4d376e2c6508de42951830f/saturation-exterior) |
 
 ## 核验范围与署名 · Scope and authorship
 
