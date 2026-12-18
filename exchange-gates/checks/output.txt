@@ -1,0 +1,1 @@
+degree seven deletions over two-step walks [(7, 21000)]
