@@ -1,0 +1,6 @@
+k=2 labeled arrays=1 accepted=1
+k=3 labeled arrays=8 accepted=4
+k=4 labeled arrays=46656 accepted=0
+k=7 Hoffman-Singleton roots accepted=50
+k=7 one-matching transpositions rejected=315
+k=57 counts only, full=5005056 reduced=4827900 omitted=177156
