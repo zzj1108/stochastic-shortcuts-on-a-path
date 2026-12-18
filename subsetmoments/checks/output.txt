@@ -1,0 +1,9 @@
+k=2 tested 32 subsets, repeated samples allowed at k=7
+k=3 tested 1024 subsets, repeated samples allowed at k=7
+k=7 tested 510 subsets, repeated samples allowed at k=7
+s=399 basic=17501..22750 rounded=17527..22746
+s=400 basic=17539..22800 rounded=17567..22800
+s=401 basic=17577..22848 rounded=17607..22844
+s=450 basic=19385..25200 rounded=19400..25200
+s=1625 basic=40625..52812 rounded=40625..52758
+k=57 checked all 3251 sizes at both rounded endpoints and their exterior neighbors
