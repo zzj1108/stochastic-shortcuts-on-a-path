@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 97 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 98 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -171,7 +171,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 89 | [从中心还能继续延伸的紧交换](papers/89.md)<br>[Tight neighbors admitting a further step](papers/89.md) | [中文](trade-ceiling/papers/Ceiling_ZH.pdf) · [EN](trade-ceiling/papers/Ceiling_EN.pdf) | [Lean](trade-ceiling/CeilingMain.lean) · [ZIP](trade-ceiling/Ceiling_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/1b4e239b12bdb3128bb29f6e736908b5b16ba3f6/trade-ceiling) |
 | 90 | [紧交换森林的分量规模上界](papers/90.md)<br>[A size bound for components of the tight exchange forest](papers/90.md) | [中文](trade-bridge/papers/Bridge_ZH.pdf) · [EN](trade-bridge/papers/Bridge_EN.pdf) | [Lean](trade-bridge/BridgeMain.lean) · [ZIP](trade-bridge/Bridge_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/52dbf8e4ccd3efec47f4a03b1b7d3e6e2b346de7/trade-bridge) |
 
-## 91–97　四步路径与分支计数 · Four-step paths and branching bounds
+## 91–98　四步路径与分支计数 · Four-step paths and branching bounds
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
@@ -182,6 +182,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 95 | [两步延伸迫使所有紧邻集共同删除一点](papers/95.md)<br>[A two-step extension forces a common deletion](papers/95.md) | [中文](exchange-gates/papers/Gates_ZH.pdf) · [EN](exchange-gates/papers/Gates_EN.pdf) | [Lean](exchange-gates/GatesMain.lean) · [ZIP](exchange-gates/Gates_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/338554b260939741bf43bd9973caa65244c29266/exchange-gates) |
 | 96 | [紧交换图中高度数顶点不能相邻](papers/96.md)<br>[High-degree vertices cannot be adjacent in the tight exchange graph](papers/96.md) | [中文](exchange-blocks/papers/Blocks_ZH.pdf) · [EN](exchange-blocks/papers/Blocks_EN.pdf) | [Lean](exchange-blocks/BlocksMain.lean) · [ZIP](exchange-blocks/Blocks_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/e05799c552c240309d04f684a42c09a3b6e442a2/exchange-blocks) |
 | 97 | [共同删除点邻域中的八点块](papers/97.md)<br>[Eight-point blocks around a common deletion](papers/97.md) | [中文](exchange-branch/papers/Branch_ZH.pdf) · [EN](exchange-branch/papers/Branch_EN.pdf) | [Lean](exchange-branch/BranchMain.lean) · [ZIP](exchange-branch/Branch_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/0e25e11fb1346938073244cdf6f16f97543dd0e1/exchange-branch) |
+| 98 | [五十六个八点块的唯一补块](papers/98.md)<br>[The unique missing block among 56 eight-point blocks](papers/98.md) | [中文](exchange-crossings/papers/Crossings_ZH.pdf) · [EN](exchange-crossings/papers/Crossings_EN.pdf) | [Lean](exchange-crossings/CrossingsMain.lean) · [ZIP](exchange-crossings/Crossings_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/aa70157b5b0802d02a8865007c282a1ff8b903e1/exchange-crossings) |
 
 ## 核验范围与署名 · Scope and authorship
 
