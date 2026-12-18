@@ -1,0 +1,11 @@
+Exterior count and moments: 2852 130 244
+All two-moment histograms: 166039
+Nonnegative histograms: 667
+Nonnegative after two-layer inequalities, no 8: 1
+Nonnegative after two-layer inequalities, with 8: 2
+After applying the 399-completion theorem, by exterior hits: {0: 2, 6: 1, 7: 112, 8: 2737}
+With free vertex and negative, ruled out by completion: 4
+No free vertex and a negative entry after local inequalities: 184
+Range of counts above eight: 26 57
+Union of allowed exterior hits in these histograms: [1, 5, 6, 7, 8, 9, 10, 13]
+These are arithmetic candidates. Graph realizability is not tested.
