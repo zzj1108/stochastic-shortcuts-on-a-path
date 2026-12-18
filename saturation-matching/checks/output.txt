@@ -1,0 +1,1 @@
+42000 exterior vertices, three eligible target lines each
