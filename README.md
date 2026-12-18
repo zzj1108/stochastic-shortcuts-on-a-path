@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 61 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 62 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 51–60 篇 · 摩尔图**　[第 51 篇](papers/51.md)介绍根分支与匹配。[第 55 篇](papers/55.md)研究独立集能否唯一扩充。[第 59 篇](papers/59.md)排除相容的非平凡等分块，[第 60 篇](papers/60.md)进一步给出失配分支对数的下界。有关 57 度摩尔图的结论均保留存在前提。
 
@@ -122,11 +122,12 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 59 | [57 度摩尔图不存在相容的非平凡分支分块](papers/59.md)<br>[No nontrivial compatible branch partitions in a degree-57 Moore graph](papers/59.md) | [中文](branchparity/papers/Parity_ZH.pdf) · [EN](branchparity/papers/Parity_EN.pdf) | [Lean](branchparity/ParityMain.lean) · [ZIP](branchparity/Parity_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/2696bb3266b54354e4e411fdbf3567e79b0c4149/branchparity) |
 | 60 | [57 度摩尔图分支分块的局部失配下界](papers/60.md)<br>[Local bounds on incompatible branch partitions in degree-57 Moore graphs](papers/60.md) | [中文](branchobstruction/papers/Obstruction_ZH.pdf) · [EN](branchobstruction/papers/Obstruction_EN.pdf) | [Lean](branchobstruction/ObstructionMain.lean) · [ZIP](branchobstruction/Obstruction_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/f79d75ef9a539da82d87594cbb0c7748aa8529b5/branchobstruction) |
 
-## 61　分支失配与极值结构 · Branch mismatches and extremal structures
+## 61–62　分支失配与极值结构 · Branch mismatches and extremal structures
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
 | 61 | [57 度摩尔图的分块平均与失配下界](papers/61.md)<br>[Averaging over blocks and mismatch bounds in degree-57 Moore graphs](papers/61.md) | [中文](columnaverage/papers/Average_ZH.pdf) · [EN](columnaverage/papers/Average_EN.pdf) | [Lean](columnaverage/AverageMain.lean) · [ZIP](columnaverage/Average_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/29dbacc5c24b8c4b9e3c53865765144a50d5cee5/columnaverage) |
+| 62 | [分支路线表中的平衡回路与分块缺额](papers/62.md)<br>[Balanced circuits and block deficits in branch route tables](papers/62.md) | [中文](routeincidence/papers/Route_ZH.pdf) · [EN](routeincidence/papers/Route_EN.pdf) | [Lean](routeincidence/RouteMain.lean) · [ZIP](routeincidence/Route_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/32ca71fcb7715d8cff78948a16bacd4f29728e66/routeincidence) |
 
 ## 核验范围与署名 · Scope and authorship
 
