@@ -1,0 +1,4 @@
+Cycle and tails checked against BFS for every chord on n = 3,...,20.
+n, legal chords, ordered sum, minimizers: 1000 498501 195675468 [(206, 792), (207, 793)]
+Minimum scaled distance at s=1: 48918867/250000000
+Pair (206, 792) (100, 900) mean 50803459/225000000 gap 67764787/2250000000 guaranteed 2/675
