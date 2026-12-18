@@ -1,0 +1,2 @@
+455 rate vectors including zero budget, 37 concentrated, 5 balanced
+1365 exact permutation identities on three layouts. Bounds on optimal values are proved in Lean.
