@@ -1,0 +1,11 @@
+name = "stochasticSpectrum"
+defaultTargets = ["PressureMain"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "PressureMain"
+roots = ["Arithmetic60", "AverageMain", "BalanceMain", "Block61", "BranchesMain", "Column61", "DefectMain", "Endpoint70", "EnergyMain", "FaultMain", "Leaves70", "Local60", "ObstructionMain", "OppositeMain", "ParityMain", "PressureMain", "Propagation60", "ResponseMain", "RouteMain", "SaturationMain", "Shortcuts", "StabilityMain", "Support60", "Tight70", "Trace58"]
