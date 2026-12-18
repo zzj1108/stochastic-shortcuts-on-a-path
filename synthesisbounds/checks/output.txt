@@ -1,0 +1,4 @@
+363 square budget 152097 slope bound 152097 rounded minimum at split 152097
+364 square budget 152880 slope bound 152944 rounded minimum at split 152944
+400 square budget 182400 slope bound 183436 rounded minimum at split 184276
+100 smaller bases checked
