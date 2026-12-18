@@ -1,0 +1,11 @@
+k=7 Hoffman-Singleton graph, selected systems from Paper 68
+50 roots per b. One system per type and root. No enumeration of all splits.
+free: consecutive blocks separately in each sorted branch
+direct: transport from the least branch index
+altered: change the greatest branch index to its first different partition
+k=7 b=2 systems=150 matrix_entries=375000 nonzero_entries=63264 unordered_failures=1977 expansions=31632
+unordered failures by type: [('altered', 577), ('direct', 450), ('free', 950)]
+Opposite directions 57960
+k=7 b=3 systems=150 matrix_entries=375000 nonzero_entries=39440 unordered_failures=1750 expansions=19720
+unordered failures by type: [('altered', 580), ('direct', 400), ('free', 770)]
+Opposite directions 26160
