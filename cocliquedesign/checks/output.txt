@@ -1,0 +1,4 @@
+degree 3, cocliques of size 4 = 5
+per coclique: 4 pencils, 4 nonpencil packings, overlap frequencies ((1, 4),)
+degree 7, cocliques of size 15 = 100
+per coclique: 15 pencils, 15 nonpencil packings, overlap frequencies ((0, 7), (3, 35), (5, 42), (8, 15))
