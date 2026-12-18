@@ -6,9 +6,9 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 32 working papers study how the optimum changes with availability and when a layout can lose and regain first place.
+Where should shortcuts be placed before we know which will open? These 33 working papers study how the optimum changes with availability and when a layout can lose and regain first place.
 
-**阅读建议**　首次了解回归现象可从 [第 4 篇的 18 点例子](papers/04.md) 读起。[第 18 篇](papers/18.md) 给出开通概率为 1/4 时的完整分类。[第 20 篇](papers/20.md) 研究哪些回归可以排除。[第 21 篇](papers/21.md) 给出高开通概率下的回归起点和切换次数上界。[第 22 篇](papers/22.md) 说明怎样只换一条边就排除一类布局。[第 23 篇](papers/23.md) 证明了对所有正开通概率，四个端点能分开多远。[第 24 篇](papers/24.md)给出限制端点间距所付出的精确首项代价。[第 25 篇](papers/25.md)说明为什么最优三点布局重复较长边。[第 26 篇](papers/26.md)解决三次容差在临界等号处的判定。[第 27 篇](papers/27.md)判定最优间距二阶边界处的等号。[第 28 篇](papers/28.md) 给出收敛的最优布局算法、任意有限阶近似和四阶间距系数。[第 29 篇](papers/29.md) 给出绝对收敛的端点级数、显式误差界和共端点布局稳定性。[第 30 篇](papers/30.md) 把共端点最优分支延伸到 1/4，并证明两族最优值在交点不可导。[第 31 篇](papers/31.md) 确定共端点布局最后一次全局最优的概率，给出切换附近的完整分类。[第 32 篇](papers/32.md) 允许三条开通概率不同，证明何时可以排除所有共端点布局。
+**阅读建议**　首次了解回归现象可从 [第 4 篇的 18 点例子](papers/04.md) 读起。[第 18 篇](papers/18.md) 给出开通概率为 1/4 时的完整分类。[第 20 篇](papers/20.md) 研究哪些回归可以排除。[第 21 篇](papers/21.md) 给出高开通概率下的回归起点和切换次数上界。[第 22 篇](papers/22.md) 说明怎样只换一条边就排除一类布局。[第 23 篇](papers/23.md) 证明了对所有正开通概率，四个端点能分开多远。[第 24 篇](papers/24.md)给出限制端点间距所付出的精确首项代价。[第 25 篇](papers/25.md)说明为什么最优三点布局重复较长边。[第 26 篇](papers/26.md)解决三次容差在临界等号处的判定。[第 27 篇](papers/27.md)判定最优间距二阶边界处的等号。[第 28 篇](papers/28.md) 给出收敛的最优布局算法、任意有限阶近似和四阶间距系数。[第 29 篇](papers/29.md) 给出绝对收敛的端点级数、显式误差界和共端点布局稳定性。[第 30 篇](papers/30.md) 把共端点最优分支延伸到 1/4，并证明两族最优值在交点不可导。[第 31 篇](papers/31.md) 确定共端点布局最后一次全局最优的概率，给出切换附近的完整分类。[第 32 篇](papers/32.md) 允许三条开通概率不同，证明何时可以排除所有共端点布局。[第 33 篇](papers/33.md) 在四分之一附近完整分类三条概率可各自变化时的最优布局，并确定最优值的不可微边界。
 
 点击标题可查看摘要、主要结论、证明、核验日志和引用信息。第 1 篇为双语合订本。其余各篇提供中英文分册。
 
@@ -42,7 +42,7 @@ Select a title for the results, formalization scope, proof sources and citation.
 | 12 | [三条随机捷径的精确共端点结构与二阶渐近展开](papers/12.md)<br>[Exact endpoint sharing and second-order asymptotics for three stochastic shortcuts](papers/12.md) | [中文](joint/papers/Joint_ZH.pdf) · [EN](joint/papers/Joint_EN.pdf) | [Lean](joint/JointMain.lean) · [ZIP](joint/Joint_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-12-v1) |
 | 13 | [三条随机捷径的共端点结构何时失效？](papers/13.md)<br>[When do three stochastic shortcuts lose their common endpoint?](papers/13.md) | [中文](hubgap/papers/Hub_ZH.pdf) · [EN](hubgap/papers/Hub_EN.pdf) | [Lean](hubgap/HubMain.lean) · [ZIP](hubgap/Hub_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases/tag/paper-13-v1) |
 
-## 14–32　对称性与全局最优布局 · Symmetry and global minimizers
+## 14–33　对称性与全局最优布局 · Symmetry and global minimizers
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
@@ -65,6 +65,7 @@ Select a title for the results, formalization scope, proof sources and citation.
 | 30 | [三条随机捷径的共端点最优分支与两类布局切换处的折点](papers/30.md)<br>[The optimal hub branch and a corner at a two-family switch for three stochastic shortcuts](papers/30.md) | [中文](continuation/papers/Continuation_ZH.pdf) · [EN](continuation/papers/Continuation_EN.pdf) | [Lean](continuation/ContinuationMain.lean) · [ZIP](continuation/Continuation_Lean4.zip) | [v1.1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/5de6106d445ced1c79038fdbe014b5e81df25349/continuation) |
 | 31 | [三条随机捷径的最后共端点最优概率与全局相变](papers/31.md)<br>[The last optimal hub probability and a global transition for three stochastic shortcuts](papers/31.md) | [中文](transition/papers/Transition_ZH.pdf) · [EN](transition/papers/Transition_EN.pdf) | [数值复算](transition/checks/solve.py) · [Lean 包未齐](transition/README.md) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/3663fa0fa55a5a60d46a376419d5538947007cb9/transition) |
 | 32 | [三条随机捷径的概率差异与共端点布局的排除](papers/32.md)<br>[When unequal opening probabilities rule out every hub on a path](papers/32.md) | [中文](straddle/papers/Straddle_ZH.pdf) · [EN](straddle/papers/Straddle_EN.pdf) | [Lean](straddle/StraddleMain.lean) · [ZIP](straddle/Straddle_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/ad040b7cc9f683b4eaca296ee1875ae9ca69cc36/straddle) |
+| 33 | [开通概率接近四分之一时三条随机捷径的最优布局与不可微边界](papers/33.md)<br>[Optimal layouts and tie planes for three stochastic shortcuts near one-quarter availability](papers/33.md) | [中文](chambers/papers/Chambers_ZH.pdf) · [EN](chambers/papers/Chambers_EN.pdf) | [Lean](chambers/ChambersMain.lean) · [ZIP](chambers/Chambers_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/8821351963017d0b7b83decac0f1a7f3904323f3/chambers) |
 
 ## 核验范围与署名 · Scope and authorship
 
