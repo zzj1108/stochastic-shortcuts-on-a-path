@@ -1,0 +1,1 @@
+degree seven, (groups, alternatives per point) [((7, 2), 1500)]
