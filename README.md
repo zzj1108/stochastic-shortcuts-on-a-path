@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 50 working papers study changes in optimal layouts, returns to first place and the effect of edge failures on graph distances.
+Where should shortcuts be placed before we know which will open? These 51 working papers study changes in optimal layouts, returns to first place the effects of edge failures and the structural constraints on Moore graphs.
 
 **阅读建议**　首次了解回归现象可从 [第 4 篇的 18 点例子](papers/04.md) 读起。[第 18 篇](papers/18.md) 给出开通概率为 1/4 时的完整分类。[第 20 篇](papers/20.md) 研究哪些回归可以排除。[第 21 篇](papers/21.md) 给出高开通概率下的回归起点和切换次数上界。[第 22 篇](papers/22.md) 说明怎样只换一条边就排除一类布局。[第 23 篇](papers/23.md) 证明了对所有正开通概率，四个端点能分开多远。[第 24 篇](papers/24.md)给出限制端点间距所付出的精确首项代价。[第 25 篇](papers/25.md)说明为什么最优三点布局重复较长边。[第 26 篇](papers/26.md)解决三次容差在临界等号处的判定。[第 27 篇](papers/27.md)判定最优间距二阶边界处的等号。[第 28 篇](papers/28.md) 给出收敛的最优布局算法、任意有限阶近似和四阶间距系数。[第 29 篇](papers/29.md) 给出绝对收敛的端点级数、显式误差界和共端点布局稳定性。[第 30 篇](papers/30.md) 把共端点最优分支延伸到 1/4，并证明两族最优值在交点不可导。[第 31 篇](papers/31.md) 确定共端点布局最后一次全局最优的概率，给出切换附近的完整分类。[第 32 篇](papers/32.md) 允许三条开通概率不同，证明何时可以排除所有共端点布局。[第 33 篇](papers/33.md) 在四分之一附近完整分类三条概率可各自变化时的最优布局，并确定最优值的不可微边界。[第 34 篇](papers/34.md) 把分类延伸至 0.24 至 0.26 的整个等概率区间附近。[第 35 篇](papers/35.md) 解决概率总和不超过 1 时的全局分配极值问题。
 
@@ -102,6 +102,12 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 48 | [摩尔图随机边故障的最优预算分配](papers/48.md)<br>[Optimal failure budgets for two-step access in Moore graphs](papers/48.md) | [中文](failures/papers/Failures_ZH.pdf) · [EN](failures/papers/Failures_EN.pdf) | [Lean](failures/FailuresMain.lean) · [ZIP](failures/Failures_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/f8d6d763ca2dcc65fd78d18265559274fface546/failures) |
 | 49 | [摩尔图匹配故障下的全距离分布](papers/49.md)<br>[Distance distributions after matching failures in Moore graphs](papers/49.md) | [中文](matchingloss/papers/Matching_ZH.pdf) · [EN](matchingloss/papers/Matching_EN.pdf) | [Lean](matchingloss/MatchingMain.lean) · [ZIP](matchingloss/Matching_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/6513a6d38f04ed1093bb91b68ff17dbe71ac504d/matchingloss) |
 | 50 | [摩尔图的距离增量极值与双边故障重构](papers/50.md)<br>[Distance sums and reconstruction from edge failures in Moore graphs](papers/50.md) | [中文](shock/papers/Shock_ZH.pdf) · [EN](shock/papers/Shock_EN.pdf) | [Lean](shock/ShockMain.lean) · [ZIP](shock/Shock_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/11c987238672f307a9e9ac2d7c0fe1a738a22dde/shock) |
+
+## 51　摩尔图的结构约束 · Structural constraints on Moore graphs
+
+| 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
+| --- | --- | --- | --- | --- |
+| 51 | [摩尔图的根分支与分支间的完美匹配](papers/51.md)<br>[Root branches and perfect matchings in Moore graphs](papers/51.md) | [中文](rootbranches/papers/Branches_ZH.pdf) · [EN](rootbranches/papers/Branches_EN.pdf) | [Lean](rootbranches/BranchesMain.lean) · [ZIP](rootbranches/Branches_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/eb1b3b813cd9055b9981f1d23ca9b936e9e5d660/rootbranches) |
 
 ## 核验范围与署名 · Scope and authorship
 
