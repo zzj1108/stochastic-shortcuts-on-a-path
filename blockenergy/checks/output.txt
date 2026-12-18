@@ -1,0 +1,14 @@
+k=7 b=2 roots=50
+matrix sample: matrix_cases=150 active_branches=1000 equality_branches=50 positive_entries=31632 saturated_entries=400
+exhaustive: transported=3500 marked_(s,g)=(4,2): 0 marked_(s,g)=(7,1): 189000
+k=7 b=3 roots=50
+matrix sample: matrix_cases=150 active_branches=1000 equality_branches=50 positive_entries=19720 saturated_entries=260
+exhaustive: transported=5250 marked_(s,g)=(4,2): 0 marked_(s,g)=(7,1): 441000
+k=57: pair lower bounds from averaging and s>=10, then also g*(s-1)>=56
+b d old new old_if_s<57 new_if_s<57 minimizing_(s,g)_if_s<57 equality_(s,g)
+2 28 25 29 25 30 [(15, 4)] [(15, 4), (57, 1)]
+4 14 29 29 30 33 [(11, 6)] [(57, 1)]
+7 8 29 29 40 40 [(10, 8)] [(57, 1)]
+8 7 29 29 45 45 [(10, 9)] [(57, 1)]
+14 4 29 29 54 54 [(54, 2)] [(57, 1)]
+28 2 29 29 56 56 [(56, 2)] [(57, 1)]
