@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 41 working papers study how the optimum changes with availability and when a layout can lose and regain first place.
+Where should shortcuts be placed before we know which will open? These 42 working papers study how the optimum changes with availability and when a layout can lose and regain first place.
 
 **阅读建议**　首次了解回归现象可从 [第 4 篇的 18 点例子](papers/04.md) 读起。[第 18 篇](papers/18.md) 给出开通概率为 1/4 时的完整分类。[第 20 篇](papers/20.md) 研究哪些回归可以排除。[第 21 篇](papers/21.md) 给出高开通概率下的回归起点和切换次数上界。[第 22 篇](papers/22.md) 说明怎样只换一条边就排除一类布局。[第 23 篇](papers/23.md) 证明了对所有正开通概率，四个端点能分开多远。[第 24 篇](papers/24.md)给出限制端点间距所付出的精确首项代价。[第 25 篇](papers/25.md)说明为什么最优三点布局重复较长边。[第 26 篇](papers/26.md)解决三次容差在临界等号处的判定。[第 27 篇](papers/27.md)判定最优间距二阶边界处的等号。[第 28 篇](papers/28.md) 给出收敛的最优布局算法、任意有限阶近似和四阶间距系数。[第 29 篇](papers/29.md) 给出绝对收敛的端点级数、显式误差界和共端点布局稳定性。[第 30 篇](papers/30.md) 把共端点最优分支延伸到 1/4，并证明两族最优值在交点不可导。[第 31 篇](papers/31.md) 确定共端点布局最后一次全局最优的概率，给出切换附近的完整分类。[第 32 篇](papers/32.md) 允许三条开通概率不同，证明何时可以排除所有共端点布局。[第 33 篇](papers/33.md) 在四分之一附近完整分类三条概率可各自变化时的最优布局，并确定最优值的不可微边界。[第 34 篇](papers/34.md) 把分类延伸至 0.24 至 0.26 的整个等概率区间附近。[第 35 篇](papers/35.md) 解决概率总和不超过 1 时的全局分配极值问题。
 
@@ -83,11 +83,12 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 39 | [允许相关开通时随机捷径的最优联合分布](papers/39.md)<br>[Optimal joint activation laws for stochastic shortcuts](papers/39.md) | [中文](coupling/papers/Coupling_ZH.pdf) · [EN](coupling/papers/Coupling_EN.pdf) | [Lean](coupling/CouplingMain.lean) · [ZIP](coupling/Coupling_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/f6f93b578ed2c5f31e87f0bb861068258b645b91/coupling) |
 | 40 | [有限路径上任意条随机捷径的精确预算最优性](papers/40.md)<br>[Exact budget optimization for stochastic shortcuts on finite paths](papers/40.md) | [中文](finitebudget/papers/FiniteBudget_ZH.pdf) · [EN](finitebudget/papers/FiniteBudget_EN.pdf) | [Lean](finitebudget/FiniteBudgetMain.lean) · [ZIP](finitebudget/FiniteBudget_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/828363aff4ce4667b0df3b128702b8cdac66c4a1/finitebudget) |
 
-## 41　路径上的统一估计 · Uniform estimates on paths
+## 41–42　路径上的统一估计 · Uniform estimates on paths
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
 | 41 | [有限路径的预算集中与百点充分界](papers/41.md)<br>[A hundred-vertex bound for budget concentration on paths](papers/41.md) | [中文](meshbound/papers/Mesh_ZH.pdf) · [EN](meshbound/papers/Mesh_EN.pdf) | [Lean](meshbound/MeshMain.lean) · [ZIP](meshbound/Mesh_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/945c773ddfa05776a5434fd98e24bb25f7533170/meshbound) |
+| 42 | [独立随机捷径的概率与位置联合稳定性](papers/42.md)<br>[Joint stability of rates and positions for independent shortcuts](papers/42.md) | [中文](jointstability/papers/Stability_ZH.pdf) · [EN](jointstability/papers/Stability_EN.pdf) | [Lean](jointstability/StabilityMain.lean) · [ZIP](jointstability/Stability_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/5a1eaea0a831ed525185f7cb175fc81d4312a2fe/jointstability) |
 
 ## 核验范围与署名 · Scope and authorship
 
