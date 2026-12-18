@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 77 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 78 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -141,7 +141,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 69 | [失配图中的叶点、计数与等号结构](papers/69.md)<br>[Leaves, edge counts and equality in the graph of failed matchings](papers/69.md) | [中文](blockbalance/papers/Balance_ZH.pdf) · [EN](blockbalance/papers/Balance_EN.pdf) | [Lean](blockbalance/BalanceMain.lean) · [ZIP](blockbalance/Balance_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/16dfa9a961c09f7f3b5631ef2425ce760bb3f3d1/blockbalance) |
 | 70 | [57 度摩尔图失配分支对的端点度数与统一下界](papers/70.md)<br>[Endpoint degrees and lower bounds for failed matchings in degree-57 Moore graphs](papers/70.md) | [中文](branchstability/papers/Stability_ZH.pdf) · [EN](branchstability/papers/Stability_EN.pdf) | [Lean](branchstability/StabilityMain.lean) · [ZIP](branchstability/Stability_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/06adc71a880946bd3fc5803cede80c9bdb839820/branchstability) |
 
-## 71–77　失配排除与独立集交换 · Failed matchings and coclique exchanges
+## 71–78　失配排除与独立集交换 · Failed matchings and coclique exchanges
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
@@ -152,6 +152,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 75 | [紧交换图的二分性与距离余数](papers/75.md)<br>[Bipartition and distance residues in the tight exchange graph](papers/75.md) | [中文](intersectiontest/papers/Spectrum_ZH.pdf) · [EN](intersectiontest/papers/Spectrum_EN.pdf) | [Lean](intersectiontest/SpectrumMain.lean) · [ZIP](intersectiontest/Spectrum_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/02abf2f8fd850f9122ea66ea0dc2b5797e4f88d6/intersectiontest) |
 | 76 | [紧交换的配对界与四环排除](papers/76.md)<br>[A matching bound excludes four-cycles of tight exchanges](papers/76.md) | [中文](packingtest/papers/Packing_ZH.pdf) · [EN](packingtest/papers/Packing_EN.pdf) | [Lean](packingtest/PackingMain.lean) · [ZIP](packingtest/Packing_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/136ba320abb66fd4bf41a6f9ffd4e6d072ef7f3f/packingtest) |
 | 77 | [紧交换两侧的整数矩不等式](papers/77.md)<br>[Integer moment inequalities across a tight exchange](papers/77.md) | [中文](facesbound/papers/Faces_ZH.pdf) · [EN](facesbound/papers/Faces_EN.pdf) | [Lean](facesbound/FacesMain.lean) · [ZIP](facesbound/Faces_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/8a2e9e4dafbb311a3b1995b30d41cd2449e0d0fd/facesbound) |
+| 78 | [紧交换图中的距离转移表](papers/78.md)<br>[Distance transitions along tight exchanges](papers/78.md) | [中文](controlsets/papers/Control_ZH.pdf) · [EN](controlsets/papers/Control_EN.pdf) | [Lean](controlsets/ControlMain.lean) · [ZIP](controlsets/Control_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/93fe78b17060c878614fd025e488875714e62cc5/controlsets) |
 
 ## 核验范围与署名 · Scope and authorship
 
