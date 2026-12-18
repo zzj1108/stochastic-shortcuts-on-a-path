@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 82 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 83 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -156,12 +156,13 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 79 | [不折返的紧交换至多五步](papers/79.md)<br>[At most five tight exchanges without immediate reversal](papers/79.md) | [中文](sharpdegrees/papers/Sharp_ZH.pdf) · [EN](sharpdegrees/papers/Sharp_EN.pdf) | [Lean](sharpdegrees/SharpMain.lean) · [ZIP](sharpdegrees/Sharp_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/b955509ad2a075759b6a30b0f35d1dd16a28b090/sharpdegrees) |
 | 80 | [紧交换森林的分支上界](papers/80.md)<br>[Branching bounds for the tight exchange forest](papers/80.md) | [中文](synthesisbounds/papers/Synthesis_ZH.pdf) · [EN](synthesisbounds/papers/Synthesis_EN.pdf) | [Lean](synthesisbounds/SynthesisMain.lean) · [ZIP](synthesisbounds/Synthesis_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/e4196fe69ef203fd897b2cfbcee59f77583e6fe1/synthesisbounds) |
 
-## 81–82　紧交换与母图 · Tight exchanges in the ambient graph
+## 81–83　紧交换与母图 · Tight exchanges in the ambient graph
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
 | 81 | [紧交换的公共邻点闭包](papers/81.md)<br>[Closure under common neighbors in tight exchanges](papers/81.md) | [中文](trade-closure/papers/Closure_ZH.pdf) · [EN](trade-closure/papers/Closure_EN.pdf) | [Lean](trade-closure/ClosureMain.lean) · [ZIP](trade-closure/Closure_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/b83352a5a028762616839304efad7ae767b522b2/trade-closure) |
 | 82 | [三步紧交换的外侧交数](papers/82.md)<br>[Outer differences along three tight exchanges](papers/82.md) | [中文](trade-cells/papers/Cells_ZH.pdf) · [EN](trade-cells/papers/Cells_EN.pdf) | [Lean](trade-cells/CellsMain.lean) · [ZIP](trade-cells/Cells_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/ba4278e699ef65829c19a21f9ef2e41eaa155ec8/trade-cells) |
+| 83 | [沿紧交换追踪母图邻点](papers/83.md)<br>[Tracking ambient neighbors along tight exchanges](papers/83.md) | [中文](trade-hinge/papers/Hinge_ZH.pdf) · [EN](trade-hinge/papers/Hinge_EN.pdf) | [Lean](trade-hinge/HingeMain.lean) · [ZIP](trade-hinge/Hinge_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/63e876c390f0e28f670caa7c8b3f4ca3e950a322/trade-hinge) |
 
 ## 核验范围与署名 · Scope and authorship
 
