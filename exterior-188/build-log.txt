@@ -1,0 +1,4 @@
+Lean 4.19.0 · lean Main.lean
+'Exterior188.transfer' depends on axioms: [propext, Quot.sound]
+'Exterior188.gram' depends on axioms: [propext, Quot.sound]
+'Exterior188.minimal' depends on axioms: [propext, Quot.sound]
