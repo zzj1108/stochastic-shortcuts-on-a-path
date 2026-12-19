@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 121 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 122 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -216,11 +216,12 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 119 | [满基线的共点性与八线界](papers/119.md)<br>[Concurrency and an eight-line bound for full bases](papers/119.md) | [中文](compatibility-pencilcap/papers/PencilCap_ZH.pdf) · [EN](compatibility-pencilcap/papers/PencilCap_EN.pdf) | [Lean](compatibility-pencilcap/PencilCapMain.lean) · [ZIP](compatibility-pencilcap/PencilCap_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/e13bc0db1bedbb0285d43dbf7ed788c64b1cac3d/compatibility-pencilcap) |
 | 120 | [坐标条件下的 408 与 441 两层上界](papers/120.md)<br>[Bounds of 408 and 441 under a coordinate hypothesis](papers/120.md) | [中文](compatibility-finalbound/papers/FinalBound_ZH.pdf) · [EN](compatibility-finalbound/papers/FinalBound_EN.pdf) | [Lean](compatibility-finalbound/FinalBoundMain.lean) · [ZIP](compatibility-finalbound/FinalBound_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/1cd4cdfe6a45ebcbb5c7f0e06ebe3f361215bbe3/compatibility-finalbound) |
 
-## 121　无坐标计数与分支补全 · Incidence bounds and arm completion
+## 121–122　无坐标计数与分支补全 · Incidence bounds and arm completion
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
 | 121 | [共同加入一点的八行平衡式](papers/121.md)<br>[An eight-row balance law for a common addition](papers/121.md) | [中文](incidence-balance/papers/Balance_ZH.pdf) · [EN](incidence-balance/papers/Balance_EN.pdf) | [Lean](incidence-balance/BalanceMain.lean) · [ZIP](incidence-balance/Balance_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/5517e6e941b1309b324b4e71a3215ffe08b7b26e/incidence-balance) |
+| 122 | [七行剩余量的非负性与刚性](papers/122.md)<br>[Nonnegativity and rigidity of the seven-row residual](papers/122.md) | [中文](incidence-residual/papers/Residual_ZH.pdf) · [EN](incidence-residual/papers/Residual_EN.pdf) | [Lean](incidence-residual/ResidualMain.lean) · [ZIP](incidence-residual/Residual_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/b9dc3a635c2827b84421c07bacecdaa079364271/incidence-residual) |
 
 ## 核验范围与署名 · Scope and authorship
 
