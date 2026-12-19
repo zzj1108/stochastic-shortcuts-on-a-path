@@ -1,0 +1,2 @@
+Lean 4.19.0 · lean Main.lean
+'Exterior195.noTrace' depends on axioms: [propext, Quot.sound]
