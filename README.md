@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 183 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 184 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -301,13 +301,14 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 179 | [反向点面替换精确恢复原图](papers/179.md)<br>[Exact recovery by reverse plane replacement](papers/179.md) | [中文](geometry-newdegree/papers/NewDegree_ZH.pdf) · [EN](geometry-newdegree/papers/NewDegree_EN.pdf) | [Lean](geometry-newdegree/NewDegreeMain.lean) · [ZIP](geometry-newdegree/NewDegree_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/be231564c7c46beab54ffe352672fd19ce869dfe/geometry-newdegree) |
 | 180 | [401 取等与固定外部图的补全唯一性](papers/180.md)<br>[Equality at 401 and uniqueness of exterior completion](papers/180.md) | [中文](geometry-synthesisfinal/papers/SynthesisFinal_ZH.pdf) · [EN](geometry-synthesisfinal/papers/SynthesisFinal_EN.pdf) | [Lean](geometry-synthesisfinal/SynthesisFinalMain.lean) · [ZIP](geometry-synthesisfinal/SynthesisFinal_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/561cefe1e635213c00b18b38a196ae28e25e41d8/geometry-synthesisfinal) |
 
-## 181–183　外部图与补全的代数约束 · Exterior graph and completion constraints
+## 181–184　外部图与补全的代数约束 · Exterior graph and completion constraints
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
 | 181 | [外部图的两步邻域与 448 个剩余点](papers/181.md)<br>[Two-step neighborhoods and 448 residual vertices](papers/181.md) | [中文](algebra-shell/papers/Shell_ZH.pdf) · [EN](algebra-shell/papers/Shell_EN.pdf) | [Lean](algebra-shell/ShellMain.lean) · [ZIP](algebra-shell/Shell_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/79b74026230127b0716df764ebd6ef049ad7f394/algebra-shell) |
 | 182 | [中心邻域矩阵与 56 倍内积](papers/182.md)<br>[The central Gram matrix and the factor 56](papers/182.md) | [中文](algebra-blocksgram/papers/BlocksGram_ZH.pdf) · [EN](algebra-blocksgram/papers/BlocksGram_EN.pdf) | [Lean](algebra-blocksgram/BlocksGramMain.lean) · [ZIP](algebra-blocksgram/BlocksGram_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/14c78bc5bf0c7624a8682882a957dc08f8de9695/algebra-blocksgram) |
 | 183 | [中心关联与外部邻接的传递恒等式](papers/183.md)<br>[Transfer between incidence and exterior adjacency](papers/183.md) | [中文](algebra-transfermap/papers/TransferMap_ZH.pdf) · [EN](algebra-transfermap/papers/TransferMap_EN.pdf) | [Lean](algebra-transfermap/TransferMapMain.lean) · [ZIP](algebra-transfermap/TransferMap_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/1c822f9191106a4d4a0bde5336a7b90525b59622/algebra-transfermap) |
+| 184 | [外部邻接唯一确定列 Gram 矩阵](papers/184.md)<br>[Exterior adjacency determines the column Gram matrix](papers/184.md) | [中文](algebra-collision/papers/Collision_ZH.pdf) · [EN](algebra-collision/papers/Collision_EN.pdf) | [Lean](algebra-collision/CollisionMain.lean) · [ZIP](algebra-collision/Collision_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/9cd10b642ab873870fff44f577bca63c616f0bdd/algebra-collision) |
 
 ## 核验范围与署名 · Scope and authorship
 
