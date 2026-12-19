@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 156 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 157 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -261,7 +261,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 149 | [超过 401 个成员时的中心结构](papers/149.md)<br>[The center of a family larger than 401](papers/149.md) | [中文](lifting-layers/papers/Layers_ZH.pdf) · [EN](lifting-layers/papers/Layers_EN.pdf) | [Lean](lifting-layers/LayersMain.lean) · [ZIP](lifting-layers/Layers_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/37af677a5af407d6607f0a7670615ecb149f398f/lifting-layers) |
 | 150 | [57 度摩尔图中紧交换分量的 401 上界](papers/150.md)<br>[A bound of 401 for tight exchange components in degree-57 Moore graphs](papers/150.md) | [中文](lifting-summit/papers/Summit_ZH.pdf) · [EN](lifting-summit/papers/Summit_EN.pdf) | [Lean](lifting-summit/SummitMain.lean) · [ZIP](lifting-summit/Summit_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/69f2c784103115ec96027f1fadb83438147477e5/lifting-summit) |
 
-## 151–156　极值分量与补全障碍 · Extremal components and completion obstructions
+## 151–157　极值分量与补全障碍 · Extremal components and completion obstructions
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
@@ -271,6 +271,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 154 | [饱和星心的删点平面与三点唯一性](papers/154.md)<br>[Deletion planes and triple uniqueness at a saturated hub](papers/154.md) | [中文](extreme-projective/papers/Projective_ZH.pdf) · [EN](extreme-projective/papers/Projective_EN.pdf) | [Lean](extreme-projective/ProjectiveMain.lean) · [ZIP](extreme-projective/Projective_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/2ac915e8c79793b28004edb9872d381292fcb1d5/extreme-projective) |
 | 155 | [由外部点的投影重建饱和星心](papers/155.md)<br>[Reconstructing a saturated hub from exterior projections](papers/155.md) | [中文](extreme-spreads/papers/Spreads_ZH.pdf) · [EN](extreme-spreads/papers/Spreads_EN.pdf) | [Lean](extreme-spreads/SpreadsMain.lean) · [ZIP](extreme-spreads/Spreads_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/e9e686165f53745301c8a722c975eab974969371/extreme-spreads) |
 | 156 | [奇数行和迫使 48 个共同删点邻集补全](papers/156.md)<br>[An odd row sum forces completion at size 48](papers/156.md) | [中文](extreme-parity/papers/Parity_ZH.pdf) · [EN](extreme-parity/papers/Parity_EN.pdf) | [Lean](extreme-parity/ParityMain.lean) · [ZIP](extreme-parity/Parity_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/ee8858f57e60a06aae780f3920df3d581b8a5249/extreme-parity) |
+| 157 | [大小为 47 时的整数余量障碍](papers/157.md)<br>[An integer obstruction at size 47](papers/157.md) | [中文](extreme-remainder/papers/Remainder_ZH.pdf) · [EN](extreme-remainder/papers/Remainder_EN.pdf) | [Lean](extreme-remainder/RemainderMain.lean) · [ZIP](extreme-remainder/Remainder_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/bcf96bccdb0acc6bfba78ad65c6aa0fdbb21bc75/extreme-remainder) |
 
 ## 核验范围与署名 · Scope and authorship
 
