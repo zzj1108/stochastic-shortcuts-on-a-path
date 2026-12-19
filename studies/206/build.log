@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'parameterCount' does not depend on any axioms
+'noMatching' depends on axioms: [propext, Classical.choice, Quot.sound]
+All deficiencies valid Counter({0: 594, 1: 101, 2: 23, 3: 3})
