@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 203 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 204 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -343,6 +343,7 @@ Papers 187–200 are bilingual research notes. Lean 4.19.0 verifies the stated l
 | 201 | [周期标记的三元组障碍与混合六圈的排除](papers/201.md)<br>[A transversal obstruction on a 21-cycle excludes mixed six-cycles](papers/201.md) | [中文](studies/201/ZH.pdf) · [EN](studies/201/EN.pdf) | [Lean](studies/201/Main.lean) · [ZIP](studies/201/proof.zip) | [v1](studies/201/build.log) |
 | 202 | [七点格的横截分解与 112 点分量的支撑分类](papers/202.md)<br>[Transversal resolutions of seven-point cells and the support of a 112-vertex component](papers/202.md) | [中文](studies/202/ZH.pdf) · [EN](studies/202/EN.pdf) | [Lean](studies/202/Main.lean) · [ZIP](studies/202/proof.zip) | [v1](studies/202/build.log) |
 | 203 | [四个四圈的可实现性与层内判据的极限](papers/203.md)<br>[Realizing four quadrangles and the limits of internal tests](papers/203.md) | [中文](studies/203/ZH.pdf) · [EN](studies/203/EN.pdf) | [Lean](studies/203/Main.lean) · [ZIP](studies/203/proof.zip) | [v1](studies/203/build.log) |
+| 204 | [从 112 点分量重建整个第二层及其邻接检验](papers/204.md)<br>[Recovering the entire second layer from one component of order 112](papers/204.md) | [中文](studies/204/ZH.pdf) · [EN](studies/204/EN.pdf) | [Lean](studies/204/Main.lean) · [ZIP](studies/204/proof.zip) | [v1](studies/204/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
