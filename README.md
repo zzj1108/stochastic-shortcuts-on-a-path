@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 237 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 238 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -393,6 +393,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 235 | [极值截线网格的唯一性与匹配定理](papers/235.md)<br>[A matching theorem for extremal transversal grids](papers/235.md) | [中文](studies/235/ZH.pdf) · [EN](studies/235/EN.pdf) | [Lean](studies/235/Main.lean) · [ZIP](studies/235/proof.zip) | [v1](studies/235/build.log) |
 | 236 | [共轴高密度截线网格的十一上界](papers/236.md)<br>[At most eleven dense transversal grids on a fixed axis](papers/236.md) | [中文](studies/236/ZH.pdf) · [EN](studies/236/EN.pdf) | [Lean](studies/236/Main.lean) · [ZIP](studies/236/proof.zip) | [v1](studies/236/build.log) |
 | 237 | [非均匀截线覆盖下的共轴网格上界](papers/237.md)<br>[Packing grids under nonuniform transversal coverage](papers/237.md) | [中文](studies/237/ZH.pdf) · [EN](studies/237/EN.pdf) | [Lean](studies/237/Main.lean) · [ZIP](studies/237/proof.zip) | [v1](studies/237/build.log) |
+| 238 | [截线覆盖误差的逐点平衡与异常边传播](papers/238.md)<br>[Pointwise balance and propagation of transversal faults](papers/238.md) | [中文](studies/238/ZH.pdf) · [EN](studies/238/EN.pdf) | [Lean](studies/238/Main.lean) · [ZIP](studies/238/proof.zip) | [v1](studies/238/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
