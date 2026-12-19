@@ -1,0 +1,5 @@
+Lean 4.19.0 · lean Main.lean
+'Exterior190.cover' depends on axioms: [propext, Quot.sound]
+'Exterior190.pairCover' depends on axioms: [propext, Quot.sound]
+'Exterior190.full' depends on axioms: [propext, Quot.sound]
+'Exterior190.crossSection' depends on axioms: [propext, Quot.sound]
