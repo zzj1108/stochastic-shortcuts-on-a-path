@@ -1,0 +1,3 @@
+6240 labelled factorizations, 43680 distinguished rows
+Number of permitted triple swaps per distinguished row: [(0, 36960), (1, 6720)]
+Integer bounds checked. No classification of planes used.
