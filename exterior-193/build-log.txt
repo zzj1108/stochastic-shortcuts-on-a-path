@@ -1,0 +1,5 @@
+Lean 4.19.0 · lean Main.lean
+'Exterior193.sq' depends on axioms: [propext, Quot.sound]
+'Exterior193.positive' depends on axioms: [propext, Quot.sound]
+'Exterior193.zeroEnergy' depends on axioms: [propext, Quot.sound]
+'Exterior193.endpoint' depends on axioms: [propext, Quot.sound]
