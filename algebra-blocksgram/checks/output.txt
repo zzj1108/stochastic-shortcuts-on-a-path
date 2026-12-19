@@ -1,0 +1,1 @@
+Both model Gram matrices pass. Degree-57 row sum: 456
