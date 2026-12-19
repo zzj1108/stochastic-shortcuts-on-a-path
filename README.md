@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 136 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 137 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -231,7 +231,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 129 | [六个投影的奇偶障碍](papers/129.md)<br>[A parity obstruction from six projections](papers/129.md) | [中文](incidence-oblique/papers/Oblique_ZH.pdf) · [EN](incidence-oblique/papers/Oblique_EN.pdf) | [Lean](incidence-oblique/ObliqueMain.lean) · [ZIP](incidence-oblique/Oblique_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/5b7b7ab5428619ddc721f71c35ac4ccf38c779ed/incidence-oblique) |
 | 130 | [无坐标的四十九线界与 441 分量界](papers/130.md)<br>[A coordinate-free 49-line bound and the 441 component bound](papers/130.md) | [中文](incidence-reduction/papers/Reduction_ZH.pdf) · [EN](incidence-reduction/papers/Reduction_EN.pdf) | [Lean](incidence-reduction/ReductionMain.lean) · [ZIP](incidence-reduction/Reduction_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/458eac6c4f198b0e82fe787f9dcbf543ebd85a0d/incidence-reduction) |
 
-## 131–136　无坐标投影与等号条件 · Coordinate-free projections and equality conditions
+## 131–137　无坐标投影与等号条件 · Coordinate-free projections and equality conditions
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
@@ -241,6 +241,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 134 | [单个方向见证下的局部投影](papers/134.md)<br>[Local projection from a single direction witness](papers/134.md) | [中文](pencil-localmove/papers/LocalMove_ZH.pdf) · [EN](pencil-localmove/papers/LocalMove_EN.pdf) | [Lean](pencil-localmove/LocalMoveMain.lean) · [ZIP](pencil-localmove/LocalMove_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/95b2eb9b157b3f7cb9a8e3174fe4b3b859c31159/pencil-localmove) |
 | 135 | [借助第三条基线传递分支](papers/135.md)<br>[Relaying an arm through a third line](papers/135.md) | [中文](pencil-relay/papers/Relay_ZH.pdf) · [EN](pencil-relay/papers/Relay_EN.pdf) | [Lean](pencil-relay/RelayMain.lean) · [ZIP](pencil-relay/Relay_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/7ff61b38cffa19f4665d0ddf269e03dc2c74711f/pencil-relay) |
 | 136 | [投影失配与六个可用中心](papers/136.md)<br>[Projection mismatches and six usable centers](papers/136.md) | [中文](pencil-coverage/papers/Coverage_ZH.pdf) · [EN](pencil-coverage/papers/Coverage_EN.pdf) | [Lean](pencil-coverage/CoverageMain.lean) · [ZIP](pencil-coverage/Coverage_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/ca0e69090b6f2b9614615056b9f28d98c7f18dc2/pencil-coverage) |
+| 137 | [两点翻转向整条基线的传播](papers/137.md)<br>[Propagation of reversals from two pivots](papers/137.md) | [中文](pencil-pivot/papers/Pivot_ZH.pdf) · [EN](pencil-pivot/papers/Pivot_EN.pdf) | [Lean](pencil-pivot/PivotMain.lean) · [ZIP](pencil-pivot/Pivot_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/0a3dbcc58730381e5e596b3f6886817f33ede7f6/pencil-pivot) |
 
 ## 核验范围与署名 · Scope and authorship
 
