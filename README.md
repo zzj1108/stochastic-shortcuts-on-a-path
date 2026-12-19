@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 226 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 227 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -382,6 +382,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 224 | [四万七千零四十条边的饱和补全判据](papers/224.md)<br>[A saturation criterion at 47040 edges](papers/224.md) | [中文](studies/224/ZH.pdf) · [EN](studies/224/EN.pdf) | [Lean](studies/224/Main.lean) · [ZIP](studies/224/proof.zip) | [v1](studies/224/build.log) |
 | 225 | [从二十四条已知边恢复邻接行](papers/225.md)<br>[Row recovery from twenty-four known edges](papers/225.md) | [中文](studies/225/ZH.pdf) · [EN](studies/225/EN.pdf) | [Lean](studies/225/Main.lean) · [ZIP](studies/225/proof.zip) | [v1](studies/225/build.log) |
 | 226 | [父组候选容量与同时补全数的整数界](papers/226.md)<br>[Integer bounds on simultaneous fillings from parent choices](papers/226.md) | [中文](studies/226/ZH.pdf) · [EN](studies/226/EN.pdf) | [Lean](studies/226/Main.lean) · [ZIP](studies/226/proof.zip) | [v1](studies/226/build.log) |
+| 227 | [固定边界的整数二次型与不可实现证书](papers/227.md)<br>[Integer quadratic tests for a fixed boundary](papers/227.md) | [中文](studies/227/ZH.pdf) · [EN](studies/227/EN.pdf) | [Lean](studies/227/Main.lean) · [ZIP](studies/227/proof.zip) | [v1](studies/227/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 

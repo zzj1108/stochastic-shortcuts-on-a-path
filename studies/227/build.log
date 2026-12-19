@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Residue.Frame.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Frame.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Frame.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Frame.global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Frame.exactSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Frame.pairBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
