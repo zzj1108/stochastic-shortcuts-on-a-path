@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Residue.Comparison.Pair.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Lists.Code.doubleCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Lists.Code.listBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Lists.Code.continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Lists.Code.integerBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Lists.Code.oddCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
