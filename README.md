@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 161 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 162 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -276,11 +276,12 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 159 | [删点重数的二阶矩与 320 度界](papers/159.md)<br>[Deletion moments and a degree bound of 320 off saturation](papers/159.md) | [中文](extreme-deficiency/papers/Deficiency_ZH.pdf) · [EN](extreme-deficiency/papers/Deficiency_EN.pdf) | [Lean](extreme-deficiency/DeficiencyMain.lean) · [ZIP](extreme-deficiency/Deficiency_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/22b725cc29eba2bfb536420e9c82f1031577d34b/extreme-deficiency) |
 | 160 | [401 分量的原图判据与 399 界的等价条件](papers/160.md)<br>[An intrinsic test for 401 and the exact condition for a 399 bound](papers/160.md) | [中文](extreme-extremal/papers/Extremal_ZH.pdf) · [EN](extreme-extremal/papers/Extremal_EN.pdf) | [Lean](extreme-extremal/ExtremalMain.lean) · [ZIP](extreme-extremal/Extremal_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/b142fa4c52d62cb058ed0cdda41c0008f09b7741/extreme-extremal) |
 
-## 161　关联几何与紧交换 · Incidence geometry and tight exchange
+## 161–162　关联几何与紧交换 · Incidence geometry and tight exchange
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
 | 161 | [任意紧交换中的一或八截面律](papers/161.md)<br>[The one-or-eight section law for a tight exchange](papers/161.md) | [中文](geometry-sections/papers/Sections_ZH.pdf) · [EN](geometry-sections/papers/Sections_EN.pdf) | [Lean](geometry-sections/SectionsMain.lean) · [ZIP](geometry-sections/Sections_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/59579b28584054d1c13e352ab10f5a019a6c3cf0/geometry-sections) |
+| 162 | [封闭的 57 点集自动满足截面律](papers/162.md)<br>[Closed sets of 57 points satisfy the section law](papers/162.md) | [中文](geometry-crossing/papers/Crossing_ZH.pdf) · [EN](geometry-crossing/papers/Crossing_EN.pdf) | [Lean](geometry-crossing/CrossingMain.lean) · [ZIP](geometry-crossing/Crossing_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/6d3e022fc8c111f754205f813f8c3b073e09193e/geometry-crossing) |
 
 ## 核验范围与署名 · Scope and authorship
 
