@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 200 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 201 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -333,6 +333,14 @@ Papers 187–200 are bilingual research notes. Lean 4.19.0 verifies the stated l
 | 198 | [饱和两步匹配与两个六圈的方向刚性](papers/198.md)<br>[Saturated two-step matchings force alignment of six-cycles](papers/198.md) | [中文](exterior-198/ZH.pdf) · [EN](exterior-198/EN.pdf) | [Lean](exterior-198/Main.lean) · [ZIP](exterior-198/Lean.zip) | [v1](exterior-198/README.md) |
 | 199 | [四圈与六圈混合时的九点匹配](papers/199.md)<br>[A nine-vertex constraint for mixed four- and six-cycles](papers/199.md) | [中文](exterior-199/ZH.pdf) · [EN](exterior-199/EN.pdf) | [Lean](exterior-199/Main.lean) · [ZIP](exterior-199/Lean.zip) | [v1](exterior-199/README.md) |
 | 200 | [混合方向迫使二十一圈与七步周期](papers/200.md)<br>[A forced 21-cycle and a seven-step pattern under mixing](papers/200.md) | [中文](exterior-200/ZH.pdf) · [EN](exterior-200/EN.pdf) | [Lean](exterior-200/Main.lean) · [ZIP](exterior-200/Lean.zip) | [v1](exterior-200/README.md) |
+
+## 201 起　局部补全与整体障碍 · Local completions and global obstructions
+
+各篇注明书面证明、Lean 定理与程序核验的边界。 Contributors distinguish written arguments, Lean theorems and computational checks.
+
+| 编号 | 论文 · Paper | PDF | 复现 · Reproduction | 记录 |
+| --- | --- | --- | --- | --- |
+| 201 | [周期标记的三元组障碍与混合六圈的排除](papers/201.md)<br>[A transversal obstruction on a 21-cycle excludes mixed six-cycles](papers/201.md) | [中文](studies/201/ZH.pdf) · [EN](studies/201/EN.pdf) | [Lean](studies/201/Main.lean) · [ZIP](studies/201/proof.zip) | [v1](studies/201/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 

@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Period.count' does not depend on any axioms
+'Period.impossible' depends on axioms: [propext, Quot.sound]
+Overlap histogram [(1, 6), (2, 48), (3, 99), (4, 93), (5, 72), (6, 36), (8, 81)]
+Marked side has exactly one unordered compatible pair.
