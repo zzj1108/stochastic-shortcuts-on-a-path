@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Residue.Comparison.Pair.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Comparison.Pair.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Comparison.Pair.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Comparison.Pair.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
