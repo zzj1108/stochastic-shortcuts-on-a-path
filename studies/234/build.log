@@ -1,0 +1,12 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Residue.Grid.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.projectiveMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.pencilBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.halfMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.pointMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.beltSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.farSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.forcing' depends on axioms: [propext, Classical.choice, Quot.sound]
