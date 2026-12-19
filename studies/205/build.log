@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'classes' does not depend on any axioms
+'distinct' does not depend on any axioms
+'admissible' depends on axioms: [propext]
+49 geometric omission sets, 2352 edges verified
