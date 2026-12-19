@@ -1,0 +1,11 @@
+name = "stochasticSpectrum"
+defaultTargets = ["CollisionMain"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "CollisionMain"
+roots = ["AffineMain", "ArrayRowsMain", "BalanceMain", "BlocksGramMain", "BlocksMain", "BoundaryMain", "BranchMain", "BridgeMain", "CarrierMain", "CeilingMain", "CellsMain", "CertificatesMain", "ChartMain", "ClassesMain", "ClosureMain", "CocliqueMain", "CollisionMain", "CompletionMain", "ConcordMain", "ConcurrenceMain", "ControlMain", "CoverageMain", "CrossingMain", "CrossingsMain", "DefectMain", "DefectsMain", "DeficiencyMain", "DeficitMain", "DerangementMain", "DesignMain", "DoubleLiftMain", "DualDegreeMain", "DualMooreMain", "DualRoutesMain", "DualTradesMain", "DualityMain", "ExchangeMain", "ExclusionMain", "ExteriorMain", "ExtremalMain", "FacesMain", "FanMain", "FansMain", "FaultMain", "FinalBoundMain", "FlagsMain", "FootprintMain", "FrontierMain", "GatesMain", "GridMain", "HingeMain", "HundredMain", "IncidencesMain", "IntervalMain", "InverseMain", "LayersMain", "LiftMain", "LinksMain", "LocalMoveMain", "LossMain", "LowerGapMain", "MatchingMain", "MomentsMain", "NewDegreeMain", "ObliqueMain", "ObstructionMain", "OddLinesMain", "OverlapMain", "PackingLimitMain", "PackingMain", "PairingMain", "ParallelMain", "ParityMain", "PencilCapMain", "PencilMain", "PencilRowsMain", "PinsMain", "PivotMain", "PlaneMain", "ProjectionMain", "ProjectiveMain", "QuadrangleMain", "RadiusMain", "ReciprocityMain", "ReconstructionMain", "ReductionMain", "RegularityMain", "RelayMain", "RemainderMain", "ResidualMain", "ResponseMain", "ReturnMain", "ReverseGraphMain", "RigidityMain", "SaturationMain", "SectionsMain", "SelectionMain", "SharpMain", "ShellMain", "Shortcuts", "SpectrumMain", "SpineMain", "SpreadsMain", "StarGapMain", "SummitMain", "SymmetryMain", "SynthesisFinalMain", "SynthesisMain", "TransferMain", "TransferMapMain", "TransportMain", "TransversalMain", "TransversalsMain", "TripleMain", "UniformMain", "VacancyMain", "ValencyMain", "VeblenMain", "WeavingMain", "WitnessMain"]
