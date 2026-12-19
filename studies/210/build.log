@@ -1,0 +1,10 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Completion.pointCoverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Completion.partition' depends on axioms: [propext, Quot.sound]
+'Completion.deficiency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Completion.mixed' depends on axioms: [propext, Quot.sound]
+'Completion.sameHole' depends on axioms: [propext, Quot.sound]
+'Completion.cliqueTest' does not depend on any axioms
+'Completion.reciprocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+point incidences, residual counts and layer totals agree
+All 2401 rectangular reconstructions passed

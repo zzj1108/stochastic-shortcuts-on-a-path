@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 209 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 210 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -334,9 +334,13 @@ Papers 187–200 are bilingual research notes. Lean 4.19.0 verifies the stated l
 | 199 | [四圈与六圈混合时的九点匹配](papers/199.md)<br>[A nine-vertex constraint for mixed four- and six-cycles](papers/199.md) | [中文](exterior-199/ZH.pdf) · [EN](exterior-199/EN.pdf) | [Lean](exterior-199/Main.lean) · [ZIP](exterior-199/Lean.zip) | [v1](exterior-199/README.md) |
 | 200 | [混合方向迫使二十一圈与七步周期](papers/200.md)<br>[A forced 21-cycle and a seven-step pattern under mixing](papers/200.md) | [中文](exterior-200/ZH.pdf) · [EN](exterior-200/EN.pdf) | [Lean](exterior-200/Main.lean) · [ZIP](exterior-200/Lean.zip) | [v1](exterior-200/README.md) |
 
-## 201 起　局部补全与整体障碍 · Local completions and global obstructions
+## 201–210　局部补全与整体障碍 · Local completions and global obstructions
 
-各篇注明书面证明、Lean 定理与程序核验的边界。 Contributors distinguish written arguments, Lean theorems and computational checks.
+[中文合订本 · 24 页](studies/volume/Volume_ZH.pdf) · [English volume · 24 pages](studies/volume/Volume_EN.pdf) · [核心判据 · Extension criterion](papers/210.md)
+
+在 112 点分量情形，第 202 篇把支撑限制到四个四圈，第 203 篇证明该支撑能通过层内检验。第 210 篇在指定射影模型下给出删除根与首层后的唯一补全判据。尚未排除 401 取等。各篇标明 Lean、程序核验与书面证明的范围。
+
+For components of order 112, Papers 202 and 203 identify and realize the remaining local support. Paper 210 gives a unique extension test in the specified projective model. Equality at 401 remains open. Each paper distinguishes Lean checks, computations and written proofs.
 
 | 编号 | 论文 · Paper | PDF | 复现 · Reproduction | 记录 |
 | --- | --- | --- | --- | --- |
@@ -349,6 +353,7 @@ Papers 187–200 are bilingual research notes. Lean 4.19.0 verifies the stated l
 | 207 | [平行提升的唯一方向与两个强制相交的子线](papers/207.md)<br>[A unique parallel direction and two forced intersecting children](papers/207.md) | [中文](studies/207/ZH.pdf) · [EN](studies/207/EN.pdf) | [Lean](studies/207/Main.lean) · [ZIP](studies/207/proof.zip) | [v1](studies/207/build.log) |
 | 208 | [第三层的定量割界与几何平移的局部失配](papers/208.md)<br>[Quantitative cuts in the last layer and local failures of geometric translations](papers/208.md) | [中文](studies/208/ZH.pdf) · [EN](studies/208/EN.pdf) | [Lean](studies/208/Main.lean) · [ZIP](studies/208/proof.zip) | [v1](studies/208/build.log) |
 | 209 | [平行父点模型的二次矩消失定理](papers/209.md)<br>[Vanishing quadratic moments in a parallel parent model](papers/209.md) | [中文](studies/209/ZH.pdf) · [EN](studies/209/EN.pdf) | [Lean](studies/209/Main.lean) · [ZIP](studies/209/proof.zip) | [v1](studies/209/build.log) |
+| 210 | [删除根与首层后的唯一补全定理](papers/210.md)<br>[Unique completion after deleting the root and its first layer](papers/210.md) | [中文](studies/210/ZH.pdf) · [EN](studies/210/EN.pdf) | [Lean](studies/210/Main.lean) · [ZIP](studies/210/proof.zip) | [v1](studies/210/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
