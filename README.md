@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 151 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 152 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -261,11 +261,12 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 149 | [超过 401 个成员时的中心结构](papers/149.md)<br>[The center of a family larger than 401](papers/149.md) | [中文](lifting-layers/papers/Layers_ZH.pdf) · [EN](lifting-layers/papers/Layers_EN.pdf) | [Lean](lifting-layers/LayersMain.lean) · [ZIP](lifting-layers/Layers_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/37af677a5af407d6607f0a7670615ecb149f398f/lifting-layers) |
 | 150 | [57 度摩尔图中紧交换分量的 401 上界](papers/150.md)<br>[A bound of 401 for tight exchange components in degree-57 Moore graphs](papers/150.md) | [中文](lifting-summit/papers/Summit_ZH.pdf) · [EN](lifting-summit/papers/Summit_EN.pdf) | [Lean](lifting-summit/SummitMain.lean) · [ZIP](lifting-summit/Summit_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/69f2c784103115ec96027f1fadb83438147477e5/lifting-summit) |
 
-## 151　极值分量与补全障碍 · Extremal components and completion obstructions
+## 151–152　极值分量与补全障碍 · Extremal components and completion obstructions
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
 | 151 | [五十七邻集情形的 399 上界](papers/151.md)<br>[A bound of 399 in the 57-neighbor case](papers/151.md) | [中文](extreme-frontier/papers/Frontier_ZH.pdf) · [EN](extreme-frontier/papers/Frontier_EN.pdf) | [Lean](extreme-frontier/FrontierMain.lean) · [ZIP](extreme-frontier/Frontier_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/f3a0886ff813cc867aaa3dfc3ecfea3269b2181b/extreme-frontier) |
+| 152 | [大分量的星形刚性](papers/152.md)<br>[Star rigidity of large components](papers/152.md) | [中文](extreme-stargap/papers/StarGap_ZH.pdf) · [EN](extreme-stargap/papers/StarGap_EN.pdf) | [Lean](extreme-stargap/StarGapMain.lean) · [ZIP](extreme-stargap/StarGap_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/c96e7d2a4e06df5a4c786c36f50e8f851a1b3766/extreme-stargap) |
 
 ## 核验范围与署名 · Scope and authorship
 
