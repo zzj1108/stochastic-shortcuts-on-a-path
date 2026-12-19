@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Residue.Grid.Pair.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.Pair.extremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.Pair.skewCeiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.Pair.touchCeiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.Pair.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.Pair.strengthened' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.totalPeaks' depends on axioms: [propext, Classical.choice, Quot.sound]
