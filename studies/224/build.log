@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Residue.Frame.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Frame.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Frame.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Frame.localSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Frame.extendTest' depends on axioms: [propext, Classical.choice, Quot.sound]
