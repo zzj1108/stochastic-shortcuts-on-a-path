@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Residue.Scene.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Scene.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Scene.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Scene.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Scene.graphUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Scene.Witness.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
