@@ -1,0 +1,1 @@
+All 40320 permutations checked, 105 matching rows
