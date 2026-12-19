@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 199 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 200 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -301,7 +301,15 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 179 | [反向点面替换精确恢复原图](papers/179.md)<br>[Exact recovery by reverse plane replacement](papers/179.md) | [中文](geometry-newdegree/papers/NewDegree_ZH.pdf) · [EN](geometry-newdegree/papers/NewDegree_EN.pdf) | [Lean](geometry-newdegree/NewDegreeMain.lean) · [ZIP](geometry-newdegree/NewDegree_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/be231564c7c46beab54ffe352672fd19ce869dfe/geometry-newdegree) |
 | 180 | [401 取等与固定外部图的补全唯一性](papers/180.md)<br>[Equality at 401 and uniqueness of exterior completion](papers/180.md) | [中文](geometry-synthesisfinal/papers/SynthesisFinal_ZH.pdf) · [EN](geometry-synthesisfinal/papers/SynthesisFinal_EN.pdf) | [Lean](geometry-synthesisfinal/SynthesisFinalMain.lean) · [ZIP](geometry-synthesisfinal/SynthesisFinal_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/561cefe1e635213c00b18b38a196ae28e25e41d8/geometry-synthesisfinal) |
 
-## 181–199　外部图与补全的代数约束 · Exterior graph and completion constraints
+## 181–200　外部图与补全的代数约束 · Exterior graph and completion constraints
+
+[181–186](papers/186.md) 给出外部图的距离递推。[187–190](papers/190.md) 研究投影和两种补全之间的整数传输。[191–195](papers/195.md) 证明双重补全下第三层的分量由整格组成，大小为 56 的倍数且至少 112。[196–200](papers/200.md) 仅分析大小恰为 112 的情形。第 200 篇的周期结论还要求半长分拆 3+3+2 且有混合。尚未排除 401 取等。
+
+Under double completion, each component of the graph induced on the 448 vertices at distance three has order divisible by 56 and at least 112. Paper 200 requires a component of order 112, the half-length partition 3+3+2 and mixing. The 401 equality case is unresolved.
+
+第 187–200 篇为中英双语研究短文。Lean 4.19.0 核验各篇标明的引理。正文中的几何、矩阵及图论推导包含书面证明，尚无从摩尔图公理贯穿至末篇的完整形式化证明。
+
+Papers 187–200 are bilingual research notes. Lean 4.19.0 verifies the stated lemmas. Geometric, matrix and graph arguments also use written proofs. There is no end-to-end formal derivation of the final result from the Moore axioms.
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
@@ -324,6 +332,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 197 | [跨圈匹配的七点容量界](papers/197.md)<br>[A seven-point capacity bound between cycles](papers/197.md) | [中文](exterior-197/ZH.pdf) · [EN](exterior-197/EN.pdf) | [Lean](exterior-197/Main.lean) · [ZIP](exterior-197/Lean.zip) | [v1](exterior-197/README.md) |
 | 198 | [饱和两步匹配与两个六圈的方向刚性](papers/198.md)<br>[Saturated two-step matchings force alignment of six-cycles](papers/198.md) | [中文](exterior-198/ZH.pdf) · [EN](exterior-198/EN.pdf) | [Lean](exterior-198/Main.lean) · [ZIP](exterior-198/Lean.zip) | [v1](exterior-198/README.md) |
 | 199 | [四圈与六圈混合时的九点匹配](papers/199.md)<br>[A nine-vertex constraint for mixed four- and six-cycles](papers/199.md) | [中文](exterior-199/ZH.pdf) · [EN](exterior-199/EN.pdf) | [Lean](exterior-199/Main.lean) · [ZIP](exterior-199/Lean.zip) | [v1](exterior-199/README.md) |
+| 200 | [混合方向迫使二十一圈与七步周期](papers/200.md)<br>[A forced 21-cycle and a seven-step pattern under mixing](papers/200.md) | [中文](exterior-200/ZH.pdf) · [EN](exterior-200/EN.pdf) | [Lean](exterior-200/Main.lean) · [ZIP](exterior-200/Lean.zip) | [v1](exterior-200/README.md) |
 
 ## 核验范围与署名 · Scope and authorship
 

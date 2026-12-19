@@ -1,0 +1,4 @@
+Lean 4.19.0 · lean Main.lean
+'Exterior200.pairCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exterior200.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exterior200.word' depends on axioms: [propext, Classical.choice, Quot.sound]
