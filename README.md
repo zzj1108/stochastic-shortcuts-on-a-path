@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 190 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 191 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -301,7 +301,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 179 | [反向点面替换精确恢复原图](papers/179.md)<br>[Exact recovery by reverse plane replacement](papers/179.md) | [中文](geometry-newdegree/papers/NewDegree_ZH.pdf) · [EN](geometry-newdegree/papers/NewDegree_EN.pdf) | [Lean](geometry-newdegree/NewDegreeMain.lean) · [ZIP](geometry-newdegree/NewDegree_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/be231564c7c46beab54ffe352672fd19ce869dfe/geometry-newdegree) |
 | 180 | [401 取等与固定外部图的补全唯一性](papers/180.md)<br>[Equality at 401 and uniqueness of exterior completion](papers/180.md) | [中文](geometry-synthesisfinal/papers/SynthesisFinal_ZH.pdf) · [EN](geometry-synthesisfinal/papers/SynthesisFinal_EN.pdf) | [Lean](geometry-synthesisfinal/SynthesisFinalMain.lean) · [ZIP](geometry-synthesisfinal/SynthesisFinal_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/561cefe1e635213c00b18b38a196ae28e25e41d8/geometry-synthesisfinal) |
 
-## 181–190　外部图与补全的代数约束 · Exterior graph and completion constraints
+## 181–191　外部图与补全的代数约束 · Exterior graph and completion constraints
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
@@ -315,6 +315,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 188 | [两种补全之间的唯一有理正交变换](papers/188.md)<br>[The unique rational isometry between completions](papers/188.md) | [中文](exterior-188/ZH.pdf) · [EN](exterior-188/EN.pdf) | [Lean](exterior-188/Main.lean) · [ZIP](exterior-188/Lean.zip) | [v1](exterior-188/README.md) |
 | 189 | [点面变换的整性判据与七进分母](papers/189.md)<br>[Integral transport and the denominator at seven](papers/189.md) | [中文](exterior-189/ZH.pdf) · [EN](exterior-189/EN.pdf) | [Lean](exterior-189/Main.lean) · [ZIP](exterior-189/Lean.zip) | [v1](exterior-189/README.md) |
 | 190 | [可整数传输向量的最小质量及取等分类](papers/190.md)<br>[Minimum mass and equality in the transport lattice](papers/190.md) | [中文](exterior-190/ZH.pdf) · [EN](exterior-190/EN.pdf) | [Lean](exterior-190/Main.lean) · [ZIP](exterior-190/Lean.zip) | [v1](exterior-190/README.md) |
+| 191 | [第三层上的两套完全图覆盖](papers/191.md)<br>[Two simultaneous complete graph covers on the last layer](papers/191.md) | [中文](exterior-191/ZH.pdf) · [EN](exterior-191/EN.pdf) | [Lean](exterior-191/Main.lean) · [ZIP](exterior-191/Lean.zip) | [v1](exterior-191/README.md) |
 
 ## 核验范围与署名 · Scope and authorship
 
