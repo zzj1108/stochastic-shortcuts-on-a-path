@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 147 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 148 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -246,7 +246,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 139 | [441 取等的两层饱和条件](papers/139.md)<br>[Layer saturation at equality in the 441 bound](papers/139.md) | [中文](pencil-saturation/papers/Saturation_ZH.pdf) · [EN](pencil-saturation/papers/Saturation_EN.pdf) | [Lean](pencil-saturation/SaturationMain.lean) · [ZIP](pencil-saturation/Saturation_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/1af20fc3e7e1753713573db715f27dbdd0a45b29/pencil-saturation) |
 | 140 | [441 取等与两条缺线的重建](papers/140.md)<br>[Equality at 441 and reconstruction of two missing lines](papers/140.md) | [中文](pencil-valency/papers/Valency_ZH.pdf) · [EN](pencil-valency/papers/Valency_EN.pdf) | [Lean](pencil-valency/ValencyMain.lean) · [ZIP](pencil-valency/Valency_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/c18a083275d36221f314dd0a59768f1428936681/pencil-valency) |
 
-## 141–147　缺线提升与分量界 · Lifting missing lines and bounding components
+## 141–148　缺线提升与分量界 · Lifting missing lines and bounding components
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
@@ -257,6 +257,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 145 | [四十九行的唯一交点与独立性](papers/145.md)<br>[Unique intersections and independence of 49 rows](papers/145.md) | [中文](lifting-pairing/papers/Pairing_ZH.pdf) · [EN](lifting-pairing/papers/Pairing_EN.pdf) | [Lean](lifting-pairing/PairingMain.lean) · [ZIP](lifting-pairing/Pairing_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/2430fe81c1399bcb90161ddd69694b8a9bf12418/lifting-pairing) |
 | 146 | [从七重局部点到完整的 400 点独立集](papers/146.md)<br>[Lifting a sevenfold point to an independent 400-set](papers/146.md) | [中文](lifting-lift/papers/Lift_ZH.pdf) · [EN](lifting-lift/papers/Lift_EN.pdf) | [Lean](lifting-lift/LiftMain.lean) · [ZIP](lifting-lift/Lift_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/b4d1345139f8e884890d31496722f4d43def2fa1/lifting-lift) |
 | 147 | [两条缺线的同时提升与 441 取等的排除](papers/147.md)<br>[Simultaneous lifting rules out equality at 441](papers/147.md) | [中文](lifting-doublelift/papers/DoubleLift_ZH.pdf) · [EN](lifting-doublelift/papers/DoubleLift_EN.pdf) | [Lean](lifting-doublelift/DoubleLiftMain.lean) · [ZIP](lifting-doublelift/DoubleLift_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/7019e445b62645cfdab7cf5706f06730536c90d2/lifting-doublelift) |
+| 148 | [四十九至五十六条基线的补全定理](papers/148.md)<br>[Completion for families of 49 through 56 lines](papers/148.md) | [中文](lifting-interval/papers/Interval_ZH.pdf) · [EN](lifting-interval/papers/Interval_EN.pdf) | [Lean](lifting-interval/IntervalMain.lean) · [ZIP](lifting-interval/Interval_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/99181fb6fd28650b233bdfc01c0302b69f68ffc7/lifting-interval) |
 
 ## 核验范围与署名 · Scope and authorship
 
