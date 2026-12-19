@@ -1,0 +1,1 @@
+1596 pairs reconstructed in PG(2,7)
