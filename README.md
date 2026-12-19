@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 210 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 211 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -354,6 +354,12 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 208 | [第三层的定量割界与几何平移的局部失配](papers/208.md)<br>[Quantitative cuts in the last layer and local failures of geometric translations](papers/208.md) | [中文](studies/208/ZH.pdf) · [EN](studies/208/EN.pdf) | [Lean](studies/208/Main.lean) · [ZIP](studies/208/proof.zip) | [v1](studies/208/build.log) |
 | 209 | [平行父点模型的二次矩消失定理](papers/209.md)<br>[Vanishing quadratic moments in a parallel parent model](papers/209.md) | [中文](studies/209/ZH.pdf) · [EN](studies/209/EN.pdf) | [Lean](studies/209/Main.lean) · [ZIP](studies/209/proof.zip) | [v1](studies/209/build.log) |
 | 210 | [删除根与首层后的唯一补全定理](papers/210.md)<br>[Unique completion after deleting the root and its first layer](papers/210.md) | [中文](studies/210/ZH.pdf) · [EN](studies/210/EN.pdf) | [Lean](studies/210/Main.lean) · [ZIP](studies/210/proof.zip) | [v1](studies/210/build.log) |
+
+## 211 起　剩余图与唯一补全 · Residual graphs and unique completion
+
+| 编号 | 论文 · Paper | PDF | 复现 · Reproduction | 记录 |
+| --- | --- | --- | --- | --- |
+| 211 | [剩余关系的互反定理与父线的唯一恢复](papers/211.md)<br>[Reciprocity of the residual relation and unique recovery of parent lines](papers/211.md) | [中文](studies/211/ZH.pdf) · [EN](studies/211/EN.pdf) | [Lean](studies/211/Main.lean) · [ZIP](studies/211/proof.zip) | [v1](studies/211/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
