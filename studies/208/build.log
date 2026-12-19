@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'P208.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P208.broken' does not depend on any axioms
+'P208.rankOne' does not depend on any axioms
+Counter({0: 310, 2: 10}) Counter({0: 32})
+Counter({25: 18, 20: 8, 15: 6})
