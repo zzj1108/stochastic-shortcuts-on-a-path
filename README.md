@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 206 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 207 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -346,6 +346,7 @@ Papers 187–200 are bilingual research notes. Lean 4.19.0 verifies the stated l
 | 204 | [从 112 点分量重建整个第二层及其邻接检验](papers/204.md)<br>[Recovering the entire second layer from one component of order 112](papers/204.md) | [中文](studies/204/ZH.pdf) · [EN](studies/204/EN.pdf) | [Lean](studies/204/Main.lean) · [ZIP](studies/204/proof.zip) | [v1](studies/204/build.log) |
 | 205 | [带几何缺点的 49 色边分解及其显式实现](papers/205.md)<br>[An explicit 49-color edge resolution with geometric omissions](papers/205.md) | [中文](studies/205/ZH.pdf) · [EN](studies/205/EN.pdf) | [Lean](studies/205/Main.lean) · [ZIP](studies/205/proof.zip) | [v1](studies/205/build.log) |
 | 206 | [商空间上的平行补全判据与 721 个方向的排除](papers/206.md)<br>[A quotient criterion for parallel extension and exclusion of 721 directions](papers/206.md) | [中文](studies/206/ZH.pdf) · [EN](studies/206/EN.pdf) | [Lean](studies/206/Main.lean) · [ZIP](studies/206/proof.zip) | [v1](studies/206/build.log) |
+| 207 | [平行提升的唯一方向与两个强制相交的子线](papers/207.md)<br>[A unique parallel direction and two forced intersecting children](papers/207.md) | [中文](studies/207/ZH.pdf) · [EN](studies/207/EN.pdf) | [Lean](studies/207/Main.lean) · [ZIP](studies/207/proof.zip) | [v1](studies/207/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
