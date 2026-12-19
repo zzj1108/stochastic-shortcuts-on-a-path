@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 179 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 180 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -276,7 +276,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 159 | [删点重数的二阶矩与 320 度界](papers/159.md)<br>[Deletion moments and a degree bound of 320 off saturation](papers/159.md) | [中文](extreme-deficiency/papers/Deficiency_ZH.pdf) · [EN](extreme-deficiency/papers/Deficiency_EN.pdf) | [Lean](extreme-deficiency/DeficiencyMain.lean) · [ZIP](extreme-deficiency/Deficiency_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/22b725cc29eba2bfb536420e9c82f1031577d34b/extreme-deficiency) |
 | 160 | [401 分量的原图判据与 399 界的等价条件](papers/160.md)<br>[An intrinsic test for 401 and the exact condition for a 399 bound](papers/160.md) | [中文](extreme-extremal/papers/Extremal_ZH.pdf) · [EN](extreme-extremal/papers/Extremal_EN.pdf) | [Lean](extreme-extremal/ExtremalMain.lean) · [ZIP](extreme-extremal/Extremal_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/b142fa4c52d62cb058ed0cdda41c0008f09b7741/extreme-extremal) |
 
-## 161–179　关联几何与紧交换 · Incidence geometry and tight exchange
+## 161–180　关联几何与紧交换 · Incidence geometry and tight exchange
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
@@ -299,6 +299,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 177 | [改动一个邻域即须更换全部邻域](papers/177.md)<br>[A change of neighborhood family replaces every row](papers/177.md) | [中文](geometry-boundary/papers/Boundary_ZH.pdf) · [EN](geometry-boundary/papers/Boundary_EN.pdf) | [Lean](geometry-boundary/BoundaryMain.lean) · [ZIP](geometry-boundary/Boundary_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/c33de34170305a5d94df2472b71fe449790e9c5d/geometry-boundary) |
 | 178 | [第二种邻域族的唯一性与存在判据](papers/178.md)<br>[Uniqueness and existence of a second neighborhood family](papers/178.md) | [中文](geometry-lowergap/papers/LowerGap_ZH.pdf) · [EN](geometry-lowergap/papers/LowerGap_EN.pdf) | [Lean](geometry-lowergap/LowerGapMain.lean) · [ZIP](geometry-lowergap/LowerGap_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/762e9ad6efb4a3d552c7354cf3171c2a3bb135d8/geometry-lowergap) |
 | 179 | [反向点面替换精确恢复原图](papers/179.md)<br>[Exact recovery by reverse plane replacement](papers/179.md) | [中文](geometry-newdegree/papers/NewDegree_ZH.pdf) · [EN](geometry-newdegree/papers/NewDegree_EN.pdf) | [Lean](geometry-newdegree/NewDegreeMain.lean) · [ZIP](geometry-newdegree/NewDegree_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/be231564c7c46beab54ffe352672fd19ce869dfe/geometry-newdegree) |
+| 180 | [401 取等与固定外部图的补全唯一性](papers/180.md)<br>[Equality at 401 and uniqueness of exterior completion](papers/180.md) | [中文](geometry-synthesisfinal/papers/SynthesisFinal_ZH.pdf) · [EN](geometry-synthesisfinal/papers/SynthesisFinal_EN.pdf) | [Lean](geometry-synthesisfinal/SynthesisFinalMain.lean) · [ZIP](geometry-synthesisfinal/SynthesisFinal_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/561cefe1e635213c00b18b38a196ae28e25e41d8/geometry-synthesisfinal) |
 
 ## 核验范围与署名 · Scope and authorship
 
