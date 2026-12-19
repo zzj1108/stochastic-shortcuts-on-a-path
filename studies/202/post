@@ -1,0 +1,25 @@
+def seven := List.range 7
+def perm (i : Nat) := [1,2,3,4,0,6,5][i]!
+def block (d : List Nat) (p i : Nat) :=
+ (i,[4,0,1,2,3,6,5][d[14*p+i]!]!,d[14*p+7+i]!)
+def far (x y : Nat × Nat × Nat) : Bool :=
+ let (a,b,c) := x
+ let (u,v,w) := y
+ a != u && b != v && c != w && a != v && a != w && u != b && u != c && perm b != w && perm v != c
+def pairs := (List.range 5).flatMap fun i => ((List.range 5).filter (i < ·)).map (i,·)
+def hall (d : List Nat) (p q b : Nat) :=
+ let S := seven.filter (fun i => b.testBit i)
+ let T := seven.filter (fun j => S.any fun i => far (block d p i) (block d q j))
+ decide (T.length < S.length)
+def check (v : List Nat × List Nat) : Bool :=
+ let (d,h) := v
+ let E := (pairs.zip h).filter (fun e => e.2 == 0)
+ let edge := fun i j => E.contains ((min i j,max i j),0)
+ let ns := fun i => (List.range 5).filter (edge i)
+ h.length == 10 && d.length == 70 &&
+ ((pairs.zip h).all fun e => e.2 == 0 || hall d e.1.1 e.1.2 e.2) &&
+ ((List.range 5).all fun i => decide ((ns i).length ≤ 2) &&
+ ((ns i).all fun j => (ns i).all fun k => !(edge j k)))
+theorem hallCertificates : certificates.length = 32 ∧ certificates.all check = true := by decide +kernel
+#print axioms hallCertificates
+end P202
