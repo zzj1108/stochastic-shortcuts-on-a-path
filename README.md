@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 132 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 133 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -231,12 +231,13 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 129 | [六个投影的奇偶障碍](papers/129.md)<br>[A parity obstruction from six projections](papers/129.md) | [中文](incidence-oblique/papers/Oblique_ZH.pdf) · [EN](incidence-oblique/papers/Oblique_EN.pdf) | [Lean](incidence-oblique/ObliqueMain.lean) · [ZIP](incidence-oblique/Oblique_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/5b7b7ab5428619ddc721f71c35ac4ccf38c779ed/incidence-oblique) |
 | 130 | [无坐标的四十九线界与 441 分量界](papers/130.md)<br>[A coordinate-free 49-line bound and the 441 component bound](papers/130.md) | [中文](incidence-reduction/papers/Reduction_ZH.pdf) · [EN](incidence-reduction/papers/Reduction_EN.pdf) | [Lean](incidence-reduction/ReductionMain.lean) · [ZIP](incidence-reduction/Reduction_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/458eac6c4f198b0e82fe787f9dcbf543ebd85a0d/incidence-reduction) |
 
-## 131–132　无坐标投影与等号条件 · Coordinate-free projections and equality conditions
+## 131–133　无坐标投影与等号条件 · Coordinate-free projections and equality conditions
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
 | 131 | [稀疏线族中的两种关联计数](papers/131.md)<br>[Two incidence bounds for sparse line families](papers/131.md) | [中文](pencil-incidences/papers/Incidences_ZH.pdf) · [EN](pencil-incidences/papers/Incidences_EN.pdf) | [Lean](pencil-incidences/IncidencesMain.lean) · [ZIP](pencil-incidences/Incidences_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/ead2e2ba81b699a1dce7ffb84bc3625894302784/pencil-incidences) |
 | 132 | [满基线上的例外点与对合](papers/132.md)<br>[Exceptional points and involutions on full lines](papers/132.md) | [中文](pencil-regularity/papers/Regularity_ZH.pdf) · [EN](pencil-regularity/papers/Regularity_EN.pdf) | [Lean](pencil-regularity/RegularityMain.lean) · [ZIP](pencil-regularity/Regularity_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/2877957ceeab1153e4ee4a6cdb5f235e2c2c318f/pencil-regularity) |
+| 133 | [分支亏损与两个高重数点](papers/133.md)<br>[Arm deficits and two points of high multiplicity](papers/133.md) | [中文](pencil-loss/papers/Loss_ZH.pdf) · [EN](pencil-loss/papers/Loss_EN.pdf) | [Lean](pencil-loss/LossMain.lean) · [ZIP](pencil-loss/Loss_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/46d4ccdde7f1e044c5996763b456a21dbfee79d0/pencil-loss) |
 
 ## 核验范围与署名 · Scope and authorship
 
