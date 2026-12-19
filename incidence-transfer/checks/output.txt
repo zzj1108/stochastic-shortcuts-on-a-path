@@ -1,0 +1,1 @@
+3000 smaller projection bijections. The matching hypothesis is not used in this test.
