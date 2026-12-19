@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Residue.Compression.codim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Frame.exactResponse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Frame.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Frame.noColumnRoute' depends on axioms: [propext, Classical.choice, Quot.sound]
