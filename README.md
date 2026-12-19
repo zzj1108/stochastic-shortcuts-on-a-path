@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 166 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 167 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -276,7 +276,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 159 | [删点重数的二阶矩与 320 度界](papers/159.md)<br>[Deletion moments and a degree bound of 320 off saturation](papers/159.md) | [中文](extreme-deficiency/papers/Deficiency_ZH.pdf) · [EN](extreme-deficiency/papers/Deficiency_EN.pdf) | [Lean](extreme-deficiency/DeficiencyMain.lean) · [ZIP](extreme-deficiency/Deficiency_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/22b725cc29eba2bfb536420e9c82f1031577d34b/extreme-deficiency) |
 | 160 | [401 分量的原图判据与 399 界的等价条件](papers/160.md)<br>[An intrinsic test for 401 and the exact condition for a 399 bound](papers/160.md) | [中文](extreme-extremal/papers/Extremal_ZH.pdf) · [EN](extreme-extremal/papers/Extremal_EN.pdf) | [Lean](extreme-extremal/ExtremalMain.lean) · [ZIP](extreme-extremal/Extremal_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/b142fa4c52d62cb058ed0cdda41c0008f09b7741/extreme-extremal) |
 
-## 161–166　关联几何与紧交换 · Incidence geometry and tight exchange
+## 161–167　关联几何与紧交换 · Incidence geometry and tight exchange
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
@@ -286,6 +286,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 164 | [从两点封闭性重建唯一紧交换](papers/164.md)<br>[A unique tight exchange from pair closure](papers/164.md) | [中文](geometry-transversals/papers/Transversals_ZH.pdf) · [EN](geometry-transversals/papers/Transversals_EN.pdf) | [Lean](geometry-transversals/TransversalsMain.lean) · [ZIP](geometry-transversals/Transversals_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/f1d1c70f0bfd4a03d149cced7207245e54057d49/geometry-transversals) |
 | 165 | [线与线外一点张成的唯一候选平面](papers/165.md)<br>[The only candidate plane spanned by a line and an external point](papers/165.md) | [中文](geometry-fans/papers/Fans_ZH.pdf) · [EN](geometry-fans/papers/Fans_EN.pdf) | [Lean](geometry-fans/FansMain.lean) · [ZIP](geometry-fans/Fans_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/f503e67e34e38fd3ac5ac242c83b98cae2b18459/geometry-fans) |
 | 166 | [单个候选平面的 49 重投影判据](papers/166.md)<br>[A fiber test for one candidate plane](papers/166.md) | [中文](geometry-reconstruction/papers/Reconstruction_ZH.pdf) · [EN](geometry-reconstruction/papers/Reconstruction_EN.pdf) | [Lean](geometry-reconstruction/ReconstructionMain.lean) · [ZIP](geometry-reconstruction/Reconstruction_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/b9cb3d1456415c290d672deb29abc0de2b88092e/geometry-reconstruction) |
+| 167 | [固定一点的封闭候选计数](papers/167.md)<br>[Counting closed candidates at a fixed point](papers/167.md) | [中文](geometry-veblen/papers/Veblen_ZH.pdf) · [EN](geometry-veblen/papers/Veblen_EN.pdf) | [Lean](geometry-veblen/VeblenMain.lean) · [ZIP](geometry-veblen/Veblen_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/88dcd3cdb3a68aa25b1addcf898e87d5eeef56a6/geometry-veblen) |
 
 ## 核验范围与署名 · Scope and authorship
 
