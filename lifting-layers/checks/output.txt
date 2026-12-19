@@ -1,0 +1,2 @@
+extreme small-degree cases [(1, 1)]
+two or more extensions 385
