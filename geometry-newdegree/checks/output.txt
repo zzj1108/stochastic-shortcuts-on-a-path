@@ -1,0 +1,2 @@
+35 exterior vertices, 30 rows, 2 disjoint families of size 15
+Both replacements satisfy all 1225 pair tests per graph. Round trip exact.
