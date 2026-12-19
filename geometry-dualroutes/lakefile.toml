@@ -1,0 +1,11 @@
+name = "stochasticSpectrum"
+defaultTargets = ["DualRoutesMain"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "DualRoutesMain"
+roots = ["AffineMain", "ArrayRowsMain", "BalanceMain", "BlocksMain", "BranchMain", "BridgeMain", "CarrierMain", "CeilingMain", "CellsMain", "CertificatesMain", "ChartMain", "ClassesMain", "ClosureMain", "CocliqueMain", "CompletionMain", "ConcordMain", "ConcurrenceMain", "ControlMain", "CoverageMain", "CrossingMain", "CrossingsMain", "DefectMain", "DeficiencyMain", "DeficitMain", "DerangementMain", "DesignMain", "DoubleLiftMain", "DualDegreeMain", "DualRoutesMain", "DualityMain", "ExchangeMain", "ExclusionMain", "ExteriorMain", "ExtremalMain", "FacesMain", "FanMain", "FansMain", "FaultMain", "FinalBoundMain", "FlagsMain", "FootprintMain", "FrontierMain", "GatesMain", "GridMain", "HingeMain", "HundredMain", "IncidencesMain", "IntervalMain", "InverseMain", "LayersMain", "LiftMain", "LinksMain", "LocalMoveMain", "LossMain", "MatchingMain", "MomentsMain", "ObliqueMain", "ObstructionMain", "OddLinesMain", "OverlapMain", "PackingLimitMain", "PackingMain", "PairingMain", "ParallelMain", "ParityMain", "PencilCapMain", "PencilMain", "PencilRowsMain", "PinsMain", "PivotMain", "PlaneMain", "ProjectionMain", "ProjectiveMain", "QuadrangleMain", "RadiusMain", "ReconstructionMain", "ReductionMain", "RegularityMain", "RelayMain", "RemainderMain", "ResidualMain", "ResponseMain", "ReturnMain", "ReverseGraphMain", "RigidityMain", "SaturationMain", "SectionsMain", "SelectionMain", "SharpMain", "Shortcuts", "SpectrumMain", "SpineMain", "SpreadsMain", "StarGapMain", "SummitMain", "SymmetryMain", "SynthesisMain", "TransferMain", "TransportMain", "TransversalMain", "TransversalsMain", "TripleMain", "UniformMain", "VacancyMain", "ValencyMain", "VeblenMain", "WeavingMain", "WitnessMain"]
