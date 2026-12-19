@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Residue.Test.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Test.globalBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Ambient.newColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Patch.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Ambient.excluded' depends on axioms: [propext, Quot.sound]
+'Residue.Diagnostic.traceGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Test.sharpen' depends on axioms: [propext, Classical.choice, Quot.sound]
