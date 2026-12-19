@@ -1,0 +1,1 @@
+3780 determinant checks for the three coordinate rules
