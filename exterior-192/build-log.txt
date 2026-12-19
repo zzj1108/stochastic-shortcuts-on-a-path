@@ -1,0 +1,3 @@
+Lean 4.19.0 · lean Main.lean
+'Exterior192.entryGram' depends on axioms: [propext, Quot.sound]
+'Exterior192.exclusive' depends on axioms: [propext, Classical.choice, Quot.sound]
