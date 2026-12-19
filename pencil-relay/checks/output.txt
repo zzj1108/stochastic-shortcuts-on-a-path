@@ -1,0 +1,1 @@
+26333 strict intersections. Equality can be disjoint.
