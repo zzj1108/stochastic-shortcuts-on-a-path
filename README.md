@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 173 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 174 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -276,7 +276,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 159 | [删点重数的二阶矩与 320 度界](papers/159.md)<br>[Deletion moments and a degree bound of 320 off saturation](papers/159.md) | [中文](extreme-deficiency/papers/Deficiency_ZH.pdf) · [EN](extreme-deficiency/papers/Deficiency_EN.pdf) | [Lean](extreme-deficiency/DeficiencyMain.lean) · [ZIP](extreme-deficiency/Deficiency_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/22b725cc29eba2bfb536420e9c82f1031577d34b/extreme-deficiency) |
 | 160 | [401 分量的原图判据与 399 界的等价条件](papers/160.md)<br>[An intrinsic test for 401 and the exact condition for a 399 bound](papers/160.md) | [中文](extreme-extremal/papers/Extremal_ZH.pdf) · [EN](extreme-extremal/papers/Extremal_EN.pdf) | [Lean](extreme-extremal/ExtremalMain.lean) · [ZIP](extreme-extremal/Extremal_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/b142fa4c52d62cb058ed0cdda41c0008f09b7741/extreme-extremal) |
 
-## 161–173　关联几何与紧交换 · Incidence geometry and tight exchange
+## 161–174　关联几何与紧交换 · Incidence geometry and tight exchange
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
@@ -293,6 +293,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 171 | [替换后的正则性与双重覆盖](papers/171.md)<br>[Regularity and double coverage after plane replacement](papers/171.md) | [中文](geometry-dualdegree/papers/DualDegree_ZH.pdf) · [EN](geometry-dualdegree/papers/DualDegree_EN.pdf) | [Lean](geometry-dualdegree/DualDegreeMain.lean) · [ZIP](geometry-dualdegree/DualDegree_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/9b2a0ffca55cc98eac5551f0ce21a50913346669/geometry-dualdegree) |
 | 172 | [外部点对的中心公共邻点数不变](papers/172.md)<br>[Preservation of central common neighbors for exterior pairs](papers/172.md) | [中文](geometry-dualroutes/papers/DualRoutes_ZH.pdf) · [EN](geometry-dualroutes/papers/DualRoutes_EN.pdf) | [Lean](geometry-dualroutes/DualRoutesMain.lean) · [ZIP](geometry-dualroutes/DualRoutes_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/f0a5a2c4ec2fe20c2760c40b635bd533c284b117/geometry-dualroutes) |
 | 173 | [点面替换保持 57 度摩尔图条件](papers/173.md)<br>[Plane replacement preserves the degree-57 Moore property](papers/173.md) | [中文](geometry-dualmoore/papers/DualMoore_ZH.pdf) · [EN](geometry-dualmoore/papers/DualMoore_EN.pdf) | [Lean](geometry-dualmoore/DualMooreMain.lean) · [ZIP](geometry-dualmoore/DualMoore_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/3151ea0100604c01eaf5aa3f8912d15c3b39ee4c/geometry-dualmoore) |
+| 174 | [原点邻域与加入集的分离](papers/174.md)<br>[Separating point neighborhoods from addition sets](papers/174.md) | [中文](geometry-dualtrades/papers/DualTrades_ZH.pdf) · [EN](geometry-dualtrades/papers/DualTrades_EN.pdf) | [Lean](geometry-dualtrades/DualTradesMain.lean) · [ZIP](geometry-dualtrades/DualTrades_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/78dbf2a787d418540c28144f04926b4dfcfd5f74/geometry-dualtrades) |
 
 ## 核验范围与署名 · Scope and authorship
 
