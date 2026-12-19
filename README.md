@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 144 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 145 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -246,7 +246,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 139 | [441 取等的两层饱和条件](papers/139.md)<br>[Layer saturation at equality in the 441 bound](papers/139.md) | [中文](pencil-saturation/papers/Saturation_ZH.pdf) · [EN](pencil-saturation/papers/Saturation_EN.pdf) | [Lean](pencil-saturation/SaturationMain.lean) · [ZIP](pencil-saturation/Saturation_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/1af20fc3e7e1753713573db715f27dbdd0a45b29/pencil-saturation) |
 | 140 | [441 取等与两条缺线的重建](papers/140.md)<br>[Equality at 441 and reconstruction of two missing lines](papers/140.md) | [中文](pencil-valency/papers/Valency_ZH.pdf) · [EN](pencil-valency/papers/Valency_EN.pdf) | [Lean](pencil-valency/ValencyMain.lean) · [ZIP](pencil-valency/Valency_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/c18a083275d36221f314dd0a59768f1428936681/pencil-valency) |
 
-## 141–144　缺线提升与分量界 · Lifting missing lines and bounding components
+## 141–145　缺线提升与分量界 · Lifting missing lines and bounding components
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
@@ -254,6 +254,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 142 | [外部顶点的八类邻点定位](papers/142.md)<br>[Locating the eight classes met by an exterior vertex](papers/142.md) | [中文](lifting-footprint/papers/Footprint_ZH.pdf) · [EN](lifting-footprint/papers/Footprint_EN.pdf) | [Lean](lifting-footprint/FootprintMain.lean) · [ZIP](lifting-footprint/Footprint_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/28e5e87e53ccd83e3ec1b950bda03c9f101f928f/lifting-footprint) |
 | 143 | [由两类点生成四十九个外部顶点](papers/143.md)<br>[Generating 49 exterior vertices from two classes](papers/143.md) | [中文](lifting-weaving/papers/Weaving_ZH.pdf) · [EN](lifting-weaving/papers/Weaving_EN.pdf) | [Lean](lifting-weaving/WeavingMain.lean) · [ZIP](lifting-weaving/Weaving_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/1f2340587af2bf6919dfeae70ca62fcbafb932db/lifting-weaving) |
 | 144 | [八类横截中的均匀出现次数](papers/144.md)<br>[Uniform frequencies across eight classes](papers/144.md) | [中文](lifting-arrayrows/papers/ArrayRows_ZH.pdf) · [EN](lifting-arrayrows/papers/ArrayRows_EN.pdf) | [Lean](lifting-arrayrows/ArrayRowsMain.lean) · [ZIP](lifting-arrayrows/ArrayRows_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/b12c54767157a3c8292f5b12b68c5968f557e440/lifting-arrayrows) |
+| 145 | [四十九行的唯一交点与独立性](papers/145.md)<br>[Unique intersections and independence of 49 rows](papers/145.md) | [中文](lifting-pairing/papers/Pairing_ZH.pdf) · [EN](lifting-pairing/papers/Pairing_EN.pdf) | [Lean](lifting-pairing/PairingMain.lean) · [ZIP](lifting-pairing/Pairing_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/2430fe81c1399bcb90161ddd69694b8a9bf12418/lifting-pairing) |
 
 ## 核验范围与署名 · Scope and authorship
 
