@@ -1,0 +1,3 @@
+Lean 4.19.0 · lean Main.lean
+'Exterior197.routes' does not depend on any axioms
+'Exterior197.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
