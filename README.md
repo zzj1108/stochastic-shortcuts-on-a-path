@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 114 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 115 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -201,7 +201,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 109 | [平行类与选点的公共邻点](papers/109.md)<br>[Parallel classes and common neighbors of selections](papers/109.md) | [中文](saturation-parallel/papers/Parallel_ZH.pdf) · [EN](saturation-parallel/papers/Parallel_EN.pdf) | [Lean](saturation-parallel/ParallelMain.lean) · [ZIP](saturation-parallel/Parallel_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/1ce8b21d45e72d5116ce0af28fc5f94dc37f1cdc/saturation-parallel) |
 | 110 | [延伸分支诱导的八点错排与拉丁方](papers/110.md)<br>[Eight-point derangements and Latin squares from extensions](papers/110.md) | [中文](saturation-derangement/papers/Derangement_ZH.pdf) · [EN](saturation-derangement/papers/Derangement_EN.pdf) | [Lean](saturation-derangement/DerangementMain.lean) · [ZIP](saturation-derangement/Derangement_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/d9803efa379e5b6f1a085d8de8fa3432939356c1/saturation-derangement) |
 
-## 111–114　分支相容性与坐标约束 · Arm compatibility and coordinate constraints
+## 111–115　分支相容性与坐标约束 · Arm compatibility and coordinate constraints
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
@@ -209,6 +209,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 112 | [连接线上的六个相同标记](papers/112.md)<br>[Six matching marks on the joining line](papers/112.md) | [中文](compatibility-concord/papers/Concord_ZH.pdf) · [EN](compatibility-concord/papers/Concord_EN.pdf) | [Lean](compatibility-concord/ConcordMain.lean) · [ZIP](compatibility-concord/Concord_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/5baf4e1d7b71755ee2d509ecdf1d1d731f8194fd/compatibility-concord) |
 | 113 | [共同标记的逆定理](papers/113.md)<br>[A converse for coincident marks](papers/113.md) | [中文](compatibility-rigidity/papers/Rigidity_ZH.pdf) · [EN](compatibility-rigidity/papers/Rigidity_EN.pdf) | [Lean](compatibility-rigidity/RigidityMain.lean) · [ZIP](compatibility-rigidity/Rigidity_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/0dac9fee97d5ad9f0aa80877e110db4f774b16da/compatibility-rigidity) |
 | 114 | [三条连接线的条件共点定理](papers/114.md)<br>[Conditional concurrence of three joining lines](papers/114.md) | [中文](compatibility-concurrence/papers/Concurrence_ZH.pdf) · [EN](compatibility-concurrence/papers/Concurrence_EN.pdf) | [Lean](compatibility-concurrence/ConcurrenceMain.lean) · [ZIP](compatibility-concurrence/Concurrence_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/39618c5904e5156191ef0b98ff8d43df7bbcb6de/compatibility-concurrence) |
+| 115 | [满分支基线上的逆像配对](papers/115.md)<br>[Pairing inverse images on a fully extended base](papers/115.md) | [中文](compatibility-inverse/papers/Inverse_ZH.pdf) · [EN](compatibility-inverse/papers/Inverse_EN.pdf) | [Lean](compatibility-inverse/InverseMain.lean) · [ZIP](compatibility-inverse/Inverse_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/8621ecb4892f281f56ccc81e228d1aa4c041ccad/compatibility-inverse) |
 
 ## 核验范围与署名 · Scope and authorship
 
