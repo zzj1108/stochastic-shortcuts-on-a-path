@@ -1,0 +1,11 @@
+name = "stochasticSpectrum"
+defaultTargets = ["ObliqueMain"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "ObliqueMain"
+roots = ["AffineMain", "BalanceMain", "BlocksMain", "BranchMain", "BridgeMain", "CarrierMain", "CeilingMain", "CellsMain", "ChartMain", "ClassesMain", "ClosureMain", "CocliqueMain", "CompletionMain", "ConcordMain", "ConcurrenceMain", "ControlMain", "CrossingsMain", "DefectMain", "DeficitMain", "DerangementMain", "DesignMain", "ExchangeMain", "ExteriorMain", "FacesMain", "FanMain", "FaultMain", "FinalBoundMain", "FlagsMain", "GatesMain", "GridMain", "HingeMain", "HundredMain", "InverseMain", "LinksMain", "MatchingMain", "MomentsMain", "ObliqueMain", "ObstructionMain", "OverlapMain", "PackingLimitMain", "PackingMain", "ParallelMain", "PencilCapMain", "PencilMain", "PencilRowsMain", "PinsMain", "PlaneMain", "ProjectionMain", "RadiusMain", "ResidualMain", "ResponseMain", "ReturnMain", "RigidityMain", "SelectionMain", "SharpMain", "Shortcuts", "SpectrumMain", "SpineMain", "SymmetryMain", "SynthesisMain", "TransferMain", "TransportMain", "TransversalMain", "TripleMain", "WitnessMain"]

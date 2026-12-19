@@ -1,0 +1,1 @@
+720 permutations checked, 9 odd-flip cases
