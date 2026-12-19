@@ -1,0 +1,1 @@
+343 cubics checked, including 252 nondegenerate parameter triples
