@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 140 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 141 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -245,6 +245,12 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 138 | [无坐标的 407 上界](papers/138.md)<br>[A coordinate-free bound of 407](papers/138.md) | [中文](pencil-exclusion/papers/Exclusion_ZH.pdf) · [EN](pencil-exclusion/papers/Exclusion_EN.pdf) | [Lean](pencil-exclusion/ExclusionMain.lean) · [ZIP](pencil-exclusion/Exclusion_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/de42ccfb3fbc032953b7ce297c2cf335eb4156b9/pencil-exclusion) |
 | 139 | [441 取等的两层饱和条件](papers/139.md)<br>[Layer saturation at equality in the 441 bound](papers/139.md) | [中文](pencil-saturation/papers/Saturation_ZH.pdf) · [EN](pencil-saturation/papers/Saturation_EN.pdf) | [Lean](pencil-saturation/SaturationMain.lean) · [ZIP](pencil-saturation/Saturation_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/1af20fc3e7e1753713573db715f27dbdd0a45b29/pencil-saturation) |
 | 140 | [441 取等与两条缺线的重建](papers/140.md)<br>[Equality at 441 and reconstruction of two missing lines](papers/140.md) | [中文](pencil-valency/papers/Valency_ZH.pdf) · [EN](pencil-valency/papers/Valency_EN.pdf) | [Lean](pencil-valency/ValencyMain.lean) · [ZIP](pencil-valency/Valency_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/c18a083275d36221f314dd0a59768f1428936681/pencil-valency) |
+
+## 141　缺线提升与分量界 · Lifting missing lines and bounding components
+
+| 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
+| --- | --- | --- | --- | --- |
+| 141 | [七条过点线确定的缺线](papers/141.md)<br>[A missing line determined by seven incidences](papers/141.md) | [中文](lifting-vacancy/papers/Vacancy_ZH.pdf) · [EN](lifting-vacancy/papers/Vacancy_EN.pdf) | [Lean](lifting-vacancy/VacancyMain.lean) · [ZIP](lifting-vacancy/Vacancy_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/414e1eddf5102bfca90429c97ff72f1c94cab653/lifting-vacancy) |
 
 ## 核验范围与署名 · Scope and authorship
 
