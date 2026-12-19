@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 240 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 241 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -396,6 +396,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 238 | [截线覆盖误差的逐点平衡与异常边传播](papers/238.md)<br>[Pointwise balance and propagation of transversal faults](papers/238.md) | [中文](studies/238/ZH.pdf) · [EN](studies/238/EN.pdf) | [Lean](studies/238/Main.lean) · [ZIP](studies/238/proof.zip) | [v1](studies/238/build.log) |
 | 239 | [八条以内异常边的偶圈分类与误差分解](papers/239.md)<br>[Even cycles and error factorization with at most eight faults](papers/239.md) | [中文](studies/239/ZH.pdf) · [EN](studies/239/EN.pdf) | [Lean](studies/239/Main.lean) · [ZIP](studies/239/proof.zip) | [v1](studies/239/build.log) |
 | 240 | [九条异常边的三路径定理与双向量恢复](papers/240.md)<br>[Three paths and two-vector recovery for nine faulty edges](papers/240.md) | [中文](studies/240/ZH.pdf) · [EN](studies/240/EN.pdf) | [Lean](studies/240/Main.lean) · [ZIP](studies/240/proof.zip) | [v1](studies/240/build.log) |
+| 241 | [十一条以内异常边的双边恢复与十二边障碍](papers/241.md)<br>[Two-edge recovery up to eleven faults and a twelve-edge obstruction](papers/241.md) | [中文](studies/241/ZH.pdf) · [EN](studies/241/EN.pdf) | [Lean](studies/241/Main.lean) · [ZIP](studies/241/proof.zip) | [v1](studies/241/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
