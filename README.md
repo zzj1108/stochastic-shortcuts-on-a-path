@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 119 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 120 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -201,7 +201,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 109 | [平行类与选点的公共邻点](papers/109.md)<br>[Parallel classes and common neighbors of selections](papers/109.md) | [中文](saturation-parallel/papers/Parallel_ZH.pdf) · [EN](saturation-parallel/papers/Parallel_EN.pdf) | [Lean](saturation-parallel/ParallelMain.lean) · [ZIP](saturation-parallel/Parallel_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/1ce8b21d45e72d5116ce0af28fc5f94dc37f1cdc/saturation-parallel) |
 | 110 | [延伸分支诱导的八点错排与拉丁方](papers/110.md)<br>[Eight-point derangements and Latin squares from extensions](papers/110.md) | [中文](saturation-derangement/papers/Derangement_ZH.pdf) · [EN](saturation-derangement/papers/Derangement_EN.pdf) | [Lean](saturation-derangement/DerangementMain.lean) · [ZIP](saturation-derangement/Derangement_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/d9803efa379e5b6f1a085d8de8fa3432939356c1/saturation-derangement) |
 
-## 111–119　分支相容性与坐标约束 · Arm compatibility and coordinate constraints
+## 111–120　分支相容性与坐标约束 · Arm compatibility and coordinate constraints
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
@@ -214,6 +214,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 117 | [两个方向切片的共同响应](papers/117.md)<br>[A common response for two direction slices](papers/117.md) | [中文](compatibility-projection/papers/Projection_ZH.pdf) · [EN](compatibility-projection/papers/Projection_EN.pdf) | [Lean](compatibility-projection/ProjectionMain.lean) · [ZIP](compatibility-projection/Projection_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/1d82320ab701182b5d9f9b164ee49a27438cc2be/compatibility-projection) |
 | 118 | [四点插值排除满分支三角形](papers/118.md)<br>[Four-point interpolation excludes a full triangle in coordinates](papers/118.md) | [中文](compatibility-obstruction/papers/Obstruction_ZH.pdf) · [EN](compatibility-obstruction/papers/Obstruction_EN.pdf) | [Lean](compatibility-obstruction/ObstructionMain.lean) · [ZIP](compatibility-obstruction/Obstruction_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/e97649b7e9d4032c38cc910bf6c957590cf834e4/compatibility-obstruction) |
 | 119 | [满基线的共点性与八线界](papers/119.md)<br>[Concurrency and an eight-line bound for full bases](papers/119.md) | [中文](compatibility-pencilcap/papers/PencilCap_ZH.pdf) · [EN](compatibility-pencilcap/papers/PencilCap_EN.pdf) | [Lean](compatibility-pencilcap/PencilCapMain.lean) · [ZIP](compatibility-pencilcap/PencilCap_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/e13bc0db1bedbb0285d43dbf7ed788c64b1cac3d/compatibility-pencilcap) |
+| 120 | [坐标条件下的 408 与 441 两层上界](papers/120.md)<br>[Bounds of 408 and 441 under a coordinate hypothesis](papers/120.md) | [中文](compatibility-finalbound/papers/FinalBound_ZH.pdf) · [EN](compatibility-finalbound/papers/FinalBound_EN.pdf) | [Lean](compatibility-finalbound/FinalBoundMain.lean) · [ZIP](compatibility-finalbound/FinalBound_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/1cd4cdfe6a45ebcbb5c7f0e06ebe3f361215bbe3/compatibility-finalbound) |
 
 ## 核验范围与署名 · Scope and authorship
 
