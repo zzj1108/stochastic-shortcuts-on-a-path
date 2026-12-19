@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'P209.powers' does not depend on any axioms
+'P209.units' does not depend on any axioms
+'P209.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P209.minors' depends on axioms: [propext, Quot.sound]
+((1, 4, 4, 3), (4, 2, 6, 5, 6, 0, 6, 1, 2, 2))
+Counter({(False, False): 105, (True, False): 7})
