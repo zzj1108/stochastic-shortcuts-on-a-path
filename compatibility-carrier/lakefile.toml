@@ -1,0 +1,11 @@
+name = "stochasticSpectrum"
+defaultTargets = ["CarrierMain"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "CarrierMain"
+roots = ["AffineMain", "BlocksMain", "BranchMain", "BridgeMain", "CarrierMain", "CeilingMain", "CellsMain", "ClassesMain", "ClosureMain", "CocliqueMain", "ControlMain", "CrossingsMain", "DefectMain", "DerangementMain", "DesignMain", "ExchangeMain", "ExteriorMain", "FacesMain", "FanMain", "FaultMain", "FlagsMain", "GatesMain", "GridMain", "HingeMain", "HundredMain", "LinksMain", "MatchingMain", "MomentsMain", "OverlapMain", "PackingLimitMain", "PackingMain", "ParallelMain", "PencilMain", "PinsMain", "PlaneMain", "RadiusMain", "ResponseMain", "ReturnMain", "SelectionMain", "SharpMain", "Shortcuts", "SpectrumMain", "SpineMain", "SynthesisMain", "TransversalMain", "TripleMain", "WitnessMain"]
