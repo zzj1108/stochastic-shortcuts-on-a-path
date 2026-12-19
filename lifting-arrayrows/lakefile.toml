@@ -1,0 +1,11 @@
+name = "stochasticSpectrum"
+defaultTargets = ["ArrayRowsMain"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "ArrayRowsMain"
+roots = ["AffineMain", "ArrayRowsMain", "BalanceMain", "BlocksMain", "BranchMain", "BridgeMain", "CarrierMain", "CeilingMain", "CellsMain", "ChartMain", "ClassesMain", "ClosureMain", "CocliqueMain", "CompletionMain", "ConcordMain", "ConcurrenceMain", "ControlMain", "CoverageMain", "CrossingsMain", "DefectMain", "DeficitMain", "DerangementMain", "DesignMain", "ExchangeMain", "ExclusionMain", "ExteriorMain", "FacesMain", "FanMain", "FaultMain", "FinalBoundMain", "FlagsMain", "FootprintMain", "GatesMain", "GridMain", "HingeMain", "HundredMain", "IncidencesMain", "InverseMain", "LinksMain", "LocalMoveMain", "LossMain", "MatchingMain", "MomentsMain", "ObliqueMain", "ObstructionMain", "OverlapMain", "PackingLimitMain", "PackingMain", "ParallelMain", "PencilCapMain", "PencilMain", "PencilRowsMain", "PinsMain", "PivotMain", "PlaneMain", "ProjectionMain", "RadiusMain", "ReductionMain", "RegularityMain", "RelayMain", "ResidualMain", "ResponseMain", "ReturnMain", "RigidityMain", "SaturationMain", "SelectionMain", "SharpMain", "Shortcuts", "SpectrumMain", "SpineMain", "SymmetryMain", "SynthesisMain", "TransferMain", "TransportMain", "TransversalMain", "TripleMain", "VacancyMain", "ValencyMain", "WeavingMain", "WitnessMain"]
