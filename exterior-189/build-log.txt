@@ -1,0 +1,3 @@
+Lean 4.19.0 · lean Main.lean
+'Exterior189.lift' depends on axioms: [Classical.choice]
+'Exterior189.unitGap' depends on axioms: [propext, Quot.sound]
