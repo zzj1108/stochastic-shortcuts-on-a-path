@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 216 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 217 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -365,6 +365,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 214 | [添根操作的围长判据与饱和纤维定理](papers/214.md)<br>[Girth under rooted extension and the saturated fiber theorem](papers/214.md) | [中文](studies/214/ZH.pdf) · [EN](studies/214/EN.pdf) | [Lean](studies/214/Main.lean) · [ZIP](studies/214/proof.zip) | [v1](studies/214/build.log) |
 | 215 | [四十二交叠检验与剩余邻域的距离间隙](papers/215.md)<br>[The 42-overlap test and a gap for residual neighborhoods](papers/215.md) | [中文](studies/215/ZH.pdf) · [EN](studies/215/EN.pdf) | [Lean](studies/215/Main.lean) · [ZIP](studies/215/proof.zip) | [v1](studies/215/build.log) |
 | 216 | [剩余图的分量谱带与小分量完全性](papers/216.md)<br>[Component size bands and completeness below order 96](papers/216.md) | [中文](studies/216/ZH.pdf) · [EN](studies/216/EN.pdf) | [Lean](studies/216/Main.lean) · [ZIP](studies/216/proof.zip) | [v1](studies/216/build.log) |
+| 217 | [九十六点临界情形的双遗漏线与互补行结构](papers/217.md)<br>[Two hole lines and complementary rows at the 96-vertex threshold](papers/217.md) | [中文](studies/217/ZH.pdf) · [EN](studies/217/EN.pdf) | [Lean](studies/217/Main.lean) · [ZIP](studies/217/proof.zip) | [v1](studies/217/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
