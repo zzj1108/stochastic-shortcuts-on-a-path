@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 195 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 196 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -301,7 +301,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 179 | [反向点面替换精确恢复原图](papers/179.md)<br>[Exact recovery by reverse plane replacement](papers/179.md) | [中文](geometry-newdegree/papers/NewDegree_ZH.pdf) · [EN](geometry-newdegree/papers/NewDegree_EN.pdf) | [Lean](geometry-newdegree/NewDegreeMain.lean) · [ZIP](geometry-newdegree/NewDegree_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/be231564c7c46beab54ffe352672fd19ce869dfe/geometry-newdegree) |
 | 180 | [401 取等与固定外部图的补全唯一性](papers/180.md)<br>[Equality at 401 and uniqueness of exterior completion](papers/180.md) | [中文](geometry-synthesisfinal/papers/SynthesisFinal_ZH.pdf) · [EN](geometry-synthesisfinal/papers/SynthesisFinal_EN.pdf) | [Lean](geometry-synthesisfinal/SynthesisFinalMain.lean) · [ZIP](geometry-synthesisfinal/SynthesisFinal_Lean4.zip) | [v1](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/tree/561cefe1e635213c00b18b38a196ae28e25e41d8/geometry-synthesisfinal) |
 
-## 181–195　外部图与补全的代数约束 · Exterior graph and completion constraints
+## 181–196　外部图与补全的代数约束 · Exterior graph and completion constraints
 
 | 编号 | 论文 · Paper | PDF | 核验 · Proofs | 版本 |
 | --- | --- | --- | --- | --- |
@@ -320,6 +320,7 @@ Papers 35–37 study three rates. For any finite number of shortcuts, [Paper 38]
 | 193 | [局部谱端点的平方和分解](papers/193.md)<br>[A sum of squares at the local spectral endpoint](papers/193.md) | [中文](exterior-193/ZH.pdf) · [EN](exterior-193/EN.pdf) | [Lean](exterior-193/Main.lean) · [ZIP](exterior-193/Lean.zip) | [v1](exterior-193/README.md) |
 | 194 | [连通分量必须由整格组成](papers/194.md)<br>[Components are unions of entire pencil cells](papers/194.md) | [中文](exterior-194/ZH.pdf) · [EN](exterior-194/EN.pdf) | [Lean](exterior-194/Main.lean) · [ZIP](exterior-194/Lean.zip) | [v1](exterior-194/README.md) |
 | 195 | [十一阶闭步计数排除 56 点分量](papers/195.md)<br>[An eleven-step trace obstruction to components of size 56](papers/195.md) | [中文](exterior-195/ZH.pdf) · [EN](exterior-195/EN.pdf) | [Lean](exterior-195/Main.lean) · [ZIP](exterior-195/Lean.zip) | [v1](exterior-195/README.md) |
+| 196 | [112 点分量的交替匹配与邻域选择](papers/196.md)<br>[Alternating matchings in a component of size 112](papers/196.md) | [中文](exterior-196/ZH.pdf) · [EN](exterior-196/EN.pdf) | [Lean](exterior-196/Main.lean) · [ZIP](exterior-196/Lean.zip) | [v1](exterior-196/README.md) |
 
 ## 核验范围与署名 · Scope and authorship
 

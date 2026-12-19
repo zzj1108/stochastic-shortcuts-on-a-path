@@ -1,0 +1,4 @@
+Lean 4.19.0 · lean Main.lean
+'Exterior196.alternating' depends on axioms: [propext, Quot.sound]
+'Exterior196.incompatible' depends on axioms: [propext]
+'Exterior196.half' depends on axioms: [propext, Quot.sound]
