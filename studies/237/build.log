@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Residue.Grid.Pair.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.Pair.pairLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.Batch.fees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.Batch.pairBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.Batch.eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.Batch.relaxed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residue.Grid.robust' depends on axioms: [propext, Classical.choice, Quot.sound]
