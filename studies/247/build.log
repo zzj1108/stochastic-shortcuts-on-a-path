@@ -1,0 +1,10 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'GridDistance.signed' depends on axioms: [propext, Quot.sound]
+'GridDistance.threeColumns' depends on axioms: [propext, Quot.sound]
+'GridDistance.lower' depends on axioms: [propext, Quot.sound]
+'GridDistance.decode' depends on axioms: [propext, Quot.sound]
+'GridDistance.checkData' does not depend on any axioms
+'Replacement.each' depends on axioms: [propext]
+'Replacement.count' depends on axioms: [propext, Quot.sound]
+'Replacement.outside' depends on axioms: [propext, Quot.sound]
+'Replacement.separate' depends on axioms: [propext, Quot.sound]
