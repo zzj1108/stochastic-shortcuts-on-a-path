@@ -1,0 +1,15 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Gap.planeCount29' depends on axioms: [propext, Quot.sound]
+'Collision.classCost' depends on axioms: [propext, Quot.sound]
+'Collision.sevenBound' depends on axioms: [propext, Quot.sound]
+'Collision.nineBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collision.bare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collision.weak3' depends on axioms: [propext, Quot.sound]
+'Collision.strong3' depends on axioms: [propext, Quot.sound]
+'Collision.weak4' depends on axioms: [propext, Quot.sound]
+'Collision.strong4' depends on axioms: [propext, Quot.sound]
+'Collision.threshold3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collision.threshold4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collision.outside7a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collision.outside7b' does not depend on any axioms
+'Collision.finish' depends on axioms: [propext, Quot.sound]
