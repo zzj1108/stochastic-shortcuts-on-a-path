@@ -1,0 +1,10 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Endpoint.complements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Endpoint.slope' depends on axioms: [propext, Quot.sound]
+'Endpoint.residualFive' depends on axioms: [propext, Quot.sound]
+'Endpoint.incident' depends on axioms: [propext, Quot.sound]
+'Endpoint.triples' does not depend on any axioms
+'Endpoint.incidence17' depends on axioms: [propext, Quot.sound]
+'Endpoint.global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Endpoint.uniqueSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Endpoint.fourJoins' depends on axioms: [propext, Classical.choice, Quot.sound]
