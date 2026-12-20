@@ -1,0 +1,9 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Load.otherRay' depends on axioms: [propext, Quot.sound]
+'Load.lowerSeven' depends on axioms: [propext, Quot.sound]
+'Load.lowerEight' depends on axioms: [propext, Quot.sound]
+'Load.ceiling' depends on axioms: [propext, Quot.sound]
+'Load.tripleExtra' depends on axioms: [propext, Quot.sound]
+'Load.collinearExtra' depends on axioms: [propext, Quot.sound]
+'Load.residual' depends on axioms: [propext, Quot.sound]
+'Load.insufficient' depends on axioms: [propext, Quot.sound]
