@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Capacity.charge' depends on axioms: [propext]
+'Capacity.domination' depends on axioms: [propext, Quot.sound]
+'Capacity.bound' depends on axioms: [propext, Quot.sound]
+'Capacity.arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.fallback' depends on axioms: [propext, Quot.sound]
+'Capacity.total' depends on axioms: [propext, Quot.sound]
+'Capacity.endgame' depends on axioms: [propext, Classical.choice, Quot.sound]
