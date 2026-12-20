@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Residual.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual.noClique' depends on axioms: [propext, Quot.sound]
+'Residual.connected' depends on axioms: [propext, Quot.sound]
+'Residual.extend' depends on axioms: [Quot.sound]
+'Residual.scaling' does not depend on any axioms
