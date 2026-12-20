@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Rectangle.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangle.filler' depends on axioms: [propext, Quot.sound]
+'Rectangle.counts' does not depend on any axioms
+'Rectangle.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangle.gap' depends on axioms: [propext, Quot.sound]
