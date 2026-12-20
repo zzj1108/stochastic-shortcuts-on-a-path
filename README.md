@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 255 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 256 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -411,6 +411,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 253 | [四百点八元设计的平面数间隙与可达的 302 上界](papers/253.md)<br>[A gap in the plane count of Steiner 2-(400,8,1) designs and the attainable bound 302](papers/253.md) | [中文](studies/253/ZH.pdf) · [EN](studies/253/EN.pdf) | [Lean](studies/253/Main.lean) · [ZIP](studies/253/proof.zip) | [v1](studies/253/build.log) |
 | 254 | [302 个平面取等时的唯一轴线与缺数分布](papers/254.md)<br>[The unique axis and deficiency distribution at 302 planes](papers/254.md) | [中文](studies/254/ZH.pdf) · [EN](studies/254/EN.pdf) | [Lean](studies/254/Main.lean) · [ZIP](studies/254/proof.zip) | [v1](studies/254/build.log) |
 | 255 | [恰有 302 个平面的设计有五个同构类型](papers/255.md)<br>[Five isomorphism types of designs with exactly 302 planes](papers/255.md) | [中文](studies/255/ZH.pdf) · [EN](studies/255/EN.pdf) | [Lean](studies/255/Main.lean) · [ZIP](studies/255/proof.zip) | [v1](studies/255/build.log) |
+| 256 | [闭邻域划分排除全部五类 302 平面设计](papers/256.md)<br>[Closed-neighbourhood partitions exclude all five designs with 302 planes](papers/256.md) | [中文](studies/256/ZH.pdf) · [EN](studies/256/EN.pdf) | [Lean](studies/256/Main.lean) · [ZIP](studies/256/proof.zip) | [v1](studies/256/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
