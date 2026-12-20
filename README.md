@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 289 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 290 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -445,6 +445,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 287 | [完整的缺数 32 障碍与共展设计的正缺数间隙](papers/287.md)<br>[A complete obstruction at defect 32 and a positive defect gap for common-spread designs](papers/287.md) | [中文](studies/287/ZH.pdf) · [EN](studies/287/EN.pdf) | [Lean](studies/287/Main.lean) · [ZIP](studies/287/proof.zip) | [v1](studies/287/build.log) |
 | 288 | [紧交换后的唯一平面与八百张残图的同构分类](papers/288.md)<br>[The unique plane after tight exchange and isomorphism classes of 800 residual graphs](papers/288.md) | [中文](studies/288/ZH.pdf) · [EN](studies/288/EN.pdf) | [Lean](studies/288/Main.lean) · [ZIP](studies/288/proof.zip) | [v1](studies/288/build.log) |
 | 289 | [双满点的八层坐标、局部仿射化与 112 平面门槛](papers/289.md)<br>[Eight layers at two full points, local affine coordinates and the 112-plane threshold](papers/289.md) | [中文](studies/289/ZH.pdf) · [EN](studies/289/EN.pdf) | [Lean](studies/289/Main.lean) · [ZIP](studies/289/proof.zip) | [v1](studies/289/build.log) |
+| 290 | [不见原边时的射影恢复：距离二图的大团分类与精确验根](papers/290.md)<br>[Projective recovery without original edges: large cliques and exact square-root tests](papers/290.md) | [中文](studies/290/ZH.pdf) · [EN](studies/290/EN.pdf) | [Lean](studies/290/Main.lean) · [ZIP](studies/290/proof.zip) | [v1](studies/290/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
