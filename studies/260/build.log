@@ -1,0 +1,11 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Gap.planeCount22' depends on axioms: [propext, Quot.sound]
+'Three.saturate' depends on axioms: [propext, Quot.sound]
+'Three.inversion' depends on axioms: [propext, Quot.sound]
+'Three.labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Three.mixed' depends on axioms: [propext, Quot.sound]
+'Three.unionCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Three.mixedPlanes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Three.limit' depends on axioms: [propext, Quot.sound]
+'Three.reference' depends on axioms: [propext, Quot.sound]
+'Three.noChangedRow' depends on axioms: [propext, Quot.sound]
