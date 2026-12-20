@@ -1,0 +1,10 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Gap.planeCount26' depends on axioms: [propext, Quot.sound]
+'Adaptive.localScore' depends on axioms: [propext, Quot.sound]
+'Adaptive.prune' depends on axioms: [propext, Quot.sound]
+'Adaptive.remove' depends on axioms: [propext, Quot.sound]
+'Adaptive.singleton' depends on axioms: [propext, Quot.sound]
+'Adaptive.threeCost' depends on axioms: [propext, Quot.sound]
+'Adaptive.impossibleIncidence' depends on axioms: [propext, Quot.sound]
+'Adaptive.pairedLabels' depends on axioms: [propext, Quot.sound]
+'Adaptive.onePure' depends on axioms: [propext, Quot.sound]
