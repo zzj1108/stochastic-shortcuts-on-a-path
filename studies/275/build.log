@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Balanced.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.diagonal' depends on axioms: [propext, Quot.sound]
+'Balanced.pair' depends on axioms: [propext, Quot.sound]
+'Balanced.global' depends on axioms: [propext, Classical.choice, Quot.sound]
