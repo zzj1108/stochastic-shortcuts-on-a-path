@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Parallel.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parallel.endpoints' does not depend on any axioms
+'Parallel.capacity' depends on axioms: [propext, Quot.sound]
+'Parallel.exclude' depends on axioms: [propext, Quot.sound]
