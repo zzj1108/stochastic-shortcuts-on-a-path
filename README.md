@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 295 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 296 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -451,6 +451,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 293 | [五阶对称的交替圈分解与两种射影补全中的弦轨道](papers/293.md)<br>[Alternating cycles under order five and chord orbits in both projective completions](papers/293.md) | [中文](studies/293/ZH.pdf) · [EN](studies/293/EN.pdf) | [Lean](studies/293/Main.lean) · [ZIP](studies/293/proof.zip) | [v1](studies/293/build.log) |
 | 294 | [七阶与十九阶对称的整投影迹及逐步长差分覆盖](papers/294.md)<br>[Integral projector traces and exact step covers for symmetries of orders seven and nineteen](papers/294.md) | [中文](studies/294/ZH.pdf) · [EN](studies/294/EN.pdf) | [Lean](studies/294/Main.lean) · [ZIP](studies/294/proof.zip) | [v1](studies/294/build.log) |
 | 295 | [射影外部图闭邻域矩阵的完整 Smith 标准形](papers/295.md)<br>[The integral Smith form of the closed-neighbourhood matrix of a projective exterior graph](papers/295.md) | [中文](studies/295/ZH.pdf) · [EN](studies/295/EN.pdf) | [Lean](studies/295/Main.lean) · [ZIP](studies/295/proof.zip) | [v1](studies/295/build.log) |
+| 296 | [射影中心的独立集交叠间隙与 232 点交换的边界几何](papers/296.md)<br>[An intersection gap at a projective centre and the boundary geometry of a 232-point exchange](papers/296.md) | [中文](studies/296/ZH.pdf) · [EN](studies/296/EN.pdf) | [Lean](studies/296/Main.lean) · [ZIP](studies/296/proof.zip) | [v1](studies/296/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
