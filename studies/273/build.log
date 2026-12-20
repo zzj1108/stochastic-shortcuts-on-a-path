@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Signs.noStrictRow' depends on axioms: [propext, Quot.sound]
+'Signs.lineGap' depends on axioms: [propext, Quot.sound]
+'Signs.zeros' depends on axioms: [propext, Quot.sound]
+'Signs.maxDegree' depends on axioms: [propext, Quot.sound]
+'Signs.holes' depends on axioms: [propext, Classical.choice, Quot.sound]
