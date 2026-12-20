@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Separation.common' depends on axioms: [propext, Quot.sound]
+'Separation.payment' depends on axioms: [propext, Quot.sound]
+'Separation.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
