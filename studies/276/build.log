@@ -1,0 +1,9 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Extension.cover' depends on axioms: [propext, Quot.sound]
+'Extension.rare' depends on axioms: [propext, Quot.sound]
+'Extension.local31' depends on axioms: [propext, Quot.sound]
+'Extension.local32' depends on axioms: [propext, Quot.sound]
+'Extension.impossible25' depends on axioms: [propext, Quot.sound]
+'Extension.holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extension.rest' depends on axioms: [propext, Quot.sound]
+'Extension.global' depends on axioms: [propext, Classical.choice, Quot.sound]
