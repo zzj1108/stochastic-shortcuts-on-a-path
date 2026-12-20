@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Smith.values' does not depend on any axioms
+'Smith.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Smith.exponent' depends on axioms: [propext, Quot.sound]
