@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 244 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 245 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -400,6 +400,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 242 | [十三条异常边以内的三边恢复与十四边障碍](papers/242.md)<br>[Three observations through thirteen faulty edges and an obstruction at fourteen](papers/242.md) | [中文](studies/242/ZH.pdf) · [EN](studies/242/EN.pdf) | [Lean](studies/242/Main.lean) · [ZIP](studies/242/proof.zip) | [v1](studies/242/build.log) |
 | 243 | [邻线上误差抵消与十二个活跃点下界](papers/243.md)<br>[Cancellation on neighboring lines and twelve active points](papers/243.md) | [中文](studies/243/ZH.pdf) · [EN](studies/243/EN.pdf) | [Lean](studies/243/Main.lean) · [ZIP](studies/243/proof.zip) | [v1](studies/243/build.log) |
 | 244 | [十四条异常边的三探针歧义与邻线匹配](papers/244.md)<br>[Three readings at fourteen faults and local matching tests](papers/244.md) | [中文](studies/244/ZH.pdf) · [EN](studies/244/EN.pdf) | [Lean](studies/244/Main.lean) · [ZIP](studies/244/proof.zip) | [v1](studies/244/build.log) |
+| 245 | [固定局部关联下的探针恢复与差表的最小支撑](papers/245.md)<br>[Adaptive probes and minimum disagreement with fixed local incidence](papers/245.md) | [中文](studies/245/ZH.pdf) · [EN](studies/245/EN.pdf) | [Lean](studies/245/Main.lean) · [ZIP](studies/245/proof.zip) | [v1](studies/245/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
