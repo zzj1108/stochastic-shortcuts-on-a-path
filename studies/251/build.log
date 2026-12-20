@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Gap.sound' depends on axioms: [propext, Quot.sound]
+'Gap.obstruction' depends on axioms: [propext, Quot.sound]
+'Gap.boundA' depends on axioms: [propext, Quot.sound]
+'Gap.boundB' depends on axioms: [propext, Quot.sound]
