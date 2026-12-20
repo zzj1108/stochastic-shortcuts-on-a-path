@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 252 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 253 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -408,6 +408,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 250 | [点 194 的整束障碍与六条等式的整数证书](papers/250.md)<br>[A pencil obstruction at point 194 with a six-equality integer certificate](papers/250.md) | [中文](studies/250/ZH.pdf) · [EN](studies/250/EN.pdf) | [Lean](studies/250/Main.lean) · [ZIP](studies/250/proof.zip) | [v1](studies/250/build.log) |
 | 251 | [点 13 上的整数障碍与半整数可行解](papers/251.md)<br>[An integer obstruction and half-integral witnesses at point 13](papers/251.md) | [中文](studies/251/ZH.pdf) · [EN](studies/251/EN.pdf) | [Lean](studies/251/Main.lean) · [ZIP](studies/251/proof.zip) | [v1](studies/251/build.log) |
 | 252 | [两条轴线上逐点排除补全的七元精确覆盖](papers/252.md)<br>[Seven-element exact covers exclude completion at every point of two axes](papers/252.md) | [中文](studies/252/ZH.pdf) · [EN](studies/252/EN.pdf) | [Lean](studies/252/Main.lean) · [ZIP](studies/252/proof.zip) | [v1](studies/252/build.log) |
+| 253 | [四百点八元设计的平面数间隙与可达的 302 上界](papers/253.md)<br>[A gap in the plane count of Steiner 2-(400,8,1) designs and the attainable bound 302](papers/253.md) | [中文](studies/253/ZH.pdf) · [EN](studies/253/EN.pdf) | [Lean](studies/253/Main.lean) · [ZIP](studies/253/proof.zip) | [v1](studies/253/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
