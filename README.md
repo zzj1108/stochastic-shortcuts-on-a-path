@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 281 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 282 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -437,6 +437,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 279 | [三十一点的互补矩形与非满情形的 165 平面上界](papers/279.md)<br>[Complementary rectangles on 31 points and the nonfull bound of 165](papers/279.md) | [中文](studies/279/ZH.pdf) · [EN](studies/279/EN.pdf) | [Lean](studies/279/Main.lean) · [ZIP](studies/279/proof.zip) | [v1](studies/279/build.log) |
 | 280 | [边界 165 上的七点集中与重数刚性](papers/280.md)<br>[Concentration on seven points and rigid multiplicities at the boundary of 165](papers/280.md) | [中文](studies/280/ZH.pdf) · [EN](studies/280/EN.pdf) | [Lean](studies/280/Main.lean) · [ZIP](studies/280/proof.zip) | [v1](studies/280/build.log) |
 | 281 | [投影中的横截设计与平行类障碍：排除 165 张平面时的缺数 21](papers/281.md)<br>[Transversal designs in projections and a parallel-class obstruction at 165 planes](papers/281.md) | [中文](studies/281/ZH.pdf) · [EN](studies/281/EN.pdf) | [Lean](studies/281/Main.lean) · [ZIP](studies/281/proof.zip) | [v1](studies/281/build.log) |
+| 282 | [共展设计的局部重构与不依赖缺数预算的间隙定理](papers/282.md)<br>[Local reconstruction and a budget-free defect gap for designs with common spreads](papers/282.md) | [中文](studies/282/ZH.pdf) · [EN](studies/282/EN.pdf) | [Lean](studies/282/Main.lean) · [ZIP](studies/282/proof.zip) | [v1](studies/282/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
