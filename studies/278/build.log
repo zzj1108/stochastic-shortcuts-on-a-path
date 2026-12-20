@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Ten.step' does not depend on any axioms
+'Ten.four' does not depend on any axioms
+'Ten.frame' depends on axioms: [propext, Quot.sound]
+'Ten.ten' depends on axioms: [propext, Quot.sound]
+'Ten.preliminary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ten.capacity' depends on axioms: [propext, Quot.sound]
+'Ten.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
