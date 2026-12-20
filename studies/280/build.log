@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Concentration.integerMoment' depends on axioms: [propext, Quot.sound]
+'Concentration.fourteen' depends on axioms: [propext, Quot.sound]
+'Concentration.graphBound' depends on axioms: [propext, Quot.sound]
+'Concentration.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Concentration.member' depends on axioms: [propext, Quot.sound]
+'Concentration.single' depends on axioms: [propext, Quot.sound]
+'Concentration.separate' does not depend on any axioms
