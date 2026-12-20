@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Axis.smallPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axis.tooMany' depends on axioms: [propext, Quot.sound]
+'Axis.offPlanes' depends on axioms: [propext, Quot.sound]
+'Axis.onePerColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axis.atMostOne' depends on axioms: [propext]
+'Axis.cross' depends on axioms: [propext]
+'Axis.witness' depends on axioms: [propext, Quot.sound]
