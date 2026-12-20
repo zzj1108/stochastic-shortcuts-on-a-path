@@ -1,0 +1,11 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Zero.support' does not depend on any axioms
+'Zero.noEmpty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Zero.eachLine' depends on axioms: [propext, Quot.sound]
+'Zero.zeroCount' depends on axioms: [propext, Quot.sound]
+'Zero.atMostThree' depends on axioms: [propext, Quot.sound]
+'Zero.pairExists' depends on axioms: [propext, Quot.sound]
+'Zero.large' depends on axioms: [propext, Quot.sound]
+'Zero.repeated' depends on axioms: [propext, Quot.sound]
+'Zero.quadrangle' depends on axioms: [propext, Quot.sound]
+'Zero.globalBound' depends on axioms: [propext, Quot.sound]
