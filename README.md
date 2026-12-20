@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 298 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 299 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -454,6 +454,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 296 | [射影中心的独立集交叠间隙与 232 点交换的边界几何](papers/296.md)<br>[An intersection gap at a projective centre and the boundary geometry of a 232-point exchange](papers/296.md) | [中文](studies/296/ZH.pdf) · [EN](studies/296/EN.pdf) | [Lean](studies/296/Main.lean) · [ZIP](studies/296/proof.zip) | [v1](studies/296/build.log) |
 | 297 | [八正则射影线族的空平面覆盖定理与双重计数障碍](papers/297.md)<br>[Empty-plane covers and a double-counting obstruction for eight-regular projective line families](papers/297.md) | [中文](studies/297/ZH.pdf) · [EN](studies/297/EN.pdf) | [Lean](studies/297/Main.lean) · [ZIP](studies/297/proof.zip) | [v1](studies/297/build.log) |
 | 298 | [三度方向的完整投影筛查与共展设计的 150 平面界](papers/298.md)<br>[Exhausting projections of minimum positive degree three and a 150-plane bound for common-spread designs](papers/298.md) | [中文](studies/298/ZH.pdf) · [EN](studies/298/EN.pdf) | [Lean](studies/298/Main.lean) · [ZIP](studies/298/proof.zip) | [v1](studies/298/build.log) |
+| 299 | [398 点独立集的扩充障碍：加权二层邻域与强制星形](papers/299.md)<br>[Completion obstructions for 398-cocliques via weighted second neighbourhoods and a forced star](papers/299.md) | [中文](studies/299/ZH.pdf) · [EN](studies/299/EN.pdf) | [Lean](studies/299/Main.lean) · [ZIP](studies/299/proof.zip) | [v1](studies/299/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
