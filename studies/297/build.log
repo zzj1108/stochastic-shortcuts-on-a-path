@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Pencils.sieve' does not depend on any axioms
+'Pencils.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencils.impossible' depends on axioms: [propext, Quot.sound]
