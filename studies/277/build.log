@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Extra.choose' depends on axioms: [propext, Quot.sound]
+'Extra.one' depends on axioms: [propext, Quot.sound]
+'Extra.ordinary' depends on axioms: [propext, Quot.sound]
+'Extra.peel' depends on axioms: [propext, Quot.sound]
+'Extra.pair' depends on axioms: [propext, Quot.sound]
+'Extra.incompatible' depends on axioms: [propext, Quot.sound]
+'Extra.global14' depends on axioms: [propext, Quot.sound]
