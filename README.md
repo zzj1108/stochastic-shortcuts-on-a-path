@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 247 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 248 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -403,6 +403,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 245 | [固定局部关联下的探针恢复与差表的最小支撑](papers/245.md)<br>[Adaptive probes and minimum disagreement with fixed local incidence](papers/245.md) | [中文](studies/245/ZH.pdf) · [EN](studies/245/EN.pdf) | [Lean](studies/245/Main.lean) · [ZIP](studies/245/proof.zip) | [v1](studies/245/build.log) |
 | 246 | [正常边截线网格的四格距离与局部取等](papers/246.md)<br>[Four-cell distance and local equality for a normal transversal grid](papers/246.md) | [中文](studies/246/ZH.pdf) · [EN](studies/246/EN.pdf) | [Lean](studies/246/Main.lean) · [ZIP](studies/246/proof.zip) | [v1](studies/246/build.log) |
 | 247 | [全邻域覆盖上限下的四格取等与三十线替换下界](papers/247.md)<br>[Four-cell equality under all specified coverage caps and a thirty-line replacement bound](papers/247.md) | [中文](studies/247/ZH.pdf) · [EN](studies/247/EN.pdf) | [Lean](studies/247/Main.lean) · [ZIP](studies/247/proof.zip) | [v1](studies/247/build.log) |
+| 248 | [点 31 的五中心障碍与完整截线的必要条件](papers/248.md)<br>[A five-center obstruction at point 31 and a necessary test for complete transversals](papers/248.md) | [中文](studies/248/ZH.pdf) · [EN](studies/248/EN.pdf) | [Lean](studies/248/Main.lean) · [ZIP](studies/248/proof.zip) | [v1](studies/248/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
