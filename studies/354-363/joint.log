@@ -1,0 +1,2 @@
+'Joint.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.totalLower' depends on axioms: [propext, Classical.choice, Quot.sound]

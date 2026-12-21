@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study363.hubs' depends on axioms: [propext, Quot.sound]
+'Study363.forcesSecond' depends on axioms: [propext]
+'Study363.reverseRoot' depends on axioms: [propext]
+'Study363.adjacent' depends on axioms: [propext, Quot.sound]
+'Study363.separate' depends on axioms: [propext, Quot.sound]
+'Study363.finalBound' depends on axioms: [propext, Quot.sound]

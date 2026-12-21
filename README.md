@@ -6,7 +6,13 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 362 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 363 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+
+**第 354–363 篇 · 五边形检验与奇运输**　[第 355 篇](papers/355.md)将五边形检验矩阵的二元秩限定在 45,170 至 89,375 之间。[第 360 篇](papers/360.md)与[第 363 篇](papers/363.md)证明，若假想的 57 度直径二摩尔图中有奇闭路运输，则至少四个根活跃，全图至少有 2,300 个带根奇分支三角形。图的存在性仍未解决。
+
+**Studies 354–363 · Pentagon tests and odd transports**　[Study 355](papers/355.md) bounds the binary rank of the pentagon test between 45,170 and 89,375. [Studies 360](papers/360.md) and [363](papers/363.md) show that any odd closed transport in a hypothetical Moore graph of degree 57 and diameter two forces at least four active roots and 2,300 rooted odd branch triangles. These results do not decide existence.
+
+[中文合订本](studies/354-363/ZH.pdf) · [English volume](studies/354-363/EN.pdf) · [双语论文与联合复现包 · Reproduction archive](studies/354-363/proof.zip) · [联合 Lean 证明 · Combined count](studies/354-363/Combined.lean) · [日志 · Log](studies/354-363/joint.log)
 
 **第 351 篇 · 摩尔图的闭路群**　[计算与证明](papers/351.md) 排除了格维尔茨图上的锐传递自同构集。若 57 度直径二摩尔图存在，任意根的任意 55 至 57 支上的闭路群都包含交错群 A₅₆。有限搜索由两套程序复算，Lean 验证其中列明的归约。下方较早的阶段记录保留了当时尚未排除的情形。
 
@@ -549,6 +555,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 360 | [奇运输至少涉及四个根与四个独立根的秩限制](papers/360.md)<br>[Odd transport requires four roots and a rank constraint for four independent roots](papers/360.md) | [中文](studies/360/ZH.pdf) · [EN](studies/360/EN.pdf) | [Lean](studies/360/Main.lean) · [ZIP](studies/360/proof.zip) | [v1](studies/360/build.log) |
 | 361 | [57 点切换类中奇三元组与非孤立点数的锐界](papers/361.md)<br>[A sharp bound on odd triples per nonisolated vertex in switching classes on 57 points](papers/361.md) | [中文](studies/361/ZH.pdf) · [EN](studies/361/EN.pdf) | [Lean](studies/361/Main.lean) · [ZIP](studies/361/proof.zip) | [v1](studies/361/build.log) |
 | 362 | [各根符号的合并与秩二归约](papers/362.md)<br>[Combining local signs into an alternating matrix and reducing small totals to rank two](papers/362.md) | [中文](studies/362/ZH.pdf) · [EN](studies/362/EN.pdf) | [Lean](studies/362/Main.lean) · [ZIP](studies/362/proof.zip) | [v1](studies/362/build.log) |
+| 363 | [排除双中心情形与至少 2300 个带根奇三角形](papers/363.md)<br>[Excluding the two-hub case and forcing at least 2300 rooted odd triangles](papers/363.md) | [中文](studies/363/ZH.pdf) · [EN](studies/363/EN.pdf) | [Lean](studies/363/Main.lean) · [ZIP](studies/363/proof.zip) | [v1](studies/363/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
