@@ -6,7 +6,11 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 350 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 351 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+
+**第 351 篇 · 摩尔图的闭路群**　[计算与证明](papers/351.md) 排除了格维尔茨图上的锐传递自同构集。若 57 度直径二摩尔图存在，任意根的任意 55 至 57 支上的闭路群都包含交错群 A₅₆。有限搜索由两套程序复算，Lean 验证其中列明的归约。下方较早的阶段记录保留了当时尚未排除的情形。
+
+**Study 351 · Moore holonomy**　[The computation and proof](papers/351.md) rule out sharply transitive sets in the Gewirtz group. In a hypothetical Moore graph of degree 57 and diameter two, holonomy on any 55 to 57 branches at any root contains A₅₆. Two search variants check the finite step. Lean checks the stated reductions.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -529,6 +533,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 348 | [十六元单陪集的满支撑六项关系与排除](papers/348.md)<br>[Full-support six-term relations and exclusion of a sixteen-map coset](papers/348.md) | [中文](studies/348/ZH.pdf) · [EN](studies/348/EN.pdf) | [Lean](studies/348/Main.lean) · [ZIP](studies/348/proof.zip) | [v1](studies/348/build.log) |
 | 349 | [格维尔茨图上 PSL(3,4) 的相容数为 36 及全部极值族](papers/349.md)<br>[The compatibility number of PSL(3,4) on the Gewirtz graph and all extremal families](papers/349.md) | [中文](studies/349/ZH.pdf) · [EN](studies/349/EN.pdf) | [Lean](studies/349/Main.lean) · [ZIP](studies/349/proof.zip) | [v1](studies/349/build.log) |
 | 350 | [格维尔茨锐传递集的十九元陪集上界及两种摩尔图闭路群的排除](papers/350.md)<br>[A nineteen-element coset bound for Gewirtz sharp sets excludes two Moore holonomy groups](papers/350.md) | [中文](studies/350/ZH.pdf) · [EN](studies/350/EN.pdf) | [Lean](studies/350/Main.lean) · [ZIP](studies/350/proof.zip) | [v1](studies/350/build.log) |
+| 351 | [格维尔茨图不存在锐传递自同构集及其对 57 度摩尔图的推论](papers/351.md)<br>[No sharply transitive set of automorphisms of the Gewirtz graph and a consequence for degree 57](papers/351.md) | [中文](studies/351/ZH.pdf) · [EN](studies/351/EN.pdf) | [Lean](studies/351/Main.lean) · [ZIP](studies/351/proof.zip) | [v1](studies/351/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
