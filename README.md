@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 316 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 320 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -459,6 +459,10 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 
 ## 301–320　存在性问题与分支置换 · Existence and branch permutations
 
+**阶段结论**　[308](papers/308.md) 从无标号的剩余叶图恢复原图（删一至八支）。[314](papers/314.md) 证明任取 55 支的闭路群本原。[316](papers/316.md) 在任意 49 支排除两块划分。[320](papers/320.md) 给出格维尔茨图情形的模三检验。存在性仍未解决。
+
+[308](papers/308.md) reconstructs from unlabelled leaf graphs after one to eight deletions. [314](papers/314.md) proves primitivity on any 55 branches. [316](papers/316.md) excludes two blocks on any 49 branches. [320](papers/320.md) gives a ternary test in the Gewirtz case. Existence remains open.
+
 | # | 标题 · Title | PDF | 证明 · Proof | 日志 · Log |
 |---|---|---|---|---|
 | 301 | [任意根的闭路置换群必为本原群：五整除障碍](papers/301.md)<br>[Primitivity of the closed-walk group at every root via a divisibility obstruction](papers/301.md) | [中文](studies/301/ZH.pdf) · [EN](studies/301/EN.pdf) | [Lean](studies/301/Main.lean) · [ZIP](studies/301/proof.zip) | [v1](studies/301/build.log) |
@@ -477,6 +481,10 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 314 | [星形不动集的模二障碍与五十五支本原性](papers/314.md)<br>[A binary fixed-star obstruction and primitivity on 55 branches](papers/314.md) | [中文](studies/314/ZH.pdf) · [EN](studies/314/EN.pdf) | [Lean](studies/314/Main.lean) · [ZIP](studies/314/proof.zip) | [v1](studies/314/build.log) |
 | 315 | [五十支上的二分障碍与临界会议矩阵](papers/315.md)<br>[A bipartition obstruction on fifty branches and the conference boundary](papers/315.md) | [中文](studies/315/ZH.pdf) · [EN](studies/315/EN.pdf) | [Lean](studies/315/Main.lean) · [ZIP](studies/315/proof.zip) | [v1](studies/315/build.log) |
 | 316 | [四阶矩证书排除任意四十九支的二分商](papers/316.md)<br>[A fourth-moment certificate excludes binary quotients on any 49 branches](papers/316.md) | [中文](studies/316/ZH.pdf) · [EN](studies/316/EN.pdf) | [Lean](studies/316/Main.lean) · [ZIP](studies/316/proof.zip) | [v1](studies/316/build.log) |
+| 317 | [闭路群的五倍子度与整数矩阵的模五迹公式](papers/317.md)<br>[Subdegrees divisible by five and a trace formula for integral matrices](papers/317.md) | [中文](studies/317/ZH.pdf) · [EN](studies/317/EN.pdf) | [Lean](studies/317/Main.lean) · [ZIP](studies/317/proof.zip) | [v1](studies/317/build.log) |
+| 318 | [秩三分支作用只容许格维尔茨图](papers/318.md)<br>[Only the Gewirtz graph survives the rank-three branch test](papers/318.md) | [中文](studies/318/ZH.pdf) · [EN](studies/318/EN.pdf) | [Lean](studies/318/Main.lean) · [ZIP](studies/318/proof.zip) | [v1](studies/318/build.log) |
+| 319 | [格维尔茨图的锐传递集必须混合两类运输](papers/319.md)<br>[Sharply transitive sets on the Gewirtz graph must mix both types of transport](papers/319.md) | [中文](studies/319/ZH.pdf) · [EN](studies/319/EN.pdf) | [Lean](studies/319/Main.lean) · [ZIP](studies/319/proof.zip) | [v1](studies/319/build.log) |
+| 320 | [从局部运输到五十六点三元自正交矩阵](papers/320.md)<br>[From local transport to a ternary self-orthogonal matrix on 56 vertices](papers/320.md) | [中文](studies/320/ZH.pdf) · [EN](studies/320/EN.pdf) | [Lean](studies/320/Main.lean) · [ZIP](studies/320/proof.zip) | [v1](studies/320/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
