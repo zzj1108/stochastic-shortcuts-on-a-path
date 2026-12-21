@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 353 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 354 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 351 篇 · 摩尔图的闭路群**　[计算与证明](papers/351.md) 排除了格维尔茨图上的锐传递自同构集。若 57 度直径二摩尔图存在，任意根的任意 55 至 57 支上的闭路群都包含交错群 A₅₆。有限搜索由两套程序复算，Lean 验证其中列明的归约。下方较早的阶段记录保留了当时尚未排除的情形。
 
@@ -540,6 +540,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 351 | [格维尔茨图不存在锐传递自同构集及其对 57 度摩尔图的推论](papers/351.md)<br>[No sharply transitive set of automorphisms of the Gewirtz graph and a consequence for degree 57](papers/351.md) | [中文](studies/351/ZH.pdf) · [EN](studies/351/EN.pdf) | [Lean](studies/351/Main.lean) · [ZIP](studies/351/proof.zip) | [v1](studies/351/build.log) |
 | 352 | [57 度摩尔图的跨根奇偶关系与 186 对分支下界](papers/352.md)<br>[A cross-root parity identity and a lower bound of 186 branch pairs in a Moore graph of degree 57](papers/352.md) | [中文](studies/352/ZH.pdf) · [EN](studies/352/EN.pdf) | [Lean](studies/352/Main.lean) · [ZIP](studies/352/proof.zip) | [v1](studies/352/build.log) |
 | 353 | [全偶闭路群下的五边形奇偶性与二元秩判据](papers/353.md)<br>[Pentagon parity and a binary rank test when all closed transports are even](papers/353.md) | [中文](studies/353/ZH.pdf) · [EN](studies/353/EN.pdf) | [Lean](studies/353/Main.lean) · [ZIP](studies/353/proof.zip) | [v1](studies/353/build.log) |
+| 354 | [五边形方程的精确压缩与 1520 维交错形式](papers/354.md)<br>[Exact compression of pentagon equations to alternating forms in dimension 1520](papers/354.md) | [中文](studies/354/ZH.pdf) · [EN](studies/354/EN.pdf) | [Lean](studies/354/Main.lean) · [ZIP](studies/354/proof.zip) | [v1](studies/354/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 

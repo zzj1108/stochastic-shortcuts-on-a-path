@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study354.cut' does not depend on any axioms
+'Study354.propagate' does not depend on any axioms
+'Study354.restriction' does not depend on any axioms
+'Study354.sizes' depends on axioms: [propext, Quot.sound]
+'Study354.jordan' does not depend on any axioms
