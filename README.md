@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 327 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 328 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -497,6 +497,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 325 | [三个格维尔茨候选的无不动点运输谱与路线配额](papers/325.md)<br>[Derangement spectra and route quotas for the three Gewirtz candidates](papers/325.md) | [中文](studies/325/ZH.pdf) · [EN](studies/325/EN.pdf) | [Lean](studies/325/Main.lean) · [ZIP](studies/325/proof.zip) | [v1](studies/325/build.log) |
 | 326 | [射影平面奇偶条件的厄米矩阵提升](papers/326.md)<br>[A Hermitian lift of the plane parity condition](papers/326.md) | [中文](studies/326/ZH.pdf) · [EN](studies/326/EN.pdf) | [Lean](studies/326/Main.lean) · [ZIP](studies/326/proof.zip) | [v1](studies/326/build.log) |
 | 327 | [七元纯线性运输的法诺平面归约与完备候选表](papers/327.md)<br>[Fano reduction and a complete candidate list for seven linear transports](papers/327.md) | [中文](studies/327/ZH.pdf) · [EN](studies/327/EN.pdf) | [Lean](studies/327/Main.lean) · [ZIP](studies/327/proof.zip) | [v1](studies/327/build.log) |
+| 328 | [七元混合运输的局部转置秩与唯一归一候选](papers/328.md)<br>[Partial transpose ranks and one normalized candidate for seven mixed transports](papers/328.md) | [中文](studies/328/ZH.pdf) · [EN](studies/328/EN.pdf) | [Lean](studies/328/Main.lean) · [ZIP](studies/328/proof.zip) | [v1](studies/328/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
