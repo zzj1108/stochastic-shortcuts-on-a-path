@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study375.one' depends on axioms: [propext, Quot.sound]
+'Study375.two' depends on axioms: [propext, Quot.sound]
+'Study375.pure' depends on axioms: [propext, Quot.sound]
+'Study375.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study375.stars' depends on axioms: [propext, Classical.choice, Quot.sound]
