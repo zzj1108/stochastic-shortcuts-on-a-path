@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study409.cancel' depends on axioms: [propext, Quot.sound]
+'Study409.recover' depends on axioms: [propext, Quot.sound]
+'Study409.product' does not depend on any axioms
+'Study409.constant' depends on axioms: [propext, Quot.sound]
+'Study409.count' does not depend on any axioms
