@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study394.labels' does not depend on any axioms
+'Study394.projection' depends on axioms: [propext, Quot.sound]
+'Study394.gap' depends on axioms: [propext, Quot.sound]
+'Study394.roundUp' does not depend on any axioms
