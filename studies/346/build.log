@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study346.cell' does not depend on any axioms
+'Study346.conflict' does not depend on any axioms
+'Study346.uniqueBucket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study346.noZeroProjection' depends on axioms: [propext, Quot.sound]
+'Study346.blocks' depends on axioms: [propext, Quot.sound]
+'Study346.ranks' depends on axioms: [propext, Quot.sound]
+'Study346.wordBound' depends on axioms: [propext, Quot.sound]
