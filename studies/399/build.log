@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study399.law' does not depend on any axioms
+'Study399.expansion' does not depend on any axioms
+'Study399.tail' depends on axioms: [propext, Quot.sound]
+'Study399.margin' does not depend on any axioms
+'Study399.window' depends on axioms: [propext, Classical.choice, Quot.sound]

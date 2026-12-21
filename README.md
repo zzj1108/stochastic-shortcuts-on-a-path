@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 398 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 399 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 364–380 篇 · 摩尔图的奇运输与五边形检验**　[第 372 篇](papers/372.md)说明，仅靠现有奇偶方程无法排除大量奇三角形，形式解未必来自真实匹配。[第 374 篇](papers/374.md)把检验矩阵的二元秩下界提高到 46,623。[第 380 篇](papers/380.md)证明，若假想的 57 度直径二摩尔图有奇闭路运输，带根奇分支三角形总数至少为 3,022。存在性仍未解决。
 
@@ -597,6 +597,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 396 | [距离所有真实三角数组超过七百万位的形式解](papers/396.md)<br>[Formal solutions over seven million bits from every genuine array](papers/396.md) | [中文](studies/396/ZH.pdf) · [EN](studies/396/EN.pdf) | [Lean](studies/396/Main.lean) · [ZIP](studies/396/proof.zip) | [v1](studies/396/build.log) |
 | 397 | [任删一千个根后仍有七十万位差异](papers/397.md)<br>[Over seven hundred thousand discrepancies after any thousand root deletions](papers/397.md) | [中文](studies/397/ZH.pdf) · [EN](studies/397/EN.pdf) | [Lean](studies/397/Main.lean) · [ZIP](studies/397/proof.zip) | [v1](studies/397/build.log) |
 | 398 | [三角符号和的八阶矩与八面相消族](papers/398.md)<br>[An eighth moment and cancelling families of eight triangles](papers/398.md) | [中文](studies/398/ZH.pdf) · [EN](studies/398/EN.pdf) | [Lean](studies/398/Main.lean) · [ZIP](studies/398/proof.zip) | [v1](studies/398/build.log) |
+| 399 | [仅用单根八阶以内偶矩时的最优同时阈值](papers/399.md)<br>[Sharp simultaneous threshold using only marginal even moments through eight](papers/399.md) | [中文](studies/399/ZH.pdf) · [EN](studies/399/EN.pdf) | [Lean](studies/399/Main.lean) · [ZIP](studies/399/proof.zip) | [v1](studies/399/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
