@@ -1,0 +1,10 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study348.polynomial' does not depend on any axioms
+'Study348.values' does not depend on any axioms
+'Study348.sixLines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study348.otherRank' depends on axioms: [propext, Quot.sound]
+'Study348.remaining' depends on axioms: [propext, Quot.sound]
+'Study348.newBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study348.projectedCounts' does not depend on any axioms
+'Study348.listValues' depends on axioms: [propext, Quot.sound]
+'Study348.positiveTriangles' depends on axioms: [propext, Classical.choice, Quot.sound]
