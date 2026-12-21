@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 343 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 344 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -522,6 +522,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 341 | [点线双重因式分解排除十三元一侧的单元陪集](papers/341.md)<br>[Point and line factorizations exclude a singleton coset on a thirteen-map side](papers/341.md) | [中文](studies/341/ZH.pdf) · [EN](studies/341/EN.pdf) | [Lean](studies/341/Main.lean) · [ZIP](studies/341/proof.zip) | [v1](studies/341/build.log) |
 | 342 | [余维一投影和双商空间排除十三元一侧的二加十一分割](papers/342.md)<br>[Codimension-one projections and two quotient spaces exclude a two-eleven split](papers/342.md) | [中文](studies/342/ZH.pdf) · [EN](studies/342/EN.pdf) | [Lean](studies/342/Main.lean) · [ZIP](studies/342/proof.zip) | [v1](studies/342/build.log) |
 | 343 | [五阶矩与十三元单陪集障碍](papers/343.md)<br>[Fifth moments and the thirteen-map single-coset obstruction](papers/343.md) | [中文](studies/343/ZH.pdf) · [EN](studies/343/EN.pdf) | [Lean](studies/343/Main.lean) · [ZIP](studies/343/proof.zip) | [v1](studies/343/build.log) |
+| 344 | [利用一维核排除十三元运输的三加十与四加九分割](papers/344.md)<br>[A one-dimensional kernel test excludes three-ten and four-nine splits of thirteen transports](papers/344.md) | [中文](studies/344/ZH.pdf) · [EN](studies/344/EN.pdf) | [Lean](studies/344/Main.lean) · [ZIP](studies/344/proof.zip) | [v1](studies/344/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 

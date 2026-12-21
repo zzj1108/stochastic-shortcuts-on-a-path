@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study344.anchorPair' depends on axioms: [propext]
+'Study344.normDetect' depends on axioms: [propext]
+'Study344.pivot' depends on axioms: [propext]
+'Study344.afterDeletion' depends on axioms: [propext, Quot.sound]
+'Study344.preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study344.census' does not depend on any axioms
