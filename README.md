@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 428 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 429 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 401–420 篇 · 跨根非线性约束**　[第 402 篇](papers/402.md)用相邻两根共享的矩形计数彼得森子图。[第 419 篇](papers/419.md)在全偶且正五圈缺额至少为三时给出百点分量下界。[第 420 篇](papers/420.md)设 P 为假想 57 度直径二摩尔图中的彼得森副本数，得到 266266000−P 为零或至少 1050。若某根的闭路群含奇置换，差额至少为 1688。因而 P ≥ 266264313 时每处均排除 S₅₆。尚未证明该门槛必达，也未判定图的存在性。
 
@@ -639,6 +639,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 426 | [彼得森子图外的六正则覆盖与偶数分量](papers/426.md)<br>[A six-regular cover and even sheet numbers outside a Petersen subgraph](papers/426.md) | [中文](studies/426/ZH.pdf) · [EN](studies/426/EN.pdf) | [Lean](studies/426/Main.lean) · [ZIP](studies/426/proof.zip) | [v1](studies/426/build.log) |
 | 427 | [十组运输在五圈标号上的轨道与成对覆盖](papers/427.md)<br>[Transport orbits on pentagon labels and pair coverage by subgraphs](papers/427.md) | [中文](studies/427/ZH.pdf) · [EN](studies/427/EN.pdf) | [Lean](studies/427/Main.lean) · [ZIP](studies/427/proof.zip) | [v1](studies/427/build.log) |
 | 428 | [七标号上的部分中点表补全与四列相容性](papers/428.md)<br>[Completing partial midpoint tables on seven labels and testing four columns](papers/428.md) | [中文](studies/428/ZH.pdf) · [EN](studies/428/EN.pdf) | [Lean](studies/428/Main.lean) · [ZIP](studies/428/proof.zip) | [v1](studies/428/build.log) |
+| 429 | [七标号至多容纳三十八行与六层关系的单向性](papers/429.md)<br>[At most thirty-eight rows on seven labels and asymmetric six-sheet relations](papers/429.md) | [中文](studies/429/ZH.pdf) · [EN](studies/429/EN.pdf) | [Lean](studies/429/Main.lean) · [ZIP](studies/429/proof.zip) | [v1](studies/429/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
