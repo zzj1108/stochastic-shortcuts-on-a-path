@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study360.kernelSum' depends on axioms: [propext]
+'Study360.noTriple' does not depend on any axioms
+'Study360.fourRanks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study360.graphBlock' depends on axioms: [propext]
+'Study360.lower' depends on axioms: [propext, Quot.sound]
