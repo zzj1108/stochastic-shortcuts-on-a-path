@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study438.point' does not depend on any axioms
+'Study438.first' depends on axioms: [propext, Quot.sound]
+'Study438.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study438.subset' depends on axioms: [propext, Quot.sound]
