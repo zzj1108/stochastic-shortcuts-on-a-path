@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 453 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 454 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 421–440 篇 · 饱和与奇闭路**　假设存在 57 度直径二摩尔图，以 P 记无标号彼得森子图数。[第 440 篇](papers/440.md) 把有奇闭路时 266266000 − P 的下界从 1688 提高到 8012。因此 P ≥ 266257989 时，所有根都排除 S₅₆。尚未证明 P 必达到这一阈值。另在完全饱和情形下，[第 430 篇](papers/430.md) 得到每个五圈至多属于 123 个七度摩尔子图。这一结论依赖第 428 篇的枚举，8012 界不依赖它。
 
@@ -670,6 +670,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 451 | [十二重标号的等价类与三点移动的取等障碍](papers/451.md)<br>[Equivalence classes of twelvefold labels and the three-move obstruction](papers/451.md) | [中文](studies/451/ZH.pdf) · [EN](studies/451/EN.pdf) | [Lean](studies/451/Main.lean) · [ZIP](studies/451/proof.zip) | [v1](studies/451/build.log) |
 | 452 | [两点移动时的低重标号对冲突](papers/452.md)<br>[A low-multiplicity pair obstruction when two positions move](papers/452.md) | [中文](studies/452/ZH.pdf) · [EN](studies/452/EN.pdf) | [Lean](studies/452/Main.lean) · [ZIP](studies/452/proof.zip) | [v1](studies/452/build.log) |
 | 453 | [五个同类十二重标号迫使七元正交子表](papers/453.md)<br>[Five twelvefold labels in one class force an orthogonal subarray of order seven](papers/453.md) | [中文](studies/453/ZH.pdf) · [EN](studies/453/EN.pdf) | [Lean](studies/453/Main.lean) · [ZIP](studies/453/proof.zip) | [v1](studies/453/build.log) |
+| 454 | [四个同类标号时的四十行排除与奇数阶交换约束](papers/454.md)<br>[Four labels, forty rows and a parity obstruction to partial commutativity](papers/454.md) | [中文](studies/454/ZH.pdf) · [EN](studies/454/EN.pdf) | [Lean](studies/454/Main.lean) · [ZIP](studies/454/proof.zip) | [v1](studies/454/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
