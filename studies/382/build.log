@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study382.small' depends on axioms: [propext, Quot.sound]
+'Study382.minimum' depends on axioms: [propext, Quot.sound]
+'Study382.fixedPair' depends on axioms: [propext, Quot.sound]
+'Study382.swapOnly' depends on axioms: [propext]
