@@ -1,0 +1,3 @@
+'Assembly23.fullSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assembly23.partialSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assembly23.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
