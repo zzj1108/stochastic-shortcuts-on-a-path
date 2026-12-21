@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study364.fixed' does not depend on any axioms
+'Study364.correction' does not depend on any axioms
+'Study364.lift' does not depend on any axioms
+'Study364.triple' does not depend on any axioms
+'Study364.count' depends on axioms: [propext, Classical.choice, Quot.sound]
