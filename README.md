@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 300 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 301 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -456,6 +456,12 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 298 | [三度方向的完整投影筛查与共展设计的 150 平面界](papers/298.md)<br>[Exhausting projections of minimum positive degree three and a 150-plane bound for common-spread designs](papers/298.md) | [中文](studies/298/ZH.pdf) · [EN](studies/298/EN.pdf) | [Lean](studies/298/Main.lean) · [ZIP](studies/298/proof.zip) | [v1](studies/298/build.log) |
 | 299 | [398 点独立集的扩充障碍：加权二层邻域与强制星形](papers/299.md)<br>[Completion obstructions for 398-cocliques via weighted second neighbourhoods and a forced star](papers/299.md) | [中文](studies/299/ZH.pdf) · [EN](studies/299/EN.pdf) | [Lean](studies/299/Main.lean) · [ZIP](studies/299/proof.zip) | [v1](studies/299/build.log) |
 | 300 | [共展设计的二度投影分类、正缺数 34 间隙与 149 平面边界](papers/300.md)<br>[Degree-two projections, the positive defect gap at 34 and the 149-plane boundary for designs with common spreads](papers/300.md) | [中文](studies/300/ZH.pdf) · [EN](studies/300/EN.pdf) | [Lean](studies/300/Main.lean) · [ZIP](studies/300/proof.zip) | [v1](studies/300/build.log) |
+
+## 301–320　存在性问题与分支置换 · Existence and branch permutations
+
+| # | 标题 · Title | PDF | 证明 · Proof | 日志 · Log |
+|---|---|---|---|---|
+| 301 | [任意根的闭路置换群必为本原群：五整除障碍](papers/301.md)<br>[Primitivity of the closed-walk group at every root via a divisibility obstruction](papers/301.md) | [中文](studies/301/ZH.pdf) · [EN](studies/301/EN.pdf) | [Lean](studies/301/Main.lean) · [ZIP](studies/301/proof.zip) | [v1](studies/301/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
