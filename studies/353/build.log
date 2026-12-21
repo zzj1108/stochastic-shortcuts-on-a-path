@@ -1,0 +1,17 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study353.normalizedLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study353.rankCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study353.expansion' depends on axioms: [propext]
+'Study353.flipCycle' does not depend on any axioms
+'Study353.rowBit' depends on axioms: [propext]
+'Study353.weightIdentity' depends on axioms: [propext, Quot.sound]
+'Study353.chargeBound' depends on axioms: [propext, Quot.sound]
+'Study353.rigid' depends on axioms: [propext, Quot.sound]
+'Study353.localBound' depends on axioms: [propext, Quot.sound]
+'Study353.rowSum' depends on axioms: [propext, Quot.sound]
+'Study353.minimum' depends on axioms: [propext, Quot.sound]
+'Study353.smallSlack' depends on axioms: [propext, Quot.sound]
+'Study353.noHigh' does not depend on any axioms
+'Study353.impossibleCounts' depends on axioms: [propext, Quot.sound]
+'Study353.globalCount' depends on axioms: [propext, Quot.sound]
+'Study353.complementary' depends on axioms: [propext, Quot.sound]
