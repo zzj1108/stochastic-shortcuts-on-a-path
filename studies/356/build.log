@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study356.fixed' does not depend on any axioms
+'Study356.switch' does not depend on any axioms
+'Study356.rooted' depends on axioms: [propext]
+'Study356.cycle' depends on axioms: [propext]
+'Study356.turn' does not depend on any axioms
+'Study356.anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study356.complement' depends on axioms: [propext, Quot.sound]
