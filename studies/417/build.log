@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study417.oneWay' depends on axioms: [propext, Quot.sound]
+'Study417.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study417.equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study417.extra' depends on axioms: [propext, Quot.sound]
