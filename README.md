@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 301 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 302 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -462,6 +462,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | # | 标题 · Title | PDF | 证明 · Proof | 日志 · Log |
 |---|---|---|---|---|
 | 301 | [任意根的闭路置换群必为本原群：五整除障碍](papers/301.md)<br>[Primitivity of the closed-walk group at every root via a divisibility obstruction](papers/301.md) | [中文](studies/301/ZH.pdf) · [EN](studies/301/EN.pdf) | [Lean](studies/301/Main.lean) · [ZIP](studies/301/proof.zip) | [v1](studies/301/build.log) |
+| 302 | [删去七个完整分支后从叶图唯一恢复摩尔图](papers/302.md)<br>[Unique reconstruction of a Moore graph from its leaf graph after seven branch deletions](papers/302.md) | [中文](studies/302/ZH.pdf) · [EN](studies/302/EN.pdf) | [Lean](studies/302/Main.lean) · [ZIP](studies/302/proof.zip) | [v1](studies/302/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
