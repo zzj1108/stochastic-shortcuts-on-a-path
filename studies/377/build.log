@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study377.annihilator' does not depend on any axioms
+'Study377.light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study377.short' depends on axioms: [propext, Quot.sound]
+'Study377.evaluation' does not depend on any axioms
+'Study377.touched' depends on axioms: [propext, Classical.choice, Quot.sound]
