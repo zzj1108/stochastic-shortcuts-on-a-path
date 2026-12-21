@@ -1,0 +1,3 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study327.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study327.total' does not depend on any axioms
