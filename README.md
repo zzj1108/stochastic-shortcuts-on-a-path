@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 448 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 449 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 421–440 篇 · 饱和与奇闭路**　假设存在 57 度直径二摩尔图，以 P 记无标号彼得森子图数。[第 440 篇](papers/440.md) 把有奇闭路时 266266000 − P 的下界从 1688 提高到 8012。因此 P ≥ 266257989 时，所有根都排除 S₅₆。尚未证明 P 必达到这一阈值。另在完全饱和情形下，[第 430 篇](papers/430.md) 得到每个五圈至多属于 123 个七度摩尔子图。这一结论依赖第 428 篇的枚举，8012 界不依赖它。
 
@@ -665,6 +665,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 446 | [两种统一符号下均可零补全的五十六阶匹配表](papers/446.md)<br>[Zero completions with either uniform sign in order 56](papers/446.md) | [中文](studies/446/ZH.pdf) · [EN](studies/446/EN.pdf) | [Lean](studies/446/Main.lean) · [ZIP](studies/446/proof.zip) | [v1](studies/446/build.log) |
 | 447 | [七度摩尔子图的重叠矩与彼得森计数](papers/447.md)<br>[Overlap moments of degree-seven Moore subgraphs](papers/447.md) | [中文](studies/447/ZH.pdf) · [EN](studies/447/EN.pdf) | [Lean](studies/447/Main.lean) · [ZIP](studies/447/proof.zip) | [v1](studies/447/build.log) |
 | 448 | [未饱和五圈的五列投影与移动位置的二阶矩](papers/448.md)<br>[Five projections and two moments at an unsaturated pentagon](papers/448.md) | [中文](studies/448/ZH.pdf) · [EN](studies/448/EN.pdf) | [Lean](studies/448/Main.lean) · [ZIP](studies/448/proof.zip) | [v1](studies/448/build.log) |
+| 449 | [十二重彼得森副本的三十行限制](papers/449.md)<br>[Thirty rows around a Petersen copy in twelve subgraphs](papers/449.md) | [中文](studies/449/ZH.pdf) · [EN](studies/449/EN.pdf) | [Lean](studies/449/Main.lean) · [ZIP](studies/449/proof.zip) | [v1](studies/449/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
