@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study412.area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study412.forceSix' depends on axioms: [propext, Quot.sound]
+'Study412.capacity' depends on axioms: [propext, Quot.sound]
+'Study412.orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study412.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
