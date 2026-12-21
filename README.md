@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 306 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 308 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -467,6 +467,8 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 304 | [跨分支余度数障碍与星分解的唯一性](papers/304.md)<br>[Cross-branch codegrees force a unique star decomposition](papers/304.md) | [中文](studies/304/ZH.pdf) · [EN](studies/304/EN.pdf) | [Lean](studies/304/Main.lean) · [ZIP](studies/304/proof.zip) | [v1](studies/304/build.log) |
 | 305 | [八支覆盖的分量量化与临界谱核](papers/305.md)<br>[Component quantization and the critical kernel of eight-branch covers](papers/305.md) | [中文](studies/305/ZH.pdf) · [EN](studies/305/EN.pdf) | [Lean](studies/305/Main.lean) · [ZIP](studies/305/proof.zip) | [v1](studies/305/build.log) |
 | 306 | [无须满秩的八支恢复与逐列解码](papers/306.md)<br>[Eight-branch reconstruction without full rank and a column decoder](papers/306.md) | [中文](studies/306/ZH.pdf) · [EN](studies/306/EN.pdf) | [Lean](studies/306/Main.lean) · [ZIP](studies/306/proof.zip) | [v1](studies/306/build.log) |
+| 307 | [不带分支标号的叶图中全部最大闭邻域打包](papers/307.md)<br>[Maximum closed-neighbourhood packings in the unlabelled leaf graph](papers/307.md) | [中文](studies/307/ZH.pdf) · [EN](studies/307/EN.pdf) | [Lean](studies/307/Main.lean) · [ZIP](studies/307/proof.zip) | [v1](studies/307/build.log) |
+| 308 | [单支删除的二义性与无标号删支恢复定理](papers/308.md)<br>[The one-deletion ambiguity and unlabelled branch reconstruction](papers/308.md) | [中文](studies/308/ZH.pdf) · [EN](studies/308/EN.pdf) | [Lean](studies/308/Main.lean) · [ZIP](studies/308/proof.zip) | [v1](studies/308/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
