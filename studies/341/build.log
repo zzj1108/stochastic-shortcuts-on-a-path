@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study341.forcePairing' does not depend on any axioms
+'Study341.orthogonal' does not depend on any axioms
+'Study341.rangeEight' depends on axioms: [propext, Quot.sound]
+'Study341.coverThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study341.tripleCount' does not depend on any axioms
