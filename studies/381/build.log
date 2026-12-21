@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study381.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study381.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study381.budgets' depends on axioms: [propext, Classical.choice, Quot.sound]
