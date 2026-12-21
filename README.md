@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 335 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 336 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -505,6 +505,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 333 | [十元混合侧别的单例障碍与正交基搜索](papers/333.md)<br>[The singleton obstruction and an orthogonal basis search for mixed ten-sets](papers/333.md) | [中文](studies/333/ZH.pdf) · [EN](studies/333/EN.pdf) | [Lean](studies/333/Main.lean) · [ZIP](studies/333/proof.zip) | [v1](studies/333/build.log) |
 | 334 | [带逐点相容约束的厄米分解与二加八排除](papers/334.md)<br>[Hermitian factorization with permutation constraints and exclusion of the two-eight split](papers/334.md) | [中文](studies/334/ZH.pdf) · [EN](studies/334/EN.pdf) | [Lean](studies/334/Main.lean) · [ZIP](studies/334/proof.zip) | [v1](studies/334/build.log) |
 | 335 | [三加七分配中的低秩例外与商空间直线检验](papers/335.md)<br>[The low-rank exception for a three-seven split and a quotient-line test](papers/335.md) | [中文](studies/335/ZH.pdf) · [EN](studies/335/EN.pdf) | [Lean](studies/335/Main.lean) · [ZIP](studies/335/proof.zip) | [v1](studies/335/build.log) |
+| 336 | [四元部分的相容图与十元侧别的四加六障碍](papers/336.md)<br>[Compatibility graphs for four transports and the four-six obstruction](papers/336.md) | [中文](studies/336/ZH.pdf) · [EN](studies/336/EN.pdf) | [Lean](studies/336/Main.lean) · [ZIP](studies/336/proof.zip) | [v1](studies/336/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
