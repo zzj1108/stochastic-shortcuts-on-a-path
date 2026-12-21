@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study357.balanced' depends on axioms: [propext, Quot.sound]
+'Study357.equalInside' depends on axioms: [propext, Quot.sound]
+'Study357.follow' depends on axioms: [propext, Quot.sound]
+'Study357.options' depends on axioms: [propext, Quot.sound]
+'Study357.noEleven' depends on axioms: [propext, Quot.sound]
+'Study357.cycle' depends on axioms: [propext, Quot.sound]
+'Study357.oddCross' depends on axioms: [propext, Quot.sound]

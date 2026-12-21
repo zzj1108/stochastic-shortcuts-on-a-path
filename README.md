@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 356 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 357 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 351 篇 · 摩尔图的闭路群**　[计算与证明](papers/351.md) 排除了格维尔茨图上的锐传递自同构集。若 57 度直径二摩尔图存在，任意根的任意 55 至 57 支上的闭路群都包含交错群 A₅₆。有限搜索由两套程序复算，Lean 验证其中列明的归约。下方较早的阶段记录保留了当时尚未排除的情形。
 
@@ -543,6 +543,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 354 | [五边形方程的精确压缩与 1520 维交错形式](papers/354.md)<br>[Exact compression of pentagon equations to alternating forms in dimension 1520](papers/354.md) | [中文](studies/354/ZH.pdf) · [EN](studies/354/EN.pdf) | [Lean](studies/354/Main.lean) · [ZIP](studies/354/proof.zip) | [v1](studies/354/build.log) |
 | 355 | [双支满投影与五边形检验的 45170 秩下界](papers/355.md)<br>[Full projections on two branches and a rank bound of 45170 for the pentagon test](papers/355.md) | [中文](studies/355/ZH.pdf) · [EN](studies/355/EN.pdf) | [Lean](studies/355/Main.lean) · [ZIP](studies/355/proof.zip) | [v1](studies/355/build.log) |
 | 356 | [最短路标号的辛空间表示与互补秩不等式](papers/356.md)<br>[A symplectic representation of path labels and complementary ranks](papers/356.md) | [中文](studies/356/ZH.pdf) · [EN](studies/356/EN.pdf) | [Lean](studies/356/Main.lean) · [ZIP](studies/356/proof.zip) | [v1](studies/356/build.log) |
+| 357 | [无三圈和四圈的商图与均衡分区](papers/357.md)<br>[Automatic equitability for quotients without triangles or squares and the pentagon exception](papers/357.md) | [中文](studies/357/ZH.pdf) · [EN](studies/357/EN.pdf) | [Lean](studies/357/Main.lean) · [ZIP](studies/357/proof.zip) | [v1](studies/357/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
