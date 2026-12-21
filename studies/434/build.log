@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study434.table' does not depend on any axioms
+'Study434.count' depends on axioms: [propext, Quot.sound]
+'Study434.moments' depends on axioms: [propext, Quot.sound]
+'Study434.empty' depends on axioms: [propext, Quot.sound]
