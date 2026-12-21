@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study435.finiteTest' does not depend on any axioms
+'Study435.expand' depends on axioms: [propext, Quot.sound]
+'Study435.room' depends on axioms: [propext, Quot.sound]

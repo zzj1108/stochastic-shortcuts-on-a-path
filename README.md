@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 434 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 435 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 401–420 篇 · 跨根非线性约束**　[第 402 篇](papers/402.md)用相邻两根共享的矩形计数彼得森子图。[第 419 篇](papers/419.md)在全偶且正五圈缺额至少为三时给出百点分量下界。[第 420 篇](papers/420.md)设 P 为假想 57 度直径二摩尔图中的彼得森副本数，得到 266266000−P 为零或至少 1050。若某根的闭路群含奇置换，差额至少为 1688。因而 P ≥ 266264313 时每处均排除 S₅₆。尚未证明该门槛必达，也未判定图的存在性。
 
@@ -645,6 +645,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 432 | [相邻奇根之间的边界配对与同步换标](papers/432.md)<br>[Boundary pairing and simultaneous switching across adjacent odd roots](papers/432.md) | [中文](studies/432/ZH.pdf) · [EN](studies/432/EN.pdf) | [Lean](studies/432/Main.lean) · [ZIP](studies/432/proof.zip) | [v1](studies/432/build.log) |
 | 433 | [从局部转角到常邻接奇偶向量的支撑传递](papers/433.md)<br>[Transferring turn support to a vector with constant adjacency parity](papers/433.md) | [中文](studies/433/ZH.pdf) · [EN](studies/433/EN.pdf) | [Lean](studies/433/Main.lean) · [ZIP](studies/433/proof.zip) | [v1](studies/433/build.log) |
 | 434 | [有两个指定中心的邻点计数与缺陷区域下界](papers/434.md)<br>[A neighborhood count with two designated centers in the defect region](papers/434.md) | [中文](studies/434/ZH.pdf) · [EN](studies/434/EN.pdf) | [Lean](studies/434/Main.lean) · [ZIP](studies/434/proof.zip) | [v1](studies/434/build.log) |
+| 435 | [同时抽取奇根与边界点的线性扩张界](papers/435.md)<br>[A linear expansion bound by sampling odd roots with boundary vertices](papers/435.md) | [中文](studies/435/ZH.pdf) · [EN](studies/435/EN.pdf) | [Lean](studies/435/Main.lean) · [ZIP](studies/435/proof.zip) | [v1](studies/435/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
