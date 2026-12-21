@@ -6,7 +6,13 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 379 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 380 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+
+**第 364–380 篇 · 摩尔图的奇运输与五边形检验**　[第 372 篇](papers/372.md)说明，仅靠现有奇偶方程无法排除大量奇三角形，形式解未必来自真实匹配。[第 374 篇](papers/374.md)把检验矩阵的二元秩下界提高到 46,623。[第 380 篇](papers/380.md)证明，若假想的 57 度直径二摩尔图有奇闭路运输，带根奇分支三角形总数至少为 3,022。存在性仍未解决。
+
+**Studies 364–380 · Odd transport and the pentagon test**　[Study 372](papers/372.md) exhibits large formal counts under the parity equations alone. These signs need not arise from actual matchings. [Study 374](papers/374.md) raises the binary rank lower bound to 46,623. [Study 380](papers/380.md) shows that odd closed transport forces at least 3,022 rooted odd branch triangles in a hypothetical degree-57 Moore graph of diameter two. Existence remains unresolved.
+
+[中文合订本](studies/364-380/ZH.pdf) · [English volume](studies/364-380/EN.pdf) · [双语论文与联合复现包 · Reproduction archive](studies/364-380/proof.zip) · [联合 Lean 证明 · Combined count](studies/364-380/Combined.lean) · [日志 · Log](studies/364-380/joint.log) · [证明范围 · Scope](studies/364-380/README.md)
 
 **第 354–363 篇 · 五边形检验与奇运输**　[第 355 篇](papers/355.md)将五边形检验矩阵的二元秩限定在 45,170 至 89,375 之间。[第 360 篇](papers/360.md)与[第 363 篇](papers/363.md)证明，若假想的 57 度直径二摩尔图中有奇闭路运输，则至少四个根活跃，全图至少有 2,300 个带根奇分支三角形。图的存在性仍未解决。
 
@@ -572,6 +578,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 377 | [低度行的线性延拓与交错矩阵的中心集合](papers/377.md)<br>[Extending light rows linearly and finding a small vertex cover of an alternating matrix](papers/377.md) | [中文](studies/377/ZH.pdf) · [EN](studies/377/EN.pdf) | [Lean](studies/377/Main.lean) · [ZIP](studies/377/proof.zip) | [v1](studies/377/build.log) |
 | 378 | [用闭邻域外的支撑排除三个以上的中心](papers/378.md)<br>[Outside support excludes three or more hubs](papers/378.md) | [中文](studies/378/ZH.pdf) · [EN](studies/378/EN.pdf) | [Lean](studies/378/Main.lean) · [ZIP](studies/378/proof.zip) | [v1](studies/378/build.log) |
 | 379 | [合并坐标的秩损失与高维短支撑的排除](papers/379.md)<br>[Rank loss under coordinate identification excludes large shortened spaces](papers/379.md) | [中文](studies/379/ZH.pdf) · [EN](studies/379/EN.pdf) | [Lean](studies/379/Main.lean) · [ZIP](studies/379/proof.zip) | [v1](studies/379/build.log) |
+| 380 | [奇运输的 3022 下界与双中心排除](papers/380.md)<br>[A lower bound of 3022 for odd transport via the two-hub obstruction](papers/380.md) | [中文](studies/380/ZH.pdf) · [EN](studies/380/EN.pdf) | [Lean](studies/380/Main.lean) · [ZIP](studies/380/proof.zip) | [v1](studies/380/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 

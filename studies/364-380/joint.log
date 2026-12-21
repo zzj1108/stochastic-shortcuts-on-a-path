@@ -1,0 +1,3 @@
+'Joint380.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint380.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint380.total' depends on axioms: [propext, Classical.choice, Quot.sound]
