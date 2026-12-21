@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 391 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 392 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 364–380 篇 · 摩尔图的奇运输与五边形检验**　[第 372 篇](papers/372.md)说明，仅靠现有奇偶方程无法排除大量奇三角形，形式解未必来自真实匹配。[第 374 篇](papers/374.md)把检验矩阵的二元秩下界提高到 46,623。[第 380 篇](papers/380.md)证明，若假想的 57 度直径二摩尔图有奇闭路运输，带根奇分支三角形总数至少为 3,022。存在性仍未解决。
 
@@ -590,6 +590,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 389 | [全根行列式数组的相容性、定位和纠错](papers/389.md)<br>[Consistency and correction of determinant arrays at all roots](papers/389.md) | [中文](studies/389/ZH.pdf) · [EN](studies/389/EN.pdf) | [Lean](studies/389/Main.lean) · [ZIP](studies/389/proof.zip) | [v1](studies/389/build.log) |
 | 390 | [错误匹配的互不重边见证与随机揭示公式](papers/390.md)<br>[Edge-disjoint witnesses against a false match under random exposure](papers/390.md) | [中文](studies/390/ZH.pdf) · [EN](studies/390/EN.pdf) | [Lean](studies/390/Main.lean) · [ZIP](studies/390/proof.zip) | [v1](studies/390/build.log) |
 | 391 | [固定根树上的真实匹配表少于二的 160816 次方](papers/391.md)<br>[Fewer than two to the power 160816 genuine tables on a fixed rooted tree](papers/391.md) | [中文](studies/391/ZH.pdf) · [EN](studies/391/EN.pdf) | [Lean](studies/391/Main.lean) · [ZIP](studies/391/proof.zip) | [v1](studies/391/build.log) |
+| 392 | [四十九支编码与整图同构类的计数上界](papers/392.md)<br>[A 49-branch encoding bounds the number of isomorphism classes](papers/392.md) | [中文](studies/392/ZH.pdf) · [EN](studies/392/EN.pdf) | [Lean](studies/392/Main.lean) · [ZIP](studies/392/proof.zip) | [v1](studies/392/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
