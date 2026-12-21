@@ -1,0 +1,2 @@
+'Assembly22.noncritical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assembly22.joint' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -6,7 +6,13 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 439 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 440 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+
+**第 421–440 篇 · 饱和与奇闭路**　假设存在 57 度直径二摩尔图，以 P 记无标号彼得森子图数。[第 440 篇](papers/440.md) 把有奇闭路时 266266000 − P 的下界从 1688 提高到 8012。因此 P ≥ 266257989 时，所有根都排除 S₅₆。尚未证明 P 必达到这一阈值。另在完全饱和情形下，[第 430 篇](papers/430.md) 得到每个五圈至多属于 123 个七度摩尔子图。这一结论依赖第 428 篇的枚举，8012 界不依赖它。
+
+**Studies 421–440 · Saturation and odd holonomy**　For a hypothetical degree-57 Moore graph of diameter two with P unlabelled Petersen copies, odd holonomy at any root forces 266266000 − P ≥ 8012, up from 1688. Thus P ≥ 266257989 would exclude S₅₆ at every root. No such lower bound on P is proved. Under full saturation at most 123 degree-seven Moore subgraphs contain a given pentagon. Only the latter bound uses the search in Study 428.
+
+[中文合订本](studies/421-440/ZH.pdf) · [English volume](studies/421-440/EN.pdf) · [双语论文与联合复现包 · Reproduction archive](studies/421-440/proof.zip) · [联合 Lean 证明 · Combined count](studies/421-440/Combined.lean) · [日志 · Log](studies/421-440/joint.log) · [证明范围 · Scope](studies/421-440/README.md)
 
 **第 401–420 篇 · 跨根非线性约束**　[第 402 篇](papers/402.md)用相邻两根共享的矩形计数彼得森子图。[第 419 篇](papers/419.md)在全偶且正五圈缺额至少为三时给出百点分量下界。[第 420 篇](papers/420.md)设 P 为假想 57 度直径二摩尔图中的彼得森副本数，得到 266266000−P 为零或至少 1050。若某根的闭路群含奇置换，差额至少为 1688。因而 P ≥ 266264313 时每处均排除 S₅₆。尚未证明该门槛必达，也未判定图的存在性。
 
@@ -650,6 +656,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 437 | [按五圈分摊亏量：每条双偶边的全局六十单位界](papers/437.md)<br>[Charging through pentagons gives sixty units per even-even edge globally](papers/437.md) | [中文](studies/437/ZH.pdf) · [EN](studies/437/EN.pdf) | [Lean](studies/437/Main.lean) · [ZIP](studies/437/proof.zip) | [v1](studies/437/build.log) |
 | 438 | [奇根邻域的两条二阶矩界与重复计数的修正](papers/438.md)<br>[Two moment bounds for odd-root neighborhoods with overlap corrections](papers/438.md) | [中文](studies/438/ZH.pdf) · [EN](studies/438/EN.pdf) | [Lean](studies/438/Main.lean) · [ZIP](studies/438/proof.zip) | [v1](studies/438/build.log) |
 | 439 | [一至一百一十六个奇根的统一界与三十八根临界情形](papers/439.md)<br>[A uniform bound for one to 116 odd roots and the critical case of 38](papers/439.md) | [中文](studies/439/ZH.pdf) · [EN](studies/439/EN.pdf) | [Lean](studies/439/Main.lean) · [ZIP](studies/439/proof.zip) | [v1](studies/439/build.log) |
+| 440 | [奇闭路的 8012 差额下界与对称群排除区间](papers/440.md)<br>[Odd holonomy forces a Petersen deficit of at least 8012](papers/440.md) | [中文](studies/440/ZH.pdf) · [EN](studies/440/EN.pdf) | [Lean](studies/440/Main.lean) · [ZIP](studies/440/proof.zip) | [v1](studies/440/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 

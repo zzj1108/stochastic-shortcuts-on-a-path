@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study440.basic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study440.large' depends on axioms: [propext, Quot.sound]
+'Study440.strengthened' depends on axioms: [propext, Quot.sound]
+'Study440.small' depends on axioms: [propext, Quot.sound]
+'Study440.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
