@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study426.order' depends on axioms: [propext, Quot.sound]
+'Study426.residue' depends on axioms: [propext, Quot.sound]
+'Study426.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study426.core' does not depend on any axioms

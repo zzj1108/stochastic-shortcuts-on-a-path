@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 425 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 426 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 401–420 篇 · 跨根非线性约束**　[第 402 篇](papers/402.md)用相邻两根共享的矩形计数彼得森子图。[第 419 篇](papers/419.md)在全偶且正五圈缺额至少为三时给出百点分量下界。[第 420 篇](papers/420.md)设 P 为假想 57 度直径二摩尔图中的彼得森副本数，得到 266266000−P 为零或至少 1050。若某根的闭路群含奇置换，差额至少为 1688。因而 P ≥ 266264313 时每处均排除 S₅₆。尚未证明该门槛必达，也未判定图的存在性。
 
@@ -636,6 +636,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 423 | [五列中点方程的强制偏差与共同仿射模型的排除](papers/423.md)<br>[Forced errors in five midpoint equations exclude a common affine model](papers/423.md) | [中文](studies/423/ZH.pdf) · [EN](studies/423/EN.pdf) | [Lean](studies/423/Main.lean) · [ZIP](studies/423/proof.zip) | [v1](studies/423/build.log) |
 | 424 | [允许五列独立重标后，线性正交表仍须付出缺额](papers/424.md)<br>[Linear arrays after independent relabeling still force extension losses](papers/424.md) | [中文](studies/424/ZH.pdf) · [EN](studies/424/EN.pdf) | [Lean](studies/424/Main.lean) · [ZIP](studies/424/proof.zip) | [v1](studies/424/build.log) |
 | 425 | [五标号子表与七度摩尔子图的双向重建](papers/425.md)<br>[Five-label subarrays and degree-seven Moore subgraphs in both directions](papers/425.md) | [中文](studies/425/ZH.pdf) · [EN](studies/425/EN.pdf) | [Lean](studies/425/Main.lean) · [ZIP](studies/425/proof.zip) | [v1](studies/425/build.log) |
+| 426 | [彼得森子图外的六正则覆盖与偶数分量](papers/426.md)<br>[A six-regular cover and even sheet numbers outside a Petersen subgraph](papers/426.md) | [中文](studies/426/ZH.pdf) · [EN](studies/426/EN.pdf) | [Lean](studies/426/Main.lean) · [ZIP](studies/426/proof.zip) | [v1](studies/426/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
