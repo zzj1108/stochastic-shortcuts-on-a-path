@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study376.residual' depends on axioms: [propext, Quot.sound]
+'Study376.terms' does not depend on any axioms
+'Study376.shorten' depends on axioms: [propext, Quot.sound]
+'Study376.neighborhood' depends on axioms: [propext, Quot.sound]
+'Study376.mixed' depends on axioms: [propext, Quot.sound]
