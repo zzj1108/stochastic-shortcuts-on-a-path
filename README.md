@@ -6,7 +6,13 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 399 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 400 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+
+**第 381–400 篇 · 真实匹配与形式解**　[第 387 篇](papers/387.md)用其余 54 支的一个模 61 行列式检验被删三支的运输符号。[第 393 篇](papers/393.md)给出允许换图与重新编号后的计数差距。[第 400 篇](papers/400.md)证明，若 57 度直径二摩尔图存在，即便指定一根的全部真实符号，仍有至少 2^2491155 张形式数组与任何真实表相差至少 700 万位。定理揭示了现有奇偶方程的局限，存在性仍未解决。
+
+**Studies 381–400 · Genuine matchings and formal solutions**　[Study 387](papers/387.md) reads one triangle sign from a determinant modulo 61 on the other 54 branches. [Study 393](papers/393.md) compares counts under arbitrary renumbering. [Study 400](papers/400.md) shows that, assuming existence, one can prescribe an entire genuine root and still obtain at least 2^2491155 formal arrays at distance at least seven million bits from every genuine array. Existence remains open.
+
+[中文合订本](studies/381-400/ZH.pdf) · [English volume](studies/381-400/EN.pdf) · [双语论文与联合复现包 · Reproduction archive](studies/381-400/proof.zip) · [联合 Lean 证明 · Combined count](studies/381-400/Combined.lean) · [日志 · Log](studies/381-400/joint.log) · [证明范围 · Scope](studies/381-400/README.md)
 
 **第 364–380 篇 · 摩尔图的奇运输与五边形检验**　[第 372 篇](papers/372.md)说明，仅靠现有奇偶方程无法排除大量奇三角形，形式解未必来自真实匹配。[第 374 篇](papers/374.md)把检验矩阵的二元秩下界提高到 46,623。[第 380 篇](papers/380.md)证明，若假想的 57 度直径二摩尔图有奇闭路运输，带根奇分支三角形总数至少为 3,022。存在性仍未解决。
 
@@ -598,6 +604,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 397 | [任删一千个根后仍有七十万位差异](papers/397.md)<br>[Over seven hundred thousand discrepancies after any thousand root deletions](papers/397.md) | [中文](studies/397/ZH.pdf) · [EN](studies/397/EN.pdf) | [Lean](studies/397/Main.lean) · [ZIP](studies/397/proof.zip) | [v1](studies/397/build.log) |
 | 398 | [三角符号和的八阶矩与八面相消族](papers/398.md)<br>[An eighth moment and cancelling families of eight triangles](papers/398.md) | [中文](studies/398/ZH.pdf) · [EN](studies/398/EN.pdf) | [Lean](studies/398/Main.lean) · [ZIP](studies/398/proof.zip) | [v1](studies/398/build.log) |
 | 399 | [仅用单根八阶以内偶矩时的最优同时阈值](papers/399.md)<br>[Sharp simultaneous threshold using only marginal even moments through eight](papers/399.md) | [中文](studies/399/ZH.pdf) · [EN](studies/399/EN.pdf) | [Lean](studies/399/Main.lean) · [ZIP](studies/399/proof.zip) | [v1](studies/399/build.log) |
+| 400 | [固定一根仍有七百万位差距的均衡形式解](papers/400.md)<br>[Balanced formal solutions seven million bits away even with one root prescribed](papers/400.md) | [中文](studies/400/ZH.pdf) · [EN](studies/400/EN.pdf) | [Lean](studies/400/Main.lean) · [ZIP](studies/400/proof.zip) | [v1](studies/400/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 

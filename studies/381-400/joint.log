@@ -1,0 +1,3 @@
+'Joint400.allRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint400.survivors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint400.count' depends on axioms: [propext, Classical.choice, Quot.sound]
