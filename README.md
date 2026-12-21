@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 382 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 383 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 364–380 篇 · 摩尔图的奇运输与五边形检验**　[第 372 篇](papers/372.md)说明，仅靠现有奇偶方程无法排除大量奇三角形，形式解未必来自真实匹配。[第 374 篇](papers/374.md)把检验矩阵的二元秩下界提高到 46,623。[第 380 篇](papers/380.md)证明，若假想的 57 度直径二摩尔图有奇闭路运输，带根奇分支三角形总数至少为 3,022。存在性仍未解决。
 
@@ -581,6 +581,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 380 | [奇运输的 3022 下界与双中心排除](papers/380.md)<br>[A lower bound of 3022 for odd transport via the two-hub obstruction](papers/380.md) | [中文](studies/380/ZH.pdf) · [EN](studies/380/EN.pdf) | [Lean](studies/380/Main.lean) · [ZIP](studies/380/proof.zip) | [v1](studies/380/build.log) |
 | 381 | [真实分支匹配的边界注入定理](papers/381.md)<br>[A boundary injection for genuine branch matchings](papers/381.md) | [中文](studies/381/ZH.pdf) · [EN](studies/381/EN.pdf) | [Lean](studies/381/Main.lean) · [ZIP](studies/381/proof.zip) | [v1](studies/381/build.log) |
 | 382 | [邻接改变的最小支撑与唯一取等构型](papers/382.md)<br>[Minimum support of a change and the unique equality type](papers/382.md) | [中文](studies/382/ZH.pdf) · [EN](studies/382/EN.pdf) | [Lean](studies/382/Main.lean) · [ZIP](studies/382/proof.zip) | [v1](studies/382/build.log) |
+| 383 | [隐藏任意 101 个叶子后的唯一补全](papers/383.md)<br>[Unique completion after hiding any 101 leaves](papers/383.md) | [中文](studies/383/ZH.pdf) · [EN](studies/383/EN.pdf) | [Lean](studies/383/Main.lean) · [ZIP](studies/383/proof.zip) | [v1](studies/383/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
