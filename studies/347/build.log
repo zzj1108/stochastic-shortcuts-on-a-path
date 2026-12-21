@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study347.spanSix' depends on axioms: [propext, Quot.sound]
+'Study347.evenZero' depends on axioms: [propext, Quot.sound]
+'Study347.forcedRank' depends on axioms: [propext, Quot.sound]
+'Study347.expansion' does not depend on any axioms
+'Study347.values' does not depend on any axioms
+'Study347.rankSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study347.rankEight' depends on axioms: [propext, Classical.choice, Quot.sound]
