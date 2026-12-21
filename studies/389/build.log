@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study389.face' does not depend on any axioms
+'Study389.vote' depends on axioms: [propext, Quot.sound]
+'Study389.recover' depends on axioms: [propext, Quot.sound]
+'Study389.sharp' does not depend on any axioms
