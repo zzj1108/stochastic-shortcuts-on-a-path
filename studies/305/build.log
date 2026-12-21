@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study305.size' depends on axioms: [propext, Quot.sound]
+'Study305.traceGap' depends on axioms: [propext, Quot.sound]
+'Study305.components' depends on axioms: [propext, Quot.sound]
