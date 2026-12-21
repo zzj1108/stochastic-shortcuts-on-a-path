@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 378 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 379 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 354–363 篇 · 五边形检验与奇运输**　[第 355 篇](papers/355.md)将五边形检验矩阵的二元秩限定在 45,170 至 89,375 之间。[第 360 篇](papers/360.md)与[第 363 篇](papers/363.md)证明，若假想的 57 度直径二摩尔图中有奇闭路运输，则至少四个根活跃，全图至少有 2,300 个带根奇分支三角形。图的存在性仍未解决。
 
@@ -571,6 +571,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 376 | [常邻接奇偶向量的短支撑与整邻域障碍](papers/376.md)<br>[Short supports and full neighborhoods for constant adjacency parity](papers/376.md) | [中文](studies/376/ZH.pdf) · [EN](studies/376/EN.pdf) | [Lean](studies/376/Main.lean) · [ZIP](studies/376/proof.zip) | [v1](studies/376/build.log) |
 | 377 | [低度行的线性延拓与交错矩阵的中心集合](papers/377.md)<br>[Extending light rows linearly and finding a small vertex cover of an alternating matrix](papers/377.md) | [中文](studies/377/ZH.pdf) · [EN](studies/377/EN.pdf) | [Lean](studies/377/Main.lean) · [ZIP](studies/377/proof.zip) | [v1](studies/377/build.log) |
 | 378 | [用闭邻域外的支撑排除三个以上的中心](papers/378.md)<br>[Outside support excludes three or more hubs](papers/378.md) | [中文](studies/378/ZH.pdf) · [EN](studies/378/EN.pdf) | [Lean](studies/378/Main.lean) · [ZIP](studies/378/proof.zip) | [v1](studies/378/build.log) |
+| 379 | [合并坐标的秩损失与高维短支撑的排除](papers/379.md)<br>[Rank loss under coordinate identification excludes large shortened spaces](papers/379.md) | [中文](studies/379/ZH.pdf) · [EN](studies/379/EN.pdf) | [Lean](studies/379/Main.lean) · [ZIP](studies/379/proof.zip) | [v1](studies/379/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
