@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 413 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 414 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 381–400 篇 · 真实匹配与形式解**　[第 387 篇](papers/387.md)用其余 54 支的一个模 61 行列式检验被删三支的运输符号。[第 393 篇](papers/393.md)给出允许换图与重新编号后的计数差距。[第 400 篇](papers/400.md)证明，若 57 度直径二摩尔图存在，即便指定一根的全部真实符号，仍有至少 2^2491155 张形式数组与任何真实表相差至少 700 万位。定理揭示了现有奇偶方程的局限，存在性仍未解决。
 
@@ -618,6 +618,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 411 | [从三支闭路到整张图的缺陷传播](papers/411.md)<br>[How a three-branch transport propagates defects through the graph](papers/411.md) | [中文](studies/411/ZH.pdf) · [EN](studies/411/EN.pdf) | [Lean](studies/411/Main.lean) · [ZIP](studies/411/proof.zip) | [v1](studies/411/build.log) |
 | 412 | [五圈移动点数与支撑图的双重度数约束](papers/412.md)<br>[Two degree constraints from pentagon motion and slice supports](papers/412.md) | [中文](studies/412/ZH.pdf) · [EN](studies/412/EN.pdf) | [Lean](studies/412/Main.lean) · [ZIP](studies/412/proof.zip) | [v1](studies/412/build.log) |
 | 413 | [排除五十四：六点三正则支撑与强制四圈](papers/413.md)<br>[Excluding 54 by cubic supports and a forced square](papers/413.md) | [中文](studies/413/ZH.pdf) · [EN](studies/413/EN.pdf) | [Lean](studies/413/Main.lean) · [ZIP](studies/413/proof.zip) | [v1](studies/413/build.log) |
+| 414 | [单侧六标号时的哈密顿分解与逐列分类](papers/414.md)<br>[Hamilton decompositions and a column classification with six row labels](papers/414.md) | [中文](studies/414/ZH.pdf) · [EN](studies/414/EN.pdf) | [Lean](studies/414/Main.lean) · [ZIP](studies/414/proof.zip) | [v1](studies/414/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
