@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 339 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 340 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -488,6 +488,10 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 
 ## 格维尔茨图与分支运输 · Gewirtz graph and branch transport
 
+**第 324–340 篇**　[324](papers/324.md) 从 55 支延拓关系。[329](papers/329.md) 排除七元边界。[337](papers/337.md) 完成十元排除，三个格维尔茨候选的负三角形计数都必须在 13 至 43 之间且模三为一。[340](papers/340.md) 证明保持三角形符号的分支群不传递。三个闭路群候选仍未排除。
+
+**Studies 324–340**　[324](papers/324.md) extends relations from 55 fibres. [329](papers/329.md) excludes seven-map sides. [337](papers/337.md) completes the ten-map exclusion, leaving counts from 13 to 43 congruent to one modulo three. [340](papers/340.md) proves intransitivity of the triangle-sign symmetry group on branches. All three Gewirtz holonomy candidates remain open.
+
 | # | 标题 · Title | PDF | 证明 · Proof | 日志 · Log |
 |---|---|---|---|---|
 | 321 | [格维尔茨符号检验的精确极值与带根分类](papers/321.md)<br>[Sharp extremum and rooted classification for the Gewirtz sign test](papers/321.md) | [中文](studies/321/ZH.pdf) · [EN](studies/321/EN.pdf) | [Lean](studies/321/Main.lean) · [ZIP](studies/321/proof.zip) | [v1](studies/321/build.log) |
@@ -509,6 +513,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 337 | [均分十元运输的穷举排除与三个候选群的统一界](papers/337.md)<br>[Excluding balanced ten-map sides and a common bound for the three candidate groups](papers/337.md) | [中文](studies/337/ZH.pdf) · [EN](studies/337/EN.pdf) | [Lean](studies/337/Main.lean) · [ZIP](studies/337/proof.zip) | [v1](studies/337/build.log) |
 | 338 | [三元平方零条件与分支对称的最小循环数](papers/338.md)<br>[A ternary square-zero condition and minimum cycle counts for branch symmetries](papers/338.md) | [中文](studies/338/ZH.pdf) · [EN](studies/338/EN.pdf) | [Lean](studies/338/Main.lean) · [ZIP](studies/338/proof.zip) | [v1](studies/338/build.log) |
 | 339 | [三个等长循环的傅里叶归约与十七、十九阶对称排除](papers/339.md)<br>[Fourier reduction for three cycles excludes symmetries of orders seventeen and nineteen](papers/339.md) | [中文](studies/339/ZH.pdf) · [EN](studies/339/EN.pdf) | [Lean](studies/339/Main.lean) · [ZIP](studies/339/proof.zip) | [v1](studies/339/build.log) |
+| 340 | [格维尔茨分支符号表的对称群不含十三及以上的素因子](papers/340.md)<br>[No prime at least thirteen divides the symmetry order of a Gewirtz branch signature](papers/340.md) | [中文](studies/340/ZH.pdf) · [EN](studies/340/EN.pdf) | [Lean](studies/340/Main.lean) · [ZIP](studies/340/proof.zip) | [v1](studies/340/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
