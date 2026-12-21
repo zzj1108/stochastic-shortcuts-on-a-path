@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 364 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 365 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 354–363 篇 · 五边形检验与奇运输**　[第 355 篇](papers/355.md)将五边形检验矩阵的二元秩限定在 45,170 至 89,375 之间。[第 360 篇](papers/360.md)与[第 363 篇](papers/363.md)证明，若假想的 57 度直径二摩尔图中有奇闭路运输，则至少四个根活跃，全图至少有 2,300 个带根奇分支三角形。图的存在性仍未解决。
 
@@ -557,6 +557,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 362 | [各根符号的合并与秩二归约](papers/362.md)<br>[Combining local signs into an alternating matrix and reducing small totals to rank two](papers/362.md) | [中文](studies/362/ZH.pdf) · [EN](studies/362/EN.pdf) | [Lean](studies/362/Main.lean) · [ZIP](studies/362/proof.zip) | [v1](studies/362/build.log) |
 | 363 | [排除双中心情形与至少 2300 个带根奇三角形](papers/363.md)<br>[Excluding the two-hub case and forcing at least 2300 rooted odd triangles](papers/363.md) | [中文](studies/363/ZH.pdf) · [EN](studies/363/EN.pdf) | [Lean](studies/363/Main.lean) · [ZIP](studies/363/proof.zip) | [v1](studies/363/build.log) |
 | 364 | [从任意边标号构造跨根奇偶方程的形式解](papers/364.md)<br>[Lifting arbitrary edge labels to formal solutions of the cross-root parity equations](papers/364.md) | [中文](studies/364/ZH.pdf) · [EN](studies/364/EN.pdf) | [Lean](studies/364/Main.lean) · [ZIP](studies/364/proof.zip) | [v1](studies/364/build.log) |
+| 365 | [形式标记的唯一分解与两个特征空间之间的矩阵](papers/365.md)<br>[A unique decomposition of formal markings using two eigenspaces](papers/365.md) | [中文](studies/365/ZH.pdf) · [EN](studies/365/EN.pdf) | [Lean](studies/365/Main.lean) · [ZIP](studies/365/proof.zip) | [v1](studies/365/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 

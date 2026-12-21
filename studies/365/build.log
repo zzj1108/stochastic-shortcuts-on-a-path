@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study365.offDiagonal' does not depend on any axioms
+'Study365.remainder' depends on axioms: [propext]
+'Study365.unique' does not depend on any axioms
+'Study365.restore' does not depend on any axioms
