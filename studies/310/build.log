@@ -1,0 +1,3 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study310.energy' depends on axioms: [propext, Quot.sound]
+'Study310.split' depends on axioms: [propext, Quot.sound]

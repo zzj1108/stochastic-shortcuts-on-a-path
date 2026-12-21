@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 308 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 312 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -469,6 +469,10 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 306 | [无须满秩的八支恢复与逐列解码](papers/306.md)<br>[Eight-branch reconstruction without full rank and a column decoder](papers/306.md) | [中文](studies/306/ZH.pdf) · [EN](studies/306/EN.pdf) | [Lean](studies/306/Main.lean) · [ZIP](studies/306/proof.zip) | [v1](studies/306/build.log) |
 | 307 | [不带分支标号的叶图中全部最大闭邻域打包](papers/307.md)<br>[Maximum closed-neighbourhood packings in the unlabelled leaf graph](papers/307.md) | [中文](studies/307/ZH.pdf) · [EN](studies/307/EN.pdf) | [Lean](studies/307/Main.lean) · [ZIP](studies/307/proof.zip) | [v1](studies/307/build.log) |
 | 308 | [单支删除的二义性与无标号删支恢复定理](papers/308.md)<br>[The one-deletion ambiguity and unlabelled branch reconstruction](papers/308.md) | [中文](studies/308/ZH.pdf) · [EN](studies/308/EN.pdf) | [Lean](studies/308/Main.lean) · [ZIP](studies/308/proof.zip) | [v1](studies/308/build.log) |
+| 309 | [任意删支的互补谱与特征多项式恢复](papers/309.md)<br>[Complementary spectra and characteristic polynomials after arbitrary branch deletion](papers/309.md) | [中文](studies/309/ZH.pdf) · [EN](studies/309/EN.pdf) | [Lean](studies/309/Main.lean) · [ZIP](studies/309/proof.zip) | [v1](studies/309/build.log) |
+| 310 | [九支传递性与跨支割的定量下界](papers/310.md)<br>[Nine-branch transitivity and quantitative cuts across fibres](papers/310.md) | [中文](studies/310/ZH.pdf) · [EN](studies/310/EN.pdf) | [Lean](studies/310/Main.lean) · [ZIP](studies/310/proof.zip) | [v1](studies/310/build.log) |
+| 311 | [单删支保持闭路群的轨道关系和群代数](papers/311.md)<br>[Single deletion preserves orbitals and the permutation algebra](papers/311.md) | [中文](studies/311/ZH.pdf) · [EN](studies/311/EN.pdf) | [Lean](studies/311/Main.lean) · [ZIP](studies/311/proof.zip) | [v1](studies/311/build.log) |
+| 312 | [双删支的谱重数与唯一算术例外](papers/312.md)<br>[Two deletions and the unique exceptional multiplicity pattern](papers/312.md) | [中文](studies/312/ZH.pdf) · [EN](studies/312/EN.pdf) | [Lean](studies/312/Main.lean) · [ZIP](studies/312/proof.zip) | [v1](studies/312/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
