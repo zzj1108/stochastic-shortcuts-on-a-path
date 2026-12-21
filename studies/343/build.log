@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study343.smallWord' depends on axioms: [propext, Quot.sound]
+'Study343.zeros' depends on axioms: [propext, Quot.sound]
+'Study343.impossibleMoments' depends on axioms: [propext, Quot.sound]
+'Study343.quotientStep' depends on axioms: [propext, Quot.sound]
+'Study343.surviving' depends on axioms: [propext, Quot.sound]
+'Study343.totals' does not depend on any axioms
