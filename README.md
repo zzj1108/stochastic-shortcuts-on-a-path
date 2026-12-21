@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 401 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 402 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 381–400 篇 · 真实匹配与形式解**　[第 387 篇](papers/387.md)用其余 54 支的一个模 61 行列式检验被删三支的运输符号。[第 393 篇](papers/393.md)给出允许换图与重新编号后的计数差距。[第 400 篇](papers/400.md)证明，若 57 度直径二摩尔图存在，即便指定一根的全部真实符号，仍有至少 2^2491155 张形式数组与任何真实表相差至少 700 万位。定理揭示了现有奇偶方程的局限，存在性仍未解决。
 
@@ -606,6 +606,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 399 | [仅用单根八阶以内偶矩时的最优同时阈值](papers/399.md)<br>[Sharp simultaneous threshold using only marginal even moments through eight](papers/399.md) | [中文](studies/399/ZH.pdf) · [EN](studies/399/EN.pdf) | [Lean](studies/399/Main.lean) · [ZIP](studies/399/proof.zip) | [v1](studies/399/build.log) |
 | 400 | [固定一根仍有七百万位差距的均衡形式解](papers/400.md)<br>[Balanced formal solutions seven million bits away even with one root prescribed](papers/400.md) | [中文](studies/400/ZH.pdf) · [EN](studies/400/EN.pdf) | [Lean](studies/400/Main.lean) · [ZIP](studies/400/proof.zip) | [v1](studies/400/build.log) |
 | 401 | [相邻两根的置换网格与双向闭路判据](papers/401.md)<br>[A permutation grid and a two-sided holonomy test](papers/401.md) | [中文](studies/401/ZH.pdf) · [EN](studies/401/EN.pdf) | [Lean](studies/401/Main.lean) · [ZIP](studies/401/proof.zip) | [v1](studies/401/build.log) |
+| 402 | [彼得森子图、二循环与相邻根共享的精确亏量](papers/402.md)<br>[Petersen subgraphs, transpositions and an exact shared deficit](papers/402.md) | [中文](studies/402/ZH.pdf) · [EN](studies/402/EN.pdf) | [Lean](studies/402/Main.lean) · [ZIP](studies/402/proof.zip) | [v1](studies/402/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
