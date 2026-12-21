@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study355.divMono' depends on axioms: [propext, Quot.sound]
+'Study355.greedy' depends on axioms: [propext, Quot.sound]
+'Study355.bound' depends on axioms: [propext, Quot.sound]
+'Study355.finalEight' depends on axioms: [propext, Quot.sound]
+'Study355.constant' does not depend on any axioms
