@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study367.wedge' does not depend on any axioms
+'Study367.sandwich' does not depend on any axioms
+'Study367.radical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study367.image' does not depend on any axioms
