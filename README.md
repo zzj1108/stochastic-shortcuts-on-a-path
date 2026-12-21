@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 368 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 369 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 354–363 篇 · 五边形检验与奇运输**　[第 355 篇](papers/355.md)将五边形检验矩阵的二元秩限定在 45,170 至 89,375 之间。[第 360 篇](papers/360.md)与[第 363 篇](papers/363.md)证明，若假想的 57 度直径二摩尔图中有奇闭路运输，则至少四个根活跃，全图至少有 2,300 个带根奇分支三角形。图的存在性仍未解决。
 
@@ -561,6 +561,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 366 | [有向边上的满投影与形式标记空间的精确维数](papers/366.md)<br>[Surjection onto arc data and the exact dimension of formal markings](papers/366.md) | [中文](studies/366/ZH.pdf) · [EN](studies/366/EN.pdf) | [Lean](studies/366/Main.lean) · [ZIP](studies/366/proof.zip) | [v1](studies/366/build.log) |
 | 367 | [三角奇偶数组的内积与 1728 维边空间](papers/367.md)<br>[Pairing triangle arrays and a 1728-dimensional edge space](papers/367.md) | [中文](studies/367/ZH.pdf) · [EN](studies/367/EN.pdf) | [Lean](studies/367/Main.lean) · [ZIP](studies/367/proof.zip) | [v1](studies/367/build.log) |
 | 368 | [带根奇三角形总数的模四公式](papers/368.md)<br>[The rooted odd triangle count modulo four](papers/368.md) | [中文](studies/368/ZH.pdf) · [EN](studies/368/EN.pdf) | [Lean](studies/368/Main.lean) · [ZIP](studies/368/proof.zip) | [v1](studies/368/build.log) |
+| 369 | [三分支匹配的稀疏线性关系与十九阶矩](papers/369.md)<br>[Sparse relations among branch matchings and moments through order nineteen](papers/369.md) | [中文](studies/369/ZH.pdf) · [EN](studies/369/EN.pdf) | [Lean](studies/369/Main.lean) · [ZIP](studies/369/proof.zip) | [v1](studies/369/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
