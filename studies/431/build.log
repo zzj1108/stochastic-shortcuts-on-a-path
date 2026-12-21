@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study431.keep' does not depend on any axioms
+'Study431.parent' does not depend on any axioms
+'Study431.gauge' does not depend on any axioms
+'Study431.absorb' depends on axioms: [propext]
