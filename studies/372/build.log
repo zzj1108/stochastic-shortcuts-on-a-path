@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study372.base' does not depend on any axioms
+'Study372.independence' depends on axioms: [propext, Quot.sound]
+'Study372.moment' does not depend on any axioms
+'Study372.high' depends on axioms: [propext, Quot.sound]

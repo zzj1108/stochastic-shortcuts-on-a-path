@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 371 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 372 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 354–363 篇 · 五边形检验与奇运输**　[第 355 篇](papers/355.md)将五边形检验矩阵的二元秩限定在 45,170 至 89,375 之间。[第 360 篇](papers/360.md)与[第 363 篇](papers/363.md)证明，若假想的 57 度直径二摩尔图中有奇闭路运输，则至少四个根活跃，全图至少有 2,300 个带根奇分支三角形。图的存在性仍未解决。
 
@@ -564,6 +564,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 369 | [三分支匹配的稀疏线性关系与十九阶矩](papers/369.md)<br>[Sparse relations among branch matchings and moments through order nineteen](papers/369.md) | [中文](studies/369/ZH.pdf) · [EN](studies/369/EN.pdf) | [Lean](studies/369/Main.lean) · [ZIP](studies/369/proof.zip) | [v1](studies/369/build.log) |
 | 370 | [非邻根的完全独立与邻根之间的网格约束](papers/370.md)<br>[Full independence at nonadjacent roots and a grid constraint at adjacent roots](papers/370.md) | [中文](studies/370/ZH.pdf) · [EN](studies/370/EN.pdf) | [Lean](studies/370/Main.lean) · [ZIP](studies/370/proof.zip) | [v1](studies/370/build.log) |
 | 371 | [所有根同时接近半数的形式解与精确六阶矩](papers/371.md)<br>[Formal solutions near half density at every root and an exact sixth moment](papers/371.md) | [中文](studies/371/ZH.pdf) · [EN](studies/371/EN.pdf) | [Lean](studies/371/Main.lean) · [ZIP](studies/371/proof.zip) | [v1](studies/371/build.log) |
+| 372 | [固定一根的全部符号后仍能控制其余 3249 根](papers/372.md)<br>[Prescribing all triple signs at one root while controlling the other 3249](papers/372.md) | [中文](studies/372/ZH.pdf) · [EN](studies/372/EN.pdf) | [Lean](studies/372/Main.lean) · [ZIP](studies/372/proof.zip) | [v1](studies/372/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
