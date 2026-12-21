@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 420 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 421 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 401–420 篇 · 跨根非线性约束**　[第 402 篇](papers/402.md)用相邻两根共享的矩形计数彼得森子图。[第 419 篇](papers/419.md)在全偶且正五圈缺额至少为三时给出百点分量下界。[第 420 篇](papers/420.md)设 P 为假想 57 度直径二摩尔图中的彼得森副本数，得到 266266000−P 为零或至少 1050。若某根的闭路群含奇置换，差额至少为 1688。因而 P ≥ 266264313 时每处均排除 S₅₆。尚未证明该门槛必达，也未判定图的存在性。
 
@@ -631,6 +631,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 418 | [八度端点的严格亏量界与三元组整除修正](papers/418.md)<br>[Strict deficit bounds at degree-eight ends and a triple divisibility correction](papers/418.md) | [中文](studies/418/ZH.pdf) · [EN](studies/418/EN.pdf) | [Lean](studies/418/Main.lean) · [ZIP](studies/418/proof.zip) | [v1](studies/418/build.log) |
 | 419 | [原图外部公共邻点的预算与百点分量下界](papers/419.md)<br>[External common neighbors force components of order at least one hundred](papers/419.md) | [中文](studies/419/ZH.pdf) · [EN](studies/419/EN.pdf) | [Lean](studies/419/Main.lean) · [ZIP](studies/419/proof.zip) | [v1](studies/419/build.log) |
 | 420 | [彼得森总数的千级禁区与对称闭路群的条件排除](papers/420.md)<br>[A gap of over a thousand in Petersen counts and conditional exclusion of symmetric holonomy](papers/420.md) | [中文](studies/420/ZH.pdf) · [EN](studies/420/EN.pdf) | [Lean](studies/420/Main.lean) · [ZIP](studies/420/proof.zip) | [v1](studies/420/build.log) |
+| 421 | [饱和五圈的五列正交表与原图的精确重建](papers/421.md)<br>[Five-column orthogonal arrays at a saturated pentagon and exact reconstruction](papers/421.md) | [中文](studies/421/ZH.pdf) · [EN](studies/421/EN.pdf) | [Lean](studies/421/Main.lean) · [ZIP](studies/421/proof.zip) | [v1](studies/421/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
