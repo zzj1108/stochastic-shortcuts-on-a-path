@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study374.step' depends on axioms: [propext, Quot.sound]
+'Study374.induct' depends on axioms: [propext, Quot.sound]
+'Study374.rank' depends on axioms: [propext, Quot.sound]
