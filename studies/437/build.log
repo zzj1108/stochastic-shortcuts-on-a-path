@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study437.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study437.convert' depends on axioms: [propext, Quot.sound]
+'Study437.ring' depends on axioms: [propext, Classical.choice, Quot.sound]
