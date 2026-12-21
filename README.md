@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 348 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 349 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -527,6 +527,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 346 | [格维尔茨锐传递集中的六列和十二列秩下界](papers/346.md)<br>[Rank bounds for six and twelve columns in sharply transitive Gewirtz sets](papers/346.md) | [中文](studies/346/ZH.pdf) · [EN](studies/346/EN.pdf) | [Lean](studies/346/Main.lean) · [ZIP](studies/346/proof.zip) | [v1](studies/346/build.log) |
 | 347 | [八列秩障碍与十六元单陪集的六阶矩](papers/347.md)<br>[An eight-column rank obstruction and sixth moments for a sixteen-map coset](papers/347.md) | [中文](studies/347/ZH.pdf) · [EN](studies/347/EN.pdf) | [Lean](studies/347/Main.lean) · [ZIP](studies/347/proof.zip) | [v1](studies/347/build.log) |
 | 348 | [十六元单陪集的满支撑六项关系与排除](papers/348.md)<br>[Full-support six-term relations and exclusion of a sixteen-map coset](papers/348.md) | [中文](studies/348/ZH.pdf) · [EN](studies/348/EN.pdf) | [Lean](studies/348/Main.lean) · [ZIP](studies/348/proof.zip) | [v1](studies/348/build.log) |
+| 349 | [格维尔茨图上 PSL(3,4) 的相容数为 36 及全部极值族](papers/349.md)<br>[The compatibility number of PSL(3,4) on the Gewirtz graph and all extremal families](papers/349.md) | [中文](studies/349/ZH.pdf) · [EN](studies/349/EN.pdf) | [Lean](studies/349/Main.lean) · [ZIP](studies/349/proof.zip) | [v1](studies/349/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 

@@ -1,0 +1,13 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study349.injectiveCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study349.coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study349.prune' depends on axioms: [propext, Quot.sound]
+'Study349.degreeCut' depends on axioms: [propext, Quot.sound]
+'Study349.nextCount' depends on axioms: [propext, Quot.sound]
+'Study349.upper' depends on axioms: [propext, Quot.sound]
+'Study349.size' does not depend on any axioms
+'Study349.permutations' does not depend on any axioms
+'Study349.allColumns' does not depend on any axioms
+'Study349.compatible' depends on axioms: [propext, Quot.sound]
+'Study349.orbitCounts' does not depend on any axioms
+'Study349.degreeTotals' does not depend on any axioms
