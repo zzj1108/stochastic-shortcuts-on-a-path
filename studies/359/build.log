@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study359.elimination' depends on axioms: [propext]
+'Study359.pairing' depends on axioms: [propext]
+'Study359.rowConstant' does not depend on any axioms
+'Study359.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
