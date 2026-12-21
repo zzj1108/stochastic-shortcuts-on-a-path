@@ -1,0 +1,10 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study345.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study345.casesThirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study345.noThirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study345.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study345.values' depends on axioms: [propext, Quot.sound]
+'Study345.smallerExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study345.firstRank' depends on axioms: [propext, Quot.sound]
+'Study345.coverage' does not depend on any axioms
+'Study345.triangleEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]
