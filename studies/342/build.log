@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study342.noZero' depends on axioms: [propext]
+'Study342.unitNorm' depends on axioms: [propext]
+'Study342.defectEdge' depends on axioms: [propext]
+'Study342.projector' does not depend on any axioms
+'Study342.dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study342.outsideTwice' depends on axioms: [propext, Quot.sound]
+'Study342.directions' does not depend on any axioms
