@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 395 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 396 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 364–380 篇 · 摩尔图的奇运输与五边形检验**　[第 372 篇](papers/372.md)说明，仅靠现有奇偶方程无法排除大量奇三角形，形式解未必来自真实匹配。[第 374 篇](papers/374.md)把检验矩阵的二元秩下界提高到 46,623。[第 380 篇](papers/380.md)证明，若假想的 57 度直径二摩尔图有奇闭路运输，带根奇分支三角形总数至少为 3,022。存在性仍未解决。
 
@@ -594,6 +594,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 393 | [允许任意局部编号后形式解与真实解的指数差距](papers/393.md)<br>[An exponential gap after arbitrary local renumbering](papers/393.md) | [中文](studies/393/ZH.pdf) · [EN](studies/393/EN.pdf) | [Lean](studies/393/Main.lean) · [ZIP](studies/393/proof.zip) | [v1](studies/393/build.log) |
 | 394 | [只读 246 个根就能见证全图不可实现](papers/394.md)<br>[A 246-root witness against realization on any graph](papers/394.md) | [中文](studies/394/ZH.pdf) · [EN](studies/394/EN.pdf) | [Lean](studies/394/Main.lean) · [ZIP](studies/394/proof.zip) | [v1](studies/394/build.log) |
 | 395 | [即使重复借用对方的根也须错开 1178 处](papers/395.md)<br>[Disagreement at 1178 roots even with reuse of comparison roots](papers/395.md) | [中文](studies/395/ZH.pdf) · [EN](studies/395/EN.pdf) | [Lean](studies/395/Main.lean) · [ZIP](studies/395/proof.zip) | [v1](studies/395/build.log) |
+| 396 | [距离所有真实三角数组超过七百万位的形式解](papers/396.md)<br>[Formal solutions over seven million bits from every genuine array](papers/396.md) | [中文](studies/396/ZH.pdf) · [EN](studies/396/EN.pdf) | [Lean](studies/396/Main.lean) · [ZIP](studies/396/proof.zip) | [v1](studies/396/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 

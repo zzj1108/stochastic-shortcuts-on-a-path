@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study396.volume' depends on axioms: [propext, Quot.sound]
+'Study396.powers' does not depend on any axioms
+'Study396.budget' does not depend on any axioms
+'Study396.pivot' depends on axioms: [propext, Quot.sound]
