@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 458 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 459 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 421–440 篇 · 饱和与奇闭路**　假设存在 57 度直径二摩尔图，以 P 记无标号彼得森子图数。[第 440 篇](papers/440.md) 把有奇闭路时 266266000 − P 的下界从 1688 提高到 8012。因此 P ≥ 266257989 时，所有根都排除 S₅₆。尚未证明 P 必达到这一阈值。另在完全饱和情形下，[第 430 篇](papers/430.md) 得到每个五圈至多属于 123 个七度摩尔子图。这一结论依赖第 428 篇的枚举，8012 界不依赖它。
 
@@ -675,6 +675,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 456 | [饱和五圈的余量不等式与模三修正](papers/456.md)<br>[A slack inequality at saturation with a correction modulo three](papers/456.md) | [中文](studies/456/ZH.pdf) · [EN](studies/456/EN.pdf) | [Lean](studies/456/Main.lean) · [ZIP](studies/456/proof.zip) | [v1](studies/456/build.log) |
 | 457 | [三点移动时按等价类分摊与四副本上限](papers/457.md)<br>[Class-sensitive charging cuts the three-move bound to four](papers/457.md) | [中文](studies/457/ZH.pdf) · [EN](studies/457/EN.pdf) | [Lean](studies/457/Main.lean) · [ZIP](studies/457/proof.zip) | [v1](studies/457/build.log) |
 | 458 | [分开计算不同标号类所占的行数](papers/458.md)<br>[Counting disjoint rows used by different label classes](papers/458.md) | [中文](studies/458/ZH.pdf) · [EN](studies/458/EN.pdf) | [Lean](studies/458/Main.lean) · [ZIP](studies/458/proof.zip) | [v1](studies/458/build.log) |
+| 459 | [混合五圈之间的计数转移与彼得森副本的全局下界](papers/459.md)<br>[Transferring counts between pentagons gives a global Petersen bound](papers/459.md) | [中文](studies/459/ZH.pdf) · [EN](studies/459/EN.pdf) | [Lean](studies/459/Main.lean) · [ZIP](studies/459/proof.zip) | [v1](studies/459/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
