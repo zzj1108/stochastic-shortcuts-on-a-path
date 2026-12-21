@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study388.all59' does not depend on any axioms
+'Study388.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study388.common' depends on axioms: [propext, Classical.choice, Quot.sound]
