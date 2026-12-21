@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study448.exact' depends on axioms: [propext, Quot.sound]
+'Study448.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study448.aggregate' depends on axioms: [propext, Quot.sound]
