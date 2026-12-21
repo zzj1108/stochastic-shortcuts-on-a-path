@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 320 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 321 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -485,6 +485,12 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 318 | [秩三分支作用只容许格维尔茨图](papers/318.md)<br>[Only the Gewirtz graph survives the rank-three branch test](papers/318.md) | [中文](studies/318/ZH.pdf) · [EN](studies/318/EN.pdf) | [Lean](studies/318/Main.lean) · [ZIP](studies/318/proof.zip) | [v1](studies/318/build.log) |
 | 319 | [格维尔茨图的锐传递集必须混合两类运输](papers/319.md)<br>[Sharply transitive sets on the Gewirtz graph must mix both types of transport](papers/319.md) | [中文](studies/319/ZH.pdf) · [EN](studies/319/EN.pdf) | [Lean](studies/319/Main.lean) · [ZIP](studies/319/proof.zip) | [v1](studies/319/build.log) |
 | 320 | [从局部运输到五十六点三元自正交矩阵](papers/320.md)<br>[From local transport to a ternary self-orthogonal matrix on 56 vertices](papers/320.md) | [中文](studies/320/ZH.pdf) · [EN](studies/320/EN.pdf) | [Lean](studies/320/Main.lean) · [ZIP](studies/320/proof.zip) | [v1](studies/320/build.log) |
+
+## 格维尔茨图与分支运输 · Gewirtz graph and branch transport
+
+| # | 标题 · Title | PDF | 证明 · Proof | 日志 · Log |
+|---|---|---|---|---|
+| 321 | [格维尔茨符号检验的精确极值与带根分类](papers/321.md)<br>[Sharp extremum and rooted classification for the Gewirtz sign test](papers/321.md) | [中文](studies/321/ZH.pdf) · [EN](studies/321/EN.pdf) | [Lean](studies/321/Main.lean) · [ZIP](studies/321/proof.zip) | [v1](studies/321/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
