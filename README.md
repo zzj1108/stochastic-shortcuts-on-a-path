@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 360 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 361 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 351 篇 · 摩尔图的闭路群**　[计算与证明](papers/351.md) 排除了格维尔茨图上的锐传递自同构集。若 57 度直径二摩尔图存在，任意根的任意 55 至 57 支上的闭路群都包含交错群 A₅₆。有限搜索由两套程序复算，Lean 验证其中列明的归约。下方较早的阶段记录保留了当时尚未排除的情形。
 
@@ -547,6 +547,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 358 | [排除四维辛表示与五边形核的最小路径秩](papers/358.md)<br>[Excluding dimension four and bounding the minimum path rank of the pentagon kernel](papers/358.md) | [中文](studies/358/ZH.pdf) · [EN](studies/358/EN.pdf) | [Lean](studies/358/Main.lean) · [ZIP](studies/358/proof.zip) | [v1](studies/358/build.log) |
 | 359 | [由五边形符号恢复全部奇三角形与仿射相容性](papers/359.md)<br>[Recovering every odd triangle from pentagon signs and testing affine compatibility](papers/359.md) | [中文](studies/359/ZH.pdf) · [EN](studies/359/EN.pdf) | [Lean](studies/359/Main.lean) · [ZIP](studies/359/proof.zip) | [v1](studies/359/build.log) |
 | 360 | [奇运输至少涉及四个根与四个独立根的秩限制](papers/360.md)<br>[Odd transport requires four roots and a rank constraint for four independent roots](papers/360.md) | [中文](studies/360/ZH.pdf) · [EN](studies/360/EN.pdf) | [Lean](studies/360/Main.lean) · [ZIP](studies/360/proof.zip) | [v1](studies/360/build.log) |
+| 361 | [57 点切换类中奇三元组与非孤立点数的锐界](papers/361.md)<br>[A sharp bound on odd triples per nonisolated vertex in switching classes on 57 points](papers/361.md) | [中文](studies/361/ZH.pdf) · [EN](studies/361/EN.pdf) | [Lean](studies/361/Main.lean) · [ZIP](studies/361/proof.zip) | [v1](studies/361/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
