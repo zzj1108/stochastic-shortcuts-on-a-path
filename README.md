@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 418 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 419 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 381–400 篇 · 真实匹配与形式解**　[第 387 篇](papers/387.md)用其余 54 支的一个模 61 行列式检验被删三支的运输符号。[第 393 篇](papers/393.md)给出允许换图与重新编号后的计数差距。[第 400 篇](papers/400.md)证明，若 57 度直径二摩尔图存在，即便指定一根的全部真实符号，仍有至少 2^2491155 张形式数组与任何真实表相差至少 700 万位。定理揭示了现有奇偶方程的局限，存在性仍未解决。
 
@@ -623,6 +623,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 416 | [七度缺陷点的共同亏量与邻点度数跳跃](papers/416.md)<br>[A common deficit and a neighbor-degree jump at a degree-seven vertex](papers/416.md) | [中文](studies/416/ZH.pdf) · [EN](studies/416/EN.pdf) | [Lean](studies/416/Main.lean) · [ZIP](studies/416/proof.zip) | [v1](studies/416/build.log) |
 | 417 | [七度点迫使七十二个顶点：跨根五圈的互相约束](papers/417.md)<br>[A degree-seven vertex forces 72 vertices by reciprocal pentagon constraints](papers/417.md) | [中文](studies/417/ZH.pdf) · [EN](studies/417/EN.pdf) | [Lean](studies/417/Main.lean) · [ZIP](studies/417/proof.zip) | [v1](studies/417/build.log) |
 | 418 | [八度端点的严格亏量界与三元组整除修正](papers/418.md)<br>[Strict deficit bounds at degree-eight ends and a triple divisibility correction](papers/418.md) | [中文](studies/418/ZH.pdf) · [EN](studies/418/EN.pdf) | [Lean](studies/418/Main.lean) · [ZIP](studies/418/proof.zip) | [v1](studies/418/build.log) |
+| 419 | [原图外部公共邻点的预算与百点分量下界](papers/419.md)<br>[External common neighbors force components of order at least one hundred](papers/419.md) | [中文](studies/419/ZH.pdf) · [EN](studies/419/EN.pdf) | [Lean](studies/419/Main.lean) · [ZIP](studies/419/proof.zip) | [v1](studies/419/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 

@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study419.budget' depends on axioms: [propext, Quot.sound]
+'Study419.charge' depends on axioms: [propext, Quot.sound]
+'Study419.traceMod' depends on axioms: [propext, Quot.sound]
+'Study419.forbid' does not depend on any axioms
+'Study419.hundred' depends on axioms: [propext, Quot.sound]
+'Study419.exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
