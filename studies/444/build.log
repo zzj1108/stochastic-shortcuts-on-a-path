@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study444.noRepeat' does not depend on any axioms
+'Study444.localCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study444.slack' depends on axioms: [propext, Classical.choice, Quot.sound]

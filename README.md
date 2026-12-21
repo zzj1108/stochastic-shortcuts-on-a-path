@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 443 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 444 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 421–440 篇 · 饱和与奇闭路**　假设存在 57 度直径二摩尔图，以 P 记无标号彼得森子图数。[第 440 篇](papers/440.md) 把有奇闭路时 266266000 − P 的下界从 1688 提高到 8012。因此 P ≥ 266257989 时，所有根都排除 S₅₆。尚未证明 P 必达到这一阈值。另在完全饱和情形下，[第 430 篇](papers/430.md) 得到每个五圈至多属于 123 个七度摩尔子图。这一结论依赖第 428 篇的枚举，8012 界不依赖它。
 
@@ -660,6 +660,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 441 | [独立三点的邻域运输与三个强制不动点](papers/441.md)<br>[Three forced fixed points in transport around an independent triple](papers/441.md) | [中文](studies/441/ZH.pdf) · [EN](studies/441/EN.pdf) | [Lean](studies/441/Main.lean) · [ZIP](studies/441/proof.zip) | [v1](studies/441/build.log) |
 | 442 | [六圈的三个对顶点中点与彼得森补全](papers/442.md)<br>[Three opposite midpoints of a hexagon and Petersen completion](papers/442.md) | [中文](studies/442/ZH.pdf) · [EN](studies/442/EN.pdf) | [Lean](studies/442/Main.lean) · [ZIP](studies/442/proof.zip) | [v1](studies/442/build.log) |
 | 443 | [非边上的六圈守恒律与全局下界公式](papers/443.md)<br>[Hexagon conservation at a nonedge and a global lower bound formula](papers/443.md) | [中文](studies/443/ZH.pdf) · [EN](studies/443/EN.pdf) | [Lean](studies/443/Main.lean) · [ZIP](studies/443/proof.zip) | [v1](studies/443/build.log) |
+| 444 | [五圈延拓与六圈中点的逐标号对应](papers/444.md)<br>[A labelwise correspondence between pentagon extensions and hexagon midpoints](papers/444.md) | [中文](studies/444/ZH.pdf) · [EN](studies/444/EN.pdf) | [Lean](studies/444/Main.lean) · [ZIP](studies/444/proof.zip) | [v1](studies/444/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
