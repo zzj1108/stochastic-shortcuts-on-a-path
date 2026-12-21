@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study362.sumBounds' depends on axioms: [propext, Quot.sound]
+'Study362.projectRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study362.twoWords' depends on axioms: [propext, Quot.sound]
+'Study362.smallCase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study362.liftParity' does not depend on any axioms
