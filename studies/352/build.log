@@ -1,0 +1,22 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study352.fixedVanish' does not depend on any axioms
+'Study352.constantColumn' depends on axioms: [propext]
+'Study352.triangleTest' does not depend on any axioms
+'Study352.kernelWeight' depends on axioms: [propext, Quot.sound]
+'Study352.rankThree' depends on axioms: [propext, Quot.sound]
+'Study352.rankTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study352.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study352.ninePartners' depends on axioms: [propext, Quot.sound]
+'Study352.highCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study352.rankOneLarge' depends on axioms: [propext, Quot.sound]
+'Study352.rankOneHidden' depends on axioms: [propext, Quot.sound]
+'Study352.rankOnePair' depends on axioms: [propext, Quot.sound]
+'Study352.rankTwoWindow' depends on axioms: [propext, Quot.sound]
+'Study352.degreeTwo' depends on axioms: [propext, Quot.sound]
+'Study352.classSizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study352.starPropagation' depends on axioms: [propext, Quot.sound]
+'Study352.closedStar' depends on axioms: [propext, Quot.sound]
+'Study352.distinctHubs' does not depend on any axioms
+'Study352.twoRootRows' depends on axioms: [propext]
+'Study352.constantZero' does not depend on any axioms
+'Study352.tripleCount' depends on axioms: [propext, Quot.sound]
