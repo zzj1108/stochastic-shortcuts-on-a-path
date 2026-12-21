@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study339.minor' depends on axioms: [propext, Quot.sound]
+'Study339.trace' depends on axioms: [propext, Quot.sound]
+'Study339.cycles' depends on axioms: [propext, Quot.sound]

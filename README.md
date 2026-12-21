@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 338 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 339 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -508,6 +508,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 336 | [四元部分的相容图与十元侧别的四加六障碍](papers/336.md)<br>[Compatibility graphs for four transports and the four-six obstruction](papers/336.md) | [中文](studies/336/ZH.pdf) · [EN](studies/336/EN.pdf) | [Lean](studies/336/Main.lean) · [ZIP](studies/336/proof.zip) | [v1](studies/336/build.log) |
 | 337 | [均分十元运输的穷举排除与三个候选群的统一界](papers/337.md)<br>[Excluding balanced ten-map sides and a common bound for the three candidate groups](papers/337.md) | [中文](studies/337/ZH.pdf) · [EN](studies/337/EN.pdf) | [Lean](studies/337/Main.lean) · [ZIP](studies/337/proof.zip) | [v1](studies/337/build.log) |
 | 338 | [三元平方零条件与分支对称的最小循环数](papers/338.md)<br>[A ternary square-zero condition and minimum cycle counts for branch symmetries](papers/338.md) | [中文](studies/338/ZH.pdf) · [EN](studies/338/EN.pdf) | [Lean](studies/338/Main.lean) · [ZIP](studies/338/proof.zip) | [v1](studies/338/build.log) |
+| 339 | [三个等长循环的傅里叶归约与十七、十九阶对称排除](papers/339.md)<br>[Fourier reduction for three cycles excludes symmetries of orders seventeen and nineteen](papers/339.md) | [中文](studies/339/ZH.pdf) · [EN](studies/339/EN.pdf) | [Lean](studies/339/Main.lean) · [ZIP](studies/339/proof.zip) | [v1](studies/339/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
