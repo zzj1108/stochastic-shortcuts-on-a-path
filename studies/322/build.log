@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study322.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study322.collisions' depends on axioms: [propext, Quot.sound]
+'Study322.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study322.pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study322.fano' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study322.count' depends on axioms: [propext, Quot.sound]

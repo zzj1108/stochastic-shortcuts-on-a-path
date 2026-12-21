@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 321 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 322 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 61–70 篇 · 分支失配与极值结构**　[第 65 篇](papers/65.md)排除两个不同的 400 点独立集有 301 至 342 个公共点。[第 67 篇](papers/67.md)分类十个独立类的均衡划分所容许的商矩阵。[第 70 篇](papers/70.md)汇总六种等分块的失配下界，并给出取等时的度数限制。
 
@@ -491,6 +491,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | # | 标题 · Title | PDF | 证明 · Proof | 日志 · Log |
 |---|---|---|---|---|
 | 321 | [格维尔茨符号检验的精确极值与带根分类](papers/321.md)<br>[Sharp extremum and rooted classification for the Gewirtz sign test](papers/321.md) | [中文](studies/321/ZH.pdf) · [EN](studies/321/EN.pdf) | [Lean](studies/321/Main.lean) · [ZIP](studies/321/proof.zip) | [v1](studies/321/build.log) |
+| 322 | [格维尔茨锐传递集的双侧下界与七元边界](papers/322.md)<br>[A two-sided bound for Gewirtz sharply transitive sets and the seven-map boundary](papers/322.md) | [中文](studies/322/ZH.pdf) · [EN](studies/322/EN.pdf) | [Lean](studies/322/Main.lean) · [ZIP](studies/322/proof.zip) | [v1](studies/322/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
