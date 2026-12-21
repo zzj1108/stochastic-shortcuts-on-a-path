@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 407 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 408 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 381–400 篇 · 真实匹配与形式解**　[第 387 篇](papers/387.md)用其余 54 支的一个模 61 行列式检验被删三支的运输符号。[第 393 篇](papers/393.md)给出允许换图与重新编号后的计数差距。[第 400 篇](papers/400.md)证明，若 57 度直径二摩尔图存在，即便指定一根的全部真实符号，仍有至少 2^2491155 张形式数组与任何真实表相差至少 700 万位。定理揭示了现有奇偶方程的局限，存在性仍未解决。
 
@@ -612,6 +612,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 405 | [双端全偶时的亏量跳跃与带符号候选排除](papers/405.md)<br>[A deficit gap for two even ends and a signed exclusion test](papers/405.md) | [中文](studies/405/ZH.pdf) · [EN](studies/405/EN.pdf) | [Lean](studies/405/Main.lean) · [ZIP](studies/405/proof.zip) | [v1](studies/405/build.log) |
 | 406 | [五边形上的五次运输与彼得森延拓的精确计数](papers/406.md)<br>[Five transports around a pentagon count Petersen extensions](papers/406.md) | [中文](studies/406/ZH.pdf) · [EN](studies/406/EN.pdf) | [Lean](studies/406/Main.lean) · [ZIP](studies/406/proof.zip) | [v1](studies/406/build.log) |
 | 407 | [五圈远区的精确谱分解与运输循环型恢复](papers/407.md)<br>[Spectral decomposition beyond a pentagon and recovery of its cycle type](papers/407.md) | [中文](studies/407/ZH.pdf) · [EN](studies/407/EN.pdf) | [Lean](studies/407/Main.lean) · [ZIP](studies/407/proof.zip) | [v1](studies/407/build.log) |
+| 408 | [从远区直接读取五圈符号的三个一致检验](papers/408.md)<br>[Three consistent tests of pentagon parity from the distant graph](papers/408.md) | [中文](studies/408/ZH.pdf) · [EN](studies/408/EN.pdf) | [Lean](studies/408/Main.lean) · [ZIP](studies/408/proof.zip) | [v1](studies/408/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
