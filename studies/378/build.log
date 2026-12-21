@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study378.budget' depends on axioms: [propext, Quot.sound]
+'Study378.two' depends on axioms: [propext, Quot.sound]
+'Study378.expansion' does not depend on any axioms
+'Study378.smallRank' depends on axioms: [propext, Quot.sound]
