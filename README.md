@@ -6,7 +6,13 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 419 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 420 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+
+**第 401–420 篇 · 跨根非线性约束**　[第 402 篇](papers/402.md)用相邻两根共享的矩形计数彼得森子图。[第 419 篇](papers/419.md)在全偶且正五圈缺额至少为三时给出百点分量下界。[第 420 篇](papers/420.md)设 P 为假想 57 度直径二摩尔图中的彼得森副本数，得到 266266000−P 为零或至少 1050。若某根的闭路群含奇置换，差额至少为 1688。因而 P ≥ 266264313 时每处均排除 S₅₆。尚未证明该门槛必达，也未判定图的存在性。
+
+**Studies 401–420 · Nonlinear constraints across roots**　[Study 402](papers/402.md) counts Petersen copies by rectangles shared between roots. [Study 419](papers/419.md) bounds component size under even holonomy and a pentagon condition. For the number P of Petersen copies in a putative degree-57 Moore graph of diameter two, [Study 420](papers/420.md) derives a gap of zero or at least 1050 from 266266000. Any odd transport forces a gap of at least 1688. The exclusion of symmetric holonomy requires a count hypothesis. Existence remains undecided.
+
+[中文合订本](studies/401-420/ZH.pdf) · [English volume](studies/401-420/EN.pdf) · [双语论文与联合复现包 · Reproduction archive](studies/401-420/proof.zip) · [联合 Lean 证明 · Combined count](studies/401-420/Combined.lean) · [日志 · Log](studies/401-420/joint.log) · [证明范围 · Scope](studies/401-420/README.md)
 
 **第 381–400 篇 · 真实匹配与形式解**　[第 387 篇](papers/387.md)用其余 54 支的一个模 61 行列式检验被删三支的运输符号。[第 393 篇](papers/393.md)给出允许换图与重新编号后的计数差距。[第 400 篇](papers/400.md)证明，若 57 度直径二摩尔图存在，即便指定一根的全部真实符号，仍有至少 2^2491155 张形式数组与任何真实表相差至少 700 万位。定理揭示了现有奇偶方程的局限，存在性仍未解决。
 
@@ -624,6 +630,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 417 | [七度点迫使七十二个顶点：跨根五圈的互相约束](papers/417.md)<br>[A degree-seven vertex forces 72 vertices by reciprocal pentagon constraints](papers/417.md) | [中文](studies/417/ZH.pdf) · [EN](studies/417/EN.pdf) | [Lean](studies/417/Main.lean) · [ZIP](studies/417/proof.zip) | [v1](studies/417/build.log) |
 | 418 | [八度端点的严格亏量界与三元组整除修正](papers/418.md)<br>[Strict deficit bounds at degree-eight ends and a triple divisibility correction](papers/418.md) | [中文](studies/418/ZH.pdf) · [EN](studies/418/EN.pdf) | [Lean](studies/418/Main.lean) · [ZIP](studies/418/proof.zip) | [v1](studies/418/build.log) |
 | 419 | [原图外部公共邻点的预算与百点分量下界](papers/419.md)<br>[External common neighbors force components of order at least one hundred](papers/419.md) | [中文](studies/419/ZH.pdf) · [EN](studies/419/EN.pdf) | [Lean](studies/419/Main.lean) · [ZIP](studies/419/proof.zip) | [v1](studies/419/build.log) |
+| 420 | [彼得森总数的千级禁区与对称闭路群的条件排除](papers/420.md)<br>[A gap of over a thousand in Petersen counts and conditional exclusion of symmetric holonomy](papers/420.md) | [中文](studies/420/ZH.pdf) · [EN](studies/420/EN.pdf) | [Lean](studies/420/Main.lean) · [ZIP](studies/420/proof.zip) | [v1](studies/420/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
