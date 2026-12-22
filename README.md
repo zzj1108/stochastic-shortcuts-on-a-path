@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 496 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 497 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 461–480 篇 · 从非边匹配到彼得森子图计数**　在假想的 57 度直径二摩尔图中，设 P 为彼得森副本数。[第 468 篇](papers/468.md) 推导诱导匹配图的完整谱。[第 474 篇](papers/474.md) 给出六圈的逐边守恒式。[第 477 篇](papers/477.md) 和 [第 480 篇](papers/480.md) 证明，若 P 为零，必须能放入至少 24 个点不交的指定十二点构型，且五个不同六圈组成的有序后继链数加上四周期数的四倍恰为 2662660000。尚未排除这种情形。Lean 覆盖范围见卷内说明。
 
@@ -725,6 +725,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 494 | [同时排除第 446 篇两族零副本表的全部群平移推广](papers/494.md)<br>[Excluding both zero-copy tables of Study 446 and all group translations](papers/494.md) | [中文](studies/494/ZH.pdf) · [EN](studies/494/EN.pdf) | [Lean](studies/494/Main.lean) · [ZIP](studies/494/proof.zip) | [v1](studies/494/build.log) |
 | 495 | [近似群平移的定量排除与九十七格门槛](papers/495.md)<br>[A quantitative obstruction to approximate translations and the 97-cell threshold](papers/495.md) | [中文](studies/495/ZH.pdf) · [EN](studies/495/EN.pdf) | [Lean](studies/495/Main.lean) · [ZIP](studies/495/proof.zip) | [v1](studies/495/build.log) |
 | 496 | [二元切分的六十格障碍与八元投影](papers/496.md)<br>[A sixty-cell obstruction for binary cuts and projection from eight labels](papers/496.md) | [中文](studies/496/ZH.pdf) · [EN](studies/496/EN.pdf) | [Lean](studies/496/Main.lean) · [ZIP](studies/496/proof.zip) | [v1](studies/496/build.log) |
+| 497 | [五十四条三步路与换位循环的恢复](papers/497.md)<br>[Fifty-four three-step paths and recovery of permutation cycles](papers/497.md) | [中文](studies/497/ZH.pdf) · [EN](studies/497/EN.pdf) | [Lean](studies/497/Main.lean) · [ZIP](studies/497/proof.zip) | [v1](studies/497/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
