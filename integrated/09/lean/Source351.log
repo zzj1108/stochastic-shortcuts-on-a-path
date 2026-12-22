@@ -1,0 +1,9 @@
+'Study351.fourParts' depends on axioms: [propext, Quot.sound]
+'Study351.witness14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study351.sound' does not depend on any axioms
+'Study351.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study351.priorityCut' does not depend on any axioms
+'Study351.noSharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study351.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study351.routeFamily' depends on axioms: [propext, Quot.sound]
+'Study351.noRouteFamily' depends on axioms: [propext, Classical.choice, Quot.sound]

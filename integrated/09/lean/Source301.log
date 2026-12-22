@@ -1,0 +1,3 @@
+'Study301.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study301.divisors' does not depend on any axioms
+'Study301.blocks' depends on axioms: [propext, Quot.sound]
