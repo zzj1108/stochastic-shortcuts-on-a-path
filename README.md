@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 547 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 548 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 521–540 篇 · 指定边与指定五圈的摩尔图补全**　[第 527 篇](papers/527.md) 在 3136 阶、行和 55 的对称整数矩阵上，将带边补全化为常量正交补上 t²+t≤25183/446。[第 539 篇](papers/539.md) 给出 2970 阶的带五圈补全判据。[第 540 篇](papers/540.md) 用五组各自划分点集的 54 点团代替谱计算，并从缺口图恢复经过指定圈的彼得森副本数。尚未构造或排除 57 度候选。
 
@@ -794,6 +794,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 545 | [四次差分与斜率矩阵排除非直线遗漏](papers/545.md)<br>[Fourth differences and a rank obstruction force collinear omissions](papers/545.md) | [中文](studies/545/ZH.pdf) · [EN](studies/545/EN.pdf) | [Lean](studies/545/Main.lean) · [ZIP](studies/545/proof.zip) | [v1](studies/545/build.log) |
 | 546 | [统一遗漏编号与模五投影的唯一方向](papers/546.md)<br>[Aligned omissions and a unique direction over the field of five elements](papers/546.md) | [中文](studies/546/ZH.pdf) · [EN](studies/546/EN.pdf) | [Lean](studies/546/Main.lean) · [ZIP](studies/546/proof.zip) | [v1](studies/546/build.log) |
 | 547 | [模十一的十四种方向及对称位置分类](papers/547.md)<br>[Fourteen directions over the field of eleven and their symmetry types](papers/547.md) | [中文](studies/547/ZH.pdf) · [EN](studies/547/EN.pdf) | [Lean](studies/547/Main.lean) · [ZIP](studies/547/proof.zip) | [v1](studies/547/build.log) |
+| 548 | [同一素数下的仿射分类唯一到共同换标](papers/548.md)<br>[Uniqueness of the class maps at a fixed prime](papers/548.md) | [中文](studies/548/ZH.pdf) · [EN](studies/548/EN.pdf) | [Lean](studies/548/Main.lean) · [ZIP](studies/548/proof.zip) | [v1](studies/548/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
