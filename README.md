@@ -6,6 +6,8 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
+**[新长篇 · Studies 601–601](studies/601-620/README.md)**　[第 601 篇](papers/601.md) 在固定五圈下去掉两种着色的距离假设，证明 536 与 531 的双门槛。[最新一篇 · Latest](papers/601.md) · [第 601 篇中文 PDF](studies/601/ZH.pdf) · [English PDF](studies/601/EN.pdf)
+
 **[第 581–600 篇 · 五圈着色的门槛与唯一性](studies/README.md)**　[第 581 篇](papers/581.md) 证明模五支撑下界 90。[第 593 篇](papers/593.md) 在整合卷 XIII 的平衡保色假设下证明单色远点数至多为 535 或恰为 550。[第 600 篇](papers/600.md) 证明在相同边缘、各自达到 536 且单色点集对称差小于 90 时，着色只相差颜色重命名。以上均为条件性结论，未判定 57 度摩尔图存在性。
 
 **[Studies 581–600 · Threshold and rigidity](studies/README.md)**　With the balanced, colour-preserving rim assumptions of volume XIII, 536 monochromatic far vertices force 550. For the same rim and both counts at least 536, a symmetric difference below 90 forces agreement up to relabelling. [Lean archive](studies/581-600/replay.zip) · [85 theorem checks](studies/581-600/Audit.log) · [561–580 in volume XIII](integrated/13/README.md)
