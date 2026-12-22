@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study462.same' does not depend on any axioms
+'Study462.edges' does not depend on any axioms
+'Study462.allZero' depends on axioms: [propext, Quot.sound]
