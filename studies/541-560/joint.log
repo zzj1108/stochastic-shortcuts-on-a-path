@@ -1,0 +1,63 @@
+'Study541.repeated' depends on axioms: [propext, Quot.sound]
+'Study541.missing' depends on axioms: [propext, Quot.sound]
+'Study541.linear' depends on axioms: [propext, Quot.sound]
+'Study542.fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study542.average' depends on axioms: [propext, Quot.sound]
+'Study542.room' does not depend on any axioms
+'Study543.available' depends on axioms: [propext, Quot.sound]
+'Study543.cancel' depends on axioms: [propext, Quot.sound]
+'Study543.isolated' depends on axioms: [propext, Quot.sound]
+'Study544.support' depends on axioms: [propext, Quot.sound]
+'Study544.count' does not depend on any axioms
+'Study544.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study545.dimensions' depends on axioms: [propext, Quot.sound]
+'Study545.reflected' does not depend on any axioms
+'Study545.reflectedFive' does not depend on any axioms
+'Study546.unique' does not depend on any axioms
+'Study546.exampleFits' does not depend on any axioms
+'Study547.roots' does not depend on any axioms
+'Study547.ratios' does not depend on any axioms
+'Study547.ways' does not depend on any axioms
+'Study548.impossible' depends on axioms: [propext, Quot.sound]
+'Study548.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study548.restore' depends on axioms: [propext, Quot.sound]
+'Study549.full' depends on axioms: [propext, Quot.sound]
+'Study549.unique' depends on axioms: [propext, Quot.sound]
+'Study549.rows' does not depend on any axioms
+'Study550.tuples' does not depend on any axioms
+'Study550.exampleFails' depends on axioms: [propext, Quot.sound]
+'Study550.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study551.orders' does not depend on any axioms
+'Study551.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study551.cycles' does not depend on any axioms
+'Study552.signs' does not depend on any axioms
+'Study552.support' does not depend on any axioms
+'Study552.oddRoots' depends on axioms: [propext, Quot.sound]
+'Study553.doubleSwap' depends on axioms: [propext]
+'Study553.unitStep' depends on axioms: [propext, Quot.sound]
+'Study553.triple' depends on axioms: [propext]
+'Study554.residue' depends on axioms: [propext, Quot.sound]
+'Study554.rest' does not depend on any axioms
+'Study554.pair' depends on axioms: [propext, Quot.sound]
+'Study555.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study555.aggregate' depends on axioms: [propext, Quot.sound]
+'Study555.count' does not depend on any axioms
+'Study556.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study556.nearBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study557.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study557.sharp' does not depend on any axioms
+'Study557.price' depends on axioms: [propext, Quot.sound]
+'Study558.localWeight' depends on axioms: [propext, Quot.sound]
+'Study558.propagation' depends on axioms: [propext, Quot.sound]
+'Study559.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study559.total' depends on axioms: [propext, Quot.sound]
+'Study559.combine' depends on axioms: [propext, Quot.sound]
+'Study559.general' depends on axioms: [propext, Quot.sound]
+'Study560.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study560.localCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study560.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Volume560.forced' depends on axioms: [propext, Quot.sound]
+'Volume560.census' does not depend on any axioms
+'Volume560.onePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Volume560.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Volume560.joint' depends on axioms: [propext, Classical.choice, Quot.sound]

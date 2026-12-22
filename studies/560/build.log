@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study560.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study560.localCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study560.interval' depends on axioms: [propext, Classical.choice, Quot.sound]

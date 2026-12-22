@@ -6,7 +6,13 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 559 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 560 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+
+**第 541–560 篇 · 五圈的仿射投影与彼得森计数**　[第 549 篇](papers/549.md) 证明，同一五圈的远点表若同时有模五与模十一的仿射投影，则该圈饱和，且表可按模 55 线性化。[第 550 篇](papers/550.md) 排除 3024 组归一化方向中的 2940 组。[第 560 篇](papers/560.md) 在双投影假设下得到全图彼得森副本数 605 ≤ P ≤ 266249981，按活跃位置数还有更细的界。双投影的存在尚未证明。
+
+**Studies 541–560 · Affine projections and Petersen counts**　For a pentagon in a hypothetical degree-57 Moore graph, simultaneous affine projections modulo five and eleven force saturation and a linear array modulo 55. Of 3024 normalized direction tuples, 84 remain undecided. Under the projection hypothesis the graph contains between 605 and 266249981 Petersen copies. Whether any such pentagon exists remains open here.
+
+[中文合订本](studies/541-560/ZH.pdf) · [English volume](studies/541-560/EN.pdf) · [联合复现包 · Archive](studies/541-560/proof.zip) · [Lean](studies/541-560/Combined.lean) · [日志 · Log](studies/541-560/joint.log) · [方向检查器 · Checker](studies/541-560/verify560.py) · [目录与证明范围 · Scope](studies/541-560/README.md)
 
 **第 521–540 篇 · 指定边与指定五圈的摩尔图补全**　[第 527 篇](papers/527.md) 在 3136 阶、行和 55 的对称整数矩阵上，将带边补全化为常量正交补上 t²+t≤25183/446。[第 539 篇](papers/539.md) 给出 2970 阶的带五圈补全判据。[第 540 篇](papers/540.md) 用五组各自划分点集的 54 点团代替谱计算，并从缺口图恢复经过指定圈的彼得森副本数。尚未构造或排除 57 度候选。
 
@@ -806,6 +812,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 557 | [分支对上的四个例外与远点层的加权界](papers/557.md)<br>[Four exceptional positions per pair and a weighted far bound](papers/557.md) | [中文](studies/557/ZH.pdf) · [EN](studies/557/EN.pdf) | [Lean](studies/557/Main.lean) · [ZIP](studies/557/proof.zip) | [v1](studies/557/build.log) |
 | 558 | [从远点回看五圈缺额的传播不等式](papers/558.md)<br>[Propagation of pentagon deficits viewed from far vertices](papers/558.md) | [中文](studies/558/ZH.pdf) · [EN](studies/558/EN.pdf) | [Lean](studies/558/Main.lean) · [ZIP](studies/558/proof.zip) | [v1](studies/558/build.log) |
 | 559 | [三点交段的端点如何约束全部饱和五圈](papers/559.md)<br>[Endpoint constraints for every saturated pentagon](papers/559.md) | [中文](studies/559/ZH.pdf) · [EN](studies/559/EN.pdf) | [Lean](studies/559/Main.lean) · [ZIP](studies/559/proof.zip) | [v1](studies/559/build.log) |
+| 560 | [双素数投影下彼得森副本数的双侧界](papers/560.md)<br>[Two-sided Petersen bounds under simultaneous projections](papers/560.md) | [中文](studies/560/ZH.pdf) · [EN](studies/560/EN.pdf) | [Lean](studies/560/Main.lean) · [ZIP](studies/560/proof.zip) | [v1](studies/560/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
