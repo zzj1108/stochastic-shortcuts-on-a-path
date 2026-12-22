@@ -1,0 +1,35 @@
+#五圈、六圈与彼得森副本计数~Counting Petersen copies through pentagons and hexagons
++诱导匹配图把六圈分成两类~An induced-matching graph splits hexagons into two classes
+假设 G 是 57 度直径二摩尔图。圈均无向，不区分起点。记 P 为无标号彼得森副本数。把非邻接异点对的唯一共同邻点称为中心。~Let G be a degree-57 diameter-two Moore graph. Count undirected cycles without a base point. Let P count unlabelled Petersen copies. The centre of a nonedge is the unique common neighbour of its two distinct endpoints.
+!G 有 2662660000 个六圈。其中恰有 10P 个六圈的三组对顶点中心拥有共同邻点。于是 P≤266266000。五圈计数独立给出相同上界。~G has 2662660000 hexagons. Exactly 10P have a common neighbour of the three opposite-pair centres. Thus P≤266266000. Counting pentagons gives the same bound independently.
++辅助图~The auxiliary graph
+以非边为点构造 B。若两个不交非边的四个端点诱导恰好两条不交边，就把它们在 B 中连起来。额外一条交叉边也不允许。~Make nonedges the vertices of B. Join two disjoint nonedges if their four endpoints induce precisely two disjoint edges. Even one extra cross-edge is forbidden.
+固定非边 {a,b}，避开中心，分别从 a、b 的邻域取 x、y，各有 56 种。两侧间形成完美匹配，因为每个 x 到 b 有唯一两步路，反向亦然。剔除匹配本身即得邻点。~For a fixed nonedge {a,b}, take x and y from the respective neighbourhoods, excluding the centre. Each side has 56 choices. The two sides have a perfect matching by the unique two-step route from x to b and conversely. Remove this matching to obtain the neighbours in B.
+= |V(B)| = 3250·3192/2 = 5187000
+= deg(B) = 56·55 = 3080 ,     |E(B)| = 7987980000
+#1　每条辅助边恰属一个三角形~1   One triangle per auxiliary edge
+设 {a,b} 与 {x,y} 在 B 中相邻，G 中的两边为 ax 与 by。若第三对与两者都匹配，配对必须交叉，因为同时接触 a 与 x 会产生三角形，b 与 y 同理。~Suppose {a,b} and {x,y} are adjacent in B, with edges ax and by in G. A third pair matching both must cross the identification. A neighbour of both a and x would form a triangle, and likewise for b and y.
+所以第三对只能由 a,y 的中心 u 和 b,x 的中心 v 组成。它们不在原四点中，也不能重合，否则违反诱导匹配或无三角条件。得到六圈~Hence the third pair must consist of the centre u of a,y and the centre v of b,x. Neither is among the original four and they cannot coincide, by the induced matching and triangle conditions. The resulting hexagon is
+= a — x — v — b — y — u — a .
+任意弦都会产生三圈或四圈。故第三对确实满足两次诱导匹配。反向从任意六圈取三对相对点即还原 B 中的三角形，三对之间的边已唯一确定六圈。~Any chord would create a triangle or a square. Thus the third pair indeed induces both matchings. Conversely take the opposite pairs of any hexagon to obtain a triangle of B. The edges between the three pairs determine the hexagon uniquely.
+= T = |E(B)| / 3 = 2662660000 .
+这一步只固定六圈总数。要计彼得森副本，必须再看三对非边各自的中心。~This fixes only the total number of hexagons. Counting Petersen copies requires inspecting the centres of their three opposite pairs.
+#2　彼得森补全的充要条件~2   A test for Petersen completion
+六圈 H 的三个中心均在圈外，且互不相同。同一中心若接触两对，便会接触一对连续点。任意两个中心也不相邻，否则与两个连续圈点构成四圈。每个圈点只接触自己的中心。~The three centres of a hexagon H lie outside it and are distinct. A shared centre for two pairs would touch consecutive vertices. Two adjacent centres would form a square with consecutive vertices. Each cycle vertex touches only its own centre.
+若三中心共邻 r，该点必在上述九点之外。r 不能接触圈点，否则产生三角形。于是所得十点恰为一个彼得森图。可直接标号验证，取 r={4,5}，三中心为 {1,2,3} 的二元子集，圈点为一个来自前三个数、一个来自后两个数的二元组，不交时相邻。~A common neighbour r must lie outside these nine vertices. It cannot touch a cycle vertex without creating a triangle. The ten points give a Petersen graph. Label r by {4,5}, the centres by two-subsets of {1,2,3} and cycle vertices by pairs with one symbol from each part. Disjointness gives adjacency.
+反之，包含 H 的副本因直径二必须含三个中心，余点必须与三中心相连，且由任两中心唯一确定。彼得森图中删除任一点及其邻点，剩余六点各为二度，围长迫使它们组成六圈。反向恢复 r 说明每副本恰给十圈。~Conversely a copy containing H must contain the three centres by diameter two. Its remaining vertex joins them and is fixed by any two. In a Petersen graph deleting a vertex and its neighbours leaves six vertices of degree two, a hexagon by girth. Recovering r shows that each copy gives exactly ten such cycles.
+= 10P ≤ T ,             P ≤ 266266000
+#3　从五圈独立复算~3   A pentagon cross-check
+每边在 56² 个五圈上，由第 V 卷的四步绕路得到。每个五圈按边被计五次，故总数为~Each edge lies in 56² pentagons by the four-step detours of volume V. Counting every pentagon at its five edges gives
+= (3250·57/2) · 56² / 5 = 58094400 .
+固定五圈，按循环次序记顶点为 c(i)。若它落在彼得森副本中，每点恰接一个圈外副本点 x(i)。这五点互异，否则有三圈或四圈。每点另有两个邻点，不能接相邻指标，故必接 i±2。~Fix a cyclic order c(i) on a pentagon. In a Petersen copy each c(i) has one outside partner x(i). The five partners are distinct by girth. Each has two further neighbours and cannot meet consecutive indices, so it joins indices i±2.
+一旦给定 x(0)，沿指标每次加二，x(i+2) 必是 x(i) 与 c(i+2) 的唯一共同邻点。故每个五圈至多在 55 个副本中。对三度彼得森图本身，按同一绕路计数有 15·4/5=12 个五圈。~Given x(0), advance indices by two. The next x(i+2) has to be the unique common neighbour of x(i) and c(i+2). Thus a pentagon belongs to at most 55 copies. Applying the detour count to the cubic Petersen graph itself gives 15·4/5=12 pentagons.
+= 12P ≤ 55 · 58094400 .
+两条计数给出相同上界。第 401–440 稿研究接近上界的限制，例如第 440 稿的差额 8012 以存在奇闭路为前提。上界本身不提供这个前提。~Both counts yield the same upper bound. Drafts 401–440 study near saturation. In particular the deficit 8012 of draft 440 assumes an odd loop. The upper bound itself does not supply that premise.
+#4　后继链能给怎样的下界~4   Lower bounds from successors
+三中心共邻时令六圈终止。否则取三中心两两的唯一共同邻点，它们互异，与三中心交替组成后继六圈。记 n(i) 为恰经 i 步首次终止的起点数，Z 为没有前驱的圈数。这里 n(0)=10P。~Terminate a hexagon when its centres share a neighbour. Otherwise the pairwise common neighbours of the centres are distinct and alternate with them in a successor hexagon. Let n(i) count starts first terminating after i steps and Z count cycles with no predecessor. Here n(0)=10P.
+令 R 为前四层总量。若采用第 471–480 稿的两个额外条件，即每圈前驱至多 54，且前四步首次重复只能是四步回原点，则 R=T−W−4M，其中 W 为连续五个互异圈的有序链数，M 为后继四周期数。~Let R count the first four layers. Use two further premises from drafts 471–480, at most 54 predecessors and no first repetition in four steps except a four-step return. Then R=T−W−4M, with W the number of chains of five distinct successive cycles and M the number of successor four-cycles.
+非源点入度减一的总和为 Z−10P。每层向前追溯至多增加该层的剩余量，各层不交，故每层至多 Z。同时 n(i)≤10P·54ⁱ。对几何界的末零、一、二、三项改用 Z，得到~The total excess of positive indegrees over one is Z−10P. Moving back one layer adds at most its excess. Layers are disjoint, so each has size at most Z. Also n(i)≤10P·54ⁱ. Replacing zero to three final terms by Z yields
+= P ≥ max { R/1604350 , (R−Z)/29710 ,
+= (R−2Z)/550 , (R−3Z)/10 , 0 } .
+Source461、Source480 核验交叉选择与计数推论。尚未证明 R>0，故不能由此断言存在彼得森副本。~Source461 and Source480 check crossing choices and counting implications. Positivity of R is unproved here, so existence of a Petersen copy does not follow.

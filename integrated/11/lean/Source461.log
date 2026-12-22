@@ -1,0 +1,3 @@
+'Study461.forced' does not depend on any axioms
+'Study461.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study461.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
