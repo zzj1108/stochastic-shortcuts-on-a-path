@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study493.constantFamily' does not depend on any axioms
+'Study493.generate' depends on axioms: [propext, Quot.sound]
+'Study493.rankCount' does not depend on any axioms

@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 492 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 493 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 461–480 篇 · 从非边匹配到彼得森子图计数**　在假想的 57 度直径二摩尔图中，设 P 为彼得森副本数。[第 468 篇](papers/468.md) 推导诱导匹配图的完整谱。[第 474 篇](papers/474.md) 给出六圈的逐边守恒式。[第 477 篇](papers/477.md) 和 [第 480 篇](papers/480.md) 证明，若 P 为零，必须能放入至少 24 个点不交的指定十二点构型，且五个不同六圈组成的有序后继链数加上四周期数的四倍恰为 2662660000。尚未排除这种情形。Lean 覆盖范围见卷内说明。
 
@@ -721,6 +721,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 490 | [六值谱足以判定带标记的摩尔图补全](papers/490.md)<br>[Six eigenvalues with multiplicities characterize marked Moore completion](papers/490.md) | [中文](studies/490/ZH.pdf) · [EN](studies/490/EN.pdf) | [Lean](studies/490/Main.lean) · [ZIP](studies/490/proof.zip) | [v1](studies/490/build.log) |
 | 491 | [只用一个谱界的补全定理与严格间隙](papers/491.md)<br>[A single spectral bound for completion and a strict gap](papers/491.md) | [中文](studies/491/ZH.pdf) · [EN](studies/491/EN.pdf) | [Lean](studies/491/Main.lean) · [ZIP](studies/491/proof.zip) | [v1](studies/491/build.log) |
 | 492 | [谱界自动排除三圈和四圈](papers/492.md)<br>[The spectral bound itself excludes triangles and quadrangles](papers/492.md) | [中文](studies/492/ZH.pdf) · [EN](studies/492/EN.pdf) | [Lean](studies/492/Main.lean) · [ZIP](studies/492/proof.zip) | [v1](studies/492/build.log) |
+| 493 | [非边三类关联列的整数生成定理](papers/493.md)<br>[Integral generation by the three incidences at a nonedge](papers/493.md) | [中文](studies/493/ZH.pdf) · [EN](studies/493/EN.pdf) | [Lean](studies/493/Main.lean) · [ZIP](studies/493/proof.zip) | [v1](studies/493/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
