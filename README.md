@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 535 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 536 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 501–520 篇 · 整数矩阵与摩尔图的谱补全**　令 η 为常量向量的正交补上各特征值 t 的 t²+t 最大值。[第 506 篇](papers/506.md) 将 3080 点 54 正则简单图的补全门槛放宽到 η≤56.21。[第 515 篇](papers/515.md) 对 3192 点 56 正则简单图给出带根补全的等价条件 η≤57。[第 520 篇](papers/520.md) 进一步允许任意 3192 阶、零对角、行和 56 的对称整数矩阵，只要 η≤57+1/226，就必为简单图邻接矩阵且能唯一补全到带根的 57 度直径二摩尔图。尚未找到或排除满足条件的矩阵，彼得森子图数的全局正下界仍未解决。
 
@@ -776,6 +776,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 533 | [至多一百零八点的集合何时含有整条线](papers/533.md)<br>[When a set of at most 108 points must contain a whole line](papers/533.md) | [中文](studies/533/ZH.pdf) · [EN](studies/533/EN.pdf) | [Lean](studies/533/Main.lean) · [ZIP](studies/533/proof.zip) | [v1](studies/533/build.log) |
 | 534 | [关联列空间中小支撑零一向量的完整分类](papers/534.md)<br>[Small binary vectors in the real incidence space](papers/534.md) | [中文](studies/534/ZH.pdf) · [EN](studies/534/EN.pdf) | [Lean](studies/534/Main.lean) · [ZIP](studies/534/proof.zip) | [v1](studies/534/build.log) |
 | 535 | [未覆盖集唯一决定二正则邻接](papers/535.md)<br>[Uncovered sets determine a unique two-regular graph](papers/535.md) | [中文](studies/535/ZH.pdf) · [EN](studies/535/EN.pdf) | [Lean](studies/535/Main.lean) · [ZIP](studies/535/proof.zip) | [v1](studies/535/build.log) |
+| 536 | [由余项矩阵的正性恢复五组平行线](papers/536.md)<br>[Positivity of a residual matrix recovers five parallel classes](papers/536.md) | [中文](studies/536/ZH.pdf) · [EN](studies/536/EN.pdf) | [Lean](studies/536/Main.lean) · [ZIP](studies/536/proof.zip) | [v1](studies/536/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
