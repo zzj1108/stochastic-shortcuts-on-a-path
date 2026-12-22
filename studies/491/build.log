@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study491.transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study491.constants' does not depend on any axioms
+'Study491.ranges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study491.returnBound' does not depend on any axioms
