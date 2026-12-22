@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 505 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 506 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 481–500 篇 · 非边格点图的谱补全与彼得森计数**　[第 492 篇](papers/492.md) 将 57 度直径二摩尔图的存在性化为一个等价条件。寻找 3080 点 54 正则简单图，使常量正交补上的每个邻接特征值 t 都满足 40(t²+t) ≤ 2241。尚未找到或排除这样的图。[第 494 篇](papers/494.md)和[第 495 篇](papers/495.md) 排除了第 446 篇的两张局部零副本表。[第 500 篇](papers/500.md) 证明，若同时有非边分别属于零个和 1540 个彼得森副本，则至少有 9574 条非边的副本数严格介于两者之间。尚未排除全空情形。
 
@@ -740,6 +740,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 503 | [一个五点整数向量排除四叶星](papers/503.md)<br>[A five-entry integer vector excludes induced four-leaf stars](papers/503.md) | [中文](studies/503/ZH.pdf) · [EN](studies/503/EN.pdf) | [Lean](studies/503/Main.lean) · [ZIP](studies/503/proof.zip) | [v1](studies/503/build.log) |
 | 504 | [最低度点的非邻域必能分成两个大团](papers/504.md)<br>[Two large cliques in the nonneighborhood of a minimum-degree vertex](papers/504.md) | [中文](studies/504/ZH.pdf) · [EN](studies/504/EN.pdf) | [Lean](studies/504/Main.lean) · [ZIP](studies/504/proof.zip) | [v1](studies/504/build.log) |
 | 505 | [由邻域度数和排除第三组中的冲突](papers/505.md)<br>[A degree-sum obstruction to conflicts in the third class](papers/505.md) | [中文](studies/505/ZH.pdf) · [EN](studies/505/EN.pdf) | [Lean](studies/505/Main.lean) · [ZIP](studies/505/proof.zip) | [v1](studies/505/build.log) |
+| 506 | [非边补全的 56.21 谱判据](papers/506.md)<br>[The 56.21 spectral criterion for nonedge completion](papers/506.md) | [中文](studies/506/ZH.pdf) · [EN](studies/506/EN.pdf) | [Lean](studies/506/Main.lean) · [ZIP](studies/506/proof.zip) | [v1](studies/506/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 

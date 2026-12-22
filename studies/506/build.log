@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study506.across' depends on axioms: [propext, Quot.sound]
+'Study506.lineSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study506.spectrum' does not depend on any axioms
+'Study506.attained' does not depend on any axioms
