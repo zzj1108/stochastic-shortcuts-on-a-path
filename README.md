@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 513 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 514 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 481–500 篇 · 非边格点图的谱补全与彼得森计数**　[第 492 篇](papers/492.md) 将 57 度直径二摩尔图的存在性化为一个等价条件。寻找 3080 点 54 正则简单图，使常量正交补上的每个邻接特征值 t 都满足 40(t²+t) ≤ 2241。尚未找到或排除这样的图。[第 494 篇](papers/494.md)和[第 495 篇](papers/495.md) 排除了第 446 篇的两张局部零副本表。[第 500 篇](papers/500.md) 证明，若同时有非边分别属于零个和 1540 个彼得森副本，则至少有 9574 条非边的副本数严格介于两者之间。尚未排除全空情形。
 
@@ -748,6 +748,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 511 | [端点特征空间与二分图的循环空间](papers/511.md)<br>[Endpoint eigenspaces and the cycle space of the bipartite graph](papers/511.md) | [中文](studies/511/ZH.pdf) · [EN](studies/511/EN.pdf) | [Lean](studies/511/Main.lean) · [ZIP](studies/511/proof.zip) | [v1](studies/511/build.log) |
 | 512 | [非星分量的谱配对与有理迹消去](papers/512.md)<br>[Paired spectral slots and rational trace cancellation outside stars](papers/512.md) | [中文](studies/512/ZH.pdf) · [EN](studies/512/EN.pdf) | [Lean](studies/512/Main.lean) · [ZIP](studies/512/proof.zip) | [v1](studies/512/build.log) |
 | 513 | [权重四十二迫使一个完全图分量](papers/513.md)<br>[Weight 42 forces a complete component](papers/513.md) | [中文](studies/513/ZH.pdf) · [EN](studies/513/EN.pdf) | [Lean](studies/513/Main.lean) · [ZIP](studies/513/proof.zip) | [v1](studies/513/build.log) |
+| 514 | [从一个完全分量到相邻两层子集的覆盖](papers/514.md)<br>[From one complete component to a cover of consecutive subset levels](papers/514.md) | [中文](studies/514/ZH.pdf) · [EN](studies/514/EN.pdf) | [Lean](studies/514/Main.lean) · [ZIP](studies/514/proof.zip) | [v1](studies/514/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
