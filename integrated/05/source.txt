@@ -28,3 +28,22 @@
 +达到上界时的几何~Geometry at equality
 2850 个外点各在 S 中截出一条八点线。两点唯一共同邻点保证每对点恰在一线上。四圈禁令保证两条线不能重复。第 VI 卷利用这张设计研究两种独立集如何相遇，第 IX 卷沿第 1 节的分支匹配研究另一条路线。~Each of 2850 outside vertices cuts out an eight-point line on S. Every point pair lies on one line by uniqueness of its common neighbour. Squares exclude repeated lines. Volume VI studies intersections via this design. Volume IX pursues the branch matchings of §1.
 Walk.lean 和 Coclique.lean 从有限图的逐项步数条件证明矩公式、排除 401 和取等时逐点结论。半径计数、断边和谱论证为书面证明。这里不假定存在达到上界的例子。~Walk.lean and Coclique.lean derive the moments, exclusion of 401 and pointwise equality from entrywise walk hypotheses. Radius, failure and spectral arguments are written proofs. Attainment is not assumed.
+#4　独立集上界两侧的偏差~4   Deviations on both sides of the bound
+定理　任意 399 点独立集都恰有一个可添点。任意 401 点集都至少诱导八条边。恰好八条当且仅当可以删一点得到独立集，此时删除点唯一且八边构成星形。~Theorem. Every independent 399-set admits exactly one additional point. Every 401-set induces at least eight edges. Equality is equivalent to admitting a single deletion leaving a coclique. The deletion is unique and all eight edges form a star.
+对任意 s 点集取示性 f，内部无向边数 e。写 q=Af+8f−8·1。由矩阵方程、列和及内积 (f,Af)=2e 展开，得到~For any s-set take indicator f and let e be its internal undirected edge count. Put q=Af+8f−8·1. Expanding with the matrix equation, column sums and (f,Af)=2e gives
+= Aq = (s−400)·1 + 7q ,      Σ q = 65(s−400)
+= Σ q² = (s−400)(s−520) + 30e .
+当 s=399 且 e=0 时取 d=−q。当 s=401 且 e≤8 时取 d=q。两种情形都有以下三个条件。~For s=399 and e=0 take d=−q. For s=401 and e≤8 take d=q. In either case we have
+= Ad = 1 + 7d ,      Σ d = 65 ,      Σ d² ≤ 121 .
+令 w 为 −d 的正部，W=Σw。整数条件 2w≤d²−d 给 W≤28。若某点 x 处 a=w(x)>0，令 m=(Aw)(x)，则 7a−1≤m≤W，所以 a 在一至四之间。~Let w be the positive part of −d and W its sum. Integrality gives 2w≤d²−d and hence W≤28. If a=w(x)>0 at some x, write m=(Aw)(x). Then 7a−1≤m≤W, so a lies between one and four.
+每个邻点 y 都满足 (Aw)(y)≥a+(6−a)w(y)。当 w(y)=0 时只看 x，否则用 7w(y)−1 减去右侧得到 (a+1)(w(y)−1)≥0。对 57 个邻点求和得到~Each neighbour y satisfies (Aw)(y)≥a+(6−a)w(y). For w(y)=0 use x alone. Otherwise 7w(y)−1 exceeds the right side by (a+1)(w(y)−1)≥0. Sum over the 57 neighbours to obtain
+= 56a+W−m ≥ 57a+(6−a)m .
+故 W≥a+(7−a)(7a−1)，四个值都大于 28。于是 d 非负。~Thus W≥a+(7−a)(7a−1), greater than 28 in all four cases. Hence d is nonnegative.
+#5　唯一扩充与唯一删除~5   Unique extension and unique deletion
+若所有 d 都为零或一，平方和等于 65。399 点情形下平方和为 121，401 点情形下为 30e−119，不可能等于 65。因此某个点 x 处 d(x)≥2。~If d were binary, its squared sum would be 65. For 399 points the sum is 121. For 401 points it is 30e−119, which cannot be 65. Thus some vertex x has d(x)≥2.
+对任一邻点 y，若 d(y)=0 则 1=(Ad)(y)≥d(x)，矛盾。故 x 的邻点各至少贡献一。由递推和总和得到~A neighbour y with d(y)=0 would give 1=(Ad)(y)≥d(x), impossible. Each neighbour therefore contributes at least one. The recurrence and total yield
+= 1+7d(x) ≥ 57 ,      d(x)+57 ≤ 65 .
+所以 d(x)=8，邻点都等于一，其余全零。399 点情形下，集合内 d 为零，外点的 d 是八减去集内邻数，唯一的八正好给出唯一可添点。~Hence d(x)=8, every neighbour has value one and all others vanish. For a 399-coclique the deviation vanishes inside. Outside it equals eight minus the number of neighbours inside. The single eight gives the unique extension.
+401 点情形下平方和必为 121，故 e=8。集合内 d 为内部度数，内部边的两端均在 x 的闭邻域。无三角形迫使每边经过 x，删它是唯一办法。反向，若删一点得到 400 点独立集，第 3 节保证被删点恰接其中八点。~For 401 points the squared sum is 121, forcing e=8. Inside the set d is the internal degree. Every internal edge lies in the closed neighbourhood of x. Triangle-freeness forces all edges through x, the only successful deletion. Conversely after a successful deletion §3 gives exactly eight neighbours of the deleted point in the resulting coclique.
++内核证明~Kernel proof
+Near.lean 中 peak 证明偏差分布，lower401 证明星形。Deletion.lean 的 add399 与 deletion401 以独立性或零一示性及点数为输入。内部边按方向计算，所以定理中的下界写为 16。~In Near.lean, peak proves the deviation profile and lower401 the star. In Deletion.lean, add399 and deletion401 start from independence or a binary indicator and cardinality. The formal lower bound is 16 because internal edges are oriented.

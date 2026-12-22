@@ -1,0 +1,3 @@
+'Near.add399' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Near.reverse401' depends on axioms: [propext, Quot.sound]
+'Near.deletion401' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -6,7 +6,7 @@
 
 [原稿 1–580 与卷次对照表 · Source concordance](source-index.csv)
 
-全套 13 卷，每种语言 152 页，含原稿索引。第 I–IV 卷研究随机捷径，第 V 卷从单位边收益过渡到直径二图。第 VI–VIII 卷以独立集为起点，第 IX–XI 卷从分支匹配与短圈出发，第 XII–XIII 卷研究指定子图的补全和五圈着色。
+全套 13 卷，每种语言 154 页，含原稿索引。第 I–IV 卷研究随机捷径，第 V 卷从单位边收益过渡到直径二图。第 VI–VIII 卷以独立集为起点，第 IX–XI 卷从分支匹配与短圈出发，第 XII–XIII 卷研究指定子图的补全和五圈着色。
 
 The thirteen papers cover the main themes of drafts 1–580. Each includes separate Chinese and English texts, proof sources, logs and a reproducible supplement. The concordance records the source numbers. Some drafts contribute context or open questions only.
 
@@ -16,7 +16,7 @@ The thirteen papers cover the main themes of drafts 1–580. Each includes separ
 | II | [三条随机捷径的全局回归](02/README.md) <br> Global re-entry with three random shortcuts | 4–8 | 14 | [中文](02/ZH.pdf) · [EN](02/EN.pdf) | [Lean](02/lean/) · [ZIP](02/reproduce.zip) |
 | III | [连续极限与低概率下的最优三捷径](03/README.md) <br> Continuum limits and optimal triples at low availability | 9–12 | 17 | [中文](03/ZH.pdf) · [EN](03/EN.pdf) | [Lean](03/lean/) · [ZIP](03/reproduce.zip) |
 | IV | [三捷径的局部相变与开通预算](04/README.md) <br> A local transition and probability budgets for shortcuts | 13–42 | 9 | [中文](04/ZH.pdf) · [EN](04/EN.pdf) | [Lean](04/lean/) · [ZIP](04/reproduce.zip) |
-| V | [从最短路到摩尔图的独立集](05/README.md) <br> From shortest paths to cocliques in Moore graphs | 43–72 | 7 | [中文](05/ZH.pdf) · [EN](05/EN.pdf) | [Lean](05/lean/) · [ZIP](05/reproduce.zip) |
+| V | [从最短路到摩尔图的独立集](05/README.md) <br> From shortest paths to cocliques in Moore graphs | 43–72 | 9 | [中文](05/ZH.pdf) · [EN](05/EN.pdf) | [Lean](05/lean/) · [ZIP](05/reproduce.zip) |
 | VI | [紧交换、平面与两种中心补全](06/README.md) <br> Tight exchanges, planes and two centre completions | 73–180 | 16 | [中文](06/ZH.pdf) · [EN](06/EN.pdf) | [Lean](06/lean/) · [ZIP](06/reproduce.zip) |
 | VII | [外部图的谱分解与边界恢复](07/README.md) <br> Spectral decomposition and boundary recovery | 181–252 | 13 | [中文](07/ZH.pdf) · [EN](07/EN.pdf) | [Lean](07/lean/) · [ZIP](07/reproduce.zip) |
 | VIII | [四百点设计的平面缺数与投影](08/README.md) <br> Plane defects and projections in designs on 400 points | 253–300 | 10 | [中文](08/ZH.pdf) · [EN](08/EN.pdf) | [Lean](08/lean/) · [ZIP](08/reproduce.zip) |
@@ -29,7 +29,7 @@ The thirteen papers cover the main themes of drafts 1–580. Each includes separ
 ## 如何使用这些结果 · Scope
 
 - 第 IV 卷证明两个指定坐标盒内的相变。第 31 稿的完整原始证明包仍有缺口，尚不能用该结论排除盒外布局。
-- 第 V–VI 卷分别区分独立集大小、替换规模与交换分量大小。第 VII 卷的 32 个精确覆盖实例已有内核证明，几何到候选表的转换另依赖书面归约与程序。
+- 第 V 卷的 [399 与 401 补证](05/lean/Deletion.lean) 还刻画了唯一扩充与唯一删除。第 V–VI 卷分别区分独立集大小、替换规模与交换分量大小。第 VII 卷的 32 个精确覆盖实例已有内核证明，几何到候选表的转换另依赖书面归约与程序。
 - 第 VIII 卷的 302 是点线设计中的可达端点。更强的条件界与第 IX 卷的候选群排除仍有独立计算前提。
 - 第 XIII 卷的 542 点门槛以指定五圈和均衡保色为前提。[Strength.from542](13/lean/Threshold.lean) 说明了实际形式化的结论。
 

@@ -1,0 +1,3 @@
+'Near.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Near.extension399' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Near.lower401' depends on axioms: [propext, Classical.choice, Quot.sound]
