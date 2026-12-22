@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 542 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 543 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 521–540 篇 · 指定边与指定五圈的摩尔图补全**　[第 527 篇](papers/527.md) 在 3136 阶、行和 55 的对称整数矩阵上，将带边补全化为常量正交补上 t²+t≤25183/446。[第 539 篇](papers/539.md) 给出 2970 阶的带五圈补全判据。[第 540 篇](papers/540.md) 用五组各自划分点集的 54 点团代替谱计算，并从缺口图恢复经过指定圈的彼得森副本数。尚未构造或排除 57 度候选。
 
@@ -789,6 +789,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 540 | [不用谱计算的五圈补全与彼得森计数](papers/540.md)<br>[Pentagon completion and Petersen counts without computing spectra](papers/540.md) | [中文](studies/540/ZH.pdf) · [EN](studies/540/EN.pdf) | [Lean](studies/540/Main.lean) · [ZIP](studies/540/proof.zip) | [v1](studies/540/build.log) |
 | 541 | [五列远点表中遗漏标号的仿射延拓](papers/541.md)<br>[Affine continuation of omitted symbols in a five-column array](papers/541.md) | [中文](studies/541/ZH.pdf) · [EN](studies/541/EN.pdf) | [Lean](studies/541/Main.lean) · [ZIP](studies/541/proof.zip) | [v1](studies/541/build.log) |
 | 542 | [外圈上的共同遗漏与投影纤维的精确大小](papers/542.md)<br>[Common omissions along outer cycles and exact fiber sizes](papers/542.md) | [中文](studies/542/ZH.pdf) · [EN](studies/542/EN.pdf) | [Lean](studies/542/Main.lean) · [ZIP](studies/542/proof.zip) | [v1](studies/542/build.log) |
+| 543 | [有遗漏的正交表中按列可加函数的刚性](papers/543.md)<br>[Rigidity of additive column functions on incomplete arrays](papers/543.md) | [中文](studies/543/ZH.pdf) · [EN](studies/543/EN.pdf) | [Lean](studies/543/Main.lean) · [ZIP](studies/543/proof.zip) | [v1](studies/543/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 

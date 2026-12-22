@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study543.available' depends on axioms: [propext, Quot.sound]
+'Study543.cancel' depends on axioms: [propext, Quot.sound]
+'Study543.isolated' depends on axioms: [propext, Quot.sound]
