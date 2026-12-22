@@ -1,0 +1,39 @@
+#外部图的谱分解与边界恢复~Spectral decomposition and boundary recovery
++固定 2850 个外点之后还剩多少自由~What remains free on a fixed exterior of order 2850
+删去一个 400 点独立集。设剩余邻接矩阵为 A，删去部分至外部的关联矩阵为 B。给定 A 之后，补回中心就是为一个已知的对称矩阵寻找合适的零一分解。~Delete a 400-point coclique. Let A denote the remaining adjacency and B the incidence from deleted to remaining vertices. Restoring the centre for a fixed A requires a suitable binary factorization of a known symmetric matrix.
+!外部谱为 49、−1、7、−8，重数分别为 1、399、1330、1120。若有第二种中心补全，两套关联矩阵之间唯一的线性变换为正交变换，最小公共分母恰为 56。~The exterior eigenvalues 49, −1, 7 and −8 have multiplicities 1, 399, 1330 and 1120. If a second centre completion exists, the unique linear map between the two incidences is orthogonal with least common denominator 56.
++三个分块~Three blocks
+将中心排在前面。把整个邻接矩阵平方后加回自身，逐块比较得~Order the centre first. Squaring the full adjacency and adding the adjacency back gives
+= BBᵀ = 56I + J ,    B(A + I) = J
+= BᵀB = 56I + J − A² − A .
+每个外点度为 49，在外部的两步闭球有 1+49+49·48=2402 点。其余 448 点恰与它共享一个中心邻点，亦可按八个中心邻点各带 56 个其他外点计数。~Each exterior degree is 49. A closed two-ball there contains 1+49+49·48=2402 vertices. The remaining 448 share a centre neighbour with its root. Equivalently each of eight centre neighbours supplies 56 others.
+#1　不引入分数的谱分解~1   Spectral splitting without fractions
+对和为零的向量 v，令 w=BᵀBv，t=56v−w。由分块等式，(A+I)w=0，且 t=(A²+A)v。因此有~For a zero-sum vector v let w=BᵀBv and t=56v−w. The block identities give (A+I)w=0 and t=(A²+A)v. Consequently
+= (A+I)(A−7I)(A+8I)v = 0 .
+= x = w ,      y = At + 8t ,      z = 7t − At
+= Ax = −x ,   Ay = 7y ,   Az = −8z ,   15x + y + z = 840v .
+后两条特征方程来自 (A²+A−56I)t=0，因为 t=A(A+I)v。A 对称使三项互相正交。若 v 为整数向量，三项都保持整数。即使某项为零，等式仍成立。~The last two eigen-equations use (A²+A−56I)t=0 since t=A(A+I)v. Symmetry makes the components orthogonal. For integral v all components are integral. The identities include zero components.
++重数~Multiplicities
+BBᵀ 正定，所以 B 行满秩。Bᵀ 把中心的零和空间单射到 −1 空间。反过来，若 Av=−v，则 v 与常向量正交，且 BᵀBv=56v，故此空间恰为 399 维。剩余两个重数满足~Since BBᵀ is positive definite, B has full row rank. Its transpose injects the zero-sum centre space into the −1 space. Conversely Av=−v implies orthogonality to constants and BᵀBv=56v. This space has dimension 399. The remaining multiplicities satisfy
+= u+v = 2450 ,     49−399+7u−8v = 0 .
+故 u=1330，v=1120。三次式不允许额外的 49 特征向量。~Thus u=1330 and v=1120. The cubic excludes any further eigenvector of eigenvalue 49.
+#2　中心变换的唯一分母~2   The denominator of the centre map
+依第 VI 卷，若有不同补全 C，其各行是平面内线集。令 R 为平面对旧点的关联矩阵，H=8R−J。每平面含 57 点，两平面相交于八点。每条线或在平面内，或只交它一点。~By volume VI a different completion C consists of plane rows. Let R record plane membership of old points and set H=8R−J. Planes contain 57 points, two planes share eight, and each line is internal or meets a plane once.
+= RRᵀ = 49I + 8J ,      RB = J + 7C
+= HB = 56C ,      HHᵀ = 3136I ,      H1 = 56·1 .
+例如两行点积中的常数项为 64·8−16·57+400=0。于是 H/56 是固定常向量的正交矩阵。若另一矩阵左乘 B 也得 C，两者之差乘 BBᵀ 为零，由满秩知差为零。~For instance the constant term in the row Gram matrix is 64·8−16·57+400=0. Thus H/56 is orthogonal and fixes constants. A second map taking B to C differs by a matrix annihilating BBᵀ. Full rank forces uniqueness.
+H 的每行有 343 个 −1，故分母不能缩小。对中心零和整数向量 a，其传送像为整数的充要条件是每张平面的点权之和被七整除。~Each row of H has 343 entries equal to −1, so the denominator cannot decrease. For any integral zero-sum centre vector a, its image is integral exactly when each plane weight is divisible by seven.
+= Ha/56 = Ra/7 .
+例如两条线的关联列之差可传送，因为变换直接给出两列新关联之差。两点的单位向量之差则不可传送，因为恰含其一的平面存在。~The difference of two line columns transfers to the corresponding difference in C. A difference of two point units fails because some plane contains exactly one point.
+#3　固定边界的补全检验~3   Completion on a fixed boundary
+若中心邻接已知一部分，先看外部非邻接二元组。恰有一个外部共同邻点的二元组不能再同列于一个中心邻域。没有外部共同邻点的二元组必须在恰好一个中心邻域中。~With partial incidences fixed, inspect the exterior nonedges. A pair with an exterior common neighbour cannot share any centre neighbourhood. A pair without one must occur together in exactly one such neighbourhood.
+这给出一个精确覆盖问题。每个可行中心邻域是一行，所含的待配二元组是列。若出现重复，BᵀB 错误。若有空缺，摩尔方程也失败。仅找到覆盖时，还须检查中心行之间的交数和 B(A+I)=J。~This gives an exact-cover test. Each possible centre neighbourhood is a row and each uncovered pair a column. Duplicates violate BᵀB, as do gaps. A cover still needs the centre row intersections and B(A+I)=J checked.
++缩小问题时保留的逻辑~Logic of a relaxation
+第 191–230 稿还研究指定根、父组及 47 正则剩余图。每一种删法给出自己的分块和边界。第 231–248 稿限制异常边与截线，后四稿再固定两份局部配置。对一个固定边界排除补全，只能排除保留该边界的候选。~Drafts 191–230 also mark roots, parent groups and a 47-regular remainder. Each deletion has its own boundary. Drafts 231–248 constrain exceptional edges and line sections. The last four fix two local configurations. Failure on one boundary excludes only candidates preserving that boundary.
+Transfer 与 Lattice 从关联条件核验变换、分母和整性。Project 从对称性和三次式核验整数分解。上述图到矩阵的推导为书面证明。~Transfer and Lattice check the map, denominator and integrality from incidence assumptions. Project checks the integer splitting from symmetry and the cubic. The graph-to-matrix derivation is written.
+#4　三十二份精确覆盖反证~4   Thirty-two exact-cover refutations
+第 249 稿固定两份 561 线配置。第 252 稿在每份中选两条轴上的 16 个点 w 逐一检验。固定一条待配中心线，令 X 为线上尚待与 w 配对的点。原配置限制每条邻线的剩余容量。~Draft 249 fixes two configurations of 561 lines. Draft 252 tests 16 points w on two axes of each. Fix one centre line and let X consist of its points still to be paired with w. The existing configuration bounds the remaining capacity on neighbouring lines.
+一条新八点线除 w 与 x∈X 外还用六个不同方向，否则重复旧点对。将容量二的位置复制，列举每种合法选择，以 x 和六个位置为一行。每个 x 只占一个位置，因而不能用同一候选两次。原配置的容量总和核查使所有这些位置都须用完。~Besides w and x in X, a new line uses six distinct directions to avoid repeating an old pair. Duplicate slots of capacity two and enumerate allowable choices, one row for x and six slots. A single slot for x prevents reusing that candidate. The capacity count for the source configurations forces every slot to be used.
++可核查的否定证书~A checkable negative certificate
+每列用位集记录可覆盖它的行。在未覆盖列中选一列，列出每条仍可用的命中行。选一行后删去它命中的列，禁用与它冲突的行。若有解，它在所选列恰用一行，删后仍有解。因此只要每个分支都到达无行可选的列，就不可能有解。~A column mask lists the rows covering it. Choose an uncovered column and branch over every active hit. Remove all columns it covers and disable conflicting rows. A solution uses exactly one hit and leaves a residual solution. Reaching an empty column on every branch therefore refutes existence.
+本卷比对 32 组原始位列及候选数，并以 Trace.lean 中的 Local.certified 和内核归约重新证明全部无解。用 python check.py --cases 可复算。几何候选生成仍由第 252 稿的书面归约和程序负责。~All 32 sets of masks and row counts were matched to the source and re-proved unsatisfiable by Local.certified in Trace.lean and kernel reduction. Run python check.py --cases. Geometric candidate generation remains a written and computational reduction in draft 252.

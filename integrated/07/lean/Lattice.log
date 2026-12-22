@@ -1,0 +1,5 @@
+'Transport.integral_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]

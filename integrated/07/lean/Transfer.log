@@ -1,0 +1,7 @@
+'Transport.annihilator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.fixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.reduce' depends on axioms: [propext, Quot.sound]

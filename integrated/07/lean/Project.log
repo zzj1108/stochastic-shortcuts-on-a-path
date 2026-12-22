@@ -1,0 +1,2 @@
+'Exterior.perpendicular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exterior.split' depends on axioms: [propext, Classical.choice, Quot.sound]
