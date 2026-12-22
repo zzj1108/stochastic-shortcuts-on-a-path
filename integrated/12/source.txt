@@ -1,0 +1,38 @@
+#指定子图下的摩尔补全方程~Moore completion equations for marked subgraphs
++根、非边和五圈的逆向恢复~Recovering a root, a nonedge and a pentagon
+若从假设中的图删去一部分顶点，余图必须记录哪些两步路已经消失。把这些缺口组成矩阵，既能检查必要条件，也能在给定标记结构时反向验证补全。~After deleting part of a hypothetical graph, the remainder must record which two-step routes disappeared. A matrix of these deficits provides necessary tests and permits a converse verification for specified marked structures.
+!给定余图和候选边界，三个分块等式给出充要检验。对删去根及其邻域的情形，只需识别 57 个等大块。对指定五圈，给出已选线分解下恢复外层邻接并逐项验回的程序。~Three block equations suffice and are necessary for a proposed boundary. Deleting a root and its neighbourhood requires recognizing 57 equal blocks. At a marked pentagon we recover rim adjacency for a selected line decomposition and verify the completion entrywise.
++统一形式~Common formulation
+按保留、删除的顺序写两个简单图的邻接为 A、C，跨部零一矩阵为 B。要求总阶 3250。完整邻接矩阵平方加自身等于 56I+J 当且仅当~Write A and C for adjacency on retained and deleted vertices, respectively, and B for a binary cross matrix. Require simple graphs and total order 3250. The square of the full adjacency plus itself equals 56I+J exactly when
+= A² + A + BBᵀ = 56I + J
+= AB + BC + B = J
+= C² + C + BᵀB = 56I + J .
+按中间点所在部分分拆即可。反向对角给度 57，其余位置给唯一短路。Blocks.split 在两个任意类型的列表上核验对应的行内积恒等式，对称性把它变成上述矩阵平方。~Split the intermediate vertex by part. Conversely the diagonal gives degree 57 and other entries give unique short paths. Blocks.split checks the row-product identity for lists on arbitrary types. Symmetry turns it into the displayed square.
+#1　删去一个闭邻域~1   Removing one closed neighbourhood
+给定 3192 点 56 正则简单图 A。它可由删根及其 57 个邻点得到，当且仅当下面的 D 经过同时重排后为 57 个 56 阶全一块的直和。~Let A be a 56-regular simple graph on 3192 points. It arises by deleting a root and its 57 neighbours precisely when the following D is, up to simultaneous permutation, the direct sum of 57 all-ones blocks of size 56.
+= D = 56I + J − A² − A .
+必要性来自同支叶点共用父点，异支叶点没有共同父点。反向，同一块的异点没有直接边或共同余图邻点。故每个叶点在每个异块至多有一个邻点。总度 56 迫使各有一个。~Necessity follows from the common parent within each branch and no common parent across branches. Conversely distinct points in one block have no direct edge and no common remaining neighbour. Every leaf therefore has at most one neighbour per foreign block. Degree 56 forces one in each.
+添回每块的父点及公共根。叶点间的缺口由 D 恰好补齐。叶点到异块父点经唯一匹配邻点可达，到根经本父点可达，父点间通过根相连。因此构造充分，块由 D 的相同行恢复。~Add one parent per block and a common root. D exactly fills the missing leaf routes. A leaf reaches a foreign parent by the corresponding matching and the root by its own parent. Parents meet at the root. This proves sufficiency. Equal rows of D recover the blocks.
++换成指定边~Marking an edge instead
+删去一条边的两端及双方另外各 56 个邻点，剩余 3136 点。每点与每端距离二，故在每侧接一个点，余度 55。两侧任取一对恰有一个公共余点，给出 56 阶方阵。第 521–528 稿的谱条件须按这套边界解释。~Deleting both ends of an edge and their 56 other neighbours on either side leaves 3136 points. Each sees one point per side, leaving degree 55. Each cross pair has a unique remaining common neighbour, giving a square of width 56. The spectral criteria of drafts 521–528 concern this boundary.
+#2　非边给出的无对角方阵~2   The off-diagonal array of a nonedge
+取非边 u,v 及其中心 r。其他邻点按匹配记为 x(i)、y(i)。每个异号对 x(i)、y(j) 的中心为 z(i,j)。它不可能再接同侧另一点，故共 56·55=3080 个不同格点。格点与 r 的中心属于 r 的另 55 个邻点，作为颜色。~Mark a nonedge u,v with centre r. Label their remaining neighbours x(i), y(i) by the matching. The centre z(i,j) of x(i), y(j) for unequal indices cannot touch a second vertex on either side, giving 56·55=3080 distinct cells. Their centres with r are colours among the other 55 neighbours of r.
+同一行或列不重复颜色，否则有四圈。于是每行每列各色一次。记 X、Y、L 为格点对行、列、颜色的关联矩阵，M 为格点邻接。必要且充分的条件为~A repeated colour in a row or column creates a square, so each colour occurs once per row and column. Write X, Y, L for the respective incidence matrices and M for adjacency on cells. Necessary and sufficient conditions are
+= MX = MY = J − X − Y ,       ML = J − L
+= M² + M = 56I + J − XXᵀ − YYᵀ − LLᵀ .
+对 z(i,j)，x(i) 已直达，x(j) 已经 y(j) 可达，其余 x 必须用格点中转。列指标同理。颜色除本色外也各需一次。第二行正是格点之间的缺口方程。~From z(i,j), x(i) is direct and x(j) is reached through y(j). Each other x requires a cell intermediate. The column argument is identical and each foreign colour is needed once. The second line is the cell deficit equation.
+反向添回所列边界。侧点与颜色点通过行列配色相连，异侧异号靠格点，同号直接相连。同侧及同组颜色点经各自的父点相连。格点到 u,v,r 分别经行、列、颜色点到达。其余树上点对由根和匹配覆盖。~Restoring the boundary, sides meet colours by the array. Unequal cross indices use a cell, equal ones the matching. Same-side vertices or two colours share a parent. Cells reach u,v,r through row, column and colour respectively. Tree and matching cover the remaining pairs.
+#3　五圈之外的五组线~3   Five line classes around a pentagon
+指定五圈。每个圈点另有 55 个邻点，称为一组外层点。相邻组之间无边，非相邻组之间各有完美匹配，因为外层点到非相邻圈点有唯一两步路。外层邻接 T 为二正则。~Mark a pentagon. Each core vertex has a group of 55 rim neighbours. Consecutive groups have no edges. Each pair of nonconsecutive groups carries a perfect matching by unique two-step routes to the corresponding core vertices. Rim adjacency T is 2-regular.
+余下 2970 个远点各在每组接一点，所以余图 A 为 52 正则。每个外层点的 54 个远邻组成一条线。令 N 为远点对线的关联矩阵，每组一次划分全体远点。~The remaining 2970 far vertices meet each group once, so their graph A is 52-regular. Each rim vertex gives a line of 54 far neighbours. Let N be far-point versus line incidence. Each group partitions the far vertices.
+= NNᵀ = 56I + J − A² − A ,    D = NNᵀ − 5I .
+两条线至多共一点，否则有四圈。故 D 为简单图，其边分解为 54 点团。每条线与每个异组中的 54 条线相交，恰漏一条。~Two lines meet at most once by girth. Thus D is simple with edges partitioned into 54-cliques. Each line meets 54 lines in every other group, missing exactly one.
++如何核对给定分组~Testing a proposed grouping
+以不交为线间邻接。同组两线恰有 53 个共同邻点，异组两线至多有五个，因为每组至多贡献一个。故给定线表后可按共同邻点至少六分组，并核对得到五个各含 55 条线的平行类。~Join lines when disjoint. Two in one class have exactly 53 common neighbours and two in distinct classes at most five, at most one from each group. Given a line list, group by at least six common neighbours and check that the result consists of five parallel classes of 55 lines.
+#4　外层邻接的读取与验回~4   Reading and verifying rim adjacency
+给定 A 及一份符合第 3 节的线分解。远点和外层点之间的分块式要求~Fix A and a line decomposition as in §3. The far-to-rim equation requires
+= H = J − (A+I)N = NT ,        S = NᵀH .
+若存在补全，H 的每列是两条不交线的示性列之和。入选线与该列的内积是 54，其余线至多为 2。因此 T 必须逐项为 S>2 的指示矩阵。~In any completion each H-column sums the indicators of two disjoint lines. Its dot product with a selected line is 54 and with any other at most two. Thus T has to be the entrywise indicator of S>2.
+据此求 T，检查对称、零对角、二正则及 H=NT。枚举五组的十二种无向循环序，要求 T 在非相邻组之间给出匹配，其他位置为零。按顺序添回五圈及父边，用首页三式核验。~Read T this way. Check symmetry, zero diagonal, degree two and H=NT. Test the twelve undirected cyclic orders of the five groups. Require matchings between nonconsecutive groups and zeros elsewhere. Add core and parent edges, then check all three opening identities.
+任一真补全必通过上述步骤。任一通过者由分块定理给出原图。这是对给定线表的充要检验。若要否定一张余图，须涵盖全部可能线表，或另证线表唯一。~Every genuine completion passes. Every passing construction gives the graph by the block theorem. The test is exact for the specified line list. Rejecting a remainder outright requires completeness or uniqueness of that list.
+T 的每个五点分量与指定圈组成一个彼得森副本，反向也成立。这里仅计经过指定圈的副本。Source481 和 Source540 检查分项计数与阈值。第 482–520、529–539 稿的谱捷径与纠错界没有全部纳入此证明。~Each five-vertex component of T gives a Petersen copy through the marked pentagon and conversely. This counts only copies through that pentagon. Source481 and Source540 check split counts and thresholds. The spectral shortcuts and correction bounds of drafts 482–520 and 529–539 are not all part of this proof.
