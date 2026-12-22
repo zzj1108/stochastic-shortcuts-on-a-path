@@ -38,3 +38,13 @@ Given one admissible colouring with count at least 536, another at the same pent
 
 [中文 PDF](../603/ZH.pdf) · [English PDF](../603/EN.pdf) · [Lean](../603/P603.lean) · [Log](../603/build.log) · [复现包 · Reproduce](../603/proof.zip)
 
+## [604　两份未饱和着色的联合损失](../../papers/604.md)
+
+**Joint deficits without a saturated reference**
+
+若 M 加 M′ 至少为 1061，则两份着色有唯一的颜色匹配置换，单色远点集合相同，两份计数也相等。无需预先知道其中任何一份达到饱和值。
+
+If M plus M′ is at least 1061, a unique permutation matches the two colourings. Their monochromatic sets coincide and their counts agree. Neither colouring needs to be known to attain saturation.
+
+[中文 PDF](../604/ZH.pdf) · [English PDF](../604/EN.pdf) · [Lean](../604/P604.lean) · [Log](../604/build.log) · [复现包 · Reproduce](../604/proof.zip)
+
