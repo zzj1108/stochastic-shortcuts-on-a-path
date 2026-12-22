@@ -1,0 +1,223 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Target MainExamples
+73 modules, 74 axiom reports
+
+[Appendix.RC07B00] sha256-input-tree=cc5620d5f25109e88c3075883deb7de8cd59b5a69e53fd2167a2c613b1bd1cf4
+
+[Appendix.RC07B01] sha256-input-tree=f6666434ee0e3cf62dc71bde5c60204ea14452aa36c0005c034020074a88a5cd
+
+[Appendix.RC07Data] sha256-input-tree=57cf4fdd380e32041b0560596c794a3e1fea6aac657440122bfbae63578308ad
+
+[Appendix.RC08B00] sha256-input-tree=36202bb0469f812e5f5e3a586fdec814b879fd004a1ea66dd50d762e604e28d0
+
+[Appendix.RC08B01] sha256-input-tree=4221af62acdf6980b8fb67c4d0e277a0e0f6a42e6e18190734f15dbb6e3118c2
+
+[Appendix.RC08Data] sha256-input-tree=fe1bb80e240fea6e43e5c891191af0775922153bb40de4c3dcad079dbeb23a18
+
+[Appendix.RC14B00] sha256-input-tree=f5bb359c27931b1587b133404b01642fac153366af66a6a159046f35c605bab9
+
+[Appendix.RC14B01] sha256-input-tree=1e8074a3425ce3f3d1c4ba165bad020080b9c14370dedbd8bb63ba98f52f155f
+
+[Appendix.RC14B02] sha256-input-tree=89f5308be13533b245cbb369ff0fea17a0c55da3d14e5e598f821d1b467b756a
+
+[Appendix.RC14B03] sha256-input-tree=ad13a97073bddb5a06120e91bc3946f66da800d0293cb24bcd596621da235649
+
+[Appendix.RC14B04] sha256-input-tree=f060ff773b253e225f602c00f2d415b86138e745e4a9387200f0f6261230f751
+
+[Appendix.RC14B05] sha256-input-tree=4329720eef6e5c9472c94cfa182569788a7dc19eb2ec829824b4a5dc640cd717
+
+[Appendix.RC14B06] sha256-input-tree=5a634c02e5bf31ae2368120d96d8fc2436d796523e29668a0fff2c60c4f6f117
+
+[Appendix.RC14Data] sha256-input-tree=a823badddbab86e07f589dcc06f0cc26cf798766f0bc488c076e12402936e8a6
+
+[Appendix.RC38B00] sha256-input-tree=1e065de20ebe12152b2b40af26a855259bd0a1b619130b0c2661db7ada2dd73a
+
+[Appendix.RC38B01] sha256-input-tree=16f55b4696d701ab989a90abbc610fc4e282959c6ca4f82fc94a4b78c1e19737
+
+[Appendix.RC38B02] sha256-input-tree=a8f829be61600bf759a658df47583e4257cb2cc9e6b05d3c631477993d62b304
+
+[Appendix.RC38B03] sha256-input-tree=9d742cd0fe800f5e52d81234d9dd1d4aeb700bdf01f15ec34e6507de407efc5b
+
+[Appendix.RC38B04] sha256-input-tree=a1918f3c7413d40177107dd5288bd6e5a5e5fca5fe58e173d6908f94eb65a3fc
+
+[Appendix.RC38Data] sha256-input-tree=a7472890a9ac6d2ef197ec61583bad9791924309ae8395c69ed422d80839004b
+
+[Appendix.Row07] sha256-input-tree=1cc3a65be15bf691e57dfef8d546adebfe494301ef0575de24b4e336add5ec95
+'Shortcuts.Appendix.N7.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Appendix.Row08] sha256-input-tree=7e28b2fb9735e15d496543181825a41fde9f9497400f6b79ab91c06581d5b8dd
+'Shortcuts.Appendix.N8.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Appendix.Row14] sha256-input-tree=42deabd34a63a9ee13249154694de521153d71cb45fa58483e0aba9a1a49b44b
+'Shortcuts.Appendix.N14.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Appendix.Row38] sha256-input-tree=44a64d9aedfdf1c242add4d6d165db5d3eac353a64bad58566243332063f1bac
+'Shortcuts.Appendix.N38.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[AppendixSpec] sha256-input-tree=db488d992d3cb6d67fa2ce52171eb6c9a06769ae135428749c1bb82863059bf3
+
+[BinaryProbability] sha256-input-tree=9499c0972873af978a91d91369a113efa2f8aba0798f9a63f755e30a6f47a4f9
+'Shortcuts.BinaryProbability.constant_row' does not depend on any axioms
+'Shortcuts.BinaryProbability.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.BinaryProbability.tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.BinaryProbability.after' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CacheCheck] sha256-input-tree=bec9f9da69354e2509df173d80277393366b69b01c4cd505d7551d85fc0b2f97
+
+[CachedProfile] sha256-input-tree=ca07f958f67b4f30452e29c34cf1c66b7eba11f03df3e4761be3b4b7b9565898
+
+[CertificateHints] sha256-input-tree=59430fc0a2b232b595ed66409c11389ae4f7b3c72c5737c149023b8dc954a104
+
+[EdgeShape] sha256-input-tree=93ca63e4146ca10caea2ccf3df6209a9a67127b94c8deab990721e7da1017d50
+'Shortcuts.shape_score' depends on axioms: [propext, Quot.sound]
+
+[EndpointBound] sha256-input-tree=54830451a23eef25763aca085c8186f595a4f3c776859bda111eae9cd176077e
+'Shortcuts.uniform_edge_location' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[EndpointSquare] sha256-input-tree=1625ba7d1cd5b2ce0c412f7d82e828e0ca4043ab9f9ef939a39ab858311bcf1a
+'Shortcuts.quadratic_location' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Envelope] sha256-input-tree=3962fd45fadfa786ba06e472e48f53ed5696502f986b1874e90d286e9b8bfd01
+'Shortcuts.choose_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.first_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[ExactMargins] sha256-input-tree=d52ad37ffcc6a16140851926d67eac8fc50789d74eeeedfef3b07e47ad7b72dc
+'Shortcuts.minimum212' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.minimum1226' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.five_point_values' depends on axioms: [propext, Quot.sound]
+
+[Exclusion] sha256-input-tree=2467f64c2cc47254f0c22246e5650a3754631b93c741bb8d5c14233c290a757c
+'Shortcuts.other_layout_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[FastLimit] sha256-input-tree=53a11f4ba2ec7b983b0f3644d1e7acdd14dfc8c1a25c4a0d3b139cb8830c3787
+'Shortcuts.fast_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[FastThreshold] sha256-input-tree=05a69f22376fc86d8f8d1a071f7f632612839f703eac8ee160108ba8293c0411
+'Shortcuts.fast_orbit_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.FirstCertificate.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.FirstCertificate.after' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[FiniteChecks] sha256-input-tree=9e48af6e9971945db23076204280eaf4993375c4c8857236e44954637c272b54
+'Shortcuts.states' depends on axioms: [propext]
+'Shortcuts.pareto7' does not depend on any axioms
+'Shortcuts.witnesses7' depends on axioms: [propext]
+'Shortcuts.score7_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.optimum7' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[FiniteMargin] sha256-input-tree=7a6ad9c726849da9b6281d82bea061600262dede3c2696d03cc36a67ddaa16c8
+
+[GainFormula] sha256-input-tree=fb989dd9399e86bdb7064ecb539ff6b9c612ba1b85cfc125bbc4d6bd2bca8f16
+'Shortcuts.singleGain_formula' depends on axioms: [propext, Quot.sound]
+
+[GlobalMargin] sha256-input-tree=9c339b8141f4a2f22cc08421a78ad15f714d4720f03e03694fc423494d683e63
+'Shortcuts.edge_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[JointGain] sha256-input-tree=75458818ad84f9fee6ba78375e11024e4d4fd9107b97302b6bbdd74f74ab5388
+'Shortcuts.joint_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[JointGeometry] sha256-input-tree=a6b73aa9a45e0016416dee9807d96704f3a991f543d6d4e78ea989d403a32625
+
+[Lane] sha256-input-tree=1f9cc7c25b3f0481f727ea15551e6a47b551bd5992b3250cd83f3cc178d6bd1f
+
+[LargeExamples] sha256-input-tree=bbbbf2ae8539b6d4eb95a36e1257c9634066655a7e49ee14c2d4cf78050a1b93
+'Shortcuts.first212' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.first1226' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Localization] sha256-input-tree=573c50a40b8a7fb1a6b892a88e3929a9683ce8c061f6bd2dc28586d65bd0487f
+'Shortcuts.midpoint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[LookupMetric] sha256-input-tree=0a979dc904c7e3473a27f6f3ba973035c78c871d3ec7c35ac089e5b77c69cc9c
+
+[MainExamples] sha256-input-tree=5da23b1fe60b4509ad58dd9b76efbdf6dc1a0328ddf19708021e573479fa7379
+
+[MarginalBound] sha256-input-tree=ba5e2e77ec2d9b023397561c938372b29db1c988906cb0cb70259d487ee6c123
+'Shortcuts.Cert.marginal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[NoPower] sha256-input-tree=f383447e2a5315996f9d1e56025c429cbe1b19de6081d3406e69cb74533a194d
+'Shortcuts.no_binary_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.FirstCertificate.unique_initial' depends on axioms: [propext]
+'Shortcuts.FirstCertificate.unique_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.no_uniform_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Numerics] sha256-input-tree=30d329e531909d0af52846e293ba8eee1a695bd6d9f7f5fa407422166c64b450
+'Pell.slow_norm' depends on axioms: [propext, Quot.sound]
+'Pell.fast_norm' depends on axioms: [propext, Quot.sound]
+'Pell.sizes_increase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pell.odd_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pell.gap_sequences' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[OptimumPosition] sha256-input-tree=36f479c5dfecee34e1c3b4749a7ec7faf7d5f6183804fe8258e9712cecc98196
+'Shortcuts.optimal_endpoint_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[OrbitBounds] sha256-input-tree=8f545a22418a4085662ea33c9919df76992f98dee7e018bd2e6b9fdf539a6e72
+'Pell.orbit_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[OrbitLimits] sha256-input-tree=2885771c04c00eff0c5e130e98e1eff3ece065fc6feee2090c10daca83f02ea5
+'Shortcuts.pell_proportions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.first_sizes' does not depend on any axioms
+
+[Packed] sha256-input-tree=bc7ce504abcef9e3c4a3519e9eb2794576427e394a7bd7c1064a3565a82e42df
+
+[PackedDistance] sha256-input-tree=d296c7ec8fc7d5be1483db94a7f222a52532295e7c66b1e485ae326f22356dd7
+
+[PackedMargin] sha256-input-tree=70342e2c80e941eeb152d515b2075d758ce8b639a5a2ba241073dbe847e09776
+
+[Potential] sha256-input-tree=82080e24853c9550166ca1d1bc36678b0321466dfd1dc5b44cd0b4aa7a3f28dd
+'Shortcuts.pot_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[RankGeometry] sha256-input-tree=95d47823eb15075545c340d39a09c728e750a5d988d7755964bf0639b2c6c0b9
+'Shortcuts.span_separation' depends on axioms: [propext, Quot.sound]
+
+[RationalDigits] sha256-input-tree=cb4a82353da9a19af30ce84386f5d757d31858bdd81275038ed97e911a22eced
+'Shortcuts.BinaryProbability.rational_prefix' depends on axioms: [propext, Quot.sound]
+'Shortcuts.BinaryProbability.threshold_has_expansion' depends on axioms: [propext, Quot.sound]
+
+[Reflection] sha256-input-tree=37811c9d0102023488457fe880ee46a05de271ef4f30cb00ba866a6c6d794070
+'Shortcuts.central_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Separation] sha256-input-tree=7fdeae6e26c6200f63de850fde37f0d66c610346c7d50f7732ee1cd61169e864
+'Shortcuts.separated_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.independent_objective' depends on axioms: [propext, Quot.sound]
+
+[SharpStability] sha256-input-tree=b9f9f7f3d1d0f4df2eec28ac035d6c3a603a2fa6553b67c8bcf24b92b3ac9841
+'Shortcuts.sharp_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Shortcuts] sha256-input-tree=7c401158eef2109eb6d70f7a453896ab3143103c693428908c2d0684d209925a
+'Shortcuts.twoChordShortest' depends on axioms: [propext, Quot.sound]
+
+[SlowThreshold] sha256-input-tree=98e1512e3d6d4cbb75c61343a737d90732f45438f866ba9b42954a002f68b057
+'Shortcuts.slow_orbit_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.fast_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[SmallCheck] sha256-input-tree=a76469cc170c28b762b68bd421f0645359d8a5d5d4f912b5dce7e59736778054
+
+[SpanRanks] sha256-input-tree=006bca5e34b40ad4d3d0d828a63adc9dbe072458651afbbe264f0337b9d1d997
+'Shortcuts.inner_even' depends on axioms: [propext, Quot.sound]
+'Shortcuts.inner_odd' depends on axioms: [propext, Quot.sound]
+'Shortcuts.central_difference' depends on axioms: [propext, Quot.sound]
+'Shortcuts.orbit_graph_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Stability] sha256-input-tree=3f4f656759159f51178d6eb151caed268f244197337dd53023ea444664cf9d3e
+'Shortcuts.totalStability' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[TableMethod] sha256-input-tree=c76fa7c425dfe4473dacbe86204093d7866f335f46597b7cce1c1261aafa4d52
+
+[Thresholds] sha256-input-tree=ed2ffda338e840d518b7d01176dcb079755fbefd1588af9a1c2072872100c0de
+'Shortcuts.crossover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.equal_at_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.early_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.witnesses8' depends on axioms: [propext]
+'Shortcuts.pareto8' does not depend on any axioms
+'Shortcuts.compare8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.optimum8' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Translation] sha256-input-tree=f2ac202850e1b7ef9bf4d109aba69e8a8781d90d60c46b297ad5836f7b44b9bd
+'Shortcuts.shift_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.shift_bonus' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[UniformBound] sha256-input-tree=68579438a82e5a65102b77ea6514182cbcd34522b9b3dd63c1c7dc3508beab72
+'Shortcuts.uniform_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcuts.uniform_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[UniformRates] sha256-input-tree=66d8c5652929671868c93fde128fc9ec6e7ba1e19572da0ca174238f2c35b328
+'Shortcuts.uniform_first' depends on axioms: [propext, Classical.choice, Quot.sound]

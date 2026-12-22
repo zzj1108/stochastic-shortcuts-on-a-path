@@ -1,0 +1,2 @@
+'PathLevels.six' does not depend on any axioms
+'PathLevels.seven' depends on axioms: [propext, Quot.sound]

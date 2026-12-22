@@ -4,6 +4,8 @@
 
 [版本下载 · Releases](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases) · [引用 · BibTeX](papers/series.bib) · [完整研究笔记 · Research notes](RESEARCH_NOTES.md)
 
+**[整合论文 · Integrated papers](integrated/README.md)**　·　[I　两条随机捷径的首次布局转变](integrated/01/README.md)
+
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
 Where should shortcuts be placed before we know which will open? These 560 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.

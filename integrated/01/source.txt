@@ -1,0 +1,133 @@
+#两条随机捷径的首次布局转变~The first transition for two random shortcuts
++路径图上的临界指数与离散端点谱~Critical exponents and discrete endpoint limits on paths
+@pair
+!在一条可靠路径上预设两条独立开通的单位捷径。随共同开通概率上升，哪一组捷径最先取代初始最优解？把四个状态的期望化为直线比较后，我们发现首次转变的尺度取决于若干相近捷径的整数收益差。~Two unit shortcuts are independently available on a reliable path. Which layout first displaces the initial optimum as availability increases? A comparison of four-state expectations reduces the question to the integer gaps between the savings of nearby chords.
++主要结论~Principal results
+对一切充分大的顶点数 n，首次转变概率 pₙ 存在，且满足下列一致估计。两个端点都在无穷多个规模上达到。~For all sufficiently large orders n, the first transition probability pₙ exists and satisfies the uniform bounds below. Both orders occur infinitely often.
+= c/n² ≤ pₙ ≤ C/n                 K = 28 + 20√2
+每个 1 < α < 2 都允许 nᵅpₙ 沿子列趋于任意给定的正数。在指数 2，全部有限极限恰是满足下述条件的 Kh，其中 h 为正整数。~For each 1 < α < 2, every positive constant is a subsequential limit of nᵅpₙ. At exponent 2, the finite limits are precisely Kh for positive integers h satisfying
+= z² − 2w² ∈ {8h − 1, 8h + 1}          (z,w ∈ ℤ).
+例如前六档都能达到，第七档缺失。我们同时计算固定阈值下出现这些小概率的规模数，并解释恰好取在阈值上的单侧修正。~The first six levels occur and the seventh is absent. A fixed-window counting law accounts for the side from which each sequence approaches its limiting level.
+#模型与首次交点~The model and the first crossing
++01   状态揭晓后选路~01   Routing after revelation
+在无向路径 0,…,n−1 上，n≥4。每条原边始终可用。预选两条互异的非边 e,f，允许共享端点。两条捷径独立地以同一概率 p∈(0,1) 开通。所有可用边长度为一。知道开通集合 A 后，令 W(A) 为所有无序顶点对的最短距离之和。目标是最小化其期望。~Take the undirected path on 0,…,n−1, with n≥4. All path edges remain open. Choose two distinct nonedges e,f, possibly sharing an endpoint. They open independently with common probability p∈(0,1). Every available edge has length one. After the open set A is revealed, let W(A) be the sum of shortest distances over unordered pairs. We minimize its expectation.
+记 g(A)=W(∅)−W(A)，单边时简记为 g(e)。将布局压缩为 S=g(e)+g(f) 和 T=g({e,f})。把两个单开状态和双开状态的收益按概率加权，闭合状态的收益为零，故~Write g(A)=W(∅)−W(A) and abbreviate a singleton by g(e). A layout has profile S=g(e)+g(f), T=g({e,f}). Weighting the two one-open states and the both-open state, with zero gain when both are closed, gives
+= E[g] = p(1−p)S + p²T = p[(1−p)S + pT].
+两布局若有相同的收益组合，就在每个 p 上并列。除以 p 后，每个组合是一条直线。取字典序最大的 (S₀,T₀)，它在充分小的正概率唯一领先于其他组合，因为布局有限。~Equal profiles tie for all p. Dividing by p produces a line for each profile. The lexicographically largest pair (S₀,T₀) strictly leads all other profiles for small positive p, by finiteness.
++命题 1   临界值定义~Proposition 1   The critical value
+对任一布局令 L=S₀−S、H=T−T₀。它相对初始直线的增量是 pH−(1−p)L。由字典序，只有 L 和 H 同为正时才可能从下方赶上。故~Put L=S₀−S and H=T−T₀. The excess over the initial line is pH−(1−p)L. By lexicographic maximality only a pair with both L and H positive can catch up from below. Thus
+= pₙ = min { L/(L+H)  |  L>0, H>0 }.
+集合为空时 pₙ 未定义。否则初始组合在交点处仍最优，在其后严格落败。每个最优组合的概率集合都是若干线性不等式的交，因而是区间。这也说明为什么两条捷径不会发生全局回归。~An empty set leaves pₙ undefined. Otherwise the initial profile is still optimal at the crossing and loses strictly thereafter. The optimality set of each profile is an intersection of linear inequalities, hence an interval. This rules out global re-entry with two shortcuts.
+!例   n=7 时初始组合为 (30,19)，首个竞争者为 (27,20)。所以 L=3、H=1，首次转变在 3/4。n=4,5,6 均无内部转变。~Example   At n=7 the initial pair (30,19) meets (27,20), giving L=3, H=1 and p₇=3/4. Orders 4, 5 and 6 have no interior transition.
+#从距离求和到局部化~From distance sums to localization
++02   单条捷径的精确收益~02   Exact gain of a single chord
+令 e=(a,b)，k=b−a，ℓ=a，r=n−1−b，t=ℓ+r，u=ℓ−r。区间外分居两侧的点对各省 k−1 步，同侧不省。若一个点在区间外，令 j 为内点到同侧端点的距离。若都在区间内，令 j 为两点距离。两类点对都节省 Bⱼ=max(0,2j−k−1)，后者的重数是 k+1−j。~For e=(a,b) let k=b−a, ℓ=a, r=n−1−b, t=ℓ+r and u=ℓ−r. Exterior pairs on opposite sides save k−1, and pairs on the same side save zero. For a mixed pair let j be the distance of the interior point to the boundary on the exterior point’s side. For two interior points take their separation j. Both save Bⱼ=max(0,2j−k−1). The latter type has multiplicity k+1−j.
+= g(e) = (k−1)ℓr + t⌊k²/4⌋ + V(k)
+= V(2m) = m(m+1)(2m+1)/6        V(2m+1) = m(m+1)(m+2)/3
+这里分别从 j>(k+1)/2 起求 Bⱼ 与 (k+1−j)Bⱼ 的和。固定跨度时，ℓr 最大要求 |u|≤1。用 t=n−1−k，写成精确的连续部分与格点修正~These are the sums of Bⱼ and (k+1−j)Bⱼ over j>(k+1)/2. At fixed span, maximizing ℓr requires |u|≤1. With t=n−1−k, regroup the two parity formulas exactly as
+= P(k) = [(k−1)t² + tk²]/4 + (k³+3k²)/24
+= g(e) = P(k) + k/12 − (k−1)u²/4 − 1[ k odd ] (2n−k−1)/8.
++引理 2   竞争者离中心有多远~Lemma 2   Distance from the center
+置 ρ=√2，d=ρ−1，s=2−ρ，k₀=1+s(n−1)。直接求导得 P′(k₀)=−1/8 和 −P″(k)=(2n−k−1)/4。定义布局偏移 D 为两条边中 |k−k₀|+|u| 的最大值。存在绝对正常数使~Put ρ=√2, d=ρ−1, s=2−ρ and k₀=1+s(n−1). Differentiation gives P′(k₀)=−1/8 and −P″(k)=(2n−k−1)/4. Write D for the larger of |k−k₀|+|u| over the two edges. For absolute positive constants,
+= L ≥ c nD² − Cn                     H ≤ C n²(D+1).
+可选两条互异边使 D 有界，故 S₀≥2P(k₀)−O(n)。曲率至少为 n/4。当 k≥n/4 时，偏心项也控制 nu²。当 k<n/4 时，跨度损失已达 Ω(n³)。由此得第一式，初始布局的 D 有界。将竞争者的简单最短路上至多两条捷径各换为初始捷径及两端补走的路径段，每对增加 O(D+1)，求和得第二式。~Two distinct chords have bounded offsets, so S₀≥2P(k₀)−O(n). Curvature is at least n/4. For k≥n/4 the centering penalty controls nu², and for k<n/4 span loss alone is Ω(n³). This gives the first bound and bounded initial offsets. Replace at most two shortcuts of a simple competing route by initial chords and connecting path segments. The resulting walk costs O(D+1) more per pair, giving the second bound.
+#一致界与小尺度切换~Uniform bounds and early transitions
++定理 3   充分大时存在转变~Theorem 3   Existence for all large orders
+若 D 超过充分大的常数，则引理 2 给出 H/L=O(n/D)。若 D 有界，正整数 L 至少为 1，故 H/L=O(n²)。所以每个内部交点都至少为 c/n²。进一步，沿 npₙ→0 的任何序列，首个竞争者必满足 D=O(1) 和 L=o(n)，因为 L=pₙH/(1−pₙ)。~Above a sufficiently large constant D, Lemma 2 gives H/L=O(n/D). For bounded D the positive integer L is at least one, so H/L=O(n²). Each interior crossing is at least c/n². Moreover, on any sequence with npₙ→0 the first challenger must have D=O(1) and L=o(n), since L=pₙH/(1−pₙ).
+令 q=(a,b) 为最佳单边，M=g(q)。同样的曲率论证给出 k=b−a=k₀+O(1)，a/n→d/2。两条初始边都可由 q 加有界长度的路径段模拟，故 T₀≤M+C₀n²。保留 q，再加入向左平移固定整数 h≥1 的副本。考察~Let q=(a,b) be a best single chord and M=g(q). The same curvature argument gives k=b−a=k₀+O(1) and a/n→d/2. Both initial chords can be simulated by q and bounded path segments, so T₀≤M+C₀n². Keep q and add a copy shifted left by a fixed integer h≥1. Consider
+= 0 ≤ x ≤ a−h                 a+2k/3 ≤ y ≤ a+3k/4.
+当 n 充分大，q 优于直走且 y≤b−h。改用平移边，进入与离开各少走 h 步。这样的点对至少有 γn² 个，其中 γ>0 可与 h 无关。其余点对仍可用 q。先固定 h 使 2γh>C₀+1，再取 n 足够大，就有 H≥n²。~For large n the route via q beats the direct path and y≤b−h. The shifted route saves h extra steps on each side. At least γn² pairs qualify for some γ>0 independent of fixed h. All remaining pairs can still use q. Choose h with 2γh>C₀+1, then n large enough. This gives H≥n².
+单边公式给出平移损失 (k−1)(h²−hu)，其中 |u|≤1。由字典序和 S₀≤2M，得 0<L≤n(h²+h)。该布局提供内部交点并证明上界 C/n。~The single-chord formula gives a translation loss of (k−1)(h²−hu), where |u|≤1. Lexicographic maximality and S₀≤2M yield 0<L≤n(h²+h). This supplies an interior crossing and the upper bound C/n.
+!推论   要分类 n²pₙ 的有限极限，只须分析中心附近有界偏移下的整数损失。要实现中间指数，则需要让这个损失增大，同时保持它为 o(n)。~Consequence   Finite limits of n²pₙ depend only on integer losses at bounded offsets. Intermediate exponents arise by letting this loss grow while keeping it o(n).
+#四条局部捷径的联合收益~Joint gains of four nearby chords
++03   一步移动的代价~03   Moving an endpoint by one step
+设 a+b=n−1，k=b−a≥4，m=⌊k/2⌋，t=⌊(k−1)/2⌋。以下用 OU 表示由 O,U 组成的布局，T(OU) 为同时开通时的收益。~Let a+b=n−1, k=b−a≥4, m=⌊k/2⌋ and t=⌊(k−1)/2⌋. Write OU for the layout with chords O,U and T(OU) for its gain when both open.
+= O=(a,b)       I=(a+1,b−1)       U=(a,b−1)       V=(a+1,b)
+= X=(a+1)²                     Y=(a+1)t                     Z=m(m−1)/2
+对 x<y，直走代价为 y−x。令 C=|x−a|+1+|y−b|。令 ε 在 x≤a 时为 1，否则为 −1。令 η 在 y≥b 时为 1，否则为 −1。经 O,I,U,V 正向走的代价依次为 C、C+ε+η、C+η、C+ε。逆向使用单边无益。若用两条边，首入口与末出口同侧时至多相差一步，异侧时走第一条再补至多一步即可替代。因此取直走与两条单边路线中的最小值就足够。~For x<y the direct cost is y−x. Put C=|x−a|+1+|y−b|. Let ε be 1 for x≤a and −1 otherwise, and η be 1 for y≥b and −1 otherwise. Forward costs via O,I,U,V are C, C+ε+η, C+η and C+ε. A reverse chord alone never helps. With two chords the first entry and last exit are either on the same side, at distance at most one, or on opposite sides, reachable using the first chord plus at most one step. Thus minimizing over the direct and two single-chord routes suffices.
+四个有贡献区域依次为两端外侧 x≤a 且 y≥b、左内侧 a<x≤a+t 且 y≥b、右内侧的镜像，以及内部 a<x<y<b 且 y−x≥⌈k/2⌉。逐项取最小值，得到各区内每对点贡献的收益差。~The four contributing regions are x≤a and y≥b, then a<x≤a+t and y≥b, its reflection, and finally a<x<y<b with y−x≥⌈k/2⌉. Taking the indicated minima gives the per-pair gain differences below.
+|T difference|outer|left|right|inner
+|UV − OU|−1|1|0|0
+|IU − OI|−1|0|1|0
+|UV − IU|0|1|0|−1
+|OU − OI|0|0|1|−1
+|count|X|Y|Y|Z
+区域外直走截断所有差值。前两行合计各为 Y−X，后两行各为 Y−Z。同样比较单边与双边可得~Direct travel cuts off all other differences. The first two rows each sum to Y−X, the last two to Y−Z. Comparing against a single chord gives
+= T(OU)−g(O) = Y+t(t−1)/2             T(IU)−g(I) = X+Y.
+#极限相位只允许四类首交~Four possible first crossings
++04   离散相位的筛选~04   Selecting the discrete phases
+取最接近 k₀ 且与 n−1 同奇偶的整数 q，写 k₀−q=σx，0≤x≤1，σ=±1。以 (i,u) 标记跨度 q+σi、偏心量 u≡i mod 2 的边。对有界偏移，精确收益展开为~Choose q nearest to k₀ with the parity of n−1. Write k₀−q=σx, 0≤x≤1, σ=±1. Label a chord by (i,u) with span q+σi and u≡i mod 2. At bounded offsets the exact gain expands as
+= g = P(k₀)+k₀/12 − (ρn/8) f(i,u) + O(1)
+= f(i,u) = (i−x)² + 2du² + 1[ i ≡ n  (mod 2) ].
+沿 npₙ→0 取子列，固定奇偶、方向、偏移，并令 x 收敛。由 L=o(n)，初始与竞争布局在极限都最小化两条不同边的 f 之和。第二小代价由 Q、E 的代价上界控制，至多 2+2d。其余候选只可能是~On a subsequence with npₙ→0, fix parity, direction and offsets, and let x converge. Since L=o(n), both layouts minimize the limiting sum of f on two distinct chords. Q and E bound the second cost by 2+2d. The only possibilities are
+= Q=(0,0)             E±=(1,±1)             F±=(−1,±1)             B=(2,0).
+其余边有 |i−x|≥2 或 |u|≥2。若 0<x<1，F 劣于 E，B 劣于 Q。偶数 n 有 f(E)−f(Q)=2(d−x)，最优对从 QE 转为两个 E。奇数 n 时 Q 最优，f(B)−f(E)=2(s−x)，最优对从 QE 转为 QB。x=1 时最优对唯一。镜像不改变收益组合。~All other chords have |i−x|≥2 or |u|≥2. For 0<x<1, F loses to E and B loses to Q. At even n, f(E)−f(Q)=2(d−x), giving QE or both E chords. At odd n, Q is best and f(B)−f(E)=2(s−x), giving QE or QB. At x=1 the minimizing pair is unique. Reflections preserve profiles.
+在 x=0 处要比较 QE 与 QF。把 Q 分别视为外边和内边。上页末式的两个 Y 仅差 O(n)，而 X 与 t(t−1)/2 均为 d²n²/4+O(n)。故 H=O(n)，与 L≥1 及 npₙ→0 矛盾。~At x=0 compare QE and QF, viewing Q as the outer or inner chord. In the last formulas on the preceding page the two Y terms differ by O(n), while X and t(t−1)/2 both equal d²n²/4+O(n). Thus H=O(n), impossible for L≥1 and npₙ→0.
+!只剩偶数相位 d 与奇数相位 s。把 Q,B 中较长者记为 O，较短者记为 I。两类联合收益增量 Y−X、Y−Z 除以 n² 均趋于 β=d³/4>0，因 a=dn/2+O(1)，m,t=sn/2+O(1)。~Only phase d at even orders and s at odd orders remain. Call the longer of Q,B the outer chord O and the shorter I. Both Y−X and Y−Z, divided by n², tend to β=d³/4>0 since a=dn/2+O(1) and m,t=sn/2+O(1).
+#从整数损失到范数方程~From integer loss to norm equations
++05   必要条件与逆向构造~05   Necessity and converse
+写 Gₒ=g(O)−g(U)，Gᵢ=g(I)−g(U)。若 k=2m+1，两个差依次为 a(a+1)−Z 与 Z−(a+1)(a+2)。若 k=2m，则为 X−(m−1)(m−2)/2 与 Z−X。它们直接来自单边公式。由 H 的正方向，四种可能如下，h=L。~Set Gₒ=g(O)−g(U) and Gᵢ=g(I)−g(U). At k=2m+1 these gaps are a(a+1)−Z and Z−(a+1)(a+2). At k=2m they are X−(m−1)(m−2)/2 and Z−X. These follow from the single-chord formula. Positivity of H orients the four cases below, with h=L.
+|case|k₀−q →|initial → next|h|H
+|A|−d|OU → UV|Gₒ|Y−X
+|B|+d|IU → UV|Gᵢ|Y−Z
+|C|−s|OI → OU|Gᵢ|Y−Z
+|D|+s|OI → IU|Gₒ|Y−X
+以 N=z²−2w²，δ=n−z−w 表示。将 h 的公式乘以 8 后配方，联合增量按同一换元化简。~Write N=z²−2w² and δ=n−z−w. Multiply the gap by eight and complete the squares. Substitution also gives the exact joint improvement.
+|case|z|w|N|δ|8H
+|A|2m−1|2a+1|−8h−1|2|2(w+1)(z−w)
+|B|2m−1|2a+3|8h−1|0|(z+1)(2w−z−1)
+|C|2m−1|2a+2|8h+1|0|(z−1)(2w−z−1)
+|D|2m−3|2a+2|1−8h|2|2w(z+1−w)
+反之，沿任一行的正整数解令 n→∞ 且 1≤h=o(n)。模 8 确定 z 为奇数，w 在 A、B 为奇数，在 C、D 为偶数。由 z−ρw=N/(z+ρw)，得 w=d(n−δ)+O(h/n)，z=s(n−δ)+O(h/n)。从表恢复的边最终均合法。~Conversely take positive integer solutions in a row with n→∞ and 1≤h=o(n). Modulo eight, z is odd and w is odd in A,B and even in C,D. From z−ρw=N/(z+ρw) we obtain w=d(n−δ)+O(h/n) and z=s(n−δ)+O(h/n). The recovered chords are eventually legal.
+四行中 q 依次为 z+2,z,z+1,z+1，正好恢复表中相位。其他候选除镜像外都有线性损失。h>0 决定初始对，H>0 给出交点 p=h/(h+H)=o(1/n)。任何更早的对手也须经过相位筛选，而同一相位只余此对，故 p=pₙ。~In order, q equals z+2,z,z+1,z+1, recovering exactly the displayed phases. All other pairs up to reflection have a linear loss. The sign h>0 selects the initial pair, and H>0 gives p=h/(h+H)=o(1/n). An earlier challenger would pass the same phase test, leaving only this pair. Thus p=pₙ.
+#哪些幂律可以实现~Which power laws occur
++定理 4   指数谱是闭区间 [1,2]~Theorem 4   The exponent spectrum is [1,2]
+若某严格递增的整数子列上 nᵅpₙ 有正的上下界，称 α 可实现。定理 3 排除了区间外的指数。令 λ=3+2ρ。变换~Call α attainable if nᵅpₙ stays between two positive constants on a strictly increasing sequence. Theorem 3 excludes exponents outside the interval. Set λ=3+2ρ. The map
+= (z,w) ↦ (3z+4w, 2z+3w)
+保持 N 不变，令 z+ρw 乘以 λ。从 (7,5) 出发得 N=−1。取 n=z+w+2，相位趋于 A 行的 −d，公式给出 h=0。此时 UV 在并列单边和中有严格更大的联合收益。~preserves N and multiplies z+ρw by λ. Starting at (7,5) gives N=−1. Take n=z+w+2. The phase tends to −d in row A, but h=0 and UV wins the single-gain tie by its strictly greater joint gain.
+若这条数列的 npₙ 可沿子列趋于零，则按分类只能是 A。由 q=z+2 唯一确定 z,w，却须 h>0，矛盾。故 npₙ 有正下界，指数 1 实现。由 (21,15) 出发得 N=−9，对应 A 行 h=1，因此 n²pₙ→1/β=K。~If npₙ tended to zero along a subsequence, the classification would force A. The span q=z+2 determines z,w uniquely and would require h>0, a contradiction. Thus npₙ stays bounded below, realizing 1. Starting at (21,15) gives N=−9 and h=1 in A, hence n²pₙ→1/β=K.
++任意内部系数~Prescribing an interior coefficient
+给定 1<α<2 和 C>0，沿 N=−1 的上述正轨道，令 R=z+w，取最接近下式的正奇数 t，等距时取较大者。~Fix 1<α<2 and C>0. Along the preceding positive orbit of norm −1 let R=z+w. Choose the nearest positive odd integer t to the following quantity, breaking ties upwards.
+= (8C/K)^(1/α) R^((2−α)/α)
+将 (z,w) 同乘 t 后，A 行给出 n=tR+2，h=(t²−1)/8。因 0<(2−α)/α<1，故 t→∞ 且 t/R→0，保证 h=o(n)。H/n²→β。代入可得~Multiplying both coordinates by t gives n=tR+2 and h=(t²−1)/8 in row A. The power lies strictly between zero and one, so t→∞ and t/R→0, ensuring h=o(n). As H/n²→β, substitution yields
+= nᵅpₙ ∼ (K/8) tᵅ R^(α−2) → C.
+所取 t 不减而 R 严格递增，故规模严格递增。指数 1 与 2 的实现也排除了整个序列具有单一幂律量级。~Since t is nondecreasing and R increases strictly, so do the orders. Realizing both endpoints precludes a single power law for the whole sequence.
+#离散端点谱与缺失档位~Discrete limits and missing levels
++定理 5   有限极限的完整判据~Theorem 5   Criterion for finite limits
+令 Wₙ=n²pₙ。若它沿子列有有限极限，则 npₙ→0。由四行分类、H/n²→β 和 Wₙ=h/(H/n²+h/n²)，正整数 h 有界。再取子列固定 h 和行别，极限为 Kh。~Put Wₙ=n²pₙ. A finite limit along a subsequence implies npₙ→0. By the four cases, H/n²→β and Wₙ=h/(H/n²+h/n²), so the positive integer h stays bounded. Pass to a fixed h and row. The limit is Kh.
+乘以 1+ρ 将 (z,w) 变为 (z+2w,z+w)，并改变范数的符号。故 A、C 对应正范数 8h+1，B、D 对应 8h−1。反之，任一正范数的整数解先取坐标绝对值，再反复乘 λ 得到无穷正解。用 C 或 B 行及其逆向构造即得所需子列。~Multiplication by 1+ρ sends (z,w) to (z+2w,z+w) and reverses the norm sign. Thus A,C correspond to positive norm 8h+1 and B,D to 8h−1. Conversely, take absolute coordinates of any solution for a positive norm and multiply repeatedly by λ. The resulting positive solutions give the required subsequence by the converse for C or B.
+@levels
++第七档为何缺失~Why level seven is missing
+前六档的 (z,w) 可依次取 (3,0)、(5,2)、(5,0)、(7,3)、(7,2)、(7,0)。故下极限为 K。第七档要求范数 55 或 57。2 在模 5、模 3 下均不是平方剩余。若范数被对应素数整除，两个坐标必须同时被它整除，于是范数被其平方整除。但 25 不整除 55，9 不整除 57。~For h=1 through 6 take (3,0), (5,2), (5,0), (7,3), (7,2), (7,0). In particular the lower limit is K. Level seven requires norm 55 or 57. The number 2 is a nonsquare modulo both 5 and 3. Divisibility of the norm by the respective prime forces both coordinates to be divisible by it, hence divisibility by its square. Yet 25 does not divide 55 and 9 does not divide 57.
+!前 1,000 档中有 750 档通过判据。此数是有限枚举结果。图中每个点代表一个正范数的约化解，计数规则见下一页。~Exactly 750 of the first 1,000 levels pass this finite test. Each dot represents one reduced solution for a positive norm, defined on the next page.
+#固定阈值下的对数计数~Counting visits to a fixed window
++06   每条轨道只取一次~06   One representative per orbit
+对 M>0，令 R(M) 为 z²−2w²=M、z>0、0≤3w<2z 的整数解数。把 u=z+ρw 除以 λ 的适当整数次幂，唯一地归入 √M≤u<λ√M。由于共轭为 M/u，解出 z,w 即得上述约化区间，且 w²<4M、z²<9M。乘除 λ 都保持整坐标。~For M>0 let R(M) count integer solutions of z²−2w²=M with z>0 and 0≤3w<2z. Divide u=z+ρw by a unique integral power of λ so that √M≤u<λ√M. Its conjugate is M/u. Solving for z,w gives the stated region and w²<4M, z²<9M. Both multiplication and division by λ preserve integrality.
+每个代表产生一条正范数轨道及一条乘以 1+ρ 的负范数轨道。逆变换坐标为 (2w−z,z−w)，在大规模时为正。固定 h 时，每条轨道的规模与 λ 的步数次幂同阶。不同轨道最终不重计，因为相位、奇偶与 q 唯一确定行别和坐标。~Each representative produces a positive orbit and a negative orbit via 1+ρ. The inverse coordinates (2w−z,z−w) are eventually positive. At fixed h, order grows proportionally to λ raised to the step index. Distinct orbits are eventually disjoint because parity, phase and q determine the row and coordinates.
++定理 6   等号的单侧修正~Theorem 6   A one-sided boundary term
+固定 h，将第 7 页坐标估计代回 8H，得 H=βn²+bⱼn+O(1)。按 A 到 D 排列，~For fixed h substitute the coordinate estimates of page 7 into 8H to obtain H=βn²+bⱼn+O(1). In order A through D,
+= (b(A), b(B), b(C), b(D)) = (d²/4−4β, −d²/4, −d/4, d/4−4β).
+故 Wₙ=Kh−K²hbⱼ/n+O(1/n²)。只有 D 行从下方趋近。置 R₋(h)=R(8h−1)、R₊(h)=R(8h+1)，在非正整数或非整数处置零。对固定 c>0，记 N(c,X) 为 n≤X 且 Wₙ 已定义并不超过 c 的规模数。~Thus Wₙ=Kh−K²hbⱼ/n+O(1/n²). Only D approaches from below. Set R₋(h)=R(8h−1), R₊(h)=R(8h+1), both zero off the positive integers. For fixed c>0 let N(c,X) count n≤X with Wₙ defined and at most c.
+= D(c) = 2 Σ_{1≤h<c/K} [R₋(h)+R₊(h)] + R₋(c/K)
+= N(c,X) = D(c) log X / log λ + O_c(1).
+每条计入的轨道贡献 log X/log λ+O(1) 项。若有无穷遗漏，可取有界 Wₙ 子列，按分类得到已计入的轨道，矛盾。由 R(7)=2、R(9)=1，得 D(K)=2，而 K<c<2K 时 D(c)=6。~Each included orbit contributes log X/log λ+O(1) terms. Infinitely many omissions would give a bounded subsequence, hence a classified orbit already counted. Since R(7)=2 and R(9)=1, D(K)=2 but D(c)=6 for K<c<2K.
+#有限规模的全局首交证书~A finite certificate for global first crossings
++07   由单边枚举排除全部外部布局~07   Eliminating all outside pairs by a single-chord scan
+首页示意图取 n=38。此时 O=(7,30)，U=(7,29)，V=(8,30)。初始 OU 的组合为 (6995,3641)，UV 为 (6994,3665)，故首交在 1/25。下面给出避免对较大规模做双边穷举的判据。~The opening figure takes n=38. Here O=(7,30), U=(7,29), V=(8,30). The initial OU has profile (6995,3641) and UV has (6994,3665), giving a first crossing at 1/25. The next test avoids a full pair scan at larger orders.
+设 O 为第 7 页 A 行的外侧中心边，M=g(O)，h=M−g(U)=M−g(V)>0，J=T(UV)−T(OU)>0。记 D(e) 为 e 的两个端点相对 O 对应端点的绝对位移之和，B=n(n−1)/2。对所有 e 不属于 {O,U,V} 检验~Take the outer centered chord O of case A on page 7. Set M=g(O), h=M−g(U)=M−g(V)>0, J=T(UV)−T(OU)>0. Let D(e) sum the absolute displacements of the endpoints of e relative to O, and B=n(n−1)/2. For every e outside {O,U,V} check
+= Δ(e) = J [M−g(e)−h] − hB [D(e)+1] > 0.
+由此所有外边的收益均小于 M−h，初始为 OU 或其镜像。用 O 和原路径模拟任意两条捷径 e,f，得到 H≤B[D(e)+D(f)]，因为 T(OU)≥M。~Then all outside gains are below M−h and OU or its reflection is initial. Simulating any two chords e,f by O and path segments yields H≤B[D(e)+D(f)] since T(OU)≥M.
+若只有 e 是外边，则 D(f)≤1，L≥M−g(e)−h。若两条均在外部，则将两个 Δ 相加，利用 L=2M−h−g(e)−g(f)。两种情况均得 JL>hH。故无外部组合能先于 UV 追平。~For just one outside chord e, D(f)≤1 and L≥M−g(e)−h. If both are outside add their Δ inequalities and use L=2M−h−g(e)−g(f). Either way JL>hH. Thus no outside pair can catch up before UV.
+|n|(a,m)|h|J|min Δ|pₙ
+|212|(43,62)|1|792|2788|1/793
+|1226|(253,359)|1|26670|8019340|1/26671
+|2858|(591,837)|6|145040|70666164|3/72523
+程序 witnesses1.py 以全源广度优先搜索求中心收益，逐跨度重新求和，并扫描外边。最后一行来自 (z,w)=(239,169) 放大 7 倍。~The program witnesses1.py uses all-source breadth-first search for the central gains, resums the span formulas and scans external chords. The last row comes from dilating (239,169) by seven.
+#证明范围与复现说明~Proof coverage and reproduction
++08   数学命题与核验记录~08   Matching claims to checks
+两条边的 4≤n≤60 共 17,847,441 个布局由独立程序复算。对每条候选边先更新距离矩阵，再对第二条边逐点对取不用、正向、反向三项最小值，按整数交叉乘法比较首交。另用广度优先搜索核对 111 个布局。原表 thresholds.csv 从 1 编号，复算时已减一。~Independent enumeration covered 17,847,441 layouts at 4≤n≤60. Update the distance matrix with the first chord. For each pair of vertices minimize over paths omitting the second chord or using it in either direction. Compare thresholds by integer cross products. Breadth-first search checked 111 layouts. We subtracted one from the one-based indices in thresholds.csv.
+对 5≤n≤54 的 650 组中心构型另验四条局部捷径的差值、范数及坐标关系。对前千档以 w²<4M 的界直接数约化解。这些有限计算用于检错。第 4 至 10 页对任意规模的论证另由书面推导承担。~For 650 centered configurations at 5≤n≤54 we checked the joint differences, norms and coordinate identities. For the first thousand levels we counted reduced solutions directly using w²<4M. These checks can detect finite errors. The general arguments on pages 4–10 are written proofs.
+!Lean 4.19.0 已复编第 1 稿 MainExamples 的 73 个模块和 PathThreshold.lean，后者连接整数权重期望与首交。Levels.lean 核验前六档及第七档排除。第 1 稿的全部附录及依赖 Mathlib 的第 2、3 稿未完成全量重编。~Lean 4.19.0 rebuilt the 73 modules of MainExamples in draft 1 and PathThreshold.lean, linking integer-weight expectations to the first crossing. Levels.lean checks levels one through seven. A full rebuild of the appendix to draft 1 and of the Mathlib projects 2–3 remains incomplete.
++范围说明~Scope
+本文整合原第 1–3 稿的首交、指数、端点与固定窗口计数。按全部规模取样的弱极限、增长窗口、密度与相邻间距等分支留在原档，未计入本稿的独立验证范围。~The paper integrates drafts 1–3 on the first crossing, exponents, endpoint limits and fixed-window counts. Weak limits over all orders, growing windows, density and spacing results are archived separately and are outside the independently checked claims here.
+@refs
