@@ -1,0 +1,30 @@
+#从最短路到摩尔图的独立集~From shortest paths to cocliques in Moore graphs
++从单位边的距离收益到 400 点上界~From a unit edge to a bound of 400
+取有限连通简单图，距离和对无序异点对计数。给每条非边分别添一条单位边，若收益恒为一，图的直径至多为二。由此进入度数受限时的最大阶问题。~Consider a finite connected simple graph. Sum distances over unordered distinct pairs. If inserting any single missing unit edge always saves exactly one, the diameter is at most two. This leads to the maximum order at bounded degree.
+!定理　假设存在 3250 点、最大度 57、直径二的图。它的独立集至多含 400 点。若达到 400，每个外点恰有 8 个邻点在集中。~Theorem. In any diameter-two graph of order 3250 and maximum degree 57, a coclique has at most 400 points. At equality every outside vertex has exactly eight neighbours inside.
++收益的逆命题~Converse for savings
+直径至多二时，插入一条边只能改善其端点对。反之，若有距离至少三的点对，连接它们至少节省二。对完全图按空条件理解。这里的边费为一，不能将第 IV 卷免费弦的积分直接代入。~At diameter at most two only the endpoint pair can improve. Conversely joining vertices at distance at least three saves at least two. Complete graphs satisfy the condition vacuously. The unit toll precludes directly substituting the free chords of volume IV.
+第 43–50 稿中的加边和断边问题共享一个计数对象，即长度至多二的路径。第 51–72 稿中的分支、谱与独立集问题则共享同一个矩阵恒等式。~Insertion and failure in drafts 43–50 both count paths of length at most two. The branches, spectra and cocliques of drafts 51–72 use the same matrix identity.
+#1　半径二的计数~1   Counting to radius two
+从任意根出发，最大度为 k 的图在两步内至多覆盖 1+k+k(k−1) 个点。取等意味着每点度为 k，回头以外的两步路径彼此不重叠，也不落在第一层。故无三角形或四圈，非邻接异点恰有一个共同邻点。记邻接矩阵为 A，全一矩阵为 J。~From any root, at most 1+k+k(k−1) vertices lie within two steps if the maximum degree is k. At equality every vertex has degree k. Non-returning two-step walks neither collide nor end in the first layer. There are no triangles or squares, and each nonadjacent pair has a unique common neighbour. Write A for adjacency and J for the all-ones matrix.
+= A² + A = (k−1)I + J
+反之，对称零对角的零一矩阵满足此式时，对角元给出度数，非对角元给出上述共同邻点数。下文固定 k=57。这组条件是后续各卷的共同前提。~Conversely for a symmetric binary matrix with zero diagonal the diagonal equation gives regularity and off-diagonal entries give those common-neighbour counts. Fix k=57 from now on. These conditions underlie the subsequent volumes.
++两种分解~Two decompositions
+每个第一层点带 56 个第二层子点。每个子点与其他每个分支恰连一边，因为它到对方分支根有唯一两步路。于是分支间是完美匹配。~Each first-layer vertex has 56 children. A child has one neighbour in each other branch by the unique two-step path to its parent there. Thus each branch pair carries a perfect matching.
+在常向量的正交补上，A 的特征值只能为 7 和 −8。重数之和为 3249，迹为零给出 57+7u−8v=0，故重数为 1729 和 1520。~On the complement of the constants the only eigenvalues are 7 and −8. Their multiplicities sum to 3249. The trace equation 57+7u−8v=0 gives 1729 and 1520 respectively.
+#2　断边对距离的影响~2   The effect of an edge failure
+删除 uv。对 x∈N(u)∖{v} 与 y∈N(v)∖{u}，无四圈保证 x、y 不邻接。其唯一共同邻点 z 异于 u、v。因此 u x z y v 是绕路，且所有四步绕路唯一这样产生。三角形与四圈的排除保证没有更短绕路。~Delete uv. For x in N(u) other than v and y in N(v) other than u, a square would result if x and y were adjacent. Their unique common neighbour z differs from u and v. Thus u x z y v is a detour, and every four-step detour arises uniquely this way. Triangles and squares exclude shorter detours.
+= 56² = 3136                    3 + 2 · 56 = 115
+端点间有 3136 条最短绕路。对固定 y，前三步把 u 到 y 的距离从二改为三，反向亦然。其余点对有不经过 uv 的原最短路。所以无序距离和增加 115。~The endpoints admit 3136 shortest detours. For each fixed y the first three steps replace the lost two-step route from u to y. The reverse case is identical. No other pair loses its shortest path. The unordered sum increases by 115.
++多条边同时故障~Several failures
+令 F 为删除边集，fᵥ 为 v 处删除边数。原距离至多二、现无法两步内到达的无序对数为~Let F be a deletion set and fᵥ its degree at v. The number of unordered pairs that cease to be reachable within two steps is
+= 113 |F| − Σᵥ fᵥ(fᵥ−1)/2 .
+每条删除边毁掉自身与 112 条两步路。双重计数恰为同一中点的两条删除边。该式可取期望，独立故障时每个重叠项的期望等于相应概率乘积。距离超过二后的具体值还需另证。~Each failure destroys one edge and 112 two-step paths. Double counting occurs exactly for two failures at a common middle vertex. Under independent failures the expected overlap for each such pair is the product of its probabilities. The formula does not assign the new longer distances.
+#3　独立集的平方和证书~3   A sum of squares for cocliques
+取独立集 S 的示性向量 f，令 s 为其大小，y=Af。将矩阵恒等式夹在 f 的两侧。因 f 与 y 支撑不交且每个列和为 57，有~Let f indicate a coclique S of size s and write y=Af. Pair the matrix identity with f on both sides. The supports of f and y are disjoint and all column sums equal 57. Thus
+= Σ y = 57s ,     Σ y² = 56s + s² .
+= Σ (y − 8 + 8f)² = (s − 400)(s − 520) .
+在 s=401 时右侧为 −119，矛盾。任意更大独立集包含一个 401 点子集，故也被排除。这一步避免把二次式在 s≥520 的另一区间漏掉。等于 400 时各平方逐项为零，得证。~At s=401 the right side is −119, impossible. Every larger coclique contains a 401-subset. This also eliminates the second interval s≥520 allowed by the quadratic alone. At s=400 each square vanishes individually, proving the theorem.
++达到上界时的几何~Geometry at equality
+2850 个外点各在 S 中截出一条八点线。两点唯一共同邻点保证每对点恰在一线上。四圈禁令保证两条线不能重复。第 VI 卷利用这张设计研究两种独立集如何相遇，第 IX 卷沿第 1 节的分支匹配研究另一条路线。~Each of 2850 outside vertices cuts out an eight-point line on S. Every point pair lies on one line by uniqueness of its common neighbour. Squares exclude repeated lines. Volume VI studies intersections via this design. Volume IX pursues the branch matchings of §1.
+Walk.lean 和 Coclique.lean 从有限图的逐项步数条件证明矩公式、排除 401 和取等时逐点结论。半径计数、断边和谱论证为书面证明。这里不假定存在达到上界的例子。~Walk.lean and Coclique.lean derive the moments, exclusion of 401 and pointwise equality from entrywise walk hypotheses. Radius, failure and spectral arguments are written proofs. Attainment is not assumed.

@@ -1,0 +1,4 @@
+'Study561.point' depends on axioms: [propext]
+'Study561.linearWalk' depends on axioms: [propext, Quot.sound]
+'Study561.pairing' depends on axioms: [propext, Quot.sound]
+'Study561.energy' depends on axioms: [propext, Quot.sound]
