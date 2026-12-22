@@ -4,7 +4,7 @@
 
 [版本下载 · Releases](https://github.com/zzj1108/stochastic-shortcuts-on-a-path/releases) · [引用 · BibTeX](papers/series.bib) · [完整研究笔记 · Research notes](RESEARCH_NOTES.md)
 
-**[整合论文 · Integrated papers](integrated/README.md)**　·　[I　两条随机捷径的首次布局转变](integrated/01/README.md)　·　[II　三条随机捷径的全局回归](integrated/02/README.md)　·　[III　连续极限与低概率下的最优三捷径](integrated/03/README.md)
+**[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
