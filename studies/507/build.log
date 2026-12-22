@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study507.sizes' does not depend on any axioms
+'Study507.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study507.walk' depends on axioms: [propext, Classical.choice, Quot.sound]
