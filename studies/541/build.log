@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study541.repeated' depends on axioms: [propext, Quot.sound]
+'Study541.missing' depends on axioms: [propext, Quot.sound]
+'Study541.linear' depends on axioms: [propext, Quot.sound]
