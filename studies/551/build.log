@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study551.orders' does not depend on any axioms
+'Study551.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study551.cycles' does not depend on any axioms
