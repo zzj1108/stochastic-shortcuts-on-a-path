@@ -28,3 +28,13 @@ If the first count is at least 536 and the second at least 451, both counts equa
 
 [中文 PDF](../602/ZH.pdf) · [English PDF](../602/EN.pdf) · [Lean](../602/P602.lean) · [Log](../602/build.log) · [复现包 · Reproduce](../602/proof.zip)
 
+## [603　边缘分支与单色远点的空区间](../../papers/603.md)
+
+**Rim components and a forbidden interval**
+
+已知一种合格着色的单色数至少为 536，则同五圈上另一种合格着色的单色数只能为 550、450 或至多 415。计数为 450 时，新单色集合完全包含于旧集合，且至少两个不同的旧色各含一个五点边缘分支。
+
+Given one admissible colouring with count at least 536, another at the same pentagon has count 550, 450 or at most 415. At 450 the new monochromatic set lies inside the old one and two distinct old colours each contain a five-vertex rim component.
+
+[中文 PDF](../603/ZH.pdf) · [English PDF](../603/EN.pdf) · [Lean](../603/P603.lean) · [Log](../603/build.log) · [复现包 · Reproduce](../603/proof.zip)
+
