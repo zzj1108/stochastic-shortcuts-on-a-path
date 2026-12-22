@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study476.support' depends on axioms: [propext, Quot.sound]
+'Study476.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study476.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study476.full' depends on axioms: [propext, Quot.sound]

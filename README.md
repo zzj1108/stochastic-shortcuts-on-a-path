@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 475 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 476 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 441–460 篇 · 彼得森副本的全局下界**　在假想的 57 度直径二摩尔图中，设 P、H 分别为彼得森子图数和七度摩尔子图数。[第 460 篇](papers/460.md) 得到 34021P ≥ 1547070H 和 H ≤ 5852966。尚未证明 H 为正。单靠这一条下界无法达到第 440 篇的门槛。七标号排除使用第 455 篇的有限枚举。
 
@@ -698,6 +698,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 473 | [三棱柱的连通分量、极端前驱数与局部反例](papers/473.md)<br>[Prism components, extremal indegrees and local counterexamples](papers/473.md) | [中文](studies/473/ZH.pdf) · [EN](studies/473/EN.pdf) | [Lean](studies/473/Main.lean) · [ZIP](studies/473/proof.zip) | [v1](studies/473/build.log) |
 | 474 | [六圈入度的逐边守恒与彼得森局部计数](papers/474.md)<br>[Edge conservation of hexagon indegrees and local Petersen counts](papers/474.md) | [中文](studies/474/ZH.pdf) · [EN](studies/474/EN.pdf) | [Lean](studies/474/Main.lean) · [ZIP](studies/474/proof.zip) | [v1](studies/474/build.log) |
 | 475 | [二步路上的前驱分解与无前驱六圈的下界](papers/475.md)<br>[Decomposing two-step paths to bound the number of source hexagons](papers/475.md) | [中文](studies/475/ZH.pdf) · [EN](studies/475/EN.pdf) | [Lean](studies/475/Main.lean) · [ZIP](studies/475/proof.zip) | [v1](studies/475/build.log) |
+| 476 | [高入度六圈迫使多少无前驱圈与它相交](papers/476.md)<br>[How many source hexagons must meet a high-indegree hexagon?](papers/476.md) | [中文](studies/476/ZH.pdf) · [EN](studies/476/EN.pdf) | [Lean](studies/476/Main.lean) · [ZIP](studies/476/proof.zip) | [v1](studies/476/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
