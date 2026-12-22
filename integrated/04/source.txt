@@ -1,0 +1,51 @@
+#三捷径的局部相变与开通预算~A local transition and probability budgets for shortcuts
++两族最优值怎样交叉，概率分散要付出多少代价~Where two optimized families cross and what dispersion costs
+在单位区间上先布置双向免费捷径，观察哪些标签开通，再让两独立均匀点按最短路通行。平均成本为距离在单位正方形上的积分再对开通状态取期望。下文的两种优化分别固定共同概率和固定边际概率之和。~Place free bidirectional chords on the unit interval. Observe the open labels before routing between two independent uniform points. Average distance is integrated over the unit square and then averaged over states. We study two choices of constraint, a common probability and a fixed sum of marginal probabilities.
+!第一个结果是严格局部的。在两个明确给出的四维坐标盒中优化，所得成本曲线只有一次交叉。第二个结果对任意有限条捷径成立。总预算至多为一时，多开一条的平均代价至少为 1/30，基准为同样预算的互斥最优方案。~Our first result is local. Optimizing over two specified four-dimensional boxes gives exactly one crossing. Our second applies to any finite number of chords. With budget at most one, the excess over an optimal exclusive law is at least 1/30 per expected opening beyond the first.
++两种不能省略的限定~Two distinctions
+第 13–20、29–34 稿研究共端点布局、非对称竞争者及概率扰动。端点固定、在一个连接类型内重新选点、在所有布局中选点是三个不同问题。第 21–28 稿还涉及有限路径上的替换及间距限制。有限模型不允许重边，故连续模型的重合构造不能原样搬过去。~Drafts 13–20 and 29–34 study hubs, asymmetric rivals and perturbations. A fixed layout, an optimized connection type and an unrestricted optimizer give distinct questions. Drafts 21–28 also address replacements and spacing. Repeated finite edges are forbidden, so a continuum construction using copies need not transfer literally.
+第 35–42 稿改变了约束。若仅固定各条的边际开通概率，可允许相关性。若要求各条独立，就必须显式计算同时开通的代价。第 4 节用一个统一的距离下界连接两者。~Drafts 35–42 change the constraint. Prescribing marginal probabilities can leave dependence free. Requiring independence makes simultaneous openings costly. Section 4 uses one distance bound to connect these cases.
+#1　局部相变的精确对象~1   The objects being optimized
+四站点依次为 a < b < c < d。取 H=(ab,ac,ad) 和 W=(ac,ad,bd)，其中 ab 表示一条捷径。两族分别在以下中心的闭盒内优化，每个坐标允许偏差 0.00001。所有坐标均处于严格次序内。~Let a < b < c < d be four sites. Put H=(ab,ac,ad) and W=(ac,ad,bd), writing ab for a chord. Optimize each family inside the closed box about the corresponding centre below, allowing 0.00001 in each coordinate. The sites stay strictly ordered.
+|10⁶ ×|a|b|c|d
+|H|203613|712959|789916|847491
+|W|186377|251514|715192|822933
+各标签独立地以概率 p 开通。令 q=1−p，约化成本 J=(E−1/3)/p。单条开通边 xy 对步行成本的改变量为下式，其中 g=y−x。这由沿两个方向积分截断的距离节省得到，推导见第 III 卷第 5 节。~Labels open independently with probability p. Write q=1−p and J=(E−1/3)/p. A single active chord xy changes the walking cost by the following amount with g=y−x, by integrating the positive part of the saving in each direction as in III, Section 5.
+= f(x,y) = −g(1−g)/2 − g³/12 + g(x+y−1)²/2.
+H 的开通站点按顺序累加相邻对的 f。W 有一对互相穿过且无公共端点的边，必须另外计费。记 r=b−a，下式中的 f 下标用括号表示。~For H, add f over consecutive active sites. W has a crossing pair without a common end, requiring a separate term. Set r=b−a.
+= JH = f(a,b)+q f(a,c)+q² f(a,d)+p[f(b,c)+q f(b,d)+f(c,d)].
+= T = [−12a(c+d)+24a+3c²+6cd−3cr−12c−9d²+3dr+12d+9r²−6r]/12.
+= JW = q²[f(a,c)+f(a,d)+f(b,d)] + p²[f(a,b)+f(b,c)+f(c,d)]
+= + pq[2f(a,c)+2f(c,d)+rT+f(a,b)+f(b,d)].
+这是两个盒内的恒等式。下一节说明怎样对全部坐标验证它们。~These are identities on the two boxes. We next describe the check over every coordinate in each box.
+#2　在整盒上积分最短路~2   Integrating over an entire box
++定理 1　局部最优值的唯一交点~Theorem 1   A unique local crossing
+在 I=[0.163550351, 0.1635503511] 内，两盒各有唯一的内部极小点。令 r 为两者最小值相等的概率，则~Throughout I=[0.163550351, 0.1635503511] each box has a unique interior minimum. If r is the probability of equal minima, then
+= 0.163550351076339787979308972493 < r < 0.163550351076339787979308972494.
+先证多项式适用。以 0,a,b,c,d,1 为节点。先把开通边的费用置零，再按节点顺序更新全体最短路。每次取小涉及两个仿射函数。以中心值的绝对值大于各系数绝对值之和乘盒半径来判定符号，恒等零的差直接合并。~First verify the polynomials. Use nodes 0,a,b,c,d,1. Set open tolls to zero and update all-pairs distances through successive nodes. Each minimum compares affine functions. Certify a fixed sign when the absolute centre value exceeds the sum of absolute coefficients times the radius. Merge identically zero differences.
+对起终点所在的两段，枚举从两端进出的四条路线。同段还须考虑直接行走。只算 s ≤ t 再乘二。逐个仿射候选，用它不超过各竞争者的半平面裁剪矩形或三角形。~For the two trip segments enumerate the four ways to leave and enter via endpoints. Include direct travel within a segment. Integrate on s ≤ t and double. For each affine candidate, clip the rectangle or triangle by every half-plane on which it is no larger than a rival.
+若线段 U 到 V 上界函数的取值为 x,y 且异号，交点为 U+x(V−U)/(x−y)。程序逐系数检验 V−U 的每一分量与 x−y 成固定比例，故新顶点仍为参数的仿射函数。用有向三角形面积乘三顶点平均值，累加并化简。~If the clipping form takes opposite signs x,y on U,V, the intersection is U+x(V−U)/(x−y). A coefficient check proves that each coordinate of V−U is a constant multiple of x−y. The new vertex remains affine. Sum signed triangle areas times mean vertex values and expand.
+两个盒分别完成 145 与 154 个不同的严格符号检验。八种状态共用 332 与 334 项三角积分，展开后与第 1 节之差恒为零。只在中心取样不能提供上述整盒结论。~The boxes use 145 and 154 distinct strict affine tests. The eight states produce 332 and 334 triangle terms respectively. The expanded differences from Section 1 are zero. A test only at the centres would not establish this identity.
+#3　从驻点控制到交叉~3   Certifying the crossing
+对任意关于 p 至多二次的表达式 h，在区间 [l,u] 内，值在以下三个控制值的凸包中。这由以 t=(p−l)/(u−l) 展开并使用权重 (1−t)²,2t(1−t),t² 得到。~For h of degree at most two in p, its values on [l,u] belong to the convex hull of three controls. Expand with t=(p−l)/(u−l) and weights (1−t)², 2t(1−t), t².
+= h(l),      2h((l+u)/2)−[h(l)+h(u)]/2,      h(u).
+各控制多项式在坐标盒中心展开，以非恒定项绝对值之和包住误差。复现包中 boxes.py 给出精确有理数。对 J 的 Hessian，每行对角元减去其余项绝对值之和，分别大于 0.595 和 0.602。由 2|xy| ≤ x²+y²，统一强凸常数可取 2/5。~Expand each control about its box centre and bound deviations by the absolute monomial sum. The rational results in boxes.py give row diagonal margins above 0.595 and 0.602 in the two Hessians of J. By 2|xy| ≤ x²+y² both are strongly convex with modulus 2/5.
+所附两组有理试点离边界超过半个盒半径。I 上各偏导至多为 10⁻⁸ 的绝对值。强凸性与受限极小点的一阶条件把试点至极小点的距离限制为梯度范数的 5/2 倍，即至多 10⁻⁷。因此极小点在内部。~The supplied rational trials lie more than half a radius from the boundary. Each gradient coordinate is bounded in magnitude by 10⁻⁸ on I. Strong convexity and constrained first-order optimality place the minimizer within 5/2 times the gradient norm, at most 10⁻⁷. Hence it is interior.
+在定理的两个端点之间，各偏导绝对值小于 10⁻²⁰，故重新优化可节省至多 (5/4)·4·10⁻⁴⁰。左端 H 占优、右端 W 占优，试点优势均大于 10⁻³⁸。符号在优化后保持。~Between the stated endpoints all gradient components are below 10⁻²⁰ in magnitude. Reoptimization saves at most (5/4)·4·10⁻⁴⁰ by completing a square. H wins on the left and W on the right by trial margins above 10⁻³⁸. The signs survive optimization.
+在 I 上 H 对 p 的约化偏导至少 0.2981，W 至多 0.2970。冻结任意坐标后积分再分别取最小值，故两最优值之差严格递增。连续性保证唯一交点。~On I the reduced p derivative is at least 0.2981 for H and at most 0.2970 for W. Integrate with fixed sites and minimize separately. The difference of optimized values is strictly increasing. Continuity gives the unique crossing.
+#4　预算集中与独立开通~4   Concentration of a probability budget
++定理 2　与捷径条数无关的下界~Theorem 2   A bound independent of the number of chords
+令 N 为开通条数，s=EN ≤ 1。单边最大节省记为 G，由第 1 节居中并对 g 求导可得。令 D 为总成本超过单边预算基准的部分。任意相关结构均有~Let N count openings, with s=EN ≤ 1. Centre the chord in Section 1 and differentiate in g to obtain the largest single saving G. Let D denote excess over the one-chord budget baseline. For arbitrary dependence,
+= τ=2−√2,    G=τ(1−τ)/2+τ³/12,    D=E−(1/3−sG) ≥ E[(N−1)₊]/30.
+固定开通集合。零条、一条时显然。三条以上只需成本非负，因为 3G−2/30 > 1/3 且 G > 1/30。剩下是两条。令 h(x) 是 x 至多四个端点的最近距离。路线若不直走，至少付出 h(x)+h(y)。~Fix the state. Zero and one opening are immediate. For three or more, nonnegativity suffices since 3G−2/30 > 1/3 and G > 1/30. With two openings let h(x) be distance to the nearest of at most four ends. Every trip using a chord costs at least h(x)+h(y).
+h 的分布函数在 t 处至多为 8t，故 h 随机支配 [0,1/8] 上的均匀变量。两个独立副本之和不超过 t 的概率至多为 32t²，由第一象限三角形面积即得。直走不超过 t 的概率是 2t−t²。用并集界并积分生存概率得~The distribution function of h is bounded by 8t, so h stochastically dominates a uniform variable on [0,1/8]. For two independent copies the probability of a sum at most t is at most 32t² by a triangle area bound. Direct walking has probability 2t−t². A union bound and integration of the survival function give
+= E[d | N=2, S] ≥ [t−t²−31t³/3] at t=7/50 > 1/3−2G+1/30.
+所以最优联合律必须互斥，每条正概率边还必须处于单边唯一极小点。这两条条件同时可行。独立时令 Q 为所有边际概率两两乘积之和。逐整数检验 (N−1)₊ ≥ C(N,2)−C(N,3)，而三次乘积和至多为 sQ/3，故 D ≥ Q/45。~Thus the optimal law is exclusive and every positive-rate chord must occupy the unique single optimum. This is feasible. For independence let Q sum the pair products of marginal probabilities. For integer N, (N−1)₊ ≥ C(N,2)−C(N,3). Triple products sum to at most sQ/3, so D ≥ Q/45.
+#5　可移用的结论与边界~5   Stability and scope
++推论　同时控制位置与分散~Corollary   Positions and dispersion together
+对独立开通，令 ρᵢ 为第 i 条边至单边最优位置的两端绝对位移之和，R=Σpᵢρᵢ²。第 III 卷引理 3 给出单开损失在 ρᵢ²/8 与 ρᵢ² 之间。又有 ρᵢ ≤ 1，每个标签开通但并非唯一开通的概率至多 pᵢ(s−pᵢ)，故~Under independence let ρᵢ be the sum of endpoint displacements from the optimal single chord and put R=Σpᵢρᵢ². Lemma 3 of III bounds the single-state loss between ρᵢ²/8 and ρᵢ². Since ρᵢ ≤ 1 and label i opens with others with probability at most pᵢ(s−pᵢ),
+= R ≤ 8D+2Q,       (R+Q)/143 ≤ D ≤ R+2Q/3.
+下界代入 Q ≤ 45D。上界对多开状态放弃所有节省，损失至多 NG ≤ N/3，再用 N ≤ 2C(N,2)。所以即使标签数变化，趋近最优也等价于两项同时趋零。~The lower bound uses Q ≤ 45D. For the upper bound discard all savings on multiple openings. The loss is at most NG ≤ N/3 and N ≤ 2C(N,2) on these states. Near optimality is therefore equivalent to both terms tending to zero even for varying label counts.
++审查范围~Verification boundary
+原稿 31 的完整形式化包缺 67 个新增模块。这里重新建立了两个盒内的路线积分、极小点定位和唯一交叉，未排除两盒以外的布局。原稿的全局称谓和最优解总数均不随定理 1 推出。第 32–34 稿的异质概率结论也需其各自的全局定位。~The archive of draft 31 lacks 67 new modules. We recover the route integrals, localization and crossing within the two boxes. We do not exclude other layouts. Neither a global transition nor a count of all optimizers follows. The heterogeneous claims of drafts 32–34 need their own localization.
+Endpoint.lean 核验缩放试点差及带误差比较。envelope.py 与 boxes.py 核验分区和有理区间。第 4 节与本节为书面证明。第 40、41 稿的有限路径有单位边费，本卷的免费通行证明不能直接给出其规模门槛。~Endpoint.lean checks scaled trial differences and a comparison with errors. The scripts envelope.py and boxes.py check the partitions and rational intervals. Sections 4 and 5 are written proofs. The finite thresholds in drafts 40–41 involve unit tolls and do not follow directly from this free-chord proof.
