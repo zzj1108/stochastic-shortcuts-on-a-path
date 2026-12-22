@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study489.gram' does not depend on any axioms
+'Study489.rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study489.transform' does not depend on any axioms
