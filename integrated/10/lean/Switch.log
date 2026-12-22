@@ -1,0 +1,2 @@
+'Gauge.preserve' depends on axioms: [propext]
+'Gauge.solve' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,3 @@
+'Study381.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study381.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study381.budgets' depends on axioms: [propext, Classical.choice, Quot.sound]
