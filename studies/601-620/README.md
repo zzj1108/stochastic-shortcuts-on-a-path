@@ -68,3 +68,13 @@ Inequivalent colourings have total monochromatic count at most 1026. If each cou
 
 [中文 PDF](../606/ZH.pdf) · [English PDF](../606/EN.pdf) · [Lean](../606/P606.lean) · [Log](../606/build.log) · [复现包 · Reproduce](../606/proof.zip)
 
+## [607　两种着色的四格交换与共同颜色类](../../papers/607.md)
+
+**Four-cell exchanges and shared colour classes**
+
+只要共有一个完整颜色类且 M+M′≥1021，两份着色就由唯一的颜色置换相互确定。恰有两行分裂时，按交换宽度从一到五，两侧总损失至少为 80、136、168、176、190。
+
+One shared class and M+M′≥1021 force a unique relabelling. With precisely two split rows, the total losses for exchange widths one through five are at least 80, 136, 168, 176 and 190, respectively.
+
+[中文 PDF](../607/ZH.pdf) · [English PDF](../607/EN.pdf) · [Lean](../607/P607.lean) · [Log](../607/build.log) · [复现包 · Reproduce](../607/proof.zip)
+
