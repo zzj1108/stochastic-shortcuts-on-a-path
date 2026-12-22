@@ -1,0 +1,7 @@
+'Rectangle.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangle.filler' depends on axioms: [propext, Quot.sound]
+'Rectangle.counts' does not depend on any axioms
+'Rectangle.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangle.gap' depends on axioms: [propext, Quot.sound]
+'Rectangle.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangle.internal' depends on axioms: [propext, Quot.sound]

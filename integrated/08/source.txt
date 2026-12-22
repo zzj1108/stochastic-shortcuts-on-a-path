@@ -1,0 +1,36 @@
+#四百点设计的平面缺数与投影~Plane defects and projections in designs on 400 points
++闭合平面从 400 跳到 302 的原因~Why the plane count jumps from 400 to 302
+只给定 400 个点和一族八点线，每对异点恰在一条线上。称对连线封闭的 57 点集为平面，记其总数为 P。本卷不要求在 2850 条线上赋予外部邻接关系。~Take 400 points with eight-point lines covering every pair exactly once. A plane is a 57-subset closed under joins. Let P count all planes. No exterior adjacency on the 2850 lines is assumed.
+!定理　P=400 或 P≤302。这两个端点在点线设计中均可实现。构造只给出关联结构，能否再配上摩尔图所需的外部邻接是另一问题。~Theorem. Either P=400 or P≤302. Both endpoints occur for incidence designs. Whether an appropriate Moore exterior can be added is a separate question.
++缺数的定义~Defects
+每点过 57 线。每平面内部有 57 条线，每点过八条内线，两内线必交。非内线恰交平面一次，因为 57·49 次关联正好覆盖其余各线。~Each point lies on 57 lines. Each plane has 57 internal lines, eight at each of its points, and two internal lines always meet. Every other line meets the plane once since 57·49 incidences cover precisely the remaining lines.
+两不同平面若共享 t 条线，在第二平面内数交点与线的关联得交集大小的八倍为 57+7t。因此 t≥1。一条线和线外一点已通过八条连线生成整个平面，所以交集恰为一条线。~For two different planes sharing t lines, incidence counting in the second gives eight times the intersection size equal to 57+7t. Thus t≥1. A line and one further point generate the entire plane by eight joins. The intersection is precisely a line.
+令 e(x) 为 57 减去过点平面数，d(i) 为 8 减去含线平面数，L=400−P。~Let e(x) be 57 minus the number of planes on x, d(i) eight minus the number on line i, and L=400−P.
+#1　点与线的基本缺数~1   Point and line counts
+过一点的每张平面占去 57 个方向中的 28 对，且不同平面不能重复使用方向对。因此每点最多在 57 张平面中。过同一线的平面在线外各占 49 个互不重叠的点，故最多八张。~A plane on a point uses 28 pairs among its 57 directions. No two such planes can reuse a pair. Thus at most 57 planes contain a point. Planes through a line occupy disjoint groups of 49 points off it, so at most eight contain a line.
+若某线有七张平面，余下 49 点与该线也构成一张。取任意余点，连向线上八点，另外 48 个点不能落入已有平面，否则由封闭性该余点也在其中。八线因此穷尽余点，对每一余点都成立。故 d 不能为一。~If a line supports seven planes, the residual 49 points and that line give another. Join any residual point to all eight points on the line. The 48 further points avoid the seven planes by closure and exhaust the other residual points. This works at every residual point. Thus d cannot equal one.
++两阶矩与线和~Two moments and a line sum
+记 r=57−e。按点计平面和有序不同平面对，再对固定线逐平面求交，得~Write r=57−e. Count planes and ordered distinct plane pairs at each point, then intersect all planes with a fixed line.
+= Σ r = 57P ,     Σ r² = 57P + 8P(P−1)
+= Σ e = 57L ,     Σ e² = 8L² + 49L
+= Σ (e(x) : x ∈ i) = L + 7d(i) .
+最后一式中，每张平面先贡献一点，含线者再贡献七点。这些矩等式还允许接近 400 的数值，需要一个逐点间隙。~In the last count each plane contributes one and each containing plane seven more. The moments still allow counts close to 400. A local gap is needed.
+#2　从一点投影~2   Projection from a point
+只需考虑 P>57。对一点 x 取避开它的平面 R。过 x 的 57 条线按与 R 的交点编号，称为方向。过 x 的每张平面在 R 上确定不同的线，其余 e 条称为缺线。方向 y 上的缺线数正是对应射线的 d 值。~Suppose P>57. For x choose a plane R missing x. Label the 57 lines through x by their intersections with R, called directions. Planes on x cut out distinct lines in R. The remaining e lines are missing. The missing degree at y equals the defect d of its ray.
+若 e>0，必有一条不过 x 的线投影成不共线的八点集 D。否则，任取 R 上一条线，八条相应射线的并对连线封闭。异射线的两点所连的线会投影到指定线上，同射线更显然。这样每条线都对应一张过 x 的平面，矛盾。~If e>0 some line missing x projects to eight noncollinear points D. Otherwise the union of rays over any line of R would be closed. Joins across rays would project onto that prescribed line and joins within one ray stay there. This would realize every line by a plane on x.
+D 的每条割线必缺，否则相应平面包含原像线的两点，因而包含整条原像线，与投影不共线矛盾。对任一缺线 M，线上各点 d≥2，因为 d≠1。其余缺线各交它一次，故~Every secant of D must be missing. Otherwise its plane contains two preimage points, hence their line, contradicting noncollinearity. On any missing line M all degrees d are at least two. Every other missing line meets it once, whence
+= Σ (d(y) − 2 : y ∈ M) = e − 9 .
+以下找一条余量至少为五的缺线。~We seek a missing line with surplus at least five.
+#3　局部间隙推出全局间隙~3   From a local to a global gap
+设 B 是含 D 点最多的线，m 为所含点数。D 中每点至少在向上取整的 7/(m−1) 条缺线上。B 外的 D 点还至少有 m 条缺线。~Let B be a line containing the most points of D, say m. Each point of D meets at least the ceiling of 7/(m−1) missing lines. A point of D off B meets at least m.
+当 m=2 或 3 时，B 的余量至少为 10 或 6。m=7 时，唯一外点贡献至少 5。若 4≤m≤6，连两个外点。交 B 处若不在 D，两点各有至少 m+1 条缺线。若在 D，两点各有至少 m 条，且 m=4 时交点还贡献至少一。所有情形都有 e≥14。~For m=2 or 3 the surplus on B is at least 10 or 6. For m=7 the outside point contributes five. For 4≤m≤6 join two outside points. If the intersection with B lies outside D, each has at least m+1 missing lines. Otherwise each has at least m and, for m=4, the intersection adds at least one. Thus every positive e is at least 14.
+假设 1≤L≤97。由 Σe=57L<400·14 存在 e=0 的点，其每条射线 d=0。该射线其余七点的缺数和为 L<98，故至多六点有正缺数。全局正缺点至多 342 个。~Suppose 1≤L≤97. Since Σe=57L<400·14, some point has e=0 and each ray there has d=0. The seven other defects on a ray sum to L<98, so at most six are positive. At most 342 points have positive defect.
+= 14·57L ≤ 8L²+49L
+= 32·57L ≤ 8L²+49L + 256·342
+前式由 e²≥14e 给出，迫使 L≥94。后式由正缺点上 (e−16)²≥0 给出，在 94 至 97 均不成立。~The first inequality follows from e²≥14e and forces L≥94. The second uses (e−16)²≥0 at positive points. It fails at every integer from 94 to 97.
+#4　达到 302 的构造~4   Attaining 302
+在七元域三维仿射空间中，每条仿射线添上方向点，再给 57 个方向点配上射影平面。无穷远平面和每个二维方向的七个平移给出 1+57·7=400 张平面。~Complete each line of affine three-space over the field of seven elements by its direction. Give the 57 directions the lines of their projective plane. The plane at infinity and seven translates for each two-dimensional direction yield 1+57·7=400 planes.
+只在无穷远线表中对换两点。有限线所附的方向点不动，每对点仍有唯一连线。只过其中一点的 14 条旧线消失。每条改变的线仍保留七点，因而不可能变为另一条旧线。~Transpose two points only in the line list at infinity. Keep the direction attached to each affine line. Every pair still has one join. Fourteen old lines through just one of the two points disappear. Each changed line retains seven points and cannot equal another old line.
+任一其他平面与无穷远平面交于一线，故有 49 个仿射点。将其中一点移到原点，连线封闭性给出数乘封闭性，由中点再乘二得到加法。因此它是二维仿射子空间，所需方向线必须在新旧两表中共有。反之每条共有线仍给七张平面。~Every other plane has 49 affine points. Translate one to zero. Closure under affine joins gives scalar closure and taking midpoints then doubling gives addition. Hence this is an affine two-flat whose direction line occurs in both lists. Each common line conversely gives seven planes.
+= P = 1 + 7(57−14) = 302 .
+第 254–300 稿加入不交线可共同扩为划分等约束。149 界依赖额外分类和有限搜索，本卷未用它。Source253 核验局部与总体计数，Source300 核验矩形归约的若干步骤。投影几何与构造为书面证明。~Drafts 254–300 add conditions including extending disjoint lines to a common partition. The 149 bound requires further classification and search and is unused. Source253 checks local and global counts, Source300 parts of the rectangle reduction. Projection geometry and construction are written proofs.
