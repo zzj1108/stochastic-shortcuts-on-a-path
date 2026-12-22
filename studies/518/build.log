@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study518.tree' depends on axioms: [propext, Quot.sound]
+'Study518.linear' depends on axioms: [propext, Quot.sound]
+'Study518.at350' does not depend on any axioms
+'Study518.kernel' depends on axioms: [propext, Quot.sound]
