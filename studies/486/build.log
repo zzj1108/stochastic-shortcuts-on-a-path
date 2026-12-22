@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study486.normGap' depends on axioms: [propext, Quot.sound]
+'Study486.strictGap' does not depend on any axioms
+'Study486.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study486.correction' depends on axioms: [propext, Quot.sound]
