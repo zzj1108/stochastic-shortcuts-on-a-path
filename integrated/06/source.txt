@@ -1,0 +1,35 @@
+#紧交换、平面与两种中心补全~Tight exchanges, planes and two centre completions
++400 点独立集能怎样替换~How a 400-point coclique can be replaced
+设 G 满足第 V 卷的摩尔图条件。对每个 400 点独立集 S，取外点的八邻域为线。每对点恰在一线上，每点过 57 条线。称对连线封闭的 57 点子集为平面。~Let G satisfy the Moore hypotheses of volume V. For any 400-point coclique S use the eight neighbours of each exterior vertex in S as a line. Each pair lies on exactly one line and each point on 57 lines. A plane is a 57-subset closed under joining pairs.
+!两集不同时，替换规模只能是 57 或至少 100。恰换 57 点的选择与平面一一对应。固定外部图后，中心若能以不同方式补回，则所有 400 个点束都必须一起被平面替换。~Two distinct cocliques differ by replacing 57 or at least 100 points. Exchanges of size 57 correspond bijectively to planes. If the same exterior admits a different centre completion, all 400 point pencils must be replaced by planes together.
++三个数的含义~Three different counts
+400 是单个独立集的点数。57 是一次紧交换的替换数。401 指把独立集作为顶点、紧交换作为边时，某个连通分量可能含有的顶点数。排除 401 点独立集并不排除这样的分量。~400 is the size of one coclique. A tight exchange replaces 57 points. A component of size 401 would count cocliques joined by such exchanges. The exclusion of a single 401-point coclique has no such implication for components.
+下文直接证明交集间隙和双重补全判据。关于整个交换分量的形状，另在末节列出尚需核验的证明依赖。~We prove the intersection gap and the double-completion criterion directly. The final section separates the remaining dependencies for whole components.
+#1　交集间隙~1   The intersection gap
+记 D=S∖T，E=T∖S，m=|D|=|E|，U 为两集之外的点。令 y 记录每点在 E 中的邻点数。由第 V 卷的取等条件，y 在 D 上为 8，在 T 上为零。对独立集 E 使用矩公式，减去已知各项。~Set D=S∖T, E=T∖S and m=|D|=|E|. Write U for the complement of their union. Let y count neighbours in E. By equality in volume V, y is eight on D and zero on T. Subtract these contributions from the moments of the coclique E.
+= |U| = 2850 − m ,      Σᵤ y = 49m ,      Σᵤ y² = m² − 8m
+= Σᵤ y(y−1) = m(m−57)
+= Σᵤ (y−1)(y−2) = (m−57)(m−100)
+整数与相邻整数的乘积非负。由第一式，m>0 时 m≥57。由第二式，严格大于 57 时 m≥100。换成交集即为 343 或至多 300。~Products of consecutive integers are nonnegative. The first inequality forces m≥57 for m positive. The second forces m≥100 once m exceeds 57. Intersections therefore have size 343 or at most 300.
++紧交换的外部~Outside a tight exchange
+若 m=57，两式之和为两倍 Σᵤ(y−1)²，每个外点都恰连 E 一次。交换 S 与 T 得相同的 D 结论。这比平均次数为一更强。~At m=57 adding both equalities gives twice the sum of (y−1)² on U. Every vertex there has exactly one neighbour in E. Interchanging S and T gives the same conclusion for D, stronger than just an average of one.
+Exchange.gap 在 Lean 中以两组独立集和图的逐项公理为输入，直接得出间隙。无需输入交集的两个矩等式。~Exchange.gap takes the two cocliques and entrywise graph axioms in Lean. Neither of the two moment equalities for their difference is needed as input.
+#2　何时存在紧交换~2   When a tight exchange exists
+m=57 时，E 的每条线含于 D，因为其对应顶点不接触 S 与 T 的交集。不同线不会重复覆盖点对。下式表明 D 的每对点都已覆盖，因此 D 是平面。~At m=57 every line from E lies in D, since its vertex misses the intersection of S and T. Different lines cannot repeat a pair. The count below covers every pair in D, making D a plane.
+= 57 · (8 · 7 / 2) = 57 · 56 / 2
+反过来，平面中每点经过 56/7=8 条内线，共有 57 条。固定其中一条，其八点各引出七条别的内线，恰好穷尽其余 56 条。因此任意两条内线相交于一点。~Conversely a plane has eight internal lines at each point and 57 in all. For a fixed internal line the seven other lines at each of its eight points exhaust the remaining 56. Thus every two internal lines intersect once.
+对应的 57 个外点两两已有共同邻点，故不能相邻，且不接触 S∖D。删 D 加入这些外点得到所需的 T。所有内线都已使用，因而每个 D 只给出一个 T。~The 57 corresponding exterior vertices share a neighbour pairwise. They cannot be adjacent and they all miss S∖D. Replacing D with these vertices produces T. All internal lines were used, so the replacement is unique for each D.
++未消耗的外点~Remaining exterior vertices
+每条非内线至多交平面一次，而平面点与非内线的关联数等于 57·49=2793，恰为非内线总数。故每条非内线都与平面相交。这是双重补全中最重要的逐项计数。~Every noninternal line meets the plane at most once. Incidences with such lines count 57·49=2793, their full number. Each therefore meets the plane. This pointwise fact drives double completion.
+#3　第二组行只能来自平面~3   Classifying a second set of rows
+固定 2850 个外点及其相互邻接 A。原中心关联矩阵为 B，与另一种独立中心的关联矩阵 C 同为 400 行。对两个补全分别在外部展开摩尔方程，得到~Fix the exterior adjacency A on 2850 vertices. Write B and C for the 400-row incidence matrices of the original and an alternative independent centre. Applying the exterior block equation to both yields
+= CᵀC = BᵀB = 56I + J − A² − A .
+C 的每一行选出 57 条两两相交的旧线。若共点，就是完整点束。否则对其并中的任一点，选一条不经过它的族内线，故至多八条族内线过该点。固定任一族内线，其八点须分担其余 56 条，每点都达到八条。~Each row of C selects 57 pairwise intersecting old lines. If concurrent, they form a full pencil. Otherwise for any point in their union there is a selected line missing it, bounding its multiplicity by eight. Along each selected line its eight points must account for the other 56 lines, forcing multiplicity eight everywhere.
+因而并集大小为 57·8/8=57，按第 2 节的点对计数构成平面。两个新行只共享一列，故选入的平面不能经过保留的点束中心，否则会共享八列。~The union has size 57·8/8=57 and is a plane by the pair count of §2. Two rows of C share one column, so a selected plane cannot contain a retained pencil centre. They would share eight columns.
+设消失的点束有 r 个，恰由 r 张平面替代。过一点的平面最多 57 张，因为 57 个方向中的任意一对至多同属一张平面，每张占 28 对。r 张平面有 57r 个点关联，故每个消失点恰在 57 张中。~Let r missing pencils be replaced by r planes. At most 57 planes pass through any point, since each uses 28 distinct pairs of its 57 directions. All 57r incidences are on missing points, forcing equality at each of them.
+#4　为何必须全部替换~4   Why the replacement is global
+若 r>0，取一个消失点。过它的每个方向都与其余 56 个方向逐一同处某张选入的平面，故该方向上的整条线都由消失点组成。所有点都与该点共线，于是 r=400。~If r>0 take a missing point. Every direction through it pairs with each of the other 56 directions in a selected plane. Its whole line consists of missing points. Every point is joined to this point, so r=400.
+反过来，若有 400 张平面，则每点达到 57 张的上界，每条线在八张内。取各平面的内线示性行形成 C。两条相交线决定唯一平面，两条不交线不在同一平面，故 CᵀC=BᵀB。~Conversely, 400 planes saturate the bound of 57 at every point and give eight planes per line. Use the internal line indicators as C. Each intersecting line pair determines one plane and disjoint lines share none, so CᵀC=BᵀB.
+任两平面交于一线，详见第 VIII 卷。于是 CCᵀ=56I+J。由第 1 节的外点结论和内线的独立性，C(A+I)=J。三个分块方程一起验证补全。每张平面的行均非点束，故按中心重编号也不能还原 B。~Two planes meet in a line as shown in volume VIII, so CCᵀ=56I+J. The exterior conclusion of §1 and independence of the internal lines give C(A+I)=J. All three blocks verify the completion. No plane row is a pencil, even after centre relabelling.
++分量问题的边界~Boundary for components
+第 73–120 稿研究交换森林和坐标条件，第 121–160 稿推向 401 星形与 399 上界的二择一。本文没有重证整棵树的界。这里从第 161–180 稿抽出的等价结论是某中心有 400 个紧邻，当且仅当其固定外部有第二种补全。~Drafts 73–120 study forests and coordinate conditions. Drafts 121–160 pursue a dichotomy between a 401-star and a bound of 399. We do not reprove the whole-tree bound. The equivalence recovered from 161–180 concerns a centre with 400 tight neighbours precisely when its fixed exterior has a second completion.

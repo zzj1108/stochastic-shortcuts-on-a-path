@@ -1,0 +1,3 @@
+'Exchange.same' depends on axioms: [propext, Quot.sound]
+'Exchange.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
