@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study501.loss' depends on axioms: [propext, Quot.sound]
+'Study501.entry' depends on axioms: [propext, Quot.sound]
+'Study501.cancel' depends on axioms: [propext, Quot.sound]
+'Study501.constants' does not depend on any axioms

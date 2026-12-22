@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 500 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 501 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 481–500 篇 · 非边格点图的谱补全与彼得森计数**　[第 492 篇](papers/492.md) 将 57 度直径二摩尔图的存在性化为一个等价条件。寻找 3080 点 54 正则简单图，使常量正交补上的每个邻接特征值 t 都满足 40(t²+t) ≤ 2241。尚未找到或排除这样的图。[第 494 篇](papers/494.md)和[第 495 篇](papers/495.md) 排除了第 446 篇的两张局部零副本表。[第 500 篇](papers/500.md) 证明，若同时有非边分别属于零个和 1540 个彼得森副本，则至少有 9574 条非边的副本数严格介于两者之间。尚未排除全空情形。
 
@@ -735,6 +735,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 498 | [仅用删两点后的六次迹检测彼得森副本](papers/498.md)<br>[Detecting Petersen copies by a sixth trace after deleting two cells](papers/498.md) | [中文](studies/498/ZH.pdf) · [EN](studies/498/EN.pdf) | [Lean](studies/498/Main.lean) · [ZIP](studies/498/proof.zip) | [v1](studies/498/build.log) |
 | 499 | [删两点后的谱半径只有六、七或八种](papers/499.md)<br>[Exactly six, seven or eight spectral radii after deleting pairs](papers/499.md) | [中文](studies/499/ZH.pdf) · [EN](studies/499/EN.pdf) | [Lean](studies/499/Main.lean) · [ZIP](studies/499/proof.zip) | [v1](studies/499/build.log) |
 | 500 | [局部谱半径的三种状态与全图的 9574 对下界](papers/500.md)<br>[Three local spectral states and a global lower bound of 9574 mixed pairs](papers/500.md) | [中文](studies/500/ZH.pdf) · [EN](studies/500/EN.pdf) | [Lean](studies/500/Main.lean) · [ZIP](studies/500/proof.zip) | [v1](studies/500/build.log) |
+| 501 | [用两行的负量抵消把短圈排除界推至 56.75](papers/501.md)<br>[Canceling two row deficits excludes short cycles up to 56.75](papers/501.md) | [中文](studies/501/ZH.pdf) · [EN](studies/501/EN.pdf) | [Lean](studies/501/Main.lean) · [ZIP](studies/501/proof.zip) | [v1](studies/501/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
