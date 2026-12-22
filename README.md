@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 528 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 529 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 501–520 篇 · 整数矩阵与摩尔图的谱补全**　令 η 为常量向量的正交补上各特征值 t 的 t²+t 最大值。[第 506 篇](papers/506.md) 将 3080 点 54 正则简单图的补全门槛放宽到 η≤56.21。[第 515 篇](papers/515.md) 对 3192 点 56 正则简单图给出带根补全的等价条件 η≤57。[第 520 篇](papers/520.md) 进一步允许任意 3192 阶、零对角、行和 56 的对称整数矩阵，只要 η≤57+1/226，就必为简单图邻接矩阵且能唯一补全到带根的 57 度直径二摩尔图。尚未找到或排除满足条件的矩阵，彼得森子图数的全局正下界仍未解决。
 
@@ -769,6 +769,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 526 | [任意方阵宽度的谱移位与两个负坐标](papers/526.md)<br>[A spectral shift for every grid width and two negative coordinates](papers/526.md) | [中文](studies/526/ZH.pdf) · [EN](studies/526/EN.pdf) | [Lean](studies/526/Main.lean) · [ZIP](studies/526/proof.zip) | [v1](studies/526/build.log) |
 | 527 | [所有宽度至少五的带边补全定理](papers/527.md)<br>[Marked-edge completion for every width at least five](papers/527.md) | [中文](studies/527/ZH.pdf) · [EN](studies/527/EN.pdf) | [Lean](studies/527/Main.lean) · [ZIP](studies/527/proof.zip) | [v1](studies/527/build.log) |
 | 528 | [从摩尔度数限制到整数矩阵的严格谱下界](papers/528.md)<br>[Strict bounds for integral matrices from the Moore degree restriction](papers/528.md) | [中文](studies/528/ZH.pdf) · [EN](studies/528/EN.pdf) | [Lean](studies/528/Main.lean) · [ZIP](studies/528/proof.zip) | [v1](studies/528/build.log) |
+| 529 | [删去五圈及邻域后留下的五重关联结构](papers/529.md)<br>[Five incidences per point after deleting a pentagon and its neighbors](papers/529.md) | [中文](studies/529/ZH.pdf) · [EN](studies/529/EN.pdf) | [Lean](studies/529/Main.lean) · [ZIP](studies/529/proof.zip) | [v1](studies/529/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
