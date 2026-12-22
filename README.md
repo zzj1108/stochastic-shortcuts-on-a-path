@@ -6,9 +6,13 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
+**[第 581–600 篇 · 五圈着色的门槛与唯一性](studies/README.md)**　[第 581 篇](papers/581.md) 证明模五支撑下界 90。[第 593 篇](papers/593.md) 在整合卷 XIII 的平衡保色假设下证明单色远点数至多为 535 或恰为 550。[第 600 篇](papers/600.md) 证明在相同边缘、各自达到 536 且单色点集对称差小于 90 时，着色只相差颜色重命名。以上均为条件性结论，未判定 57 度摩尔图存在性。
+
+**[Studies 581–600 · Threshold and rigidity](studies/README.md)**　With the balanced, colour-preserving rim assumptions of volume XIII, 536 monochromatic far vertices force 550. For the same rim and both counts at least 536, a symmetric difference below 90 forces agreement up to relabelling. [Lean archive](studies/581-600/replay.zip) · [85 theorem checks](studies/581-600/Audit.log) · [561–580 in volume XIII](integrated/13/README.md)
+
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 560 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? The first 560 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 541–560 篇 · 五圈的仿射投影与彼得森计数**　[第 549 篇](papers/549.md) 证明，同一五圈的远点表若同时有模五与模十一的仿射投影，则该圈饱和，且表可按模 55 线性化。[第 550 篇](papers/550.md) 排除 3024 组归一化方向中的 2940 组。[第 560 篇](papers/560.md) 在双投影假设下得到全图彼得森副本数 605 ≤ P ≤ 266249981，按活跃位置数还有更细的界。双投影的存在尚未证明。
 
