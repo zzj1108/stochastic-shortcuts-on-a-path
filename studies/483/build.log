@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study483.test' does not depend on any axioms
+'Study483.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study483.matching' depends on axioms: [propext, Quot.sound]
+'Study483.factors' does not depend on any axioms

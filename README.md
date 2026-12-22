@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 482 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 483 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 461–480 篇 · 从非边匹配到彼得森子图计数**　在假想的 57 度直径二摩尔图中，设 P 为彼得森副本数。[第 468 篇](papers/468.md) 推导诱导匹配图的完整谱。[第 474 篇](papers/474.md) 给出六圈的逐边守恒式。[第 477 篇](papers/477.md) 和 [第 480 篇](papers/480.md) 证明，若 P 为零，必须能放入至少 24 个点不交的指定十二点构型，且五个不同六圈组成的有序后继链数加上四周期数的四倍恰为 2662660000。尚未排除这种情形。Lean 覆盖范围见卷内说明。
 
@@ -711,6 +711,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 480 | [五个不同六圈的连续后继与彼得森数的四重下界](papers/480.md)<br>[Chains of five distinct hexagons and four lower bounds on the Petersen count](papers/480.md) | [中文](studies/480/ZH.pdf) · [EN](studies/480/EN.pdf) | [Lean](studies/480/Main.lean) · [ZIP](studies/480/proof.zip) | [v1](studies/480/build.log) |
 | 481 | [一条非边上的三千零八十点重建定理](papers/481.md)<br>[Reconstruction from 3080 cells at one nonedge](papers/481.md) | [中文](studies/481/ZH.pdf) · [EN](studies/481/EN.pdf) | [Lean](studies/481/Main.lean) · [ZIP](studies/481/proof.zip) | [v1](studies/481/build.log) |
 | 482 | [由共同邻点的缺口恢复三类直线](papers/482.md)<br>[Recovering three line systems from missing common neighbors](papers/482.md) | [中文](studies/482/ZH.pdf) · [EN](studies/482/EN.pdf) | [Lean](studies/482/Main.lean) · [ZIP](studies/482/proof.zip) | [v1](studies/482/build.log) |
+| 483 | [缺口图的长线分解与一因子分解](papers/483.md)<br>[Long lines in the gap graph and a forced one-factorization](papers/483.md) | [中文](studies/483/ZH.pdf) · [EN](studies/483/EN.pdf) | [Lean](studies/483/Main.lean) · [ZIP](studies/483/proof.zip) | [v1](studies/483/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
