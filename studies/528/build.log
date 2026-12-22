@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study528.widths' depends on axioms: [propext, Quot.sound]
+'Study528.rad' depends on axioms: [propext, Quot.sound]
+'Study528.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
