@@ -11,6 +11,7 @@ Each paper consolidates related results and has its own bilingual manuscripts, v
 | 卷 | 论文 · Paper | 原稿 | PDF | 复现 |
 |---|---|---|---|---|
 | I | [两条随机捷径的首次布局转变](01/README.md) <br> The first transition for two random shortcuts | 1–3 | [中文](01/ZH.pdf) · [EN](01/EN.pdf) | [Lean](01/lean/) · [ZIP](01/reproduce.zip) |
+| II | [三条随机捷径的全局回归](02/README.md) <br> Global re-entry with three random shortcuts | 4–8 | [中文](02/ZH.pdf) · [EN](02/EN.pdf) | [Lean](02/lean/) · [ZIP](02/reproduce.zip) |
 
 各卷首页分别说明书面证明、独立计算和 Lean 检查的边界。原工程的历史日志与本轮重编记录分列。以上论文未经同行评审。
 

@@ -1,0 +1,5 @@
+'ReturnAudit.sound' depends on axioms: [propext, Quot.sound]
+'ReturnAudit.transfer' depends on axioms: [propext, Quot.sound]
+'ReturnAudit.concrete18' depends on axioms: [propext, Quot.sound]
+'ReturnAudit.concrete26' depends on axioms: [propext, Quot.sound]
+'ReturnAudit.concrete40' depends on axioms: [propext, Quot.sound]

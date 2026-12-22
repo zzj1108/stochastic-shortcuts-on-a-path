@@ -1,0 +1,12 @@
+'ReturnAudit.Graph.actual' depends on axioms: [propext, Quot.sound]
+'ReturnAudit.Graph.state_weights' depends on axioms: [propext]
+'ReturnAudit.Graph.liftReturn' does not depend on any axioms
+'ReturnAudit.Graph.A18' depends on axioms: [propext]
+'ReturnAudit.Graph.B18' depends on axioms: [propext]
+'ReturnAudit.Graph.reentry18' depends on axioms: [propext, Quot.sound]
+'ReturnAudit.Graph.A26' depends on axioms: [propext]
+'ReturnAudit.Graph.B26' depends on axioms: [propext]
+'ReturnAudit.Graph.reentry26' depends on axioms: [propext, Quot.sound]
+'ReturnAudit.Graph.A40' depends on axioms: [propext]
+'ReturnAudit.Graph.B40' depends on axioms: [propext]
+'ReturnAudit.Graph.reentry40' depends on axioms: [propext, Quot.sound]

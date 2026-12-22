@@ -1,0 +1,151 @@
+#三条随机捷径的全局回归~Global re-entry with three random shortcuts
++有限相图、切换上界与放大后的永久失优~Phase diagrams, switch bounds and loss of optimality under scaling
+@triple
+!在可靠路径上预设三条随机开通的单位捷径。一个最优布局被超过之后，还能重新成为全局最优吗？我们确定首次出现这一现象所需的顶点数，给出三组完整相图，并证明两种自然的放大方法为何失效。~Three unit shortcuts are independently available on a reliable path. Can a layout lose global optimality and regain it later? We determine the minimum order, give three complete phase diagrams and prove obstructions to two natural ways of scaling the examples.
++主要结论~Principal results
+最小规模为 18。按概率递增，18、26、40 个顶点的路径分别有 8、14、21 个最优开区间，各恰有一个收益组合回归一次。18 点的回归持续到概率趋近 1，另两例随后永久失优。~The minimum order is 18. The paths of orders 18, 26 and 40 have respectively 8, 14 and 21 open phases, each with precisely one returning profile and a single return. At order 18 the return lasts up to probability one. The other two returning profiles lose again permanently.
+把前两例沿 n=8k+2 放大，两指定布局对每个 k≥2 都发生两次相互反超。自 k=4 起，原布局一旦输给移动后的布局，便不再可能全局最优。~Scaling the first two examples along n=8k+2 yields two pairwise crossings for every k≥2. From k=4 on, once the original layout loses to the shifted layout, it cannot regain global optimality.
+=  18     2/3 < p < 6/7                            40     9/11 < p < 5/6
+这两个开区间正是移动方案严格领先原方案的区间。端点保留并列。是否有无穷多个路径规模发生全局回归，仍是本文未解决的问题。~These open intervals are where the shifted layout strictly beats the original in the two indicated examples. The endpoints are ties. We leave open whether infinitely many path orders exhibit global re-entry.
+#从七个状态到一个二次式~Seven nonempty states, one quadratic
++01   先定义比较对象~01   What is being compared
+在无向路径 0,…,n−1 上选择三条互异的非边，允许共端点，n≥4。路径边始终可用，三条捷径独立地以相同概率 p∈(0,1) 开通。状态揭晓后在可用的单位边上选最短路。令 W(A) 为开通集合 A 下所有无序点对的距离和，g(A)=W(∅)−W(A)。~Choose three distinct nonedges of the undirected path on 0,…,n−1, n≥4. Shared endpoints are allowed. Path edges stay open and each shortcut independently opens with probability p∈(0,1). Route on available unit edges after revelation. Let W(A) be the sum of all unordered pair distances for open set A, and put g(A)=W(∅)−W(A).
+分别对大小为 1、2、3 的开通集合求收益总和，得组合 v=(S,T,U)。令 x=p/(1−p) 为赔率，逆变换为 P(x)=x/(1+x)。由独立性，~Sum g(A) over sets of size one, two and three separately to get the profile v=(S,T,U). Write x=p/(1−p) for the odds and P(x)=x/(1+x) for the inverse. Independence gives
+= E[g] = p(1−p)² Fᵥ(x) = p Qᵥ(p)
+= Fᵥ(x) = S+Tx+Ux²             Qᵥ(p) = S(1−p)²+Tp(1−p)+Up².
+两种表示均取最大。相同组合的所有布局始终并列。若在递增的三个概率上，某一组合依次为全局最优、严格落败、全局最优，就称其回归。首尾允许并列。在开区间内持续唯一领先的组合给出一个阶段。~Both representations are maximized. Layouts with identical profiles tie everywhere. Re-entry means that at three increasing probabilities one profile is globally optimal, strictly beaten and globally optimal again. Ties at the outer points count. A phase is a maximal open interval with a unique leading profile.
++引理 1   回归的必要条件~Lemma 1   A necessary condition
+若 v 回归，取中间击败它的 w。差 F(v)−F(w) 在三处的符号为非负、负、非负，故有两个不同正根，首项系数为正。由根和与根积得~If v returns, take a profile w beating it at the middle point. The signs of F(v)−F(w) are nonnegative, negative, nonnegative. Thus it has two distinct positive roots and positive leading coefficient. Their sum and product imply
+= S(v)>S(w)                  T(v)<T(w)                  U(v)>U(w).
+!两条捷径的归一化收益是直线，最优集合是区间。三条时二次差允许两次穿越。只有在全部竞争者中核验前后的最优性，才能据此认定回归。~Two shortcuts yield normalized lines with interval optimality sets. Three allow two crossings. Global re-entry additionally requires optimality against every competitor at both outer points.
+#可穷尽的全局相图算法~An exhaustive phase-diagram algorithm
++02   从合法布局到候选表~02   From legal layouts to a frontier
+共有 M=(n−1)(n−2)/2 条可选边。按字典序给它们编号，只访问 i<j<k，恰得 M(M−1)(M−2)/6 种布局。距离矩阵从 Dᵢⱼ=|i−j| 开始。加入边 (a,b) 后，用旧矩阵同时更新~There are M=(n−1)(n−2)/2 possible chords. Order them lexicographically and visit only i<j<k, giving M(M−1)(M−2)/6 layouts. Starting with Dᵢⱼ=|i−j|, update simultaneously from the old matrix when adding (a,b) by
+= D′(i,j) = min {D(i,j), D(i,a)+1+D(b,j), D(i,b)+1+D(a,j)}.
+每项由一条走法实现。最短路可取为简单路径，因而新边用零次或一次，分方向即得反向不等式。若 D(i,a)+1≥D(i,b)，由三角不等式可跳过第二项，第三项同理。这解释了程序中只算一个方向的优化。~Each term is a walk. A shortest route may be simple and uses the new edge zero or one time, proving the reverse inequality by direction. If D(i,a)+1≥D(i,b), the triangle inequality makes the second term redundant. The analogous test applies to the third. This justifies the one-direction shortcut in the implementation.
+每个布局求出全部七个状态。在线保留逐坐标非支配组合。若已存组合逐坐标不小于新行，就合并相同行或丢弃严格受支配行，反之删除被新行支配的行再加入新行。由归纳，每个已访问组合均被在表行覆盖。因 x>0，严格受支配行无法并列。~Compute all seven states. Keep the coordinatewise undominated profiles online. If a stored row dominates the new row, merge equal rows or discard the strictly dominated one. Otherwise delete rows dominated by it and insert it. Inductively every visited row is covered by a retained row. Strict dominance precludes even a tie for x>0.
++03   代数根和孤立并列~03   Algebraic roots and isolated ties
+枚举表内两两差的正根。有理数约分，无理数用首项为正的本原整系数二次式和根号前的符号表示。不可约二次式的规范表示保证同根合并。用整数平方根夹住放大 10³⁰ 倍的根式，逐个检查区间严格分离。若不分离则程序停止。~Enumerate positive roots of all pairwise differences. Reduce rational roots and encode irrational ones by a primitive integer quadratic with positive leading coefficient and a choice of sign. Uniqueness of the irreducible polynomial merges repeated roots. Bound radicals by integer square roots at scale 10³⁰ and require strictly disjoint isolating intervals. The program stops on failure.
+在每个空隙取有理样点精确比较。连续性保证左侧优胜者在分界点仍最优，列入所有同值行即可得到完整并列集。沿开区间与分界点交替形成的序列计数，某行离开后重现即为回归。~Compare at a rational point in every gap. By continuity the left winner is optimal at the boundary. Collect every row tied with it there. Alternate open intervals and tie sets in order. Reappearance after absence is exactly re-entry.
+#最小回归规模~The minimum order of re-entry
++定理 2   首次全局回归发生于 18 点~Theorem 2   The first global return occurs at 18
+按上页算法，从 n=4 到 18 逐一计算，并单独计算 26、40。下表的列依次为顶点数、合法布局数、非支配组合数、开区间数、回归组合数。最后两行与 18 之间的规模没有纳入这项枚举。~Apply the preceding algorithm separately at each order from 4 through 18 and at 26 and 40. The columns report orders, layouts, frontier size, open phases and returning profiles. The intervening orders above 18 are outside this enumeration.
+@overview
+n=9 时在 x=√2 出现三方并列。中间组合 (99,131,50) 是另两行 (101,131,49) 与 (97,131,51) 的平均，故只在交点并列最优。即使计入孤立点，4 至 17 点均没有回归。~At n=9 there is a triple tie at x=√2. The middle profile (99,131,50) averages (101,131,49) and (97,131,51), hence joins the optimum only at the crossing. Including isolated points still gives no return from 4 to 17.
+18 点时初始回归例 A 与其移动方案 B 的差为 24−16x+2x²=2(x−2)(x−6)。完整相图表明，p=3/5、3/4、7/8 的优胜者依次是 A、B、A。少于四点没有合法布局，故最小规模为 18。~At 18 the returning example A and the shifted B differ by 24−16x+2x²=2(x−2)(x−6). The full diagram gives A, B, A at p=3/5, 3/4, 7/8. Fewer than four vertices admit no layout, establishing minimality.
+#三组精确回归区间~Three exact re-entry windows
++定理 3   全局最优集合~Theorem 3   Global optimality sets
+统一记原布局为 A，移动一端后的布局为 B。下表给出参数 (i,j,k)。置 z=n−1−i，保留 (i,j) 与 (i,z)，第三边由 (k,z) 改为 (k+1,z)。~Use A for the original and B for the shifted layout at each order. For the indicated (i,j,k) put z=n−1−i. Keep (i,j) and (i,z), changing (k,z) to (k+1,z).
+|n|(i,j,k)|A = (S,T,U)|B = (S,T,U)
+|18|(2,10,6)|(896,1287,505)|(872,1303,503)
+|26|(3,15,9)|(2861,4125,1632)|(2810,4159,1629)
+|40|(5,23,14)|(10881,15805,6289)|(10746,15862,6283)
+在赔率坐标上，A 最优的集合为 [l,a]∪[b,r]，B 为 [a,b]。若 r=∞，最右端按开端点处理。用 P(x) 可换回概率。~In odds, A is optimal on [l,a]∪[b,r] and B on [a,b]. Interpret an infinite right endpoint as open. Apply P(x) to obtain probabilities.
+|n|l|a|b|r
+|18|(√721−7)/14|2|6|∞
+|26|(√2568−18)/22|(17−√136)/3|(17+√136)/3|(33+√1617)/4
+|40|(33−√553)/4|9/2|5|(√4017−27)/6
+这些端点由附表相邻两行之差取根，左右胜负由第 3 页算法确定。18 点的左界满足 7x²+7x−24=0。26 点的中间两根来自 3x²−34x+51。40 点的差为 3(2x−9)(x−5)。~These endpoints come from consecutive rows in the phase tables, with winners determined by the algorithm on page 3. The left boundary at order 18 solves 7x²+7x−24=0. At 26 the two inner roots come from 3x²−34x+51. At 40 the difference is 3(2x−9)(x−5).
+@window
+!40 点的中间概率区间宽为 1/66。在 x=19/4 即 p=19/23，B 的期望总收益只多 114/12167。该量由 F 的差乘 p(1−p)² 得到，说明为什么要做精确比较。~The middle probability interval at order 40 has width 1/66. At x=19/4 or p=19/23 the expected gain advantage of B is only 114/12167, obtained by multiplying the difference in F by p(1−p)². This is a reason for exact comparisons.
+#路径结构给出的切换上界~Switch bounds from path structure
++04   比一般整数上界更小的收益预算~04   A smaller gain bound for actual paths
+令 H=n(n−1)(n−2)/6。若所有点对都可一步到达，节省量为 H，因为距离 j−i 减一等于中间顶点数。全开时有 m=M−3 对非邻接顶点，每对至少多走一步。~Let H=n(n−1)(n−2)/6. If all pairs were at distance one the gain would be H, counting intermediate vertices. With all chords open m=M−3 pairs remain nonadjacent and each costs at least one extra step.
+距离恰为二的点对数至多为各顶点邻居对数之和。原路径该和为 n−2。设 tᵢ 为顶点 i 新增的度数，则 Σtᵢ=6。新增邻居对至多 12+Σ tᵢ(tᵢ−1)/2，最后一项至多为 3，因为两条不同捷径最多共享一个端点。至少 max(0,m−n−13) 对还要再多走一步。因此~Pairs at distance two are bounded by the sum of neighbor-pair counts over vertices. On the path this sum is n−2. Let tᵢ be the degree increase at i, so Σtᵢ=6. The increase in neighbor pairs is at most 12+Σ tᵢ(tᵢ−1)/2. The sum after 12 is at most three since two distinct chords share at most one endpoint. At least max(0,m−n−13) pairs cost yet another step. Hence
+= Bₙ = H−m−max(0,m−n−13)             0 ≤ S ≤ T ≤ 3U ≤ 3Bₙ.
+后三个不等式利用开通单调性，将每个单边状态配给含它的不同双边状态。以下简记 B=Bₙ，写 aᵥ=S−T+U，故 −2B≤aᵥ≤B。~For monotonicity, match the three singleton states to three distinct doubletons containing them. In what follows B=Bₙ is a bound and aᵥ=S−T+U lies in [−2B,B].
++定理 4   严格切换至多 9B 次~Theorem 4   At most 9B strict switches
+在两个递增概率处，严格领先者由 v 变为 w。二次差 f=Q(w)−Q(v) 从负变正，在中间有一个上穿零点。该处导数为正，平方为正整数判别式，故导数至少为 1。一次式时正斜率也是整数。~Suppose the strict leader changes from v to w between increasing probabilities. The quadratic difference f=Q(w)−Q(v) goes from negative to positive. At an upward root its derivative is positive with square equal to the positive integer discriminant, hence at least one. A linear crossing also has positive integer slope.
+令 Φᵥ(p)=Qᵥ′(p)+4Bp。因二次项下界，Φᵥ 单调不减，在 0 处至少 −3B，在 1 处至多 6B。由中间零点，两次取样间的领先者 Φ 至少增加 1。沿任意相邻领先者不同的严格取样序列求和即证。~Set Φᵥ(p)=Qᵥ′(p)+4Bp. The lower curvature bound makes it nondecreasing, with values at least −3B at zero and at most 6B at one. Comparing at the intermediate root, the leader’s Φ rises by at least one between samples. Sum along any strictly leading sequence with consecutive leaders distinct.
+#怎样保证网格不漏检~An exact grid test for a loss
++定理 5   已知两端最优时的采样判据~Theorem 5   Sampling between known optima
+若 v 在 0<l<r<1 两端最优，则对任意整数 D≥3B−2，区间内存在严格失利，当且仅当某个内部网格点 i/D 见证失利。~If v is optimal at both endpoints 0<l<r<1, then for any integer D≥3B−2 a strict loss inside the interval occurs exactly when some interior grid point i/D witnesses it.
+设对手 w 在中间获胜。差 f=Q(w)−Q(v) 为开口向下的二次式，两根都在 [l,r]，且 f(1)<0。写 f=−Ap²+bp+c，判别式 Δ=b²+4Ac 为正整数。令 u=U(v)，y=U(w)。因 y≤u−1，~Take an opponent w winning inside. The difference f=Q(w)−Q(v) is concave quadratic with both roots in [l,r] and f(1)<0. Write f=−Ap²+bp+c, with positive integer discriminant Δ=b²+4Ac. Put u=U(v) and y=U(w). Since y≤u−1,
+= A = a(v)−a(w) ≤ u+2y ≤ 3B−2          r−l ≥ √Δ/A.
+若 r−l=1/(3B−2)，必须 Δ=1、A=3B−2、u=B、y=B−1，故 f(1)=−1。由 f′(1)²=Δ−4Af(1)=12B−7 得平方数模 3 等于 2，矛盾。因此失利所需区间严格宽于 1/(3B−2)。~Equality r−l=1/(3B−2) forces Δ=1, A=3B−2, u=B and y=B−1, so f(1)=−1. But f′(1)²=Δ−4Af(1)=12B−7 is two modulo three, impossible for a square. The required interval is strictly wider than 1/(3B−2).
+若所有内部网格点均最优，取含失利点的网格单元，裁到 [l,r]，其两端仍最优且长度不超过 1/D，矛盾。反向显然。将宽度界用于同一组合先后回归的不重叠区间，回归次数严格小于 3B−2。~If all interior grid points are optimal, intersect the cell containing the loss with [l,r]. Both endpoints remain optimal but the length is at most 1/D, a contradiction. The converse is immediate. Applying the width bound to successive disjoint return intervals for one profile gives fewer than 3B−2 returns.
+|n|H|Bₙ|3H−2|3Bₙ−2
+|18|816|581|2446|1741
+|26|2600|2045|7798|6133
+|40|9880|8457|29638|25369
+!这些分母是充分界。它们无法单独验证两端是否最优。对真实路径，本文没有证明分母已经最小。~These denominators suffice. They do not certify the two endpoints by themselves. Minimality for actual paths remains unproved.
+#同一对布局为何反超~Why one moving endpoint matters
++05   开通概率不同时的判据~05   Unequal availability
+沿用第 5 页的布局，让共有边 f=(i,j)、g=(i,z) 的开通概率分别为 p,q，移动边在两方案下的开通概率同为 r>0，仍相互独立。移动边关闭时两方案相同。它开通时按共有边的四种状态计算 A 减 B 的收益差。~Use the page 5 layouts with availability p,q for the shared chords f=(i,j), g=(i,z), and the same probability r>0 in both designs for the moving chord. Keep independence. The layouts coincide when the moving chord is closed. When it opens, the four conditional gain differences A minus B are as follows.
+|n|∅|f|g|f,g
+|18|24|3|−19|2
+|26|51|5|−39|3
+|40|135|9|−66|6
+这四列由第 3 页距离递推得到，也用广度优先搜索独立复核。写作 (a,b,−c,d)，四参数均正。对 0<p,q<1，置 x=p/(1−p)、y=q/(1−q)。期望差等于~The distance recursion on page 3 yields these columns, also checked independently by breadth-first search. Denote them by (a,b,−c,d) with positive parameters. For 0<p,q<1 put x=p/(1−p) and y=q/(1−q). The expected difference is
+= r(1−p)(1−q) [a + bx − cy + dxy].
+只有 g 单独开通的条件状态有利于 B。B 严格胜出当且仅当 x<c/d 且 y>(a+bx)/(c−dx)。固定赔率比 λ=y/x>0，括号成为 a−(λc−b)x+λdx²。~Only the shared state with g alone favors B. The shifted layout wins exactly when x<c/d and y>(a+bx)/(c−dx). At a fixed odds ratio λ=y/x>0 the bracket becomes a−(λc−b)x+λdx².
++命题 6   临界赔率比~Proposition 6   Critical odds ratio
+存在非空开区间使 B 严格领先，当且仅当 λc−b>2√(λad)。这是二次式在正轴有负最小值的充要条件。以 √λ 为变量解得~A nonempty open interval of strict leadership for B exists exactly if λc−b>2√(λad), the condition for a negative minimum on the positive axis. Solving for √λ gives
+= λ > [(√(ad)+√(ad+bc))/c]².
+等号时只有一个切点。40 点时取 λ=997/1000，λc−b=56.802，其平方小于 4λad，故严格反超消失。这里仅比较指定的两个布局，未定义其他布局的异质开通概率。~Equality gives just a tangency. At order 40 take λ=997/1000. Then λc−b=56.802 and its square is less than 4λad, eliminating strict reversal. This calculation compares the specified pair only. Other layouts have no assigned heterogeneous probabilities here.
+#给原路径接上两条尾段~Attaching tails to the original path
++定理 7   延长后的两次反超仍在，回归消失~Theorem 7   Two crossings survive extension
+将 18 点例子向左右各延长 L,R≥0 个顶点，原边端点整体右移 L。对核心顶点 x≤y，写 s(x,y)=y−x−D(x,y)。固定开通状态时，左尾顶点进核心必经 0，右尾必经 17。分类得到新收益~Extend the order-18 example by L,R≥0 vertices to the left and right, translating the core by L. For core vertices x≤y put s(x,y)=y−x−D(x,y). In a fixed state, the tails enter the core at 0 and 17 respectively. Partitioning pairs gives
+= g′ = g + L Σⱼ s(0,j) + R Σᵢ s(i,17) + LR s(0,17).
+除第 5 页 A、B 外，取 D={(1,10),(1,15),(5,15)} 和 E={(2,11),(2,16),(6,16)}。逐状态应用上式，再按开通条数相加，得到下列向量系数。~In addition to A,B from page 5, take D={(1,10),(1,15),(5,15)} and E={(2,11),(2,16),(6,16)}. Apply the identity in each state and sum by cardinality to get these vector coefficients.
+|row|1|L|R|LR
+|A|896,1287,505|167,226,87|164,227,87|27,32,12
+|B|872,1303,503|161,229,87|161,229,87|26,32,12
+|D|889,1266,498|194,258,99|160,224,86|30,35,13
+|E|893,1265,498|164,223,86|190,259,99|30,35,13
+A 减 B 的赔率多项式为 c−bx+2x²，其中 b=16+3L+2R，c=24+6L+3R+LR。两根和与积均正，且判别式~A minus B has odds polynomial c−bx+2x² with b=16+3L+2R and c=24+6L+3R+LR. The root sum and product are positive, and the discriminant is
+= b²−8c = 64+48L+40R+9L²+4LR+4R² > 0.
+因此两次反超始终存在。若 L+R>0，L≤R 时选 E，否则选 D。分别减 A、B，用较大尾长至少为 1 且 LR 至少为较小尾长，表内各列给出 ΔS≥19、ΔT≥−11、ΔU≥5。故胜出优势至少为~Both crossings persist. If L+R>0 choose E for L≤R and D otherwise. Subtract A and B separately. The larger tail is at least one and LR is at least the smaller tail. Substitution gives ΔS≥19, ΔT≥−11, ΔU≥5. The advantage in odds is at least
+= 19 − 11x + 5x² = 5(x−11/10)² + 259/20 > 0.
+同一个固定对手在所有正赔率上击败 A、B。这个结论仅排除上述两种延长布局。~One fixed competitor defeats both at every positive odds. The exclusion concerns only these two extended layouts.
+#按比例放大时的精确公式~Exact formulas for proportional scaling
++06   五个布局与同一套收益方向~06   Five layouts in a common gain convention
+对 n=8k+2，k≥2，保留以下记号。A、B 分别取参数 (0,0)、(0,1)，另取 C=(−1,0)、E=(1,0)、J=(0,2)。~For n=8k+2, k≥2, take layouts A,B with parameters (0,0),(0,1), and C=(−1,0), E=(1,0), J=(0,2), using
+= L(a,d) = {(k+a,5k), (k+a,7k+1), (3k+d,7k+1)}.
+定义 qᵥ=2(Fᵥ−Fₐ)，正值表示对手胜过 A。下列系数按 1,x,x² 排列。J 行只在 k≥3 时使用。~Let qᵥ=2(Fᵥ−Fₐ), positive for a competitor beating A. Coefficients are ordered by 1,x,x². Use row J only at k≥3.
+|row|1|x|x²
+|B|−10k²−4k|7k²+k+2|−2k
+|C|−13k²−5k|−5k²−7k|k²−k−2
+|E|13k²−21k−4|5k²−39k−2|−k²−9k−4
+|J|−20k²−20k|16k²−20k+6|−14k−2
++引理 8   无穷族的有限证书~Lemma 8   A finite certificate for an infinite family
+对五个布局去重后共有 27 个非空边集。证书将 0≤i≤j<8k+2 分成 1,008 个整数块，每块行界为 k 的仿射函数，列界为 k,i 的仿射函数，均用半开区间。逐行段核对首尾相接、宽度非负、列从 i 至 8k+2、行从 0 至 8k+2。~Deduplication leaves 27 nonempty edge sets. Certificates divide 0≤i≤j<8k+2 into 1,008 integer cells. Each uses half-open row bounds affine in k and column bounds affine in k,i. Check continuity, nonnegative width and coverage from i to 8k+2 in columns and from 0 to 8k+2 in rows.
+每块按距离递推比较仿射式。验证 f≥0 时按系数符号依次把 j、i 换成下界或上界减一，最后核对 k 起点值及斜率。由此确定绝对值方向及三项最小值。对固定行，仿射距离 A+Bj 在 [l,r) 的和为~Compare affine expressions in the distance recursion on each cell. For f≥0 substitute either the lower or the last allowed value for j and then i, according to the coefficient sign. Check the resulting slope and initial value in k. This certifies absolute values and minima. The sum of A+Bj on [l,r) is
+= (r−l)[2A+B(l+r−1)]/2.
+这是 k,i 的至多二次式，沿仿射行界再求和至多三次。因而 k=3,4,5,6 的四个精确值足以验证恒等式，k=2 另验。复现程序 atlas.py 直接读取并验证这些分块、求和与系数。~This has degree at most two in k,i. Summing over affine row bounds gives degree at most three. Thus four exact values at k=3,4,5,6 prove the identity, with k=2 checked separately. The program atlas.py reads and checks the cells, sums and coefficients.
+#两次反超与永久失优~Two crossings and permanent loss
++定理 9   放大族的排除范围~Theorem 9   Exclusions in the scaled family
+对每个 k≥2，代入 B 行可得下列符号。由连续性和二次次数，恰有两个正根，A 在两根之间严格落败。~For each k≥2 substitution in row B gives the following signs. Continuity and degree two force exactly two positive roots. A loses strictly between them.
+= q(B,1)=−3k²−5k+2 < 0               q(B,3)=11k²−19k+6 > 0
+= q(B,4k)=−4k³−6k²+4k < 0
+下表每个单元都是在所列赔率区间严格击败目标的布局。~Each cell gives a layout strictly beating the target throughout the indicated odds interval.
+|target|condition|low|middle|high
+|A|k ≥ 4|—|B [2,13]|C [13,∞)
+|A|k ≥ 6|E [0,8/5]|B [8/5,13]|C [13,∞)
+|B|k ≥ 21|E [0,2]|J [2,49/4]|C [49/4,∞)
+对目标 A 检验 qᵥ，对 B 检验 qᵥ−q(B)。在有限区间 [l,h]，设 y=h−x、z=x−l，任意二次式 f 都满足~For target A test qᵥ and for B test qᵥ−q(B). On a finite interval [l,h] let y=h−x and z=x−l. Every quadratic f satisfies
+= (h−l)²f(x) = f(l)y² + [4f((l+h)/2)−f(l)−f(h)]yz + f(h)z².
+把 k 写为表中下界加 t。代入上页系数，三个乘数作为 t 的多项式常数项均正，其余系数非负。无界段直接代入 x=l+z 检查。例第二行中段 f(l)=(30t²+172t+32)/25。全部七项独立检验见 atlas.py，其中首行高段复用于第二行。~Write k as its lower bound plus t. Substitution from the preceding page gives positive constant terms and nonnegative other coefficients in t for the three multipliers. For an unbounded interval substitute x=l+z. For example in the middle of row two, f(l)=(30t²+172t+32)/25. All seven distinct tests are implemented in atlas.py, reusing the high interval of row one.
+对 k≥4，B 在 [0,2] 上的优势函数严格递增，因导数至少 7k²−7k+2>0。若 A 在 2 之前输给 B，失利持续到 2，再接首行。此后 A 永久失优。后两行分别给出 A、B 的全区间排除。~For k≥4, B’s advantage is increasing on [0,2] since its derivative is at least 7k²−7k+2>0. If A loses to B before 2, it continues losing up to 2. The first row takes over thereafter. The last two rows exclude A and B throughout their respective ranges.
+!这些是不可能最优的充分条件。该族包含 18 和 26 点的回归例。40 点不在此数列中。~These are sufficient conditions for exclusion. The family contains the returning examples at 18 and 26. Order 40 lies outside the progression.
+#完整相图附表~Complete phase tables
++附表 A   18 与 26 点~Table A   Orders 18 and 26
+按赔率从小到大排列。每行列出开区间的左界、优胜组合与一个代表布局。记号 [a,b,c]± 表示 ax²+bx+c=0 的较大根或较小根，首项系数为正。上界取下一行左界，末行延续到无穷。每个内部边界恰有相邻两组合并列。端点编号从 0 开始。~Rows are in increasing odds. Each gives the left boundary, winning profile and one representative layout. The symbol [a,b,c]± means the larger or smaller root of ax²+bx+c=0 with a positive leading coefficient. The next row supplies the right boundary, with the final row unbounded. Exactly the two adjacent profiles tie at each internal boundary. Vertices start at zero.
+@18
+@26
+#完整相图与复核说明~Complete diagram and checks
++附表 B   40 点~Table B   Order 40
+@40
+原第 7 稿集中在回归附近。本表由全区间重算得到，核对了 143 个非支配组合。相同组合重复出现代表回归，每行列一个实现，故行数与最优布局总数不同。~Draft 7 focused on a neighborhood of the return. This table comes from a full sweep over 143 undominated profiles. Repeated profiles indicate a return. One representative per row is shown, so the row count differs from the number of optimal layouts.
+#证明分工与可复现性~Proof coverage and reproducibility
++07   计算结论如何复核~07   Reproducing the computations
+共枚举 73,166,738 个三边布局，输出 419 行非支配代表。独立的广度优先搜索逐行复算七个状态，并对 4 至 9 点的每个布局复核非支配集合与重数。重新运行枚举与代数根排序后，完整结果与前一轮一致。~Enumeration of 73,166,738 layouts produced 419 frontier representatives. Independent breadth-first search recomputed the seven states of each row and checked all frontier sets and multiplicities by exhaustive search at orders 4 to 9. Rerunning enumeration and root ordering reproduced the previous outputs exactly.
+|n|x₁|x₂|x₃|frontier
+|18|3/2|3|7|29
+|26|3/2|3|12|58
+|40|4|19/4|17/3|143
+对表中每组赔率，Lean 4.19.0 验证了 A 在首尾胜出且在中间严格输给 B。把 x=a/b 代入后，比较整数 Sb²+Tab+Ua²。Reentry.lean 在候选表上做比较。Graph.lean 从六个具体布局的端点出发，验证最短距离、七个状态的收益组合，并在覆盖条件下证明回归。~For the indicated odds Lean 4.19.0 checked that A is best at the outer points and loses strictly to B at the middle one. For x=a/b the integer score is Sb²+Tab+Ua². Reentry.lean checks the lists. Graph.lean computes the profiles of all six specified layouts from their endpoints using certified shortest distances, then proves re-entry conditional on coverage.
+!覆盖条件要求每个可行组合均被表内某行逐项支配。此条件由独立枚举支持，仍待新 Lean 工程从图定义推出。Mesh.lean 检查了预算的整数推论和网格等号排除。路径计数与实变量论证见正文。原第 4–8 稿依赖 Mathlib，本轮未完成这些工程的重新编译。~Coverage requires that each feasible profile be dominated by a listed row. Enumeration supplies this step, which remains open in the new Lean files. Mesh.lean checks the arithmetic budget implication and the grid equality obstruction. Graph counting and real-variable arguments are given in the text. The original projects 4–8 depend on Mathlib and have not been rebuilt in this run.
++尚未解决~Open questions
+哪些其他规模会发生回归？同一真实路径布局能否回归两次？固定比例附近的扰动、抽象收益表网格下界和跨度界另存原档，不作为本稿已独立核实的结论。~Which other orders exhibit re-entry? Can one actual path layout return twice? Perturbations near fixed proportions, abstract grid lower bounds and span estimates are retained in the source archive outside the independently checked claims of this paper.
+@refs
