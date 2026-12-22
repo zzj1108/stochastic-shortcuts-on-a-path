@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study549.full' depends on axioms: [propext, Quot.sound]
+'Study549.unique' depends on axioms: [propext, Quot.sound]
+'Study549.rows' does not depend on any axioms
