@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 556 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 557 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 521–540 篇 · 指定边与指定五圈的摩尔图补全**　[第 527 篇](papers/527.md) 在 3136 阶、行和 55 的对称整数矩阵上，将带边补全化为常量正交补上 t²+t≤25183/446。[第 539 篇](papers/539.md) 给出 2970 阶的带五圈补全判据。[第 540 篇](papers/540.md) 用五组各自划分点集的 54 点团代替谱计算，并从缺口图恢复经过指定圈的彼得森副本数。尚未构造或排除 57 度候选。
 
@@ -803,6 +803,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 554 | [相邻两组三支返回的乘积障碍](papers/554.md)<br>[An obstruction from two triangle returns sharing an edge](papers/554.md) | [中文](studies/554/ZH.pdf) · [EN](studies/554/EN.pdf) | [Lean](studies/554/Main.lean) · [ZIP](studies/554/proof.zip) | [v1](studies/554/build.log) |
 | 555 | [每个活跃圈点上的八千二百五十个移动位置](papers/555.md)<br>[At least 8250 moved letters per active core vertex](papers/555.md) | [中文](studies/555/ZH.pdf) · [EN](studies/555/EN.pdf) | [Lean](studies/555/Main.lean) · [ZIP](studies/555/proof.zip) | [v1](studies/555/build.log) |
 | 556 | [三支返回与五圈交段的精确缺额恒等式](papers/556.md)<br>[Exact deficit identities by intersection with a pentagon](papers/556.md) | [中文](studies/556/ZH.pdf) · [EN](studies/556/EN.pdf) | [Lean](studies/556/Main.lean) · [ZIP](studies/556/proof.zip) | [v1](studies/556/build.log) |
+| 557 | [分支对上的四个例外与远点层的加权界](papers/557.md)<br>[Four exceptional positions per pair and a weighted far bound](papers/557.md) | [中文](studies/557/ZH.pdf) · [EN](studies/557/EN.pdf) | [Lean](studies/557/Main.lean) · [ZIP](studies/557/proof.zip) | [v1](studies/557/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
