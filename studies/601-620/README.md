@@ -18,3 +18,13 @@ For two such colourings at the same pentagon, M≥536 and M′≥531 force both 
 
 [中文 PDF](../601/ZH.pdf) · [English PDF](../601/EN.pdf) · [Lean](../601/P601.lean) · [Log](../601/build.log) · [复现包 · Reproduce](../601/proof.zip)
 
+## [602　从两两关联到一百点缺口](../../papers/602.md)
+
+**Pair correlations and a gap of one hundred**
+
+若第一份着色至少有 536 个单色远点，第二份至少有 451 个，则两者都达到 550，并且仅差唯一的颜色重命名。第二份恰有 450 个时，两份单色集合的交集只能有 50 或 450 个点。
+
+If the first count is at least 536 and the second at least 451, both counts equal 550 and a unique relabelling matches the two colourings. At a second count of 450 the two monochromatic sets intersect in exactly 50 or 450 vertices.
+
+[中文 PDF](../602/ZH.pdf) · [English PDF](../602/EN.pdf) · [Lean](../602/P602.lean) · [Log](../602/build.log) · [复现包 · Reproduce](../602/proof.zip)
+
