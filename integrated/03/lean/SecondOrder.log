@@ -1,0 +1,3 @@
+'Stationary.residuals' does not depend on any axioms
+'Stationary.imbalance' does not depend on any axioms
+'Stationary.negative' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,10 @@
+Differences x 98304: [Fraction(-2192, 1), Fraction(7552, 1), Fraction(-2096, 1)]
+p 1/5 u-w -29/51200 min(u,w)-h 11239/768000
+p 1/2 u-w 17/4096 min(u,w)-h 925/49152
+p 4/5 u-w -23/12800 min(u,w)-h 3229/192000
+Consecutive-hub gain identities on integer grids: 4818
+n = 4 states = 8 triples = 1 midpoint bounds passed
+n = 5 states = 42 triples = 20 midpoint bounds passed
+n = 6 states = 176 triples = 120 midpoint bounds passed
+n = 7 states = 576 triples = 455 midpoint bounds passed
+n = 8 states = 1562 triples = 1330 midpoint bounds passed

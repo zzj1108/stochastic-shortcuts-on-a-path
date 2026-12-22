@@ -1,0 +1,3 @@
+'Sharing.choose' does not depend on any axioms
+'Sharing.diameter' does not depend on any axioms
+'Sharing.margin' depends on axioms: [propext, Quot.sound]

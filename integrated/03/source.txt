@@ -1,0 +1,212 @@
+#连续极限与低概率下的最优三捷径~Continuum limits and optimal triples at low availability
++从有限路径的最优值到三个端点的精确重合~From finite path costs to exact sharing of an endpoint
+路径上预先布置三条捷径。每条独立地以概率 p 开通，出发前即可观察状态。如果单条捷径有唯一最佳位置，三条都放在那里是否最优？在允许重合的连续模型中，答案对每个正概率都是否定的。~Install three shortcuts on a path. Each opens independently with probability p and the state is known before travel. If a single shortcut has a unique best position, should all three go there? In the interval model, which permits copies, this fails for every positive probability.
+!当 0 < p ≤ 10⁻¹⁰ 时，所有连续最优布局经反射和重编号后相同，三条捷径精确共用一个端点。这个布局在任何其他正概率下都会失去全局最优性。当 p 趋于零，另一侧的三个端点在一阶上等距，二阶上右间隔略短。~For 0 < p ≤ 10⁻¹⁰ the continuum optimum is unique up to reflection and relabelling. It has one common endpoint. This layout loses optimality at every other positive probability. As p tends to zero the three opposite ends are equally spaced to first order, with a shorter right gap at second order.
+@fan
++有限图能看到什么~What survives on finite paths?
+对固定的捷径数，最优值之差关于 p 一致为 O(1/n)。比较两个布局时，所有捷径均关闭的状态抵消。由此得到更小的误差，足以追踪最优端点。~For a fixed number of shortcuts the minimum costs differ by O(1/n) uniformly in p. Comparing layouts cancels the all-closed state. The resulting smaller error lets us track individual endpoints.
+= τ = 2 − √2,     A = (1 − τ)/2,     B = 1 − A,     V = (11√2 − 12)/7.
+当 p 趋于零且 np² 趋于无穷时，有限最优三元组按中点缩放后与连续解相差 O(1/√n)。当 np⁴ 趋于无穷时，连二阶修正也保留下来。这里没有断言有限图的三个顶点必然重合。~As p tends to zero with np² tending to infinity, the midpoint-scaled finite optimum lies within O(1/√n) of the continuum solution. If np⁴ tends to infinity, even its second-order terms persist. Exact sharing on a finite graph is not asserted.
+本文给出书面证明。末页列出 Lean 已检查的步骤和独立计算。~We give written proofs. The last page identifies the Lean results and independent computations.
+#1　两个尺度上的同一个问题~1   One problem at two scales
++有限路径~The finite path
+顶点为 0 到 n−1 的整数，路径边恒开。k 个标签各指定一条无向边 (i,j)，满足 i+2 ≤ j < n。所选边互异，可共用顶点。开通标签集为 S，所有可用边长为 1。用图距离 D 计算有序点对成本，包含距离为零的对角线。~Take the integers from 0 to n−1 with consecutive edges always present. Each of k labels specifies an undirected edge (i,j) with i+2 ≤ j < n. Edges are distinct but may share vertices. Write S for the open labels. All available edges have unit length. Use graph distance D on ordered pairs, including the zero diagonal.
+= Fₙ(v,p) = n⁻³ Eₚ Σ_{i,j} D_{S}(i,j),         Mₙ(p) = min_{v} Fₙ(v,p).
+归一化相当于均匀独立地抽两个顶点，再把距离除以 n。与无序点对总和相比，常数因子 2/n³ 不影响最优性。~Equivalently draw two independent uniform vertices and divide their distance by n. The factor 2/n³ relative to the unordered sum preserves the minimizers.
++单位区间~The unit interval
+令 u 是 k 个满足 0 ≤ l ≤ r ≤ 1 的坐标对，允许相同或退化的捷径。标签独立，开通的捷径双向免费，区间内步行按长度计费。状态成本是最短路伪度量 d 在单位正方形上的二重积分。记其期望为 E，最小值为 M。~A layout u consists of k pairs with 0 ≤ l ≤ r ≤ 1. Coincident and degenerate chords are allowed. Labels remain independent. Open chords are free both ways and walking costs length. Integrate the shortest-path pseudometric d over the unit square to obtain a state cost. Denote its expectation by E and the minimum by M.
+在已有距离 d 中加入费用 w ≥ 0 的边 (l,r) 时，新的距离为~Adding a chord (l,r) of toll w ≥ 0 changes distance to
+= min { d(s,t),  d(s,l) + w + d(r,t),  d(s,r) + w + d(l,t) }.
+把起终点和全部端点按序连成有限路径。删去闭路后，最短路至多使用新边一次，故上式的三种选择穷尽所有情况。步行使 d 对每个自变量都是 1-Lipschitz 的。~Insert the trip ends and all chord ends into a finite subdivided path. Removing cycles leaves a shortest route using the new edge at most once. The three choices exhaust its possibilities. Walking makes d 1-Lipschitz in each trip endpoint.
+移动一条开通边时，原路线可补走两端的位移。交换新旧布局即得双向界。以 δ 表示一条边两端位移绝对值之和，取期望后有~When an open edge moves, simulate its old use by walking the two displacements. Interchange layouts for the reverse bound. With δ the sum of the two absolute displacements of one chord, averaging gives
+= |E(u,p) − E(v,p)| ≤ p Σ_{i} δ(uᵢ,vᵢ).
+有限状态求和还给出关于布局与 p 的联合连续性。布局空间紧致，故 M 取到。~The finite state sum gives joint continuity in layouts and p. Compactness gives attainment of M.
+#2　中点缩放与合法取整~2   Midpoint embedding and legal rounding
++定理 1　最优值与最优布局的两个误差界~Theorem 1   Two bounds for values and layouts
+设 k ≤ r² 且 n ≥ 2r+1，r 为正整数。以 (i+1/2)/n 代替每个顶点 i，记嵌入后的布局为 v*。对每个 p 和每个有限最优布局 v，有~Let r be a positive integer with k ≤ r² and n ≥ 2r+1. Embed vertex i at (i+1/2)/n and call the resulting layout v*. For every p and every finite minimizer v,
+= −1/(2n) ≤ Mₙ(p) − M(p) ≤ [1/2 + kp(4r+4)]/n,
+= 0 ≤ E(v*,p) − M(p) ≤ kp(4r+5)/n.
++证明　先固定开通状态~Proof   Fix the open state first
+每个自变量到所在小区间中点的平均距离是 1/(4n)，两者合计求积误差至多 1/(2n)。若开通 j 条边，把这些边从免费改为费用 1/n，任意最短路至多增加 j/n。中点间此时恰是图距离除以 n。因此有限状态成本减连续状态成本属于下列区间。~Each variable has mean displacement 1/(4n) to its cell midpoint. The two quadrature errors total at most 1/(2n). With j open chords, charging 1/n for each adds at most j/n to a shortest trip. Distances between midpoints now equal graph distances divided by n. The finite minus continuous state cost lies in
+= [ −1/(2n),  (j+1/2)/n ].
++同时逼近全部标签~Approximating all labels at once
+令 m=n−2r−1。对每条连续边 (x,y)，置 u=⌊mx⌋，w=⌊my⌋，在下列整数区间选一个点对。~Put m=n−2r−1. For each chord (x,y), let u=⌊mx⌋ and w=⌊my⌋. Choose one integer pair in
+= u ≤ i < u+r,          w+r+1 ≤ j < w+2r+1.
+因 u ≤ w ≤ m，每个候选均满足 i+2 ≤ j ≤ n−1。按标签依次选，每次至多排除 k−1 个已用候选，仍有可选项。即使所有连续边重合也成立。~Since u ≤ w ≤ m, every candidate has i+2 ≤ j ≤ n−1. At most k−1 of the r² choices are occupied at each greedy step. Even identical chords can all be assigned.
+任一坐标 t 所选的整数 b 满足 mt−1 < b ≤ mt+2r，故 |b+1/2−nt| ≤ 2r+3/2。总移动成本至多 kp(4r+3)/n。加上状态界的期望即得第一式。~For each coordinate t its chosen integer b satisfies mt−1 < b ≤ mt+2r. Thus |b+1/2−nt| ≤ 2r+3/2. Moving all chords costs at most kp(4r+3)/n. Add the expected state bound to obtain the first assertion, using the lower bound directly for any finite layout.
+将 v 与连续最优解的取整比较。j=0 时误差抵消，其余状态误差之差至多 (j+1)/n ≤ 2j/n。利用有限最优性再加取整误差，即得第二式。~Compare v to a rounding of a continuum optimizer. Errors cancel at j=0. Otherwise their difference is at most (j+1)/n ≤ 2j/n. Finite optimality and the rounding cost give the second assertion.
+#3　回归可以怎样传到极限~3   Which re-entry passes to the limit?
++定理 2　固定正差距，允许两端并列~Theorem 2   A fixed gap with ties allowed at the ends
+固定 k、0 < a < b < c ≤ 1 和 Δ > 0。设同一个连续布局 u 在 a,c 处均最优，又有 w 在 b 处比它至少节省 Δ。此条件等价于下述有限图条件。~Fix k, 0 < a < b < c ≤ 1 and Δ > 0. Suppose a single continuum layout u minimizes cost at a and c, while a competitor w saves at least Δ at b. This is equivalent to the following finite statement.
+存在趋于无穷的规模和趋于零的非负误差 ε，每个规模上存在同一组 v,z 满足~Along some orders tending to infinity with nonnegative tolerances ε tending to zero, one pair v,z at each order satisfies
+= Fₙ(v,t) ≤ Mₙ(t) + ε   (t = a,c),      Fₙ(z,b) + Δ ≤ Fₙ(v,b) + ε.
+将 u,w 同时取整。每个取整布局的成本与原连续成本之差的绝对值至多 [1/2+k(4r+4)]/n，最优值也如此。取此界的两倍作 ε 即得正向。反向在两个布局的乘积空间取同一收敛子列，利用定理 1 与联合连续性在三处同时取极限。~Round u and w once. Each cost differs from its continuum counterpart by at most [1/2+k(4r+4)]/n, as do the minima. Twice this bound serves as ε. Conversely take a common convergent subsequence in the product of the two layout spaces. Theorem 1 and joint continuity give the three limiting relations simultaneously.
+两条捷径时任意成本差除以 p 后是仿射式，故中间不可能严格为正。三条时，记 u 减 w 在恰开一、二、三条时各状态成本之和的差为 X,Y,Z，令 q=1−p。~For two shortcuts the cost difference divided by p is affine, so strict interior loss is impossible. For triples let X,Y,Z be the differences u minus w of the sums of costs over states with exactly one, two and three open chords. Write q=1−p.
+= G(p) = [E(u,p) − E(w,p)]/p = q²X + pqY + p²Z.
+用 a,c 的弦插值，得 Δ/b ≤ G(b) ≤ (Y−X−Z)(b−a)(c−b)。所以 G 严格凹。向两端延伸割线得 X < 0，Z ≤ 0，且 c < 1 时 Z < 0，故 Y > 0。若总端点位移为 L，各标签在三类和中出现 1,2,1 次，故~Interpolation on a,c gives Δ/b ≤ G(b) ≤ (Y−X−Z)(b−a)(c−b). Thus G is strictly concave. Extending secants gives X < 0 and Z ≤ 0, strictly if c < 1. Thus Y > 0. Each label occurs 1,2,1 times in these sums, so total displacement L implies
+= Δ ≤ 4b(b−a)(c−b)L.
+!误差趋零并不保证任何有限规模都能精确回归。若差距也随规模消失，定理 2 的正差距前提就失效了。~Vanishing tolerance does not imply exact re-entry at any finite order. A vanishing loss gap would also fall outside Theorem 2.
+#4　两次反超仍不足以夺冠~4   Two crossings without a global winner
++一个可以逐项复核的例子~An example with a direct witness
+把下列每个坐标除以 8。前两组取自原稿 [10]，最后一组是同时击败二者的简单对手。~Divide all coordinates below by 8. The first two layouts are from [10]. The last one is a single witness against both of them at the three probabilities below.
+= u = ((0,5), (0,6), (3,5)),         w = ((0,3), (0,7), (3,7)),
+= h = ((2,5), (2,6), (2,7)).
+逐个开通状态积分得到 98304(X,Y,Z) = (−2192,7552,−2096)。表中最后一列是二者中较优者的成本减去 h 的成本。~Integration over the open states gives 98304(X,Y,Z) = (−2192,7552,−2096). The final column subtracts the cost of h from the lower of the other two costs.
+|p|E(u) − E(w)|min(E(u), E(w)) − E(h)
+|1/5|−29/51200|11239/768000
+|1/2|17/4096|925/49152
+|4/5|−23/12800|3229/192000
+三项均严格为正，所以无须先找出真正的全局最优布局，就已排除这两个候选在这三处夺冠。~All three entries are positive. We need no global search to exclude these candidates at the indicated probabilities.
++怎样精确积分~How the exact integration works
+先放大区间，使所有端点为整数。在每个单位方格上，除直接距离外，路线成本是进入首端点的距离、端点间最短路及离开末端点的距离之和。因此候选均为斜率分量 ±1、截距为整数的仿射式。直接距离在主对角线两侧分别仿射。~Scale the interval to make endpoints integral. Within a unit square each route through chords costs the distance to its first endpoint, a shortest path between endpoints, and the distance from the last endpoint. These affine candidates have slopes ±1 in each variable and integer intercepts. The direct distance is affine on either side of the main diagonal.
+切换线只能出现在 s、t 或 s±t 为半整数处。把方格分成四个半边长小格，沿两条对角线及中心水平、竖直线切成八个三角形。每个三角形上距离仿射，积分就是面积乘三个顶点值的平均数。缩回单位区间时，积分除以放大倍数的三次方。~Switches occur only where s, t or s±t is a multiple of 1/2. Subdivide each unit square into four half-size squares. Both diagonals and the two central axes divide each small square into eight triangles. On each triangle the integral is area times the mean of the three vertex values. Divide by the cube of the scale to return to the unit interval.
+!仅沿整格对角线切分会漏掉半格处的切换。复现程序把 [0,3] 上的单边 (0,1) 保留为回归测试。~Diagonals of whole cells alone miss half-grid switches. The one-chord case (0,1) on [0,3] is a regression test in the supplement.
+#5　单条捷径的位置代价~5   The cost of moving one chord
++引理 3　精确公式与唯一极小点~Lemma 3   An exact formula and a unique minimum
+对 e=(l,r)，令 g=r−l，z=l+r−1。纯步行的平均成本为 1/3。只开通 e 时的成本 C 满足~For e=(l,r), put g=r−l and z=l+r−1. Direct walking has mean cost 1/3. When only e is open, its cost C satisfies
+= C(e) = 1/3 + f(l,r),       f(l,r) = −g(1−g)/2 − g³/12 + gz²/2.
+沿正向使用 e 的节省为 max(0,t−s−|s−l|−|t−r|)。反向节省由对称性给出，两者不会同时为正。固定 s，令 b=max(0,r−s−|s−l|)。关于 t 的节省先为零，在 r−b/2 至 r 间线性上升到 b，随后不变。积分为 b²/4+(1−r)b。~Using e forward saves max(0,t−s−|s−l|−|t−r|). The reverse saving follows by symmetry and the two cannot both be positive. Fix s and put b=max(0,r−s−|s−l|). As t increases, the saving starts at zero, rises linearly from r−b/2 to r, then stays at b. Its integral is b²/4+(1−r)b.
+当 s ≤ l 时 b=g，此后斜率为 −2 直至降为零。因此正向节省总量为下式。乘二后从 1/3 减去即得公式。~For s ≤ l we have b=g. Then b falls with slope −2 until zero. Thus the forward saving integrates to the following expression. Subtracting twice this from 1/3 proves the formula.
+= l[g²/4 + (1−r)g] + g³/24 + (1−r)g²/4.
++端点位移的二次下界~A quadratic displacement bound
+令 o=(A,B)，t=g−τ，ρ=δ(e,o)=max(|t|,|z|)，α=√2/4，β=τ/2，记 Q=αt²+βz²。利用 τ²=4τ−2 展开得~Put o=(A,B), t=g−τ, ρ=δ(e,o)=max(|t|,|z|), α=√2/4, β=τ/2 and Q=αt²+βz². Expanding with τ²=4τ−2 gives
+= C(e) − C(o) = Q − t³/12 + tz²/2 = (α−t/12)t² + gz²/2 ≥ ρ²/8.
+首系数 (6−g−2τ)/12 至少为 3/10，故只需再控制 z²/8。若 g ≥ 1/4，第二项已足够。否则首系数至少为 3/8。又因 29/50 ≤ τ ≤ 3/5，~The first coefficient (6−g−2τ)/12 is at least 3/10. It remains to dominate z²/8. For g ≥ 1/4 the second term suffices. Otherwise the first coefficient is at least 3/8 and 29/50 ≤ τ ≤ 3/5 gives
+= 3t²/8 + g/2 ≥ 3(29/50−g)²/8 + g/2 ≥ 1/8.
+最后一个二次式在 g ≥ 0 上递增。由 |z| ≤ 1 即得结论，故 o 唯一最优。~The last quadratic increases for g ≥ 0. Since |z| ≤ 1 the bound follows, proving uniqueness of o.
+#6　三条捷径为什么要分开~6   Why an optimum must spread
++命题 4　全概率范围内的收益~Proposition 4   Gains over the full probability range
+以下取 k=3，记 C*=C(o)，B₀=E((o,o,o),p)。令 R 为各 ρ 之和，D 为三条边两两 δ 的最大值。对每个 0 < p ≤ 1 有~Take k=3, write C*=C(o) and B₀=E((o,o,o),p). Let R be the sum of the three radii ρ and D the maximum pairwise δ. For every 0 < p ≤ 1,
+= B₀ − M ≥ 9p³/2000.
+把其中一条以中心不变的方式延长 s=p/10。只有它开通时，由引理 3 损失至多 3s²/8。它与至少一条原边共同开通时，所有旧路线仍可用。在 [0,3/20] 与 [17/20,1] 之间的双向行程均多省 s，因为它们覆盖整条长边。~Lengthen one copy symmetrically by s=p/10. If it alone opens, Lemma 3 bounds the loss by 3s²/8. When it opens with an old copy all old routes remain. Trips in both directions between [0,3/20] and [17/20,1] span the entire longer chord and save an additional s.
+= p²(2−p) · 9s/200 − pq² · 3s²/8 = 9p³/2000 + 3p³q(1+5p)/4000.
+对任意布局，将每个双开、三开状态的边移至 o 来比较。单开损失由引理 3 和平方和不等式控制。也可把同一状态中的边都移到其中一条上，其单边成本至少为 C*。两种比较分别给出~For any layout, compare double and triple states by moving open edges to o. Bound single-state losses by Lemma 3 and the sum of squares inequality. Alternatively move every open edge to one of them, whose single cost is at least C*. The two comparisons give
+= B₀ − E ≤ p²(2−p)R − pq²R²/24,        B₀ − E ≤ p²(3−p)D.
+因此最优解满足 9p ≤ 2000(3−p)D，D ≤ R，q²R < 24p(2−p)。配方得 q²(B₀−M) ≤ 6p³(2−p)²。两端共同最优要求 c(1−a)² < 32000a，由 a 处 R 上界和 c 处 D 下界即得。~Thus optimizers satisfy 9p ≤ 2000(3−p)D, D ≤ R and q²R < 24p(2−p). Completing the square gives q²(B₀−M) ≤ 6p³(2−p)². Combining R at a with D at c shows that a common optimizer requires c(1−a)² < 32000a.
++局部化~Localization
+若 E ≤ M+ε，将一条边换成 o。只有该边开通时节省至少 ρ²/8，与其他边共同开通时损失至多 ρ。因此~If E ≤ M+ε, replace a single chord by o. This saves at least ρ²/8 when it alone opens and costs at most ρ when it opens with others. Hence
+= pq²ρ²/8 ≤ 2p²ρ + ε.
+当 ε=0 且 p ≤ 1/1000 时，ρ ≤ 33p。若 ε=o(p³)，除以 p³ 后解关于 ρ/p 的二次不等式，同一界在 p 充分小时成立。~For ε=0 and p ≤ 1/1000 we have ρ ≤ 33p. With ε=o(p³), divide by p³ and solve the quadratic in ρ/p to obtain the same bound eventually.
+#7　两条边的联合效应~7   Interaction of two chords
++引理 5　距离函数的分区~Lemma 5   Partitioning the distance function
+令两条边 e,f（标号 1,2） 的半径均至多 r ≤ 1/10。以 L,R 表示左端间距、右端间距，k₀=min(L,R)，X=|t₁−t₂|，Y=|z₁−z₂|。令 h₁(s) 是 s 到 e 两端较近者的距离。~Assume e and f, labelled 1 and 2, have radii at most r ≤ 1/10. Let L,R be their left and right separations, k₀=min(L,R), X=|t₁−t₂| and Y=|z₁−z₂|. Write h₁(s) for distance from s to the nearer endpoint of e.
+两条边都开通后，收缩各自两端得到两个节点，其间距离是 k₀，因为异侧间距至少为 τ−2r > 2r。最短路在直走、经单个节点及经两个节点的路线中取最小值。后两类费用分别为~Contract each free chord to a node. Their separation is k₀, since opposite sides are at least τ−2r > 2r apart. Minimize over direct travel, a single node and both nodes. The last two types cost
+= h₁(s)+h₁(t),     h₁(s)+k₀+h₂(t)      (e,f interchangeable).
+令 P=(d₁+d₂)/2−d₁₂，I 为 P 在单位正方形上的积分。用一条边模拟另一条，可知 0 ≤ P ≤ L+R ≤ 4r。以 0,A,1/2,B,1 分出四段，长度依次为 A,H,H,A，其中 H=τ/2。定义对称函数 P₀ 如下，23 格按 |s−t| ≤ H 与否分成近、远两半。~Put P=(d₁+d₂)/2−d₁₂ and let I denote the integral of P over the unit square. Simulating one chord by the other gives 0 ≤ P ≤ L+R ≤ 4r. The cuts 0,A,1/2,B,1 form four intervals of lengths A,H,H,A with H=τ/2. Define symmetric P₀ below. Cell 23 splits into near and far halves at |s−t|=H.
+|s / t|1|2|3|4
+|1|0|L−k₀|Y/2|X/2
+|2|L−k₀|0|0 or X/2|Y/2
+|3|Y/2|0 or X/2|0|R−k₀
+|4|X/2|Y/2|R−k₀|0
+每段两头各去掉宽 r 的区间，两轴合计去掉面积至多 16r。另在 23 格及其转置去掉 ||s−t|−H| ≤ r，面积至多 4r。保留区上任一边 (a,b) 的接入距离依次为 a−s、s−a、b−s、s−b，因为端点和中点各自移动至多 r。~Trim width r at each end of each interval on both axes, removing area at most 16r. In 23 and its transpose also remove ||s−t|−H| ≤ r, of area at most 4r. On the remainder the access distances of a chord (a,b) are a−s, s−a, b−s, s−b, since endpoints and midpoint each move by at most r.
++直走区域~Where direct travel wins
+取 s ≤ t。同段内各绕行都不短于直走。在 23 近半格，任意接入距离之和至少为 2H−2r−(t−s) ≥ t−s。因此这两类区域 P=P₀=0。~Take s ≤ t. In one interval no detour beats direct travel. In the near half of 23 any access sum is at least 2H−2r−(t−s) ≥ t−s. In both cases P=P₀=0.
+#8　误差为何能控制精确重合~8   A bound sensitive to displacement
++引理 5 的证明续~Proof of Lemma 5, continued
+在 12 格，两种单边接入之和均为 t−s。混合路线可省 L−k₀。34 格同理省 R−k₀。13、14、24 及 23 远半格的两个单边和均不超过 t−s。比如 13 格有 2t ≥ a+b，23 远半格有 2(t−s) ≥ b−a。~In 12 both single sums equal t−s. The better mixed route saves L−k₀. In 34 it saves R−k₀. In 13, 14, 24 and the far half of 23, both single sums are at most t−s. For example 2t ≥ a+b in 13 and 2(t−s) ≥ b−a in far 23.
+后四种情况各用左、右侧一次。一端两种接入距离之差的绝对值恰为 k₀，在这端换回同一条边不会更长。所以 P 是两个单边和之差绝对值的一半，分别为 Y/2、X/2、Y/2、X/2。由此保留区上 P=P₀。~Each of these four cases uses each side once. At one trip end the access costs differ by exactly k₀. Changing the mixed route there to use a single node cannot increase its cost. Thus P is half the absolute difference of the two single sums, respectively Y/2, X/2, Y/2, X/2. This proves P=P₀ off the removed set.
++面积求和与两种误差~Area sum and two error bounds
+对 P₀ 积分。因 |L−R|=min(X,Y)，利用 τ²=4τ−2 得~Integrate P₀. Since |L−R|=min(X,Y), using τ²=4τ−2 gives
+= F = (2A²+H²)X/2 + 4AH·Y/2 + 2AH|L−R|,
+= F = mX + ν[Y+min(X,Y)],      m=τ−1/2,      ν=1−3τ/2.
+P 和 P₀ 都在 [0,4r] 内，差只可能出现在面积至多 20r 的集合上。若再比较两套半径至多 r 的布局，令每条边位移 δ 至多 d，记 Δ 为两套布局的差。~Both P and P₀ lie in [0,4r] and differ only on a set of area at most 20r. Compare two configurations within the same radius r, moving each edge by δ at most d. Write Δ for their difference.
+= |I−F| ≤ 80r²,       |Δ(I−F)| ≤ 160rd.
+的确，单开距离变化至多 d，双开至多 2d，故 |ΔP| ≤ 3d。L,R 各改变至多 2d，最小值也如此，由表得 |ΔP₀| ≤ 4d。保留区对两套布局完全相同，因此第二界由 20r · 8d 得出。~Indeed single distances change by at most d and double distances by at most 2d, giving |ΔP| ≤ 3d. The changes in L,R and their minimum are at most 2d each, so |ΔP₀| ≤ 4d by the table. Both layouts use the same trimmed set, giving the second bound by 20r · 8d.
+!第一界控制最优值的主项。第二界随移动距离一起缩小，才能比较任意接近的两个候选。~The first bound controls the leading value. The second shrinks with displacement, allowing comparison even for arbitrarily close candidates.
+#9　从八个状态到一个主项~9   From eight states to a leading term
++命题 6　一致余项与移动界~Proposition 6   Uniform and incremental error
+记 U 为全开成本。以下单边求和遍历三个标签，双边求和遍历三个无序对。双开成本是两个单开成本的平均值减 I。按状态概率求和，空状态抵消，每个单开成本在双边平均值中共出现一次。~Let U be the all-open cost. Single sums run over three labels and pair sums over three unordered pairs. Each double cost equals the mean of two single costs minus I. In the probability-weighted sum the empty state cancels. Each single cost appears with total coefficient one in the three means.
+= E−B₀ = pq Σ(C−C*) − p²q ΣI + p³(U−C*).
+= Φ = p ΣQ − p² ΣF,          T = E−B₀−Φ.
+若每条边的 ρ ≤ r=cp ≤ 1/10，则 Q ≤ r²，|C−C*−Q| ≤ 7r³/12。由上一节 I ≤ 4r，|I−F| ≤ 80r²，而 |U−C*| ≤ 3r。因此~Suppose ρ ≤ r=cp ≤ 1/10 for every chord. Then Q ≤ r² and |C−C*−Q| ≤ 7r³/12. By the preceding section I ≤ 4r and |I−F| ≤ 80r². Also |U−C*| ≤ 3r. Consequently
+= |T| ≤ K(c)p⁴,    K(c) = 3(2c²+7c³/12) + 3(80c²+4c) + 3c.
+特别地，K(33) ≤ 400000，K(4) ≤ 5000。这里留有余量，便于后面用有理数比较。~In particular K(33) ≤ 400000 and K(4) ≤ 5000. We allow slack for rational comparisons below.
++比较半径 4p 内的两套布局~Comparing two layouts of radius at most 4p
+设 0 < p ≤ 1/1000，每个标签的移动量至多 d。t,z 各改变至多 d。平方差公式给出 |ΔQ| ≤ 16pd。逐个替换三次单项式的因子，得 |Δ(C−Q)| ≤ (7/12)·3(4p)²d = 28p²d。~Assume 0 < p ≤ 1/1000 and each label moves by at most d. Each of t,z changes by at most d. Factoring squares gives |ΔQ| ≤ 16pd. Replacing factors of cubic monomials one at a time gives |Δ(C−Q)| ≤ (7/12)·3(4p)²d = 28p²d.
+每个单边对 ΔT 的贡献至多 50p³d。对每个双边，|ΔI| ≤ 4d，故贡献至多 p²(160·4pd+4pd) ≤ 1800p³d。全开项贡献至多 3p³d。相加得~Each single term in ΔT is bounded by 50p³d. For a pair, |ΔI| ≤ 4d bounds its contribution by p²(160·4pd+4pd) ≤ 1800p³d. The all-open term contributes at most 3p³d. Summing gives
+= |ΔT| ≤ 5600p³d.
+这里的 d 是各标签总端点位移的最大值，不能用单个坐标的最大误差直接替代。~Here d bounds the sum of displacements within each label. A coordinatewise bound alone would need conversion.
+#10　配方揭示一阶结构~10   Completing squares reveals the shape
++命题 7　主项的非负分解~Proposition 7   Nonnegative decomposition
+令 h=Vp，W=2(α+β)V²。由 τ 的定义可核对~Write h=Vp and W=2(α+β)V². The definition of τ gives
+= V = (m+2ν)/(α+β) = (11√2−12)/7,       W = (148−103√2)/7.
+对每对边定义 G=αVX+βVY−F。若 X ≥ Y，则 G=(αV−m)(X−Y)，否则 G=(βV−ν)(Y−X)。这两个系数分别为 (4√2−5)/7、(13√2−18)/14，都大于 1/100。因此~For each pair define G=αVX+βVY−F. If X ≥ Y, then G=(αV−m)(X−Y). Otherwise G=(βV−ν)(Y−X). The coefficients (4√2−5)/7 and (13√2−18)/14 both exceed 1/100. Hence
+= G ≥ |X−Y|/100 = min(L,R)/50.
+对三元向量 w 定义 S。将三个分量依次排为 u ≤ v ≤ w′，两两绝对差之和正好是 2(w′−u)。于是~For a triple w define S below. Sort its entries as u ≤ v ≤ w′. The sum of pairwise absolute differences is exactly 2(w′−u), giving
+= S(w) = Σ wᵢ² − h Σ_{i<j} |wᵢ−wⱼ| + 2h² = (u+h)² + v² + (w′−h)².
+这也是与 (−h,0,h) 的最小平方匹配误差，因为交换逆序对只会减小或保持平方和。把 t,z 分别视为三元向量，得到恒等式~This is also the least squared matching cost to (−h,0,h), since exchanging inverted pairs never increases that cost. Treating t,z as triples, we obtain
+= Φ + Wp³ = pα S(t) + pβ S(z) + p² ΣG.
++与具体可行布局比较~Comparison with a feasible layout
+共用 A 且右端为 B−h,B,B+h 的试验布局令右边三项全为零。设 E ≤ M+ε，且试验布局和待比较布局都在半径 cp 内。令 H₀=2K(c)p⁴+ε。由命题 6 及 α,β ≥ 1/4，~The trial layout sharing A with right endpoints B−h,B,B+h makes all three terms vanish. Assume E ≤ M+ε and both this layout and the trial lie within radius cp. Put H₀=2K(c)p⁴+ε. Proposition 6 and α,β ≥ 1/4 imply
+= S(t), S(z) ≤ σ² = 4H₀/p,        d = 50 ΣG ≤ 50H₀/p².
+对最优布局，取 c=33 并用主项的上下界夹住 M，即得 B₀−M=Wp³+O(p⁴)。~For optimizers take c=33. Bounding M on both sides by the leading term and its error yields B₀−M=Wp³+O(p⁴).
+#11　从聚集到精确共端点~11   From clustering to a shared endpoint
++定理 8　连续最优布局的刚性~Theorem 8   Rigidity of continuum minimizers
+设 0 < p ≤ 10⁻¹⁰，取任一全局最优布局。先取 c=33 和 ε=0，则 σ/p ≤ √(3200000p) ≤ 0.018。由 S 的表达式，每条边都有 ρ ≤ h+σ < 4p。再取 c=4 得~Assume 0 < p ≤ 10⁻¹⁰ and take a global optimizer. With c=33 and ε=0 we have σ/p ≤ √(3200000p) ≤ 0.018. The formula for S places every radius within h+σ < 4p. Reapply the bound with c=4 to obtain
+= σ/p ≤ 0.002,         d/p ≤ 0.00005.
+对于每一对边，在左右两侧中选取端点距离较小的一侧，平局任选。由命题 7，该距离至多为这对的 50G。至少两对选了同一侧，且这两对连通该侧全部三个端点。由三角不等式，该侧直径至多为 d。~For each pair choose the side with smaller endpoint separation, breaking ties arbitrarily. Proposition 7 bounds this separation by the corresponding 50G. At least two pairs choose the same side. Those pairs connect all three endpoints on that side. The triangle inequality bounds its diameter by d.
+将这一侧全部移到其中第一个端点上。每条边移动至多 d，新半径至多 h+σ+d < 4p。移动后每对均满足 X=Y，所有 G 消失。沿用旧匹配，每个旧偏差至多 σ，变化至多 d。因此每个 S 增加至多 3(2σd+d²)，重新排序只会更好。~Move that side to its first endpoint. Each chord moves by at most d, and its new radius is at most h+σ+d < 4p. Every pair now has X=Y, so all G vanish. Retain the old matching. Each old residual is at most σ and changes by at most d. Each S rises by at most 3(2σd+d²). Reordering can only improve the bound.
++成本比较~Cost comparison
+由 α+β ≤ 1 及命题 6，记 Δ 为新成本减旧成本，有~Since α+β ≤ 1, Proposition 6 bounds the change, new cost minus old, by
+= ΔE ≤ p²d [3(2σ+d)/p − 1/50 + 5600p] ≤ −p²d/200.
+最优性要求 ΔE ≥ 0，故 d=0，三个端点必精确重合。必要时反射区间，使公共端点在左侧。按右端点递增排列，得到 (a,x),(a,y),(a,z)。因 V > 1/2 且 h > 2σ，排序后的 t 相邻间隔至少 h−2σ > 0，所以 x < y < z。~Optimality requires ΔE ≥ 0. Thus d=0 and the three endpoints coincide exactly. Reflect if needed so that the common endpoint is on the left. Sorting the right endpoints gives (a,x),(a,y),(a,z). Since V > 1/2 and h > 2σ, consecutive sorted t values differ by at least h−2σ > 0. Hence x < y < z.
+!10⁻¹⁰ 是本证明使用的充分上界。这里没有确定共端点结构终止的临界概率。~The bound 10⁻¹⁰ suffices for this proof. It does not identify the critical probability where sharing ends.
+#12　共端点后的精确成本~12   Exact cost after sharing
++引理 9　沿相邻开通端点累加~Lemma 9   Additivity over consecutive open endpoints
+设 a < x < y < z，三条边的公共端点为 a。按从小到大的次序列出 a 及所有已开通的右端点。状态成本等于 1/3 加上列表中每一对相邻点的 f 值之和。~Let a < x < y < z with common endpoint a. List a and the open right endpoints in increasing order. The state cost equals 1/3 plus the sum of f over consecutive points of this list.
+证明时从左往右加入开通端点。设当前列表止于 b，再加入 c ≥ b。因为 b 与 a 免费互达，加入 (a,c) 等价于加入 (b,c)。用 D 记旧距离，D₀ 记步行距离，D₁ 记只开通 (b,c) 时的距离。~Add the open endpoints in order. Suppose the current list ends at b and we append c ≥ b. As b and a are freely connected, adding (a,c) is equivalent to adding (b,c). Write D for the old distance, D₀ for walking and D₁ for the distance with only (b,c) open.
+= D′(s,t) = D(s,t) + D₁(s,t) − D₀(s,t).
+两点都在 b 的左侧，进入右半段只能从 b 退出，因而没有改善。都在右侧时，旧边不提供改善。在 s ≤ b ≤ t 时，路径在 b 处分段，旧距离为 D(s,b)+t−b，新距离为 D(s,b)+D₁(b,t)，故恒等式成立。反向由对称性得到。积分并归纳即证。~For two points left of b, a right excursion returns through b and cannot help. For two on the right, old edges give no improvement. For s ≤ b ≤ t the path splits at b. Old distance is D(s,b)+t−b and new distance is D(s,b)+D₁(b,t). This proves the identity, with the reverse order by symmetry. Integrate and induct.
++对相邻事件取期望~Averaging the adjacency events
+若右端点中只有 y 开通，贡献为 f(a,y)。在一般状态中，a 与 y 相邻只要求 x 关闭且 y 开通，故概率为 pq。类似地 x 与 z 相邻要求二者开通且 y 关闭，概率为 p²q。列出全部六对，得~If only y opens it contributes f(a,y). More generally a and y are consecutive exactly when x is closed and y opens, with probability pq. Similarly x and z must both open with y closed to be consecutive, of probability p²q. Listing all six pairs yields
+= E = 1/3 + pJ,
+= J = f(a,x) + q f(a,y) + q² f(a,z) + p f(x,y) + pq f(x,z) + p f(y,z).
+公式在有序区域的闭包上连续成立。把右端多项式延伸出该区域，只用于求导和局部展开。端点次序改变后，应按新次序重新计算实际成本。~The formula extends continuously to the closed ordered region. Its polynomial extension beyond that region is used only for local analysis. If the order changes, the actual cost must be recomputed in the new order.
+#13　唯一性与失去最优性~13   Uniqueness and loss of optimality
++定理 10　端点决定概率~Theorem 10   The endpoints determine the probability
+当 0 < p ≤ 10⁻¹⁰ 时，定理 8 给出的有序解唯一，且在任何其他正概率下都不是最优解。设 g=r−l，记 f 的左右偏导为~For 0 < p ≤ 10⁻¹⁰ the ordered optimizer from Theorem 8 is unique and fails to minimize at every other positive probability. With g=r−l, write the two partial derivatives of f as
+= L(l,r)=2l(1−l)−g+3g²/4,       R(l,r)=−2r(1−r)+g−3g²/4.
+由半径界，每个标准最优解都严格位于以下凸域内。四个坐标可独立微调，故 J 的梯度必为零。~By the radius bound every canonical optimizer is interior to the convex region below. All four coordinates can vary independently, so the gradient of J vanishes.
+= 1/5 ≤ a ≤ 1/4,         3/4 ≤ x ≤ y ≤ z ≤ 4/5.
+变量 (l,r) 沿 (u,v) 的二阶方向导数为~The second derivative in direction (u,v) for (l,r) is
+= 2(1−2l)u² + 2(2r−1)v² + (1−3g/2)(v−u)².
+对起于 a 的三项，g ≤ 3/5，故下界为 u²+v²。对另三项，下界为 −2u²。长边权重至少为 1/2，短边权重至多 1/1000，至多两条短边起于同一点。故 J 的二阶型至少为方向平方范数的 0.49 倍。沿线段积分给出严格凸性，驻点至多一个。~For the three terms starting at a we have g ≤ 3/5 and the bound u²+v². For the other three it is −2u². Long weights are at least 1/2, short weights at most 1/1000, with at most two short terms starting at any coordinate. The Hessian of J therefore dominates 0.49 times the identity. Integration along segments gives strict convexity and at most one stationary point.
++另一个获胜概率不可能存在~Excluding a second winning probability
+若同一布局在 0 < s ≤ 1 处也最优，两处的 x 偏导均为零。相减得~If the same layout also minimizes at 0 < s ≤ 1, its x derivative vanishes at both probabilities. Subtraction gives
+= (s−p)[L(x,y) + (1−p−s)L(x,z)] = 0.
+因 2x(1−x) ≥ 8/25 且 0 ≤ z−x ≤ 1/20，两个 L 均在 [1/4,1] 内。方括号至少为 1/4−p > 0，故 s=p。这里无需先假定 s 也很小。~Since 2x(1−x) ≥ 8/25 and 0 ≤ z−x ≤ 1/20, both L values lie in [1/4,1]. The bracket is at least 1/4−p > 0. Thus s=p, even without assuming that s is small.
+#14　等距在哪一阶失效~14   When the spacing becomes unequal
++定理 11　二阶展开~Theorem 11   Second-order expansion
+令 u=(a,x,y,z)，u₀=(A,B,B,B)。把 J 的多项式梯度记为 g(u,p)，四个分量按下列次序书写。~Set u=(a,x,y,z), u₀=(A,B,B,B). Write g(u,p) for the polynomial gradient of J, with components in this order.
+= L(a,x) + qL(a,y) + q²L(a,z),
+= R(a,x) + pL(x,y) + pqL(x,z),
+= qR(a,y) + pR(x,y) + pL(y,z),
+= q²R(a,z) + pqR(x,z) + pR(y,z).
+在 (u₀,0) 处 g=0。坐标方向雅可比矩阵 H 是 J 的 Hessian，由上节的正下界可逆，其行列式为 78√2−102。解析隐函数定理给出唯一的局部解析解。最优解由半径界趋于 u₀，因此在 p 充分小时必落在这一分支上。~At (u₀,0) we have g=0. Its coordinate Jacobian H is the Hessian of J, invertible by the previous lower bound, with determinant 78√2−102. The analytic implicit function theorem gives one local analytic solution. The radius bound forces optimizers to converge to u₀ and hence to lie on this branch for sufficiently small positive p.
+= u = u₀ + pb + p²c + O(p³),         b = (0,−V,0,V).
+= 2058 c = (12124−8827√2,   8787√2−11920,
+=                  13233√2−18748,   3957√2−8896).
+求 b 时解 Hb=−∂ₚg(u₀,0)。再将 u₀+pb 代入 g，取 p² 系数取负作为 Hc。所列向量也可直接验证。把四坐标乘 2058，把梯度乘 4·2058²，在整数对表示的 √2 扩张环中逐次相乘并舍去三次及以上项，四个分量的前三项均为零。H 可逆保证这组系数唯一。~Solve Hb=−∂ₚg(u₀,0). Then Hc is the negative coefficient of p² in g(u₀+pb,p). For a direct check, scale coordinates by 2058 and the gradient by 4·2058². Multiply in integer pairs representing the extension by √2, dropping terms of degree three or higher. All four components vanish through degree two. Invertibility of H makes these coefficients unique.
+= (z−y) − (y−x) = [(16680−13722√2)/2058]p² + O(p³).
+因 √2 > 7/5，二阶系数为负。因此 p 充分小时，较远一端与中间端点的间距更小。这个渐近符号结论没有给出额外的显式余项半径。~As √2 > 7/5 the coefficient is negative. Thus the outermost gap is shorter for sufficiently small p. This asymptotic sign statement supplies no separate explicit remainder radius.
+#15　回到有限最优布局~15   Returning to finite optimizers
++定理 12　两个尺度同时变化~Theorem 12   A joint limit in size and probability
+设 p=pₙ > 0 趋于零且 np² 趋于无穷。取任意有限最优三元组，顶点按中点缩放。允许反射和重编号后，它的六个坐标分别与概率 p 的连续最优解相差 O(1/√n)。~Let p=pₙ > 0 tend to zero with np² tending to infinity. Take any optimal finite triple and use the midpoint embedding. After reflection and relabelling, all six coordinates differ from those of the continuum optimum at p by O(1/√n).
+由定理 1 取 r=2，连续成本的最优性误差至多 ε=39p/n=o(p³)。第 6 节和命题 7 因此适用，得到 σ=o(p)，d=o(p)。当 n 足够大时，第 11 节的两个数值门槛均满足，聚合操作仍可行。~Apply Theorem 1 with r=2. The continuum optimality defect is at most ε=39p/n=o(p³). Section 6 and Proposition 7 apply, giving σ=o(p) and d=o(p). For sufficiently large n both numerical bounds from Section 11 hold and the same collapse is feasible.
+聚合后的连续布局成本不低于 M，也不高于聚合前成本减去 p²d/200。因此~The collapsed continuum layout costs at least M and at most the old cost minus p²d/200. Thus
+= d ≤ 200ε/p² = 7800/(np) = o(1/√n).
+反射、排序后聚合布局属于第 13 节的凸域。沿它与连续最优点间的线段积分，利用最优点梯度为零及 J 的二阶型下界，得到四坐标的欧氏距离满足~After reflection and sorting, the collapsed layout belongs to the convex region of Section 13. Integrate along its segment to the continuous optimizer, using zero gradient there and the Hessian bound for J. The four-coordinate Euclidean distance satisfies
+= (0.49p/2) · ‖u−u*‖² ≤ E(u,p)−M(p) ≤ ε.
+逐坐标恢复聚合前的位置，额外误差至多 d。故总误差至多 √(78/(0.49n))+7800/(np)，定理得证。这里不需要聚合后的布局仍是合法有限布局。~Restoring the original coordinates adds at most d per coordinate. The total bound is √(78/(0.49n))+7800/(np), as claimed. The collapsed layout need not be legal on the finite grid.
+!若 np² 趋于无穷，该误差是 o(p)，故保留一阶等距。若 np⁴ 趋于无穷，误差是 o(p²)，第 14 节的二阶系数及间距差的符号也传到有限最优解。~For np² tending to infinity the error is o(p), preserving first-order spacing. For np⁴ tending to infinity it is o(p²), preserving the second-order coefficients and the sign of the gap difference from Section 14.
++一个不取极限的推论~A bound at fixed size
+若 np² ≥ 17334，则 39p/n ≤ 9p³/4000。命题 4 留下至少一半收益，所以嵌入布局满足 D ≥ 3p/4000 且 q²R < 48p。~If np² ≥ 17334 then 39p/n ≤ 9p³/4000. At least half the gain of Proposition 4 remains, so the embedded layout has D ≥ 3p/4000 and q²R < 48p.
+#16　证明范围与复核记录~16   Proof scope and reproducibility
++从原稿到本文~From the source drafts to this paper
+[9] 提供连续极限与回归判据，[10] 提供全概率收益界，[11] 提供一阶主项，[12] 提供精确共端点与二阶展开。本文重写了中点误差、分区面积和移动估计，第 15 节由这些估计推导有限最优端点的跟踪界。~Draft [9] supplies the limit and re-entry criterion, [10] the gain bounds, [11] the leading term and [12] the sharing and second-order arguments. We revise the midpoint, area and displacement estimates. Section 15 combines them to track finite optimizers.
++本次 Lean 4.19.0 补证~Lean 4.19.0 supplement
+Rounding.lean 验证三个标签的互异合法取整和有理坐标的中点误差。Sharing.lean 从三角不等式等假设推出一侧直径界，另检验缩放为整数后的比较常数。SecondOrder.lean 在截断多项式上验证四个驻点方程到二次项的余量为零，并核对间距差系数及符号所需的整数不等式。~Rounding.lean proves distinct legal rounding for three labels and a rational-coordinate midpoint bound. Sharing.lean derives the one-side diameter bound under distance hypotheses and checks an integer-scaled comparison. SecondOrder.lean checks the four gradient residuals through degree two, the gap coefficient and an integer inequality for its sign.
+!积分、估计、最优性、隐函数定理与有限图极限之间的完整推导仍是书面证明。原第 9–12 稿的 Mathlib 工程本次未完成全量重编。~The chain from integration and error estimates to optimality, implicit differentiation and the finite limit remains a written proof. The original Mathlib projects for drafts 9–12 were not fully rebuilt in this review.
++独立计算~Independent computations
+integrate.py 用有理数核对第 4 节的反例、4818 个相邻开通端点恒等式，以及 n=4 至 8 共 2364 个开通边集的中点界。stationary.py 从 J 求导，独立解出 b,c 和 W。有限算例只测试实现。~Using rationals, integrate.py checks Section 4, 4,818 consecutive-endpoint identities and 2,364 open edge sets for n=4 through 8. The script stationary.py differentiates J and independently solves for b,c and W. The finite tests check the implementation.
+@refs

@@ -1,0 +1,6 @@
+determinant -102 + 78*sqrt(2)
+first order [0, 12/7 - 11*sqrt(2)/7, 0, -12/7 + 11*sqrt(2)/7]
+second order [866/147 - 1261*sqrt(2)/294, -5960/1029 + 2929*sqrt(2)/686, -9374/1029 + 4411*sqrt(2)/686, -4448/1029 + 1319*sqrt(2)/686]
+gap imbalance 2780/343 - 2287*sqrt(2)/343
+cubic gain 148/7 - 103*sqrt(2)/7
+four gradient residuals vanish through order 2
