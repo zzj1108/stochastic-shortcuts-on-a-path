@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 553 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 554 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 521–540 篇 · 指定边与指定五圈的摩尔图补全**　[第 527 篇](papers/527.md) 在 3136 阶、行和 55 的对称整数矩阵上，将带边补全化为常量正交补上 t²+t≤25183/446。[第 539 篇](papers/539.md) 给出 2970 阶的带五圈补全判据。[第 540 篇](papers/540.md) 用五组各自划分点集的 54 点团代替谱计算，并从缺口图恢复经过指定圈的彼得森副本数。尚未构造或排除 57 度候选。
 
@@ -800,6 +800,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 551 | [线性远点表附近的三种五圈返回分布](papers/551.md)<br>[Three distributions of pentagon returns around a linear array](papers/551.md) | [中文](studies/551/ZH.pdf) · [EN](studies/551/EN.pdf) | [Lean](studies/551/Main.lean) · [ZIP](studies/551/proof.zip) | [v1](studies/551/build.log) |
 | 552 | [由五列插值精确计算三支闭路群的生成元](papers/552.md)<br>[Exact three-branch transports from five-column interpolation](papers/552.md) | [中文](studies/552/ZH.pdf) · [EN](studies/552/EN.pdf) | [Lean](studies/552/Main.lean) · [ZIP](studies/552/proof.zip) | [v1](studies/552/build.log) |
 | 553 | [五十五个三支返回已经生成交错群或对称群](papers/553.md)<br>[Fifty-five triangle returns generate the alternating or symmetric group](papers/553.md) | [中文](studies/553/ZH.pdf) · [EN](studies/553/EN.pdf) | [Lean](studies/553/Main.lean) · [ZIP](studies/553/proof.zip) | [v1](studies/553/build.log) |
+| 554 | [相邻两组三支返回的乘积障碍](papers/554.md)<br>[An obstruction from two triangle returns sharing an edge](papers/554.md) | [中文](studies/554/ZH.pdf) · [EN](studies/554/EN.pdf) | [Lean](studies/554/Main.lean) · [ZIP](studies/554/proof.zip) | [v1](studies/554/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
