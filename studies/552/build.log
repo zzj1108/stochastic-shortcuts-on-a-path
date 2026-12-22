@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study552.signs' does not depend on any axioms
+'Study552.support' does not depend on any axioms
+'Study552.oddRoots' depends on axioms: [propext, Quot.sound]
