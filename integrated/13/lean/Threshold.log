@@ -1,0 +1,4 @@
+'Strength.rowBound' depends on axioms: [propext, Quot.sound]
+'Strength.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strength.improved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strength.from542' depends on axioms: [propext, Classical.choice, Quot.sound]

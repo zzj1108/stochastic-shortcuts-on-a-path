@@ -1,0 +1,48 @@
+#五圈着色的缺额与 542 点门槛~Colour deficits on a pentagon and the 542-point threshold
++由五色邻数推出刚性与十四条内边上界~Rigidity and a fourteen-edge bound from five colours
+假设 57 度直径二摩尔图中指定一个五圈。每个圈点另有 55 个外邻点，构成一组外层点。将每组均分为五色，每色十一点，并要求所有外层之间的边保色。余下 2970 个远点在每组各有一个邻点。~Mark a pentagon in a degree-57 diameter-two Moore graph. Each core vertex has 55 other neighbours forming one rim group. Colour each group in five equal classes of eleven and require every edge within the rim to preserve colour. Each of the 2970 far vertices has one neighbour per group.
+!定理　若至少 542 个远点看见的五点同色，则这样的远点恰有 550 个，每色 110 个。其余 2420 个远点各见五色一次。五个单色块的内部边数相同且各至多十四条。~Theorem. If at least 542 far vertices see five neighbours of one colour, exactly 550 do, with 110 per colour. Each of the remaining 2420 sees every colour once. The five monochromatic blocks have equal internal edge counts, at most fourteen each.
++改善发生在哪里~Where the improvement enters
+第 580 稿的充分门槛是 545。第 3 节加入一个逐行不等式，处理两个块同时有缺额的情形，从而再排除 542、543、544 三种总数。541 是否能实现仍未判定。~Draft 580 used a sufficient threshold of 545. A row inequality in §3 treats two simultaneous deficits and additionally excludes totals 542, 543 and 544. Attainability at 541 is undecided.
+这里没有假设远点的邻色均匀，也不假设仿射坐标。均分且保色的外层着色仍是定理前提，未证明这种着色必然存在。~No uniformity of far-point colours or affine coordinates is assumed. The balanced colour-preserving rim is a premise. Existence of such a colouring is not proved.
+#1　五个整数缺额~1   Five integer deficits
+A 为全图邻接。C、Wᵢ、Pᵢ、Q 分别表示五圈、第 i 色外层、仅见第 i 色的远点及混色远点的示性向量。以 fᵢ 表示混色点看见第 i 色的次数，其余位置填零。令 pᵢ=|Pᵢ|，M=Σpᵢ。~Use the full adjacency A. Write C, Wᵢ, Pᵢ and Q for indicators of the core, rim colour i, far vertices seeing only i and mixed far vertices. Let fᵢ count rim neighbours of colour i on mixed vertices and vanish elsewhere. Put pᵢ=|Pᵢ| and M=Σpᵢ.
+= AWᵢ = 11C + 2Wᵢ + 5Pᵢ + fᵢ ,     Σᵢ fᵢ = 5Q .
+外层每点有两条外层边，故第二项来自保色。每个 fᵢ 在零到四之间。用 A²+A=56I+J 和 |Wᵢ|=55，对上式求和、取平方范数并对异色取内积。令 δᵢ=110−pᵢ，得到~Each rim vertex has two rim edges, giving the second term by preservation. Each fᵢ lies between zero and four. Using A²+A=56I+J and |Wᵢ|=55, sum the equation, take its squared norm and pair distinct colours. With δᵢ=110−pᵢ this gives
+= Σ fᵢ = 2420 + 5δᵢ ,     Σ fᵢ² = 2420 + 25δᵢ
+= Σ fᵢ fⱼ = 2420     (i ≠ j) .
+例如异色内积在左侧为 55²，因为异色外层之间无边。右侧核心贡献 5·11²，余下 2420。对同色，左侧平方和为 56·55+55²−110，扣除核心、外层和单色块即得上式。~For distinct colours the left inner product is 55² as there are no cross-colour rim edges. Subtracting the core contribution 5·11² leaves 2420. For one colour the squared norm is 56·55+55²−110. Subtract the core, rim and monochromatic block terms.
+故 Σ fᵢ(fᵢ−1)=20δᵢ≥0。称 δᵢ=0 的颜色为满色，此时 fᵢ 逐点为零或一。~Thus Σ fᵢ(fᵢ−1)=20δᵢ≥0. Call a colour full if δᵢ=0. Its fᵢ is then binary.
+#2　图方程给出的支撑下界~2   A support bound from the graph
+对异色 i,j 令 w=Wᵢ−Wⱼ，p=Pᵢ−Pⱼ，d=fᵢ−fⱼ。由 Aw=2w+5p+d 与 A²w+Aw=56w 消元，得~For distinct i,j put w=Wᵢ−Wⱼ, p=Pᵢ−Pⱼ and d=fᵢ−fⱼ. Eliminate Aw between Aw=2w+5p+d and A²w+Aw=56w to get
+= Ad + 3d = 5(10w − 3p − Ap) .
+= Ad ≡ 2d  (mod 5) ,      Σ d² = 25(δᵢ + δⱼ) .
+若 d 在 x 处非零，其绝对值至多四，所以模五也非零。对 x 的任一邻点 y，y 的闭邻域中必须有 x 以外的非零点，否则 d(y)=0 但 Ad(y)=d(x)，矛盾。~If d is nonzero at x it is also nonzero modulo five since its magnitude is at most four. For each neighbour y of x the closed neighbourhood of y must contain another nonzero entry besides x. Otherwise d(y)=0 but Ad(y)=d(x), a contradiction.
+以 x 为根的 57 个分支除根外互不相交。因此 d 非零时至少有 58 个非零位置。平方和是 25 的倍数，故~The 57 branches at x are disjoint off the root. Hence any nonzero d has support at least 58. Its squared norm is divisible by 25, so
+= δᵢ + δⱼ = 0      or      δᵢ + δⱼ ≥ 3 .
+两种满色的 f 完全相同。若有四种满色，共同值为 t，在混色点上余色次数为 5−4t≤4，只能 t=1，余色也为一。第 1 节的非负和迫使最后一色也满。~Two full colours have identical f. With four full colours sharing value t, the remaining multiplicity at a mixed point is 5−4t≤4. Thus t=1 and the fifth value is also one. The nonnegative sum of §1 forces the last colour to be full.
+#3　两个缺额不能共存~3   Two deficits cannot coexist near the bound
+令 D=Σδᵢ=550−M≤8。若没有满色，一项为一会迫使其余四项各至少二，否则五项都至少二，均矛盾。已有满色后，每项正缺额至少三，至多两项为正。第 2 节排除了只有一项为正。~Put D=Σδᵢ=550−M≤8. Without a full colour, an entry one forces the other four to be at least two, and otherwise all five are at least two. Either contradicts D≤8. Given a full colour each positive deficit is at least three. At most two are positive, and §2 excludes just one.
+设恰有两项为正，相应次数为 a、b，三种满色的共同次数为 t。逐点有 a+b+3t=5Q。关键不等式为~Suppose exactly two are positive. Write a and b for their counts and t for the common count of the three full colours. Pointwise a+b+3t=5Q. The key inequality is
+= 2·1(a≠t) + 11(Q−t) ≤ (a−t)² + (b−t)² .
+非混色区两边为零。混色区若 t=0，则 a+b=5，平方和至少为 2²+3²=13。若 t=1，则 a+b=2，偏差互为相反数，非零时平方和至少二。~Off the mixed set both sides vanish. On it, if t=0 then a+b=5 and the sum of squares is at least 2²+3²=13. If t=1 then a+b=2. The deviations are opposite and when nonzero their squared sum is at least two.
+由 |Q|=2420+D 和 Σt=2420，对上式求和并代入第 2 节两次平方距离。令 s 为 a−t 的支撑大小。~Since |Q|=2420+D and Σt=2420, sum and use the two squared distances of §2. Let s be the support size of a−t.
+= 2s + 11D ≤ 25D ,       58 ≤ s ≤ 7D ≤ 56 .
+矛盾。故 D=0，五个 f 都等于 Q，证明总数与五色齐全的结论。~This contradiction forces D=0 and all five f equal Q, proving both the count and the rainbow property.
+#4　五个块的内边数同步~4   Internal edge counts agree
+写 hᵢ=APᵢ，Eᵢ=(Pᵢ,hᵢ)，后者为有向内边数。因所有 f 相同，第 2 节等式中的 d 为零，故~Write hᵢ=APᵢ and Eᵢ for the dot product of Pᵢ with hᵢ, the directed internal edge count. All f coincide so d vanishes in the equation of §2, giving
+= hᵢ − hⱼ = 10(Wᵢ−Wⱼ) − 3(Pᵢ−Pⱼ) .
+在块 Pⱼ 的点记本块度为 r。到异色每块均有 r+3 个邻点。对两块之间的边从两侧计数，即 Eᵢ+330=Eⱼ+330，故各 Eᵢ 相同，记为 E。混色区每点到各块邻数也相同，记为 t。~At a point of Pⱼ write r for its own block degree. It has r+3 neighbours in every other block. Counting between two blocks gives Eᵢ+330=Eⱼ+330. Write E for the common value. At each mixed vertex all five block counts are equal, say t.
+固定 i，写 h=hᵢ，B 为五块之并。核心上 h 为零。外层异色点没有 Pᵢ 邻点，故同色点恰有十个。又由 h 的总和与能量恒等式得~Fix i, write h=hᵢ and let B be the union of the blocks. On the core h vanishes. A foreign rim colour has no neighbour in Pᵢ, so a rim point of colour i has ten. The total and energy identities give
+= Σ(B) h = 1320+5E ,   Σ(Q) h = 4400−5E
+= Σ h² = 56·110 + 110² − E = 18260−E .
+在 B 上累计 r(r−1)，在 Q 上累计 (t−1)(t−2)。前者逐点等于 h²−7h+6Pᵢh+12(1−Pᵢ)。扣除外层平方贡献 5500，再代入上述各和，得到~Sum r(r−1) on B and (t−1)(t−2) on Q. On B the first equals h²−7h+6Pᵢh+12(1−Pᵢ). Remove the rim square contribution 5500 and insert the displayed sums to get
+= 0 ≤ Σ(B) r(r−1) + Σ(Q) (t−1)(t−2) = 440−15E .
+E 为偶数，故 E≤28，每块至多十四条无向内边。~Since E is even it is at most 28, giving at most fourteen undirected edges per block.
+#5　定理的输入与可复核范围~5   Inputs and verification scope
+第 541–560 稿研究模五与模十一投影、方向表和对齐。若额外坐标能在外层给出本卷所需的均衡保色着色，定理可用于该候选。单凭方向表无法读取内边数。第 561–580 稿中的计数论证在本卷统一为一个分区模型。~Drafts 541–560 study projections modulo five and eleven, direction tables and alignment. If extra coordinates supply a balanced, colour-preserving rim, the theorem applies to that candidate. A direction table alone does not reveal internal edges. The counts of 561–580 are combined here in one partition model.
++Lean 4.19.0~Lean 4.19.0
+Main.lean 定义穷尽且无重复的有限顶点表、对称零对角零一邻接、度数和逐项摩尔方程。FromRim.lean 的 LocalData 要求核心五点、环上与环外邻数、均衡与保色条件，以及按所见颜色正确划分单色和混色点。~Main.lean uses an exhaustive duplicate-free list, symmetric loopless binary adjacency, degrees and the entrywise Moore equation. LocalData in FromRim.lean specifies the five core vertices, core incidences, balance, colour preservation and the correct distinction between monochromatic and mixed vertices.
+FromRim.build 推出外层度与远点的邻数规则。Threshold.lean 的 Strength.from542 只另要求 M≥542，推出 M=550、混色点数与逐色邻数，以及块大小和有向内边计数。证明日志列出所用标准公理。~FromRim.build derives the rim and far-vertex counts. In Threshold.lean, Strength.from542 additionally requires only M≥542 and concludes M=550, the mixed count and multiplicities, block sizes and directed edge bounds. Logs record standard axioms used.
++仍未知的环节~What remains open here
+在给定图上提取五圈分区的几何说明见第 XII 卷。本文不证明任意五圈都能保色均分，不构造满足门槛的实例，也不由条件结论推断 57 度摩尔图存在或不存在。~Volume XII explains how the partition arises geometrically. We do not prove that every pentagon admits such a colouring, exhibit an instance reaching the threshold, or infer existence or nonexistence of a degree-57 Moore graph.
