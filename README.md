@@ -6,7 +6,13 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 539 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 540 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+
+**第 521–540 篇 · 指定边与指定五圈的摩尔图补全**　[第 527 篇](papers/527.md) 在 3136 阶、行和 55 的对称整数矩阵上，将带边补全化为常量正交补上 t²+t≤25183/446。[第 539 篇](papers/539.md) 给出 2970 阶的带五圈补全判据。[第 540 篇](papers/540.md) 用五组各自划分点集的 54 点团代替谱计算，并从缺口图恢复经过指定圈的彼得森副本数。尚未构造或排除 57 度候选。
+
+**Studies 521–540 · Marked edges and pentagons**　Study 527 gives a spectral bound for completion at a marked edge. Studies 539 and 540 characterize completion at a marked pentagon via spectral or incidence data and count its Petersen extensions. Existence remains undecided in this work.
+
+[中文合订本](studies/521-540/ZH.pdf) · [English volume](studies/521-540/EN.pdf) · [联合复现包 · Archive](studies/521-540/proof.zip) · [Lean](studies/521-540/Combined.lean) · [日志 · Log](studies/521-540/joint.log) · [候选图检查器 · Checker](studies/521-540/verify540.py) · [目录与证明范围 · Scope](studies/521-540/README.md)
 
 **第 501–520 篇 · 整数矩阵与摩尔图的谱补全**　令 η 为常量向量的正交补上各特征值 t 的 t²+t 最大值。[第 506 篇](papers/506.md) 将 3080 点 54 正则简单图的补全门槛放宽到 η≤56.21。[第 515 篇](papers/515.md) 对 3192 点 56 正则简单图给出带根补全的等价条件 η≤57。[第 520 篇](papers/520.md) 进一步允许任意 3192 阶、零对角、行和 56 的对称整数矩阵，只要 η≤57+1/226，就必为简单图邻接矩阵且能唯一补全到带根的 57 度直径二摩尔图。尚未找到或排除满足条件的矩阵，彼得森子图数的全局正下界仍未解决。
 
@@ -780,6 +786,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 537 | [由五个平行类唯一补回指定五圈](papers/537.md)<br>[Unique restoration of a marked pentagon from five parallel classes](papers/537.md) | [中文](studies/537/ZH.pdf) · [EN](studies/537/EN.pdf) | [Lean](studies/537/Main.lean) · [ZIP](studies/537/proof.zip) | [v1](studies/537/build.log) |
 | 538 | [两次正性测试排除大团重叠](papers/538.md)<br>[Two positivity tests exclude overlaps of large cliques](papers/538.md) | [中文](studies/538/ZH.pdf) · [EN](studies/538/EN.pdf) | [Lean](studies/538/Main.lean) · [ZIP](studies/538/proof.zip) | [v1](studies/538/build.log) |
 | 539 | [二千九百七十点余图的指定五圈补全定理](papers/539.md)<br>[A marked pentagon completion theorem on 2970 vertices](papers/539.md) | [中文](studies/539/ZH.pdf) · [EN](studies/539/EN.pdf) | [Lean](studies/539/Main.lean) · [ZIP](studies/539/proof.zip) | [v1](studies/539/build.log) |
+| 540 | [不用谱计算的五圈补全与彼得森计数](papers/540.md)<br>[Pentagon completion and Petersen counts without computing spectra](papers/540.md) | [中文](studies/540/ZH.pdf) · [EN](studies/540/EN.pdf) | [Lean](studies/540/Main.lean) · [ZIP](studies/540/proof.zip) | [v1](studies/540/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
