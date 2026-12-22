@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study508.neighbors' depends on axioms: [propext, Quot.sound]
+'Study508.sumImpossible' depends on axioms: [propext, Quot.sound]
+'Study508.projection' does not depend on any axioms
+'Study508.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
