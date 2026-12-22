@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study474.edge' depends on axioms: [propext, Quot.sound]
+'Study474.vertex' depends on axioms: [propext, Quot.sound]
+'Study474.balance' depends on axioms: [propext, Quot.sound]
+'Study474.aggregate' depends on axioms: [propext, Quot.sound]
