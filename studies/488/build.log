@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study488.four' depends on axioms: [propext, Quot.sound]
+'Study488.uniqueClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study488.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study488.large' depends on axioms: [propext, Quot.sound]
