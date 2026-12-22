@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study537.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study537.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study537.sizes' does not depend on any axioms
