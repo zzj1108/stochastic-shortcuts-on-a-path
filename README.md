@@ -6,7 +6,13 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 519 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 520 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+
+**第 501–520 篇 · 整数矩阵与摩尔图的谱补全**　令 η 为常量向量的正交补上各特征值 t 的 t²+t 最大值。[第 506 篇](papers/506.md) 将 3080 点 54 正则简单图的补全门槛放宽到 η≤56.21。[第 515 篇](papers/515.md) 对 3192 点 56 正则简单图给出带根补全的等价条件 η≤57。[第 520 篇](papers/520.md) 进一步允许任意 3192 阶、零对角、行和 56 的对称整数矩阵，只要 η≤57+1/226，就必为简单图邻接矩阵且能唯一补全到带根的 57 度直径二摩尔图。尚未找到或排除满足条件的矩阵，彼得森子图数的全局正下界仍未解决。
+
+**Studies 501–520 · Integral matrices and Moore completion**　Write η for the maximum of t²+t over eigenvalues t on the orthogonal complement of constants. Study 506 relaxes the criterion for simple 54-regular graphs on 3080 vertices to η≤56.21. Study 515 proves a rooted completion criterion at η≤57 for simple 56-regular graphs on 3192 vertices. Study 520 shows that every symmetric integral matrix of order 3192 with zero diagonal, row sums 56 and η≤57+1/226 is simple adjacency and has a unique rooted degree-57 Moore completion of diameter two. Existence and a positive global lower bound for Petersen copies remain open here.
+
+[中文合订本](studies/501-520/ZH.pdf) · [English volume](studies/501-520/EN.pdf) · [双语论文与联合复现包 · Reproduction archive](studies/501-520/proof.zip) · [联合 Lean 证明 · Combined proofs](studies/501-520/Combined.lean) · [日志 · Log](studies/501-520/joint.log) · [证明范围 · Scope](studies/501-520/README.md)
 
 **第 481–500 篇 · 非边格点图的谱补全与彼得森计数**　[第 492 篇](papers/492.md) 将 57 度直径二摩尔图的存在性化为一个等价条件。寻找 3080 点 54 正则简单图，使常量正交补上的每个邻接特征值 t 都满足 40(t²+t) ≤ 2241。尚未找到或排除这样的图。[第 494 篇](papers/494.md)和[第 495 篇](papers/495.md) 排除了第 446 篇的两张局部零副本表。[第 500 篇](papers/500.md) 证明，若同时有非边分别属于零个和 1540 个彼得森副本，则至少有 9574 条非边的副本数严格介于两者之间。尚未排除全空情形。
 
@@ -754,6 +760,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 517 | [符号图连通主块的行列式界与缺顶分量](papers/517.md)<br>[Determinants of connected signed blocks and components after deletion](papers/517.md) | [中文](studies/517/ZH.pdf) · [EN](studies/517/EN.pdf) | [Lean](studies/517/Main.lean) · [ZIP](studies/517/proof.zip) | [v1](studies/517/build.log) |
 | 518 | [十阶以内的负特征值间隙与解析界](papers/518.md)<br>[An analytic negative eigenvalue gap through order ten](papers/518.md) | [中文](studies/518/ZH.pdf) · [EN](studies/518/EN.pdf) | [Lean](studies/518/Main.lean) · [ZIP](studies/518/proof.zip) | [v1](studies/518/build.log) |
 | 519 | [用同一棵生成树控制符号图的谱间隙](papers/519.md)<br>[A common spanning tree bound for the signed spectral gap](papers/519.md) | [中文](studies/519/ZH.pdf) · [EN](studies/519/EN.pdf) | [Lean](studies/519/Main.lean) · [ZIP](studies/519/proof.zip) | [v1](studies/519/build.log) |
+| 520 | [整数矩阵的摩尔图补全与稳定舍入](papers/520.md)<br>[Moore completion of integral matrices and stable rounding](papers/520.md) | [中文](studies/520/ZH.pdf) · [EN](studies/520/EN.pdf) | [Lean](studies/520/Main.lean) · [ZIP](studies/520/proof.zip) | [v1](studies/520/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 

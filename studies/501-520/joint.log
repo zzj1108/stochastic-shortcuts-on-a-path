@@ -1,0 +1,73 @@
+'Study501.loss' depends on axioms: [propext, Quot.sound]
+'Study501.entry' depends on axioms: [propext, Quot.sound]
+'Study501.cancel' depends on axioms: [propext, Quot.sound]
+'Study501.constants' does not depend on any axioms
+'Study502.endpoints' does not depend on any axioms
+'Study502.range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study502.localMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study503.point' depends on axioms: [propext, Quot.sound]
+'Study503.bound' depends on axioms: [propext, Quot.sound]
+'Study503.star' depends on axioms: [propext, Quot.sound]
+'Study504.longOdd' depends on axioms: [propext, Quot.sound]
+'Study504.pentagon' depends on axioms: [propext, Quot.sound]
+'Study504.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study505.conflict' depends on axioms: [propext, Quot.sound]
+'Study505.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study505.clash' depends on axioms: [propext, Quot.sound]
+'Study506.across' depends on axioms: [propext, Quot.sound]
+'Study506.lineSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study506.spectrum' does not depend on any axioms
+'Study506.attained' does not depend on any axioms
+'Study507.sizes' does not depend on any axioms
+'Study507.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study507.walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study508.neighbors' depends on axioms: [propext, Quot.sound]
+'Study508.sumImpossible' depends on axioms: [propext, Quot.sound]
+'Study508.projection' does not depend on any axioms
+'Study508.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study509.twoForks' depends on axioms: [propext, Quot.sound]
+'Study509.arms' depends on axioms: [propext, Quot.sound]
+'Study509.boundary' does not depend on any axioms
+'Study510.overlap' depends on axioms: [propext, Quot.sound]
+'Study510.pack' depends on axioms: [propext, Quot.sound]
+'Study510.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study510.sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study511.stars' depends on axioms: [propext, Quot.sound]
+'Study511.dimension' depends on axioms: [propext, Quot.sound]
+'Study511.nonsquare' depends on axioms: [propext, Quot.sound]
+'Study512.squares' does not depend on any axioms
+'Study512.rootLimit' depends on axioms: [propext, Quot.sound]
+'Study512.ranges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study513.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study513.costs' does not depend on any axioms
+'Study513.force' depends on axioms: [propext, Quot.sound]
+'Study514.palette' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study514.size' depends on axioms: [propext, Quot.sound]
+'Study514.sheet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study515.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study515.color' does not depend on any axioms
+'Study515.collision' does not depend on any axioms
+'Study516.pair' depends on axioms: [propext, Quot.sound]
+'Study516.test' depends on axioms: [propext, Quot.sound]
+'Study516.coupling' depends on axioms: [propext, Quot.sound]
+'Study517.merge' depends on axioms: [propext, Quot.sound]
+'Study517.path' depends on axioms: [propext, Quot.sound]
+'Study517.fork' depends on axioms: [propext, Quot.sound]
+'Study517.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study518.tree' depends on axioms: [propext, Quot.sound]
+'Study518.linear' depends on axioms: [propext, Quot.sound]
+'Study518.at350' does not depend on any axioms
+'Study518.kernel' depends on axioms: [propext, Quot.sound]
+'Study519.at226' does not depend on any axioms
+'Study519.at225' does not depend on any axioms
+'Study519.small' does not depend on any axioms
+'Study519.sign' depends on axioms: [propext, Quot.sound]
+'Study520.diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study520.term' depends on axioms: [propext, Quot.sound]
+'Study520.binary' depends on axioms: [propext, Quot.sound]
+'Study520.rounding' does not depend on any axioms
+'Joint.defect' depends on axioms: [propext, Quot.sound]
+'Joint.parity' depends on axioms: [propext, Quot.sound]
+'Joint.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.detAt226' depends on axioms: [propext, Quot.sound]
+'Joint.componentCount' depends on axioms: [propext, Classical.choice, Quot.sound]
