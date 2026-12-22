@@ -48,3 +48,13 @@ If M plus M′ is at least 1061, a unique permutation matches the two colourings
 
 [中文 PDF](../604/ZH.pdf) · [English PDF](../604/EN.pdf) · [Lean](../604/P604.lean) · [Log](../604/build.log) · [复现包 · Reproduce](../604/proof.zip)
 
+## [605　双向计费与五圈着色的分离界](../../papers/605.md)
+
+**Separation by two directed counts**
+
+若两份着色不能由颜色置换互相得到，则 4M+3M′ 和 3M+4M′ 同时不超过 3650。因此总计数至多为 1042。总计数达到 1043 即可唯一匹配两份着色，且两份单色远点集相同。
+
+If the two colourings are inequivalent, both 4M+3M′ and 3M+4M′ are at most 3650. In particular their sum of counts is at most 1042. A total of at least 1043 forces a unique matching and identical monochromatic sets.
+
+[中文 PDF](../605/ZH.pdf) · [English PDF](../605/EN.pdf) · [Lean](../605/P605.lean) · [Log](../605/build.log) · [复现包 · Reproduce](../605/proof.zip)
+
