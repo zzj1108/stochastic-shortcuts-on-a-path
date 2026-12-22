@@ -58,3 +58,13 @@ If the two colourings are inequivalent, both 4M+3M′ and 3M+4M′ are at most 3
 
 [中文 PDF](../605/ZH.pdf) · [English PDF](../605/EN.pdf) · [Lean](../605/P605.lean) · [Log](../605/build.log) · [复现包 · Reproduce](../605/proof.zip)
 
+## [606　交格中的双向重复对](../../papers/606.md)
+
+**Shared repetitions in colour intersections**
+
+不等价着色的单色远点数之和至多为 1026。因此两份计数各达到 514 即有唯一的颜色置换同时匹配边缘类与单色块。
+
+Inequivalent colourings have total monochromatic count at most 1026. If each count reaches 514, a unique permutation matches both the rim classes and their monochromatic blocks.
+
+[中文 PDF](../606/ZH.pdf) · [English PDF](../606/EN.pdf) · [Lean](../606/P606.lean) · [Log](../606/build.log) · [复现包 · Reproduce](../606/proof.zip)
+
