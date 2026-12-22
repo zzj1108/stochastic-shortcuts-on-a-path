@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study490.moments' does not depend on any axioms
+'Study490.square' depends on axioms: [propext, Quot.sound]
+'Study490.certificate' does not depend on any axioms
+'Study490.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
