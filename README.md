@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 478 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 479 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 441–460 篇 · 彼得森副本的全局下界**　在假想的 57 度直径二摩尔图中，设 P、H 分别为彼得森子图数和七度摩尔子图数。[第 460 篇](papers/460.md) 得到 34021P ≥ 1547070H 和 H ≤ 5852966。尚未证明 H 为正。单靠这一条下界无法达到第 440 篇的门槛。七标号排除使用第 455 篇的有限枚举。
 
@@ -701,6 +701,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 476 | [高入度六圈迫使多少无前驱圈与它相交](papers/476.md)<br>[How many source hexagons must meet a high-indegree hexagon?](papers/476.md) | [中文](studies/476/ZH.pdf) · [EN](studies/476/EN.pdf) | [Lean](studies/476/Main.lean) · [ZIP](studies/476/proof.zip) | [v1](studies/476/build.log) |
 | 477 | [彼得森计数与二十四个点不交的十二点构型](papers/477.md)<br>[A Petersen bound from packing twenty-four disjoint twelve-vertex configurations](papers/477.md) | [中文](studies/477/ZH.pdf) · [EN](studies/477/EN.pdf) | [Lean](studies/477/Main.lean) · [ZIP](studies/477/proof.zip) | [v1](studies/477/build.log) |
 | 478 | [六圈后继的最短可能周期与刚性二十四点子图](papers/478.md)<br>[The shortest possible successor period and a rigid 24-vertex subgraph](papers/478.md) | [中文](studies/478/ZH.pdf) · [EN](studies/478/EN.pdf) | [Lean](studies/478/Main.lean) · [ZIP](studies/478/proof.zip) | [v1](studies/478/build.log) |
+| 479 | [四周期外部公共邻点的 3293 种分组](papers/479.md)<br>[The 3293 ways to group external common neighbors of a period four](papers/479.md) | [中文](studies/479/ZH.pdf) · [EN](studies/479/EN.pdf) | [Lean](studies/479/Main.lean) · [ZIP](studies/479/proof.zip) | [v1](studies/479/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
