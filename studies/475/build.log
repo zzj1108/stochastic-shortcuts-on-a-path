@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study475.path' depends on axioms: [propext, Quot.sound]
+'Study475.rowSum' depends on axioms: [propext, Quot.sound]
+'Study475.absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study475.discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
