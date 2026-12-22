@@ -6,7 +6,7 @@
 
 在一条路径上提前放置几条可能开通的捷径。开通概率改变时，怎样安排端点才能让平均最短距离最小？一个失去最优性的布局还能重新胜出吗？
 
-Where should shortcuts be placed before we know which will open? These 463 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
+Where should shortcuts be placed before we know which will open? These 464 working papers study how optimal layouts change, when a layout regains optimality, how edge failures affect distances, and what structural constraints Moore graphs must satisfy.
 
 **第 441–460 篇 · 彼得森副本的全局下界**　在假想的 57 度直径二摩尔图中，设 P、H 分别为彼得森子图数和七度摩尔子图数。[第 460 篇](papers/460.md) 得到 34021P ≥ 1547070H 和 H ≤ 5852966。尚未证明 H 为正。单靠这一条下界无法达到第 440 篇的门槛。七标号排除使用第 455 篇的有限枚举。
 
@@ -686,6 +686,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 461 | [非边上的诱导匹配图与六圈的唯一分解](papers/461.md)<br>[The induced matching graph on nonedges and unique hexagon completion](papers/461.md) | [中文](studies/461/ZH.pdf) · [EN](studies/461/EN.pdf) | [Lean](studies/461/Main.lean) · [ZIP](studies/461/proof.zip) | [v1](studies/461/build.log) |
 | 462 | [诱导匹配图的分根分解与单色三角形判据](papers/462.md)<br>[A root decomposition and a monochromatic triangle criterion](papers/462.md) | [中文](studies/462/ZH.pdf) · [EN](studies/462/EN.pdf) | [Lean](studies/462/Main.lean) · [ZIP](studies/462/proof.zip) | [v1](studies/462/build.log) |
 | 463 | [中心投影的无重复性与两组入射算子](papers/463.md)<br>[Injective center projection and two incidence operators](papers/463.md) | [中文](studies/463/ZH.pdf) · [EN](studies/463/EN.pdf) | [Lean](studies/463/Main.lean) · [ZIP](studies/463/proof.zip) | [v1](studies/463/build.log) |
+| 464 | [端点与中心空间的精确维数及四个特征值](papers/464.md)<br>[Exact dimension and four eigenvalues from endpoints and centers](papers/464.md) | [中文](studies/464/ZH.pdf) · [EN](studies/464/EN.pdf) | [Lean](studies/464/Main.lean) · [ZIP](studies/464/proof.zip) | [v1](studies/464/build.log) |
 
 ## 核验范围与署名 · Scope and authorship
 
