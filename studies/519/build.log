@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study519.at226' does not depend on any axioms
+'Study519.at225' does not depend on any axioms
+'Study519.small' does not depend on any axioms
+'Study519.sign' depends on axioms: [propext, Quot.sound]
