@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Study515.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Study515.color' does not depend on any axioms
+'Study515.collision' does not depend on any axioms
