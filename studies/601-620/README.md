@@ -87,3 +87,13 @@ One shared class and M+M′≥1021 force a unique relabelling. With precisely tw
 At a common pentagon a total of at least 1021 forces a unique relabelling without assuming any shared class. With all five rows split, the total is at most 1016. Both statements follow in Lean from the graph and colouring assumptions.
 
 [中文 PDF](../608/ZH.pdf) · [English PDF](../608/EN.pdf) · [Lean](../608/P608.lean) · [Log](../608/build.log) · [复现包 · Reproduce](../608/proof.zip)
+
+## [609　二十五个交格的二次不等式与着色分离](../../papers/609.md)
+
+**Quadratic inequalities on twenty-five cells and separation of colourings**
+
+同一五圈上总数至少为 1001 时，颜色置换唯一，总数恰为 1001 被排除。五行全分裂时总数至多为 998。Lean 从图与着色假设推出两行交换的 1000 上界，并在取等时排除对称差 98。附录 D4 另从图的模五限制排除 6 组计数解。完整结论还使用第 09–12、19–39 节的书面证明与独立枚举证书，未全部在 Lean 内核中验证。
+
+At a common pentagon a total of at least 1001 forces a unique relabelling, which rules out the odd total 1001 itself. Full splitting gives a total at most 998. Lean proves the two-row bound of 1000 from the graph and colouring assumptions and excludes symmetric difference 98 at equality. Appendix D4 excludes six census cases at graph level. The overall result also uses written arguments and separate enumeration certificates in Sections 09–12 and 19–39.
+
+[中文 PDF](../609/ZH.pdf) · [English PDF](../609/EN.pdf) · [Lean](../609/P609.lean) · [Log](../609/build.log) · [复现包 · Reproduce](../609/proof.zip)

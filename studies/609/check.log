@@ -1,0 +1,9 @@
+Seven cells PASS | 301 types | 232 saturated types | expanded Q | joint charge | endpoint accounting
+Row forms PASS | 36 prices | 2796 tests | 721 tight with multiplicity at least two
+Residual classes PASS | 21 orbits of ordered pairs | 625 entries | 5 matrices | 120 assignments each
+Local quadratic bounds PASS | 118755 multisets | equality counts [3390, 25, 23]
+Lower budget regression PASS | A 1794 | C 4991
+Searches PASS | all 79 groups and extrema | A 2023 | B 20074 | C 5405 | 628 classes | 5 residual
+Boundary PASS | N=2432 | max U=-22608 | max V=20344
+Appendix D PASS | all 27 integer censuses | first moments and 49 ordered second moments each
+Study 609 supplementary finite checks PASS
