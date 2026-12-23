@@ -78,3 +78,12 @@ One shared class and M+M′≥1021 force a unique relabelling. With precisely tw
 
 [中文 PDF](../607/ZH.pdf) · [English PDF](../607/EN.pdf) · [Lean](../607/P607.lean) · [Log](../607/build.log) · [复现包 · Reproduce](../607/proof.zip)
 
+## [608　五行分裂的损失与逐行估计的极限](../../papers/608.md)
+
+**Loss under full splitting and limits of row estimates**
+
+在同一五圈上，总数达到 1021 时两份着色只差唯一的颜色置换，无需先给出完整共同色类。五行全分裂时总数至多为 1016。以上两项由 Lean 从图与着色假设推出。
+
+At a common pentagon a total of at least 1021 forces a unique relabelling without assuming any shared class. With all five rows split, the total is at most 1016. Both statements follow in Lean from the graph and colouring assumptions.
+
+[中文 PDF](../608/ZH.pdf) · [English PDF](../608/EN.pdf) · [Lean](../608/P608.lean) · [Log](../608/build.log) · [复现包 · Reproduce](../608/proof.zip)
