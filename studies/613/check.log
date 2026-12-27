@@ -1,0 +1,10 @@
+15 automorphisms 4 A, B, C, G copies 2 1 2 2
+template containment 1 0 0 0
+16 automorphisms 4 A, B, C, G copies 2 2 0 4
+template containment 0 1 0 0
+17 automorphisms 2 A, B, C, G copies 4 2 3 6
+template containment 2 1 1 0
+18 automorphisms 12 A, B, C, G copies 6 3 6 12
+template containment 6 3 6 1
+59 labelled constructions; 256 occupancy tests; all passed
+Integer polygon verified independently through 30 copies

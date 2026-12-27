@@ -127,3 +127,13 @@ We project the order-fourteen census onto P, A, B and E. At A=95,855,760,000 the
 A marked correspondence through fourteen-vertex copies gives 100(T−P) ≤ 27(360T−A) with T=266266000. Zero Petersen copies would force A ≤ 94869589629. No global lower bound for A is assumed or proved.
 
 [中文 PDF](../612/ZH.pdf) · [English PDF](../612/EN.pdf) · [Lean](../612/P612.lean) · [Log](../612/build.log) · [复现包 · Reproduce](../612/proof.zip)
+
+## [613　四种诱导图的重数与十八点计数的双向约束](../../papers/613.md)
+
+**Four induced multiplicities and a two-sided test at order eighteen**
+
+由十五至十八点的四种诱导图得到 3W−5U ≤ 6Y 与 18Y ≤ 3U−W。若 P=0 且 A=94869589629，则 Y 只能取 591702221 或 591702222。两种可能尚未排除。
+
+Four induced counts give 3W−5U ≤ 6Y and 18Y ≤ 3U−W. For P=0 and A=94869589629 the only remaining Y values are 591702221 and 591702222. Neither is excluded.
+
+[中文 PDF](../613/ZH.pdf) · [English PDF](../613/EN.pdf) · [Lean](../613/P613.lean) · [Log](../613/build.log) · [复现包 · Reproduce](../613/proof.zip)
