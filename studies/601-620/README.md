@@ -167,3 +167,13 @@ A family on 54 symbols encodes open A copies. Counting the specified sixteen-ver
 The number m of failed completions at one directed arc cannot equal one. At most 4754750003 same-arc pairs of failures force P≥1. Equality in 2R≥U is classified. A sufficient upper bound on R remains open.
 
 [中文 PDF](../616/ZH.pdf) · [English PDF](../616/EN.pdf) · [Lean](../616/P616.lean) · [Log](../616/build.log) · [复现包 · Reproduce](../616/proof.zip)
+
+## [617　五循环的转角与两种重叠的联合障碍](../../papers/617.md)
+
+**Five-cycle turns and a joint obstruction for two overlap counts**
+
+在分支五循环与格点四循环的共同位置追踪转角，得到 R+2H+150P≥16831815000。P 为零时，第 615、616 篇的两个下端点不能同时取等。
+
+Tracking common turns of branch five-cycles and cell quadrangles yields R+2H+150P≥16831815000, excluding simultaneous attainment of the two previous lower endpoints at zero.
+
+[中文 PDF](../617/ZH.pdf) · [English PDF](../617/EN.pdf) · [Lean](../617/P617.lean) · [Log](../617/build.log) · [复现包 · Reproduce](../617/proof.zip)

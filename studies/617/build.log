@@ -1,0 +1,11 @@
+'S617.turnBack' does not depend on any axioms
+'S617.overload' does not depend on any axioms
+'S617.pentagon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S617.charge' depends on axioms: [propext, Quot.sound]
+'S617.branch' depends on axioms: [propext, Quot.sound]
+'S617.cell' depends on axioms: [propext, Quot.sound]
+'S617.joint' depends on axioms: [propext, Quot.sound]
+'S617.projection' depends on axioms: [propext, Quot.sound]
+'S617.positive' depends on axioms: [propext, Quot.sound]
+'S617.corner' depends on axioms: [propext, Quot.sound]
+'S617.reverse' depends on axioms: [propext, Quot.sound]
