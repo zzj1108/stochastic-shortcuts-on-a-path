@@ -107,3 +107,13 @@ At a common pentagon a total of at least 1001 forces a unique relabelling, which
 The one-vertex extension equations on 75,332 types reduce to seven parameters and thirteen irredundant inequalities. Saturating type A forces P congruent to one modulo three. With the auxiliaries free, zero survives.
 
 [中文 PDF](../610/ZH.pdf) · [English PDF](../610/EN.pdf) · [Lean](../610/P610.lean) · [Log](../610/build.log) · [复现包 · Reproduce](../610/proof.zip)
+
+## [611　十四点扩张的整数投影与彼得森副本的四条下界](../../papers/611.md)
+
+**Integral projection at order fourteen and four lower bounds on Petersen copies**
+
+确定十四点单点扩张表在 P、A、B、E 上的整数投影。A 达到 95,855,760,000 时，P 模六余四。P 为零时 A 至多为 95,855,759,998，达到此值时 B 仅剩四个候选。单靠这些条件尚不能排除零。
+
+We project the order-fourteen census onto P, A, B and E. At A=95,855,760,000 the Petersen count is four modulo six. At P=0 the maximum A in this relaxation is two smaller and permits only four B values at equality.
+
+[中文 PDF](../611/ZH.pdf) · [English PDF](../611/EN.pdf) · [Lean](../611/P611.lean) · [Log](../611/build.log) · [复现包 · Reproduce](../611/proof.zip)
