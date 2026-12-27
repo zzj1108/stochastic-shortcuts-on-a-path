@@ -1,0 +1,12 @@
+orbit 2 iso (0, 1, 2, 3, 4, 6, 7, 5, 9, 8) readings 10 automorphisms 120
+orbit 3 iso (9, 10, 11, 12, 0, 2, 8, 4, 6, 5, 3, 7, 1) readings 1 automorphisms 18
+types 75547 rows 262
+bins 1 points 262
+bins 2 points 1044
+bins 3 points 2347
+bins 4 points 4171
+bins 5 points 6516
+bins 6 points 9382
+bins 7 points 12769
+bins 8 points 16677
+N 95095000 17N 1616615000 improvement 70440741

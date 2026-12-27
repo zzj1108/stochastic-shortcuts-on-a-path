@@ -6,7 +6,7 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[新长篇 · Studies 601–613](studies/601-620/README.md)**　[第 613 篇 · Latest](papers/613.md)　由十五至十八点的四种诱导图得到 3W−5U ≤ 6Y 与 18Y ≤ 3U−W。若 P=0 且 A=94869589629，则 Y 只能取 591702221 或 591702222。两种可能尚未排除。 [中文 PDF](studies/613/ZH.pdf) · [English PDF](studies/613/EN.pdf)
+**[新长篇 · Studies 601–614](studies/601-620/README.md)**　[第 614 篇 · Latest](papers/614.md)　把闭合十三点图识别为三循环，给出任意数量独立置换的整数投影。P=0 强制 A≤94799148888，排除第 613 篇的两个联合端点。若 A≥94869589629，则 P≥6339667。 [中文 PDF](studies/614/ZH.pdf) · [English PDF](studies/614/EN.pdf)
 
 **[第 581–600 篇 · 五圈着色的门槛与唯一性](studies/README.md)**　[第 581 篇](papers/581.md) 证明模五支撑下界 90。[第 593 篇](papers/593.md) 在整合卷 XIII 的平衡保色假设下证明单色远点数至多为 535 或恰为 550。[第 600 篇](papers/600.md) 证明在相同边缘、各自达到 536 且单色点集对称差小于 90 时，着色只相差颜色重命名。以上均为条件性结论，未判定 57 度摩尔图存在性。
 

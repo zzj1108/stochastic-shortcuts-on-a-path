@@ -137,3 +137,13 @@ A marked correspondence through fourteen-vertex copies gives 100(T−P) ≤ 27(3
 Four induced counts give 3W−5U ≤ 6Y and 18Y ≤ 3U−W. For P=0 and A=94869589629 the only remaining Y values are 591702221 and 591702222. Neither is excluded.
 
 [中文 PDF](../613/ZH.pdf) · [English PDF](../613/EN.pdf) · [Lean](../613/P613.lean) · [Log](../613/build.log) · [复现包 · Reproduce](../613/proof.zip)
+
+## [614　三角闭路的循环分拆与彼得森下界](../../papers/614.md)
+
+**Cycle partitions of triangular walks and a Petersen lower bound**
+
+把闭合十三点图识别为三循环，给出任意数量独立置换的整数投影。P=0 强制 A≤94799148888，排除第 613 篇的两个联合端点。若 A≥94869589629，则 P≥6339667。
+
+Identifying the closed pattern with a three-cycle gives an exact projection for independent permutations. At zero, A≤94799148888 excludes both former joint endpoints. For A≥94869589629 at least 6339667 Petersen copies are necessary.
+
+[中文 PDF](../614/ZH.pdf) · [English PDF](../614/EN.pdf) · [Lean](../614/P614.lean) · [Log](../614/build.log) · [复现包 · Reproduce](../614/proof.zip)
