@@ -6,7 +6,7 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[新长篇 · Studies 601–618](studies/601-620/README.md)**　[第 618 篇 · Latest](papers/618.md)　证明同一长循环的相邻位置不能同时接收标记，并构造所有局部独立位置集。得到 2R+4H+345P≥34091557500。逐表奇偶性进一步排除 P=0 时的取等。 [中文 PDF](studies/618/ZH.pdf) · [English PDF](studies/618/EN.pdf)
+**[新长篇 · Studies 601–619](studies/601-620/README.md)**　[第 619 篇 · Latest](papers/619.md)　逐表计算奇偶余量得到 R+2H+180P≥17047075500。若每弧重数至多二且所有中心循环长至多五，长循环分解成四符号或六符号分量。再加 P=0、C=1616615000 时 R+2H≥17137848000。 [中文 PDF](studies/619/ZH.pdf) · [English PDF](studies/619/EN.pdf)
 
 **[第 581–600 篇 · 五圈着色的门槛与唯一性](studies/README.md)**　[第 581 篇](papers/581.md) 证明模五支撑下界 90。[第 593 篇](papers/593.md) 在整合卷 XIII 的平衡保色假设下证明单色远点数至多为 535 或恰为 550。[第 600 篇](papers/600.md) 证明在相同边缘、各自达到 536 且单色点集对称差小于 90 时，着色只相差颜色重命名。以上均为条件性结论，未判定 57 度摩尔图存在性。
 

@@ -187,3 +187,13 @@ Tracking common turns of branch five-cycles and cell quadrangles yields R+2H+150
 Adjacent positions cannot both receive marks. Every independent position set has a local arc-disjoint construction. We obtain 2R+4H+345P≥34091557500 and exclude equality at zero by array parity.
 
 [中文 PDF](../618/ZH.pdf) · [English PDF](../618/EN.pdf) · [Lean](../618/P618.lean) · [Log](../618/build.log) · [复现包 · Reproduce](../618/proof.zip)
+
+## [619　逐表奇偶损失与四、六符号上的强制分解](../../papers/619.md)
+
+**Array parity and forced decompositions on four and six symbols**
+
+逐表计算奇偶余量得到 R+2H+180P≥17047075500。若每弧重数至多二且所有中心循环长至多五，长循环分解成四符号或六符号分量。再加 P=0、C=1616615000 时 R+2H≥17137848000。
+
+Array parity yields R+2H+180P≥17047075500. With multiplicities at most two and centre cycles of length at most five, four- and six-symbol components are forced. With P zero and C=1616615000 this gives R+2H≥17137848000.
+
+[中文 PDF](../619/ZH.pdf) · [English PDF](../619/EN.pdf) · [Lean](../619/P619.lean) · [Log](../619/build.log) · [复现包 · Reproduce](../619/proof.zip)

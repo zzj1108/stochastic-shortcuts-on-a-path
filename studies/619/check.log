@@ -1,0 +1,4 @@
+six symbols 12 orbits of size 12
+symbols 6 masks [62, 229, 331, 789, 1577, 1171, 2438, 3170, 2636, 3352, 2736, 1984] independent [(0, 1), (1, 12), (2, 36), (3, 20)]
+symbols 4 masks [30, 53, 43, 53, 43, 30] independent [(0, 1), (1, 6), (2, 3)]
+regular cap 17137848000
