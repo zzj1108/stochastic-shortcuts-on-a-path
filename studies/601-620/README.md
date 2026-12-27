@@ -177,3 +177,13 @@ The number m of failed completions at one directed arc cannot equal one. At most
 Tracking common turns of branch five-cycles and cell quadrangles yields R+2H+150P≥16831815000, excluding simultaneous attainment of the two previous lower endpoints at zero.
 
 [中文 PDF](../617/ZH.pdf) · [English PDF](../617/EN.pdf) · [Lean](../617/P617.lean) · [Log](../617/build.log) · [复现包 · Reproduce](../617/proof.zip)
+
+## [618　长循环上的标记排斥与精确局部容量](../../papers/618.md)
+
+**Exclusion of adjacent marks and exact local capacity on long cycles**
+
+证明同一长循环的相邻位置不能同时接收标记，并构造所有局部独立位置集。得到 2R+4H+345P≥34091557500。逐表奇偶性进一步排除 P=0 时的取等。
+
+Adjacent positions cannot both receive marks. Every independent position set has a local arc-disjoint construction. We obtain 2R+4H+345P≥34091557500 and exclude equality at zero by array parity.
+
+[中文 PDF](../618/ZH.pdf) · [English PDF](../618/EN.pdf) · [Lean](../618/P618.lean) · [Log](../618/build.log) · [复现包 · Reproduce](../618/proof.zip)

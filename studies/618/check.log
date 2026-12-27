@@ -1,0 +1,3 @@
+lengths 50 conflict tests 26225
+partitions 56224 rows 244 ties [[0, 18, 1, 0, 0, 0], [1, 16, 1, 0, 0, 0], [2, 15, 1, 2, 1, 0], [3, 16, 1, 0, 0, 0]]
+constant 68183115000

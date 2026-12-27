@@ -1,0 +1,13 @@
+'S618.adjacent' does not depend on any axioms
+'S618.small' does not depend on any axioms
+'S618.fiveSlots' depends on axioms: [propext, Quot.sound]
+'S618.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S618.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S618.slacks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S618.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S618.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S618.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S618.tied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S618.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S618.oddGrid' depends on axioms: [propext, Quot.sound]
+'S618.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
