@@ -6,7 +6,7 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[新长篇 · Studies 601–611](studies/601-620/README.md)**　[第 611 篇 · Latest](papers/611.md)　确定十四点单点扩张表在 P、A、B、E 上的整数投影。A 达到 95,855,760,000 时，P 模六余四。P 为零时 A 至多为 95,855,759,998，达到此值时 B 仅剩四个候选。单靠这些条件尚不能排除零。 [中文 PDF](studies/611/ZH.pdf) · [English PDF](studies/611/EN.pdf)
+**[新长篇 · Studies 601–612](studies/601-620/README.md)**　[第 612 篇 · Latest](papers/612.md)　把两类十二点图上的活动位置通过共同的十四点副本逐一对应，证明 100(T−P) ≤ 27(360T−A)，其中 T=266266000。零副本强制 A ≤ 94869589629。尚未确定 A 的全局下界。 [中文 PDF](studies/612/ZH.pdf) · [English PDF](studies/612/EN.pdf)
 
 **[第 581–600 篇 · 五圈着色的门槛与唯一性](studies/README.md)**　[第 581 篇](papers/581.md) 证明模五支撑下界 90。[第 593 篇](papers/593.md) 在整合卷 XIII 的平衡保色假设下证明单色远点数至多为 535 或恰为 550。[第 600 篇](papers/600.md) 证明在相同边缘、各自达到 536 且单色点集对称差小于 90 时，着色只相差颜色重命名。以上均为条件性结论，未判定 57 度摩尔图存在性。
 

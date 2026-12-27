@@ -117,3 +117,13 @@ The one-vertex extension equations on 75,332 types reduce to seven parameters an
 We project the order-fourteen census onto P, A, B and E. At A=95,855,760,000 the Petersen count is four modulo six. At P=0 the maximum A in this relaxation is two smaller and permits only four B values at equality.
 
 [中文 PDF](../611/ZH.pdf) · [English PDF](../611/EN.pdf) · [Lean](../611/P611.lean) · [Log](../611/build.log) · [复现包 · Reproduce](../611/proof.zip)
+
+## [612　两种十二点图的共同补全与彼得森缺额的传递](../../papers/612.md)
+
+**Shared completions of two cubic patterns and transfer of the Petersen deficit**
+
+把两类十二点图上的活动位置通过共同的十四点副本逐一对应，证明 100(T−P) ≤ 27(360T−A)，其中 T=266266000。零副本强制 A ≤ 94869589629。尚未确定 A 的全局下界。
+
+A marked correspondence through fourteen-vertex copies gives 100(T−P) ≤ 27(360T−A) with T=266266000. Zero Petersen copies would force A ≤ 94869589629. No global lower bound for A is assumed or proved.
+
+[中文 PDF](../612/ZH.pdf) · [English PDF](../612/EN.pdf) · [Lean](../612/P612.lean) · [Log](../612/build.log) · [复现包 · Reproduce](../612/proof.zip)
