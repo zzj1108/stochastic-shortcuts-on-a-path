@@ -1,0 +1,7 @@
+[2] vertices 10 edges 14 readings 2
+[3] vertices 13 edges 20 readings 1
+[2, 2] vertices 16 edges 26 readings 1
+[2, 2, 2] vertices 22 edges 38 readings 1
+[2, 2, 2, 2] vertices 28 edges 50 readings 1
+partitions 56224 rows 244
+critical H 5967211248

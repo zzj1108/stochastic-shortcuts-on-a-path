@@ -1,0 +1,10 @@
+'S615.test' does not depend on any axioms
+'S615.row' depends on axioms: [propext, Quot.sound]
+'S615.sumLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S615.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S615.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S615.lowerBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S615.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S615.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S615.equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S615.isolatedWitness' does not depend on any axioms

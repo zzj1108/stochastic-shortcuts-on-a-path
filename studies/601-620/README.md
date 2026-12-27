@@ -147,3 +147,13 @@ Four induced counts give 3W−5U ≤ 6Y and 18Y ≤ 3U−W. For P=0 and A=948695
 Identifying the closed pattern with a three-cycle gives an exact projection for independent permutations. At zero, A≤94799148888 excludes both former joint endpoints. For A≥94869589629 at least 6339667 Petersen copies are necessary.
 
 [中文 PDF](../614/ZH.pdf) · [English PDF](../614/EN.pdf) · [Lean](../614/P614.lean) · [Log](../614/build.log) · [复现包 · Reproduce](../614/proof.zip)
+
+## [615　去掉两个符号的置换与十六点重叠定理](../../papers/615.md)
+
+**Permutations with two deleted symbols and an overlap theorem on sixteen vertices**
+
+将未闭合 A 与 54 元置换联系起来。若 H 数两份指定缺边图形成的十六点重叠，则 270P ≥ 33378345000−U−4H。在 P=0、A=94799148888 时 H 至少为 5967211248，并给出取等所需的三种循环型。
+
+A family on 54 symbols encodes open A copies. Counting the specified sixteen-vertex overlaps H gives 270P ≥ 33378345000−U−4H. At zero with A=94799148888, H must reach at least 5967211248. Equality permits only three cycle types.
+
+[中文 PDF](../615/ZH.pdf) · [English PDF](../615/EN.pdf) · [Lean](../615/P615.lean) · [Log](../615/build.log) · [复现包 · Reproduce](../615/proof.zip)
