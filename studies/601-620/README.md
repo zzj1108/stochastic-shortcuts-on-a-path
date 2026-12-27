@@ -157,3 +157,13 @@ Identifying the closed pattern with a three-cycle gives an exact projection for 
 A family on 54 symbols encodes open A copies. Counting the specified sixteen-vertex overlaps H gives 270P ≥ 33378345000−U−4H. At zero with A=94799148888, H must reach at least 5967211248. Equality permits only three cycle types.
 
 [中文 PDF](../615/ZH.pdf) · [English PDF](../615/EN.pdf) · [Lean](../615/P615.lean) · [Log](../615/build.log) · [复现包 · Reproduce](../615/proof.zip)
+
+## [616　三角补全的逐边错位与二阶计数](../../papers/616.md)
+
+**Local mismatches and second moments in triangle completion**
+
+每条有向边的补全失败次数 m 不能为一。若同弧失败对总数 R≤4754750003，则 P≥1。给出 2R=U 的逐弧分类，尚无足以满足该条件的 R 上界。
+
+The number m of failed completions at one directed arc cannot equal one. At most 4754750003 same-arc pairs of failures force P≥1. Equality in 2R≥U is classified. A sufficient upper bound on R remains open.
+
+[中文 PDF](../616/ZH.pdf) · [English PDF](../616/EN.pdf) · [Lean](../616/P616.lean) · [Log](../616/build.log) · [复现包 · Reproduce](../616/proof.zip)

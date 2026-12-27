@@ -1,0 +1,10 @@
+'S616.second' depends on axioms: [propext, Quot.sound]
+'S616.noSingle' depends on axioms: [propext, Quot.sound]
+'S616.sizeBound' depends on axioms: [propext]
+'S616.kernel' does not depend on any axioms
+'S616.row' depends on axioms: [propext, Quot.sound]
+'S616.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S616.exactMin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S616.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S616.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S616.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
