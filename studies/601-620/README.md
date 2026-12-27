@@ -1,12 +1,12 @@
 [返回总目录 · Home](../../README.md)　·　[581–600](../README.md)　·　[整合卷 XIII · Model](../../integrated/13/README.md)
 
-# 固定五圈的着色与刚性 / Colourings at a fixed pentagon
+# 五圈着色与彼得森计数 / Pentagon colourings and Petersen counts
 
 Zijia Zhang · 2026 · Working papers with AI assistance · 未经同行评审
 
-这里收录已完成独立复算的长篇工作稿。每篇都从同一组图论假设出发。是否存在满足这些假设的 57 度摩尔图，仍未由这些结果判定。每份复现包内附新旧模块清单、Lean 4.19.0 源码、检查日志与补充计算。在解压目录运行 `sh replay.sh` 和 `python check.py`。形式化的具体范围见各篇。
+这里收录已完成独立复算的长篇工作稿。601–609 讨论固定五圈的着色。自 610 起研究彼得森计数，复现依赖见各篇说明。是否存在满足这些假设的 57 度摩尔图，仍未由这些结果判定。每份复现包内附新旧模块清单、Lean 4.19.0 源码、检查日志与补充计算。在解压目录运行 `sh replay.sh` 和 `python check.py`。形式化的具体范围见各篇。
 
-Only completed studies are listed. All graph implications are conditional. No existence claim is made. Each archive includes the dependencies and a manifest of new modules. Rebuild with Lean 4.19.0 using `sh replay.sh`, then verify supplementary computations with `python check.py`.
+Only completed studies are listed. Studies from 610 onward study Petersen counts. See individual dependencies. All graph implications are conditional on the host. No existence claim is made. Each archive includes the dependencies and a manifest of new modules. Rebuild with Lean 4.19.0 using `sh replay.sh`, then verify supplementary computations with `python check.py`.
 
 ## [601　固定五圈的着色唯一性与二十点缺口](../../papers/601.md)
 
@@ -97,3 +97,13 @@ At a common pentagon a total of at least 1021 forces a unique relabelling withou
 At a common pentagon a total of at least 1001 forces a unique relabelling, which rules out the odd total 1001 itself. Full splitting gives a total at most 998. Lean proves the two-row bound of 1000 from the graph and colouring assumptions and excludes symmetric difference 98 at equality. Appendix D4 excludes six census cases at graph level. The overall result also uses written arguments and separate enumeration certificates in Sections 09–12 and 19–39.
 
 [中文 PDF](../609/ZH.pdf) · [English PDF](../609/EN.pdf) · [Lean](../609/P609.lean) · [Log](../609/build.log) · [复现包 · Reproduce](../609/proof.zip)
+
+## [610　十三点诱导子图计数与彼得森副本的整数下界](../../papers/610.md)
+
+**Thirteen-vertex censuses and integral bounds on Petersen copies**
+
+将至多十三点的 75,332 种图型的单点扩张方程精确化为七个参数和十三条不可删的不等式。若十二点型 A 达到 95,855,760,000 则 P 模三余一。未指定辅助参数时这组方程仍允许 P=0。
+
+The one-vertex extension equations on 75,332 types reduce to seven parameters and thirteen irredundant inequalities. Saturating type A forces P congruent to one modulo three. With the auxiliaries free, zero survives.
+
+[中文 PDF](../610/ZH.pdf) · [English PDF](../610/EN.pdf) · [Lean](../610/P610.lean) · [Log](../610/build.log) · [复现包 · Reproduce](../610/proof.zip)
