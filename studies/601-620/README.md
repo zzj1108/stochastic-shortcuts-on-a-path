@@ -197,3 +197,13 @@ Adjacent positions cannot both receive marks. Every independent position set has
 Array parity yields R+2H+180P≥17047075500. With multiplicities at most two and centre cycles of length at most five, four- and six-symbol components are forced. With P zero and C=1616615000 this gives R+2H≥17137848000.
 
 [中文 PDF](../619/ZH.pdf) · [English PDF](../619/EN.pdf) · [Lean](../619/P619.lean) · [Log](../619/build.log) · [复现包 · Reproduce](../619/proof.zip)
+
+## [620　五循环邻域的奇配对与彼得森联合下界](../../papers/620.md)
+
+**Odd pairing around five-cycles and a joint Petersen bound**
+
+无需附加循环长度限制，证明 R+2H+180P≥17117100000+D₀/8。若 R+2H≤17117099999 则 P≥1。另给出总量模型中 P=0 的 Lean 证人。尚未获得无条件正下界。
+
+Without a cycle-length restriction, R+2H+180P≥17117100000+D₀/8. If R+2H≤17117099999 then P≥1. A Lean witness permits zero in the aggregate model. Unconditional positivity remains open.
+
+[中文 PDF](../620/ZH.pdf) · [English PDF](../620/EN.pdf) · [Lean](../620/P620.lean) · [Log](../620/build.log) · [复现包 · Reproduce](../620/proof.zip)
