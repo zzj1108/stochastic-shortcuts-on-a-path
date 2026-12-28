@@ -44,9 +44,9 @@ Constant hexagon excess through each two-edge path forces all hexagons positive 
 
 **Pentagon parity on every two-edge path from transport across roots**
 
-全奇共心运输迫使每个角的负五圈数为奇，从而偶格点数不能恒定。
+修订版用两种独立奇偶恒等式证明全奇条件下偶格点数在全图必有奇有偶。
 
-All odd concurrent transports force odd negative pentagon counts at every angle and nonuniform even-cell counts.
+Revised. Under all odd concurrent transports the even-cell count takes both parities, by two independent parity identities.
 
 [中文 PDF](../623/ZH.pdf) · [English PDF](../623/EN.pdf) · [Lean](../623/P623.lean) · [Log](../623/build.log) · [复现包 · Reproduce](../623/proof.zip)
 
