@@ -175,3 +175,13 @@ With an odd table and even degrees in every odd-correction angle graph, P plus t
 With all even counts even, correction endpoints cost at most one per table. At most six corrections force at least 85 copies.
 
 [中文 PDF](../657/ZH.pdf) · [English PDF](../657/EN.pdf) · [Lean](../657/P657.lean) · [Log](../657/build.log) · [复现包 · Replay](../657/proof.zip)
+
+## [658　方向圈上的邻域矩形与三轮支撑压缩](../../papers/658.md)
+
+**Neighborhood rectangles on a direction cycle and three rounds of support compression**
+
+至多六张奇修正且方向非零时，至少162个未受奇修正影响的点活动，P 至少53。
+
+At most six odd corrections with nonzero directions force 162 clean active points and at least 53 copies.
+
+[中文 PDF](../658/ZH.pdf) · [English PDF](../658/EN.pdf) · [Lean](../658/P658.lean) · [Log](../658/build.log) · [复现包 · Replay](../658/proof.zip)
