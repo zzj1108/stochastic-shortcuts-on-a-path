@@ -65,3 +65,13 @@ Under even multiplicities and table balance, for r at most 54 each partner degre
 Integer second moments give P at least 98 under table balance and even nonedge multiplicities.
 
 [中文 PDF](../646/ZH.pdf) · [English PDF](../646/EN.pdf) · [Lean](../646/P646.lean) · [Log](../646/build.log) · [复现包 · Replay](../646/proof.zip)
+
+## [647　非零奇偶矩阵的两个方向与列重禁区](../../papers/647.md)
+
+**Two orientations of a nonzero parity matrix and a forbidden interval of column weights**
+
+逐表同奇偶且 Z 非零时，若活动点至多216，每列非零重量只能为二或至少54。
+
+Under parity agreement and nonzero Z, support at most 216 forces every active column to have weight two or at least 54.
+
+[中文 PDF](../647/ZH.pdf) · [English PDF](../647/EN.pdf) · [Lean](../647/P647.lean) · [Log](../647/build.log) · [复现包 · Replay](../647/proof.zip)

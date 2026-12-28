@@ -6,7 +6,7 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[研究与核验目录 · Studies 641–646](studies/641-660/README.md)**　[第 646 篇 · Latest](papers/646.md)　在逐表平衡且非边重数全偶的分支中，整数二阶矩推出 P 至少98。 [中文 PDF](studies/646/ZH.pdf) · [English PDF](studies/646/EN.pdf)
+**[研究与核验目录 · Studies 641–647](studies/641-660/README.md)**　[第 647 篇 · Latest](papers/647.md)　逐表同奇偶且 Z 非零时，若活动点至多216，每列非零重量只能为二或至少54。 [中文 PDF](studies/647/ZH.pdf) · [English PDF](studies/647/EN.pdf)
 
 **[Studies 621–640](studies/621-640/README.md)**　[第 640 篇](papers/640.md)　若每张表二循环总数等于偶格点数，则 P 至少为 24。另有非边经过奇数个副本时至少为 32。逐表条件尚未消除。 [中文 PDF](studies/640/ZH.pdf) · [English PDF](studies/640/EN.pdf)
 

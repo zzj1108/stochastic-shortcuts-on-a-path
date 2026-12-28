@@ -1,0 +1,7 @@
+'S647.noShortRow' depends on axioms: [propext, Quot.sound]
+'S647.rowSupport' depends on axioms: [propext, Quot.sound]
+'S647.block' depends on axioms: [propext, Quot.sound]
+'S647.smallSupport' does not depend on any axioms
+'S647.largeRow' depends on axioms: [propext, Quot.sound]
+'S647.pairCount' depends on axioms: [propext, Quot.sound]
+'S647.zeroProduct' does not depend on any axioms
