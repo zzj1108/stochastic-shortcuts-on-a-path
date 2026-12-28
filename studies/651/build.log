@@ -1,0 +1,6 @@
+'S651.binaryCancel' does not depend on any axioms
+'S651.codeCount' depends on axioms: [propext, Quot.sound]
+'S651.twoWords' depends on axioms: [propext, Quot.sound]
+'S651.rankCost' depends on axioms: [propext, Quot.sound]
+'S651.rankTwo' depends on axioms: [propext, Quot.sound]
+'S651.evenWeight' depends on axioms: [propext, Quot.sound]

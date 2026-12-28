@@ -105,3 +105,13 @@ Parity agreement and nonzero Z imply at least 102 copies for support through 259
 Exact table balance gives at least 98 copies. Parity agreement with an odd nonedge gives at least 102.
 
 [中文 PDF](../650/ZH.pdf) · [English PDF](../650/EN.pdf) · [Lean](../650/P650.lean) · [Log](../650/build.log) · [复现包 · Replay](../650/proof.zip)
+
+## [651　无需交换平衡的奇表计数与缩短码](../../papers/651.md)
+
+**Counting odd tables by shortened codes without swap balance**
+
+若存在奇表，则至少112张。少于116时奇表图只能是两侧二与56的完全二部图。
+
+Nonzero odd-table support costs at least 112 tables. Below 116 only a complete bipartite graph with parts two and 56 survives.
+
+[中文 PDF](../651/ZH.pdf) · [English PDF](../651/EN.pdf) · [Lean](../651/P651.lean) · [Log](../651/build.log) · [复现包 · Replay](../651/proof.zip)
