@@ -210,3 +210,13 @@ Even-cell counts depending only on the centre must all be 3080. Neighbourhood or
 Deviations from any even baseline below 3080 meet at least 57 vertices, giving positivity when swap corrections touch at most 56.
 
 [中文 PDF](../639/ZH.pdf) · [English PDF](../639/EN.pdf) · [Lean](../639/P639.lean) · [Log](../639/build.log) · [复现包 · Reproduce](../639/proof.zip)
+
+## [640　逐表交换平衡下至少二十四个彼得森副本](../../papers/640.md)
+
+**At least twenty-four Petersen copies under arraywise swap balance**
+
+若每张表二循环总数等于偶格点数，则 P 至少为 24。另有非边经过奇数个副本时至少为 32。逐表条件尚未消除。
+
+Under arraywise swap balance P is at least 24, improving to 32 if a nonedge has odd multiplicity. The balance hypothesis remains.
+
+[中文 PDF](../640/ZH.pdf) · [English PDF](../640/EN.pdf) · [Lean](../640/P640.lean) · [Log](../640/build.log) · [复现包 · Reproduce](../640/proof.zip)
