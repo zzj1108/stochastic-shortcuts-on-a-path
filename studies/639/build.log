@@ -1,0 +1,11 @@
+'S639.homogeneous' does not depend on any axioms
+'S639.distance' depends on axioms: [propext, Quot.sound]
+'S639.connect' depends on axioms: [propext, Quot.sound]
+'S639.boundary' depends on axioms: [propext, Quot.sound]
+'S639.uniqueness' depends on axioms: [propext, Quot.sound]
+'S639.edge' depends on axioms: [propext, Quot.sound]
+'S639.skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S639.propagate' does not depend on any axioms
+'S639.clear' depends on axioms: [propext, Quot.sound]
+'S639.limit' depends on axioms: [propext, Quot.sound]
+'S639.positive' depends on axioms: [propext, Quot.sound]

@@ -200,3 +200,13 @@ At the 57-pair boundary the forced orbits have least-common-multiple lengths, an
 Even-cell counts depending only on the centre must all be 3080. Neighbourhood orders making all matchings even exist in that case.
 
 [中文 PDF](../638/ZH.pdf) · [English PDF](../638/EN.pdf) · [Lean](../638/P638.lean) · [Log](../638/build.log) · [复现包 · Reproduce](../638/proof.zip)
+
+## [639　偶格点数偏离常值所需的顶点支撑](../../papers/639.md)
+
+**Vertex support required for deviations from a constant even-cell count**
+
+任何小于 3080 的偶数基准，其偏离端点至少有 57 个。格点交换修正仅影响 56 个点时即可推出正性。
+
+Deviations from any even baseline below 3080 meet at least 57 vertices, giving positivity when swap corrections touch at most 56.
+
+[中文 PDF](../639/ZH.pdf) · [English PDF](../639/EN.pdf) · [Lean](../639/P639.lean) · [Log](../639/build.log) · [复现包 · Reproduce](../639/proof.zip)
