@@ -1,0 +1,14 @@
+Study 656 / Odd-table support and omitted vertex charges under even angle degrees
+Lean 4.19.0, 7 declarations audited. Independent replay in a clean extraction passed. Both PDF files match byte for byte, including a separate comparison of page render hashes.
+Lean checks the price ranges. The text identifies where copy columns remain available.
+
+97570b43b092ecdb7926166ef992e4abee5627aac8476645f71a607dfcda84de  P656.lean
+da03024c710bd6c07b41be38d556766a78a8fc2e8bb92894a72b62b59cd493e7  build.log
+6eedab0e5222a2f509d84b69ff55fe29ffc78baf3e75e333fc0921c9db8464d3  check.log
+234d9e2f1abf8350ceaeca70bcc88da9aa31b37cbf186c03352b8b28cc8bfcfc  visual.log
+c62ad79de5caa2bba8684e32560949d334a77b522baf4334c7ea1fb6825beeb2  proof.zip
+73f296c884e48129246843738d596e74a2d7a6e025f1cd715b1e3fb673ac1fc6  ZH.md
+bde80771cbafc76c5b168a5a397107c2e92fa85edb219acf2bf31f4503f0e62a  EN.md
+a7b591e9bf5d37e51f8833af6573d3aee43e1a1b2031e7c3e92bd71b53435ba5  ZH.pdf
+6e701e222e4105c5b5cfc865b273941584c8c5752647c61f426ac558eca6eeaf  EN.pdf
+8cd15565c491ab2d333fce2331edc70bb2c28f1b891c9d997d7cae2ebd095bc4  SHA256SUMS
