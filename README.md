@@ -6,7 +6,7 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[新长篇 · Studies 621–630](studies/621-640/README.md)**　[第 630 篇 · Latest](papers/630.md)　四点列与端点差给出可逐配置检验的秩界。共心全奇时有 2P+D 至少为 784。 [中文 PDF](studies/630/ZH.pdf) · [English PDF](studies/630/EN.pdf)
+**[新长篇 · Studies 621–631](studies/621-640/README.md)**　[第 631 篇 · Latest](papers/631.md)　在原图边上得到两族边集的对称差恒等式。任何未抵消边都证明 P 为正。 [中文 PDF](studies/631/ZH.pdf) · [English PDF](studies/631/EN.pdf)
 
 **[Studies 601–620](studies/601-620/README.md)**　[第 620 篇](papers/620.md)　无需附加循环长度限制，证明 R+2H+180P≥17117100000+D₀/8。若 R+2H≤17117099999 则 P≥1。另给出总量模型中 P=0 的 Lean 证人。尚未获得无条件正下界。 [中文 PDF](studies/620/ZH.pdf) · [English PDF](studies/620/EN.pdf)
 

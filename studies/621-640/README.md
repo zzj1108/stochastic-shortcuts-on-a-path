@@ -119,3 +119,13 @@ Projection equality fails. Cross tables and the spectrum force D+F at least 761.
 Four-point columns and endpoint differences give a configuration-dependent rank test, including 2P+D at least 784 for F zero.
 
 [中文 PDF](../630/ZH.pdf) · [English PDF](../630/EN.pdf) · [Lean](../630/P630.lean) · [Log](../630/build.log) · [复现包 · Reproduce](../630/proof.zip)
+
+## [631　把二元投影还原成原图上的边集](../../papers/631.md)
+
+**Recovering host edges from binary projections**
+
+在原图边上得到两族边集的对称差恒等式。任何未抵消边都证明 P 为正。
+
+Two symmetric differences agree on host edges. Any uncancelled edge forces a Petersen copy.
+
+[中文 PDF](../631/ZH.pdf) · [English PDF](../631/EN.pdf) · [Lean](../631/P631.lean) · [Log](../631/build.log) · [复现包 · Reproduce](../631/proof.zip)

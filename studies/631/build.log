@@ -1,0 +1,8 @@
+'S631.scalar' does not depend on any axioms
+'S631.privateArms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S631.counts' does not depend on any axioms
+'S631.localP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S631.zero' depends on axioms: [propext, Quot.sound]
+'S631.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S631.dcost' depends on axioms: [propext, Quot.sound]
+'S631.evenWeight' depends on axioms: [propext, Quot.sound]
