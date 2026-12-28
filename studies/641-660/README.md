@@ -195,3 +195,13 @@ At most six odd corrections with nonzero directions force 162 clean active point
 With at most six odd corrections and nonzero directions, remote pairing and cycle incidence yield at least 76 copies.
 
 [中文 PDF](../659/ZH.pdf) · [English PDF](../659/EN.pdf) · [Lean](../659/P659.lean) · [Log](../659/build.log) · [复现包 · Replay](../659/proof.zip)
+
+## [660　从方向覆盖到交换修正的全局下界表](../../papers/660.md)
+
+**From direction covers to a global table of bounds for swap corrections**
+
+无条件有 30P+d 至少128。非零修正至多七张时 P 至少76，至多36张时至少17。
+
+Unconditionally 30P+d is at least 128. Up to seven nonzero corrections imply at least 76 copies, and up to 36 imply at least 17.
+
+[中文 PDF](../660/ZH.pdf) · [English PDF](../660/EN.pdf) · [Lean](../660/P660.lean) · [Log](../660/build.log) · [复现包 · Replay](../660/proof.zip)

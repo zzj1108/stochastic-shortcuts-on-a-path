@@ -1,0 +1,9 @@
+'S660.cut' depends on axioms: [propext, Quot.sound]
+'S660.outside' depends on axioms: [propext, Quot.sound]
+'S660.cover' depends on axioms: [propext, Quot.sound]
+'S660.copies' depends on axioms: [propext, Quot.sound]
+'S660.certified28' does not depend on any axioms
+'S660.certified36' does not depend on any axioms
+'S660.certified8' does not depend on any axioms
+'S660.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S660.unconditional' depends on axioms: [propext, Quot.sound]
