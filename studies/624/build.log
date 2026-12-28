@@ -1,0 +1,8 @@
+'S624.split' depends on axioms: [propext, Quot.sound]
+'S624.domain' does not depend on any axioms
+'S624.oddBound' depends on axioms: [propext, Quot.sound]
+'S624.sumSplit' depends on axioms: [propext, Quot.sound]
+'S624.sumBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S624.localCount' depends on axioms: [propext, Quot.sound]
+'S624.globalCount' depends on axioms: [propext, Quot.sound]
+'S624.lower' depends on axioms: [propext, Quot.sound]

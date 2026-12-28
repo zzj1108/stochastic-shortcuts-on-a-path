@@ -35,3 +35,13 @@ Constant hexagon excess through each two-edge path forces all hexagons positive 
 All odd concurrent transports force odd negative pentagon counts at every angle and nonuniform even-cell counts.
 
 [中文 PDF](../623/ZH.pdf) · [English PDF](../623/EN.pdf) · [Lean](../623/P623.lean) · [Log](../623/build.log) · [复现包 · Reproduce](../623/proof.zip)
+
+## [624　五圈的平方偏差与逐点彼得森计数](../../papers/624.md)
+
+**Squared pentagon deviations and vertexwise Petersen counts**
+
+把每点的彼得森副本数化为端点五圈平方和与中心格点修正之差。
+
+Vertex Petersen counts follow from endpoint pentagon squares and centred cell corrections.
+
+[中文 PDF](../624/ZH.pdf) · [English PDF](../624/EN.pdf) · [Lean](../624/P624.lean) · [Log](../624/build.log) · [复现包 · Reproduce](../624/proof.zip)
