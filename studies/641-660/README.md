@@ -125,3 +125,13 @@ Nonzero odd-table support costs at least 112 tables. Below 116 only a complete b
 Without balance, a nonzero odd-table count is at least 128.
 
 [中文 PDF](../652/ZH.pdf) · [English PDF](../652/EN.pdf) · [Lean](../652/P652.lean) · [Log](../652/build.log) · [复现包 · Replay](../652/proof.zip)
+
+## [653　任意偶基准下至少一百二十八张异常表](../../papers/653.md)
+
+**At least 128 exceptional tables at every even baseline**
+
+对任意小于3080的非负偶基准，至少128张表偏离它。无需逐表交换平衡。
+
+At least 128 tables differ from any nonnegative even baseline below 3080, without swap balance.
+
+[中文 PDF](../653/ZH.pdf) · [English PDF](../653/EN.pdf) · [Lean](../653/P653.lean) · [Log](../653/build.log) · [复现包 · Replay](../653/proof.zip)
