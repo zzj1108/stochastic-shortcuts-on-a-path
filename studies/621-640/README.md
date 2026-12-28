@@ -20,13 +20,13 @@ Revision 2 was independently replayed locally. The following SHA-256 values iden
     623    e943379b5bcf9af5099f246119d429a83377c00a6dc8217822c7a6e602f9e5d5
     624    97b26de9e74cad76a242fc45bf7bd3e5b86bbb66c037a837fc5dd753a3059943
 
-## [621　带符号六圈与零计数例子的矩阵障碍](../../papers/621.md)
+## [621　零计数分拆的奇偶障碍与六圈迹定理](../../papers/621.md)
 
-**A signed hexagon obstruction to a zero-count example**
+**A parity obstruction and a signed hexagon trace theorem**
 
-第 620 篇的具体循环分拆无法整体实现。任意边赋号下至少有一条二步路所经过的正负六圈数不同。尚未排除其他 P=0 分拆。
+修订版用拉丁方奇偶排除第620篇的具体分拆。另证六圈迹定理。撤回单组三点代表六圈边积的说法。
 
-The specific partitions in Study 620 cannot coexist. Every edge signing has an unbalanced two-edge path for signed hexagons. Other zero-count partitions remain possible at this stage.
+Revised. Latin parity excludes the partitions of Study 620. A separate trace theorem treats hexagons. The single-triple interpretation is withdrawn.
 
 [中文 PDF](../621/ZH.pdf) · [English PDF](../621/EN.pdf) · [Lean](../621/P621.lean) · [Log](../621/build.log) · [复现包 · Reproduce](../621/proof.zip)
 

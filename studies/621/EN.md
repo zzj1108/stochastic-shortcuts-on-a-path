@@ -1,10 +1,10 @@
-# A signed hexagon obstruction to a zero-count example
+# A parity obstruction and a signed hexagon trace theorem
 
 Zijia Zhang · 2026-12-28 · Working paper. Research, writing and formalization assisted by ChatGPT.
 
-Study 620 gave an aggregate example with zero Petersen count. We show that its particular cycle partitions cannot occur together in a degree-57 Moore graph of diameter two. The obstruction is independent of the Petersen count. Under any assignment of edge signs some two-edge path lies in unequal numbers of positive and negative hexagons.
+Revision 2. The specific zero-count partitions of Study 620 cannot be realized. We prove two independent results. Latin parity excludes the partitions. A trace modulo seventeen shows that every edge signing leaves a two-edge path with unbalanced hexagon signs.
 
-We convert balance at each two-edge path to a quartic equation for an integral adjacency matrix. Modulo seventeen the traces at powers thirty-four and two must agree. All seventeen possible values at the higher power resulting from the quartic miss the required value.
+Correction. The first version treated the six directed signs from one alternating triple as the complete edge product. Both triples are required. We withdraw that inference and give an independent proof of the partition obstruction in Section 3.
 
 ## 1   Which example is excluded
 
@@ -22,15 +22,24 @@ For independent u,v,w the sign around the triangle is the product of the three b
 
 Traverse u,v,w,u. The letter o stays, reaches the centre of o and w, then returns. The letter x(a) goes to y(a), then x(a), then stays. The letter x(b) goes to y(b), stays there and returns. Every remaining x(i) goes through y(i) to some cell w(j,i) and then x(j). The residual action is the inverse cell permutation, of the same sign.
 
-## 3   Lifting odd branch signs to edges
+## 3   Parity of the even-cell count
 
-Assume every concurrent triangle transport is odd. At centre o choose r in its neighbourhood. Put g(o,r)=1 and g(o,i)=-b(r,i) for the other neighbours. The negative triangle products through r give
+Use the binary field here. Let S record negative signs of b with zero on edges and diagonal. Let A be adjacency and d the row sums of S. At a directed edge oi take D to be the sum of row i of S inside N(o), setting other entries to zero. Let C count odd concurrent transports modulo two at each nonedge uv. Write B for D plus its transpose.
 
-    b(u,v) = -g(o,u)g(o,v)
+Summing over the 55 concurrent choices and using the Latin square identity of Study 352 gives the following at nonedges. The latter equality uses the even parity of coordinate exchange at order 56.
 
-Sign the edge uv by g(u,v)g(v,u). This uses the two directed values along a host edge. Changing the reference can flip all values at a centre together, preserving every hexagon product.
+    S(uv) = C(uv) + D(ou) + D(ov)
+    C(uv) = (AS+SA)(uv) + D(uo) + D(vo)
 
-For separated u,v,w and their three centres the product on the resulting hexagon is the negative of the transport sign. Each b contributes a minus sign and two directed values through the corresponding centre. Three minus signs give the claimed reversal.
+There are 3135 further points adjacent to neither u nor v. In summing transport bits over them the fixed term occurs an odd number of times. From each row sum remove the other endpoint and its neighbourhood. The two deleted copies of S(uv) cancel.
+
+    all = S(uv) + d(u) + d(v) + (AS+SA)(uv)
+
+Subtract C to leave separated triples. Their number 3080 is even, so the odd and even counts have equal parity. For e the even-cell count, substitution gives
+
+    e(uv) = C(uv) + B(ou) + B(ov) + d(u) + d(v)   mod 2
+
+Add the three equations on a triangle in one neighbourhood. All B and d terms disappear and the first equation identifies the sum of three C entries with the concurrent transport bit. Thus if every e is even, all concurrent transports are even. This contradicts the 56-cycles of Section 1.
 
 ## 4   Counting hexagons exactly
 
@@ -38,11 +47,9 @@ Each cell w(a,b) determines the following hexagon. Conversely a hexagon through 
 
     u, o, v, y(b), w(a,b), x(a), u
 
-Thus each unoriented two-edge path lies in 56 times 55, or 3080, hexagons. Write E for the positive count less the negative count and e for the number of even cell permutations. Section 3 gives
+Give the host arbitrary edge signs and let n count negative hexagons at this angle. There are 3080 hexagons, giving the excess below. The matrix argument is independent of matchings.
 
-    E = 3080-2e
-
-The example prescribes e=1540 and hence zero E at every path. We now exclude this for arbitrary edge signs, dispensing with the transport origin.
+    E = 3080-2n
 
 ## 5   Four steps without immediate reversal
 
@@ -76,13 +83,13 @@ In order of h from zero to sixteen the recurrence instead gives
 
     7 14 0 9 12 10 16 3 9 9 3 16 10 12 9 0 14
 
-One never occurs. This excludes every balanced signing and thus the particular partitions of Section 1.
+One never occurs. This excludes every balanced signing independently of the exclusion in Section 3.
 
 ## 8   Implications for Petersen counts
 
 In one array let p count Petersen copies through the nonedge uv. Study 443 adds p to the total cell transpositions to get 1540. Each unordered symbol pair supplies the centre of its two opposite arcs. Branch centres count toward p and cell centres toward a swap.
 
-Let a be the cell swap total less e. With all branch signs odd we have E=2(p+a) on each two-edge path. Thus if a vanishes in every array then some p is positive. If P vanishes and all branch signs are odd then a must be nonzero somewhere.
+Let a be the cell swap total less the negative hexagon count n. Under any signing E=2(p+a) at each angle. Thus if a vanishes in every array, some p is positive. For the alternative correction using e, the all-odd hypothesis allows the same positivity conclusion by Section 3, since e cannot be identically 1540.
 
 For instance replacing one 54-cycle by two cycles of length 27 preserves the counts at lengths two, three and five while reversing sign. This is only a partition example. The zero witness for the aggregate interface of Study 620 remains valid. The exclusion here requires additional sign information.
 

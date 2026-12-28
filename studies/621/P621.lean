@@ -38,10 +38,12 @@ theorem noMoments {h : Nat} (hh : h<17) {t : Nat → Nat} (m : Moments h t) : Fa
 theorem shift (a b c : Bool) :
     ((true ^^ a ^^ b) ^^ (true ^^ b ^^ c) ^^ (true ^^ c ^^ a)) = true := by
   cases a <;> cases b <;> cases c <;> decide
-theorem hex (a b c d e f : Bool) :
-    ((true ^^ a ^^ b) ^^ (true ^^ c ^^ d) ^^ (true ^^ e ^^ f)) =
-      (true ^^ (a ^^ b ^^ c ^^ d ^^ e ^^ f)) := by
-  cases a <;> cases b <;> cases c <;> cases d <;> cases e <;> cases f <;> decide
+theorem cellParity (s c u v r t d f z e : Int)
+    (tri : (s-c-u-v)%2=0) (latin : (c-z-r-t)%2=0)
+    (sum : (e+c-s-d-f-z)%2=0) : (e-c-u-v-r-t-d-f)%2=0 := by omega
+theorem obstruction (a b c x y z : Int)
+    (ab : (a+x+y)%2=0) (bc : (b+y+z)%2=0)
+    (ca : (c+z+x)%2=0) (odd : (a+b+c)%2=1) : False := by omega
 theorem propagate (x y : Int) (s t : Int) (hs : s=1 ∨ s= -1)
     (ht : t=1 ∨ t= -1) (eq : s*y=x*t) : s*x=t*y := by
   rcases hs with h|h <;> rcases ht with g|g <;> subst s t <;> simp_all <;> omega
@@ -59,7 +61,8 @@ theorem divisor : (List.range 16).all (fun k => decide
 #print axioms recover
 #print axioms noMoments
 #print axioms shift
-#print axioms hex
+#print axioms cellParity
+#print axioms obstruction
 #print axioms propagate
 #print axioms transfer
 #print axioms reject

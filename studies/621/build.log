@@ -4,7 +4,8 @@
 'S621.recover' depends on axioms: [propext]
 'S621.noMoments' depends on axioms: [propext, Quot.sound]
 'S621.shift' does not depend on any axioms
-'S621.hex' does not depend on any axioms
+'S621.cellParity' depends on axioms: [propext, Quot.sound]
+'S621.obstruction' depends on axioms: [propext, Quot.sound]
 'S621.propagate' depends on axioms: [propext, Quot.sound]
 'S621.transfer' depends on axioms: [propext, Quot.sound]
 'S621.reject' depends on axioms: [propext, Quot.sound]
