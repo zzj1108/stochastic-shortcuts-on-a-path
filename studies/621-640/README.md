@@ -6,6 +6,20 @@
 
 Working papers on a hypothetical degree-57 Moore graph of diameter two. See the scope in each paper for the formal inputs and written arguments. No peer review is claimed.
 
+## 修订记录 / Revision history
+
+**第621、623、624篇第一版有误，请采用标明第二版的文件。** 一个交替三点组的运输不足以确定六圈边号。第621篇改用拉丁方奇偶性单独排除第620篇的指定分拆。第623篇改用切换证明。第624篇改为比较两个交替三点组。第622篇的谱分类不使用该步骤。
+
+**The first versions of 621, 623 and 624 contain an error. Use Revision 2.** A single alternating transport does not determine the hexagon edge product. The corrections use Latin parity in 621, switching in 623 and disagreement of both alternating transports in 624. The spectral classification in 622 is independent.
+
+第二版已本地独立重放。下列 SHA-256 为对应第二版校验清单的摘要，用于区分版本。
+
+Revision 2 was independently replayed locally. The following SHA-256 values identify the corrected checksum manifests.
+
+    621    a567c2558f21114ee405fc4148742784c62cd165dc3c0debb962ff440d266bf8
+    623    e943379b5bcf9af5099f246119d429a83377c00a6dc8217822c7a6e602f9e5d5
+    624    97b26de9e74cad76a242fc45bf7bd3e5b86bbb66c037a837fc5dd753a3059943
+
 ## [621　带符号六圈与零计数例子的矩阵障碍](../../papers/621.md)
 
 **A signed hexagon obstruction to a zero-count example**
