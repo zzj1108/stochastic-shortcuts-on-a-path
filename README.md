@@ -6,7 +6,7 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[新长篇 · Studies 621–633](studies/621-640/README.md)**　[第 633 篇 · Latest](papers/633.md)　求出匹配矩阵行格拉姆谱并给出逐边彼得森出现次数的方差上界。 [中文 PDF](studies/633/ZH.pdf) · [English PDF](studies/633/EN.pdf)
+**[新长篇 · Studies 621–634](studies/621-640/README.md)**　[第 634 篇 · Latest](papers/634.md)　匹配矩阵在二元域上秩恰为 91104。刻画全部行关系与可达边集。 [中文 PDF](studies/634/ZH.pdf) · [English PDF](studies/634/EN.pdf)
 
 **[Studies 601–620](studies/601-620/README.md)**　[第 620 篇](papers/620.md)　无需附加循环长度限制，证明 R+2H+180P≥17117100000+D₀/8。若 R+2H≤17117099999 则 P≥1。另给出总量模型中 P=0 的 Lean 证人。尚未获得无条件正下界。 [中文 PDF](studies/620/ZH.pdf) · [English PDF](studies/620/EN.pdf)
 

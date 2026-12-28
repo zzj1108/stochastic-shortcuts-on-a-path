@@ -149,3 +149,13 @@ Full matching differences recover the transport cycle graph. Exceptions and thei
 The exact row Gram spectrum controls edgewise variance of Petersen occurrences.
 
 [中文 PDF](../633/ZH.pdf) · [English PDF](../633/EN.pdf) · [Lean](../633/P633.lean) · [Log](../633/build.log) · [复现包 · Reproduce](../633/proof.zip)
+
+## [634　匹配映射的二元秩与全部边关系](../../papers/634.md)
+
+**Binary rank and all edge relations of the matching map**
+
+匹配矩阵在二元域上秩恰为 91104。刻画全部行关系与可达边集。
+
+The binary matching rank is 91104, with explicit row relations and image characterization.
+
+[中文 PDF](../634/ZH.pdf) · [English PDF](../634/EN.pdf) · [Lean](../634/P634.lean) · [Log](../634/build.log) · [复现包 · Reproduce](../634/proof.zip)

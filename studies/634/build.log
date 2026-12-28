@@ -1,0 +1,9 @@
+'S634.column' depends on axioms: [propext]
+'S634.edge' does not depend on any axioms
+'S634.degree' depends on axioms: [propext, Quot.sound]
+'S634.constant' depends on axioms: [propext, Quot.sound]
+'S634.cancel' does not depend on any axioms
+'S634.dims' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S634.selfOrthogonal' does not depend on any axioms
+'S634.boundary' depends on axioms: [propext, Quot.sound]
+'S634.quotient' does not depend on any axioms
