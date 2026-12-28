@@ -85,3 +85,13 @@ Under parity agreement and nonzero Z, support at most 216 forces every active co
 Under parity agreement, nonzero Z needs 102 active vertices. If all active weights reach 56 then P is at least 102.
 
 [中文 PDF](../648/ZH.pdf) · [English PDF](../648/EN.pdf) · [Lean](../648/P648.lean) · [Log](../648/build.log) · [复现包 · Replay](../648/proof.zip)
+
+## [649　轻列的共同邻点与四点森林约束](../../papers/649.md)
+
+**Common centers of light columns and a four-vertex forest constraint**
+
+逐表同奇偶且 Z 非零时，活动点至多259即推出 P 至少102。
+
+Parity agreement and nonzero Z imply at least 102 copies for support through 259.
+
+[中文 PDF](../649/ZH.pdf) · [English PDF](../649/EN.pdf) · [Lean](../649/P649.lean) · [Log](../649/build.log) · [复现包 · Replay](../649/proof.zip)
