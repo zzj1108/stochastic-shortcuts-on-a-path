@@ -6,6 +6,64 @@
 
 Working papers on a hypothetical degree-57 Moore graph of diameter two. Each lists the scope of formal checks. Counts give body pages followed by total pages including appendices.
 
+## 主要结论与适用范围 / Results and scope
+
+从 [第 660 篇中文正文](../660/ZH.md) 或 [the English synthesis](../660/EN.md) 开始。设原图为参数 $(3250,57,0,1)$ 的简单图，$P$ 计无标号诱导彼得森副本。每条非边 $uv$ 对应 3080 个分离三点选择。将相应剩余置换的二循环总数记作 $T_{uv}$，偶置换个数记作 $e_{uv}$。令 $d$ 为两数不相等的非边数。
+
+For each nonedge, count all transpositions in the separated residual permutations and count the even permutations. Write $d$ for the number of tables where those counts differ and $P$ for the number of unlabelled induced Petersen copies in a hypothetical degree-57 Moore graph of diameter two.
+
+$30P+d\ge 128.$
+
+| 非零修正表数上限 / Cap on d | 0 | 3 | 4 | 5 | 7 | 9 | 29 | 36 | 127 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 副本数下界 / Floor on P | 98 | 98 | 90 | 88 | 76 | 25 | 18 | 17 | 1 |
+
+若 $P=0$，则至少有 128 张表失衡。当前证明没有从原图公理给出 $d\le127$。因此彼得森副本的无条件正下界和原图存在性均未解决。
+
+A zero-copy graph would require at least 128 imbalanced tables. These studies do not derive $d\le127$ from the graph axioms. Unconditional positivity and existence of the host remain unresolved.
+
+### 证明路线 / Reading paths
+
+| 篇目 / Studies | 证明任务 / What to check |
+|---|---|
+| [641](../../papers/641.md)–[643](../../papers/643.md) | 检查边矩形、四度点覆盖及局部反向构造。Edge rectangles, four-direction covers and partial constructions. |
+| [644](../../papers/644.md)–[646](../../papers/646.md) | 检查矩阵交换如何排除单项，以及整数二阶矩。Singleton cancellation and integer second moments. |
+| [647](../../papers/647.md)–[650](../../papers/650.md) | 检查奇重行的二元投影、孪生行与副本计价。Binary projections, twin rows and incidence charges. |
+| [651](../../papers/651.md)–[653](../../papers/653.md) | 不预设交换平衡，证明非负偶基准小于 3080 时至少有 128 张表偏离。At least 128 deviations from every even baseline from 0 through 3078. |
+| [654](../../papers/654.md)–[657](../../papers/657.md) | 区分修正的端点和中心，处理方向奇性抵消的情形。Endpoint and center budgets when directional parities cancel. |
+| [658](../../papers/658.md)–[660](../../papers/660.md) | 处理非零方向图并合并各分支。Nonzero direction graphs and the combined bounds. |
+
+关键前置结果见 [443](../../papers/443.md)、[621](../../papers/621.md)、[623](../../papers/623.md)、[638](../../papers/638.md)、[639](../../papers/639.md) 和 [640](../../papers/640.md)。这些前置推导仍是新结果的依赖项。
+
+### 复核记录 / Verification
+
+20 份复现包均已在独立目录解压复跑。Lean 4.19.0 检查了 147 条声明。各篇的形式化范围见篇目卡片，以下数字不代表 147 个完整的图论主定理。矩阵翻译、几何构造及部分双计数仍依赖正文论证。共 40 份 PDF，中文正文 60 页、含附录 186 页，英文正文 70 页、含附录 196 页。工作稿未经同行评审。
+
+All 20 archives were replayed in separate directories using Lean 4.19.0 and Python. The 147 checked declarations cover specified lemmas, certificates and implications. Graph-to-matrix translations, geometric constructions and parts of the counting arguments still require the written proofs. These AI-assisted working papers have not been peer reviewed.
+
+| 篇 / Study | Lean 声明 / Declarations | 中文正文 / 总页 | English body / total | 校验清单 / Manifest |
+|---:|---:|---:|---:|---|
+| [641](../../papers/641.md) | 8 | 3 / 16 | 4 / 17 | [82c5e2e352a2](../641/SHA256SUMS) |
+| [642](../../papers/642.md) | 7 | 3 / 8 | 3 / 8 | [a01f4e53b041](../642/SHA256SUMS) |
+| [643](../../papers/643.md) | 7 | 3 / 7 | 3 / 7 | [def5fd543014](../643/SHA256SUMS) |
+| [644](../../papers/644.md) | 6 | 3 / 8 | 4 / 9 | [fe7230372536](../644/SHA256SUMS) |
+| [645](../../papers/645.md) | 7 | 3 / 8 | 4 / 9 | [4980c82af50b](../645/SHA256SUMS) |
+| [646](../../papers/646.md) | 6 | 3 / 10 | 3 / 10 | [ae8a6399878c](../646/SHA256SUMS) |
+| [647](../../papers/647.md) | 7 | 3 / 7 | 3 / 7 | [31176ef9eca0](../647/SHA256SUMS) |
+| [648](../../papers/648.md) | 7 | 3 / 10 | 3 / 10 | [9ae8df5f69bc](../648/SHA256SUMS) |
+| [649](../../papers/649.md) | 7 | 2 / 7 | 3 / 8 | [1e4ce63297a2](../649/SHA256SUMS) |
+| [650](../../papers/650.md) | 7 | 3 / 9 | 4 / 10 | [27a756d0d56f](../650/SHA256SUMS) |
+| [651](../../papers/651.md) | 6 | 3 / 10 | 4 / 11 | [a8fcf69278c5](../651/SHA256SUMS) |
+| [652](../../papers/652.md) | 7 | 3 / 10 | 4 / 11 | [07f73f7d662b](../652/SHA256SUMS) |
+| [653](../../papers/653.md) | 9 | 3 / 8 | 4 / 9 | [4614535cd38e](../653/SHA256SUMS) |
+| [654](../../papers/654.md) | 7 | 3 / 10 | 3 / 10 | [378d2d09b516](../654/SHA256SUMS) |
+| [655](../../papers/655.md) | 7 | 3 / 7 | 3 / 7 | [c9afcc8b7ece](../655/SHA256SUMS) |
+| [656](../../papers/656.md) | 7 | 3 / 9 | 3 / 9 | [8cd15565c491](../656/SHA256SUMS) |
+| [657](../../papers/657.md) | 8 | 3 / 11 | 3 / 11 | [66c2ebd646fc](../657/SHA256SUMS) |
+| [658](../../papers/658.md) | 10 | 3 / 9 | 3 / 9 | [40b1d2d8acda](../658/SHA256SUMS) |
+| [659](../../papers/659.md) | 8 | 3 / 9 | 4 / 10 | [8d327f3734c5](../659/SHA256SUMS) |
+| [660](../../papers/660.md) | 9 | 4 / 13 | 5 / 14 | [06d00884b2d9](../660/SHA256SUMS) |
+
 ## [641　彼得森矩形的三圈障碍与局部重数下界](../../papers/641.md)
 
 **A triangle obstruction for Petersen rectangles and local multiplicity bounds**
