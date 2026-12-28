@@ -155,3 +155,13 @@ With even corrections on a distinct endpoints, ten times P is at least the small
 Up to 28 odd corrections give symmetric even-degree directions. Through six the direction graph is empty, a pentagon or a hexagon.
 
 [中文 PDF](../655/ZH.pdf) · [English PDF](../655/EN.pdf) · [Lean](../655/P655.lean) · [Log](../655/build.log) · [复现包 · Replay](../655/proof.zip)
+
+## [656　角图全偶时的奇表支撑与删点计价](../../papers/656.md)
+
+**Odd-table support and omitted vertex charges under even angle degrees**
+
+有奇表且奇修正角图度全偶时，P 加奇修正端点数至少102。
+
+With an odd table and even degrees in every odd-correction angle graph, P plus the odd endpoint count is at least 102.
+
+[中文 PDF](../656/ZH.pdf) · [English PDF](../656/EN.pdf) · [Lean](../656/P656.lean) · [Log](../656/build.log) · [复现包 · Replay](../656/proof.zip)
