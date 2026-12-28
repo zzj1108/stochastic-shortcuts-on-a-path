@@ -25,3 +25,13 @@ The specific partitions in Study 620 cannot coexist. Every edge signing has an u
 Constant hexagon excess through each two-edge path forces all hexagons positive and a signing switchable to a constant.
 
 [中文 PDF](../622/ZH.pdf) · [English PDF](../622/EN.pdf) · [Lean](../622/P622.lean) · [Log](../622/build.log) · [复现包 · Reproduce](../622/proof.zip)
+
+## [623　从跨根运输到每条二步路的五圈奇偶](../../papers/623.md)
+
+**Pentagon parity on every two-edge path from transport across roots**
+
+全奇共心运输迫使每个角的负五圈数为奇，从而偶格点数不能恒定。
+
+All odd concurrent transports force odd negative pentagon counts at every angle and nonuniform even-cell counts.
+
+[中文 PDF](../623/ZH.pdf) · [English PDF](../623/EN.pdf) · [Lean](../623/P623.lean) · [Log](../623/build.log) · [复现包 · Reproduce](../623/proof.zip)

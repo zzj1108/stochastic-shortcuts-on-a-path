@@ -1,0 +1,5 @@
+'S623.eliminate' depends on axioms: [propext, Quot.sound]
+'S623.matchParity' depends on axioms: [propext, Quot.sound]
+'S623.oddCase' depends on axioms: [propext, Quot.sound]
+'S623.signSplit' does not depend on any axioms
+'S623.exclude' depends on axioms: [propext, Quot.sound]
