@@ -129,3 +129,13 @@ Four-point columns and endpoint differences give a configuration-dependent rank 
 Two symmetric differences agree on host edges. Any uncancelled edge forces a Petersen copy.
 
 [中文 PDF](../631/ZH.pdf) · [English PDF](../631/EN.pdf) · [Lean](../631/P631.lean) · [Log](../631/build.log) · [复现包 · Reproduce](../631/proof.zip)
+
+## [632　三个完整匹配的消去与异常族互补](../../papers/632.md)
+
+**Cancellation of three full matchings and complementary exceptions**
+
+完整匹配对称差恢复分离运输的循环图。任取异常族或其补集得到同一边判据。
+
+Full matching differences recover the transport cycle graph. Exceptions and their complement give the same edge test.
+
+[中文 PDF](../632/ZH.pdf) · [English PDF](../632/EN.pdf) · [Lean](../632/P632.lean) · [Log](../632/build.log) · [复现包 · Reproduce](../632/proof.zip)
