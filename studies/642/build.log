@@ -1,0 +1,7 @@
+'S642.leaf' depends on axioms: [propext, Quot.sound]
+'S642.partners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S642.matchSizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S642.structureAtFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S642.incidence' depends on axioms: [propext, Quot.sound]
+'S642.global' depends on axioms: [propext, Quot.sound]
+'S642.noTriangle' depends on axioms: [propext]

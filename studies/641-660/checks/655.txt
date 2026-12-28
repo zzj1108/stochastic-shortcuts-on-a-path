@@ -1,0 +1,14 @@
+Study 655 / The direction matrix of odd corrections and classification through six tables
+Lean 4.19.0, 7 declarations audited. Independent replay in a clean extraction passed. Both PDF files match byte for byte, including a separate comparison of page render hashes.
+Lean checks cut capacities and branching. The matrix error formula is derived in the text.
+
+8211d809e5e09b82785546cb1ae7f07f521620729bbc76b82b61bc7b328d806d  P655.lean
+20c8f4517345be9bcdeae3dbae0ed935c9fa02735ece3073cf0c51f6f82621fe  build.log
+de83975f1974b2d327d1df90c2d87a64ab27f37d0eb20da3bff501c7478222ac  check.log
+32fb6d25430bbb561f93641ed1199aa725ceaa871f90dde53cfb2cc5b4c66a92  visual.log
+bf4d8c6b6609229607081fb71dcda52344d8c0ca2eecc46b84763d39ff0ff99f  proof.zip
+86dcc9262fe26fd02e5de1ba18f8ee5b23a405055f5f0927c6ccf20bd1cc06bc  ZH.md
+b8b505812ec2f946731217115be81bff7ce9469f5ebd6303f088a78717020826  EN.md
+4df276c180a09263965927a29e83af99e48c22555026b790ab04e79e12b16973  ZH.pdf
+5e575269b5e7a42c6d14eac002dffdccde72a73d012bc753dcef7bd034da37ac  EN.pdf
+c9afcc8b7ece77cadcb538cb55dbb41d5d77125a550b6ba0d7e08af3d8dc7ac7  SHA256SUMS

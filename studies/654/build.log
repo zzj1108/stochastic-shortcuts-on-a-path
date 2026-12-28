@@ -1,0 +1,7 @@
+'S654.unions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S654.high' depends on axioms: [propext, Quot.sound]
+'S654.applyPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S654.robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S654.positive' depends on axioms: [propext, Quot.sound]
+'S654.exceptional' depends on axioms: [propext, Quot.sound]
+'S654.combine' depends on axioms: [propext, Quot.sound]

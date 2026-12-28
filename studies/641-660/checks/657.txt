@@ -1,0 +1,14 @@
+Study 657 / Real conservation and local recovery when even counts are even
+Lean 4.19.0, 8 declarations audited. Independent replay in a clean extraction passed. Both PDF files match byte for byte, including a separate comparison of page render hashes.
+Lean checks endpoint, center and price inequalities. Real conservation and localization are proved in the text.
+
+64ccf58cc29da75ce6dd3721eb4ce8efcdc9bd6fe742b460fbbaf9d6572fd8c4  P657.lean
+3230b0800a8fb456b3c71a875213bd3b0d41afa274b43efb7af24914fdb3ecb8  build.log
+5e49184f7a12e1f2b5debe9ebb891172d013cdcc09af495909c8103bdd9a9655  check.log
+cdad1b52d58c04bf514bfce480c1777844b95cedaecb9cb8b49b23a8a9b7a142  visual.log
+e8d2c52e7499ea43d7e386b430a62b4bb3c6495d0959613790b48483e41af188  proof.zip
+8557ea5bb1c1cd10eb0c364f91ec5a445d7f897bc9e0cf81aae514503a0dfca2  ZH.md
+f3a7bda3bdf580bb3d2a1ad363e9a3762174fa83766abeca19c193299324c8e5  EN.md
+33e8362a58e51e05a236e8e19336e5a8d596f47c597880e7a6a6a7e12d15f738  ZH.pdf
+76668752a672f6506cac6b286dfe79a47ea04ab47c12b30df1cfa0c848f5fd6f  EN.pdf
+66c2ebd646fc422f2497a2da402405fb3cfcddfd0d4341edbf06bebd67d70b0b  SHA256SUMS

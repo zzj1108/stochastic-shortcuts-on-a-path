@@ -1,0 +1,7 @@
+'S649.fiveHubs' depends on axioms: [propext, Quot.sound]
+'S649.leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S649.localBudget' depends on axioms: [propext, Quot.sound]
+'S649.overlap' depends on axioms: [propext, Quot.sound]
+'S649.small' depends on axioms: [propext, Quot.sound]
+'S649.weights' does not depend on any axioms
+'S649.multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]

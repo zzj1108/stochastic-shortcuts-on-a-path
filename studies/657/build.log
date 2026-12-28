@@ -1,0 +1,8 @@
+'S657.fluxPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S657.localFaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S657.partnerDegree' depends on axioms: [propext, Quot.sound]
+'S657.centers' depends on axioms: [propext, Quot.sound]
+'S657.available' depends on axioms: [propext, Quot.sound]
+'S657.robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S657.four' depends on axioms: [propext, Quot.sound]
+'S657.six' depends on axioms: [propext, Quot.sound]

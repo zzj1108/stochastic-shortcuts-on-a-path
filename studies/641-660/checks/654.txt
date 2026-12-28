@@ -1,0 +1,14 @@
+Study 654 / Endpoint-limited swap corrections and a stable copy bound
+Lean 4.19.0, 7 declarations audited. Independent replay in a clean extraction passed. Both PDF files match byte for byte, including a separate comparison of page render hashes.
+Lean checks support budgets and cases. The program rechecks 80 integer certificates.
+
+7e73d5fceefcd4034d79698f004b9e6d05af2b85bb12644bf39beda575f266a9  P654.lean
+21ad51ffef673cd907aba4b494a09298a80ffa37781cacefcc924d38ba54208c  build.log
+021445b9b0fd95705d95592859c5eb1496962ef0f4c7275c41a4ea04722c522a  check.log
+a0f80e30b3f56b06c9ee15663647ea4d5cfe69229580e237ac5a6b43d93c6d22  visual.log
+3336b837a41ec274198257100fbf200b394c8997c37989750fc6d6578c7f55c3  proof.zip
+15f5d168362b1d521274dfb4a0330ffd56568c682089eac24775294469ec89c4  ZH.md
+46b8555eb7575df382d069e3802ce5926f1cff70584d3d46105125fff6ef69d2  EN.md
+5ff3e9c0e8cafa94876e41edf26758d70b22453fc90b728a0e2e6423c733c190  ZH.pdf
+6616976fa9c7f7b1ad2092bb62badf6400a4413716d799ba1ccb931c84976e49  EN.pdf
+378d2d09b516c84d5c9c1ce07c0a6002d353a1468410607253b1105db30ddde2  SHA256SUMS

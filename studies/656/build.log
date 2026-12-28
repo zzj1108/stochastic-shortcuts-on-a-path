@@ -1,0 +1,7 @@
+'S656.transfer' depends on axioms: [propext, Quot.sound]
+'S656.heavy' depends on axioms: [propext, Quot.sound]
+'S656.forestA' depends on axioms: [propext, Quot.sound]
+'S656.forestB' depends on axioms: [propext, Quot.sound]
+'S656.lowerMid' depends on axioms: [propext, Quot.sound]
+'S656.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S656.total' depends on axioms: [propext, Classical.choice, Quot.sound]

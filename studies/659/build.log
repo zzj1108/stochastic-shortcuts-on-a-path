@@ -1,0 +1,8 @@
+'S659.capA' depends on axioms: [propext, Quot.sound]
+'S659.capB' depends on axioms: [propext, Quot.sound]
+'S659.capC' depends on axioms: [propext, Quot.sound]
+'S659.low' depends on axioms: [propext, Quot.sound]
+'S659.four' depends on axioms: [propext, Quot.sound]
+'S659.certificate' does not depend on any axioms
+'S659.large' depends on axioms: [propext, Quot.sound]
+'S659.final' depends on axioms: [propext, Quot.sound]

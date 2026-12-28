@@ -1,0 +1,6 @@
+'S644.commonOutgoing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S644.oneError' depends on axioms: [propext, Quot.sound]
+'S644.cleanSlot' depends on axioms: [propext, Quot.sound]
+'S644.blocked' depends on axioms: [propext, Quot.sound]
+'S644.generalBound' depends on axioms: [propext, Quot.sound]
+'S644.degree57' depends on axioms: [propext, Quot.sound]

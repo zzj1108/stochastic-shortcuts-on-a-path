@@ -1,0 +1,8 @@
+'S641.frequency' depends on axioms: [propext, Quot.sound]
+'S641.duplicate' depends on axioms: [propext, Quot.sound]
+'S641.triple' depends on axioms: [propext, Quot.sound]
+'S641.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S641.forbidden' does not depend on any axioms
+'S641.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S641.fourStar' depends on axioms: [propext, Quot.sound]
+'S641.incidence' depends on axioms: [propext, Quot.sound]
