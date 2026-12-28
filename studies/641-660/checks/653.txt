@@ -1,0 +1,14 @@
+Study 653 / At least 128 exceptional tables at every even baseline
+Lean 4.19.0, 9 declarations audited. Independent replay in a clean extraction passed. Both PDF files match byte for byte, including a separate comparison of page render hashes.
+Lean checks compression, singleton cancellation and capacity. Commutation and the witness construction are proved in the text.
+
+bb2799f3971a16a7f296ff4bfb9651d619899f3a4280ad4438bcb3f7142666fe  P653.lean
+85f804662b398c94c4f22c71d7a361103cc9ea23e9e77d74713ad45277c16a61  build.log
+c0aa2eb694af0243554db1b3c8df40a5a887b874dceb8679a165bdc28786010e  check.log
+36e711c1e247d89e0f9818d72c8da76d776afaf153427cf988d56bd62b7cade2  visual.log
+42246de240629685032bd9da726fab446a4c272934b027262edb72e9e45fac34  proof.zip
+0c01d5c80190ac5acf2930d56fa5d6f2cd181be1659211e5044a124e78062622  ZH.md
+10eb9f6a5b4b37385ac02ca64ebd3d0eb6c8cce2ad29f2c0ab6de3775296bc7c  EN.md
+009d9e4959b89155a1051debe803d55a8af8a459ac54415c8f6a5bc79c3aa038  ZH.pdf
+580bb494ce5b2aff744c1197bf0156cdaf3e5feb1ee5c42e08a0dd5d4311a844  EN.pdf
+4614535cd38e9dc78b8e34a2ecd6f12dedef0b136eac476a8fb0517c4f35b5e1  SHA256SUMS
