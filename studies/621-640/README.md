@@ -109,3 +109,13 @@ Nonedge projection forces at least 760 combined exceptions and restricts repeate
 Projection equality fails. Cross tables and the spectrum force D+F at least 761.
 
 [中文 PDF](../629/ZH.pdf) · [English PDF](../629/EN.pdf) · [Lean](../629/P629.lean) · [Log](../629/build.log) · [复现包 · Reproduce](../629/proof.zip)
+
+## [630　四点向量分解与彼得森计数的第二个方向](../../papers/630.md)
+
+**Four-point vectors and a second direction for Petersen bounds**
+
+四点列与端点差给出可逐配置检验的秩界。共心全奇时有 2P+D 至少为 784。
+
+Four-point columns and endpoint differences give a configuration-dependent rank test, including 2P+D at least 784 for F zero.
+
+[中文 PDF](../630/ZH.pdf) · [English PDF](../630/EN.pdf) · [Lean](../630/P630.lean) · [Log](../630/build.log) · [复现包 · Reproduce](../630/proof.zip)
