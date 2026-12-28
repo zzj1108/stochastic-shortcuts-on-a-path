@@ -1,3 +1,4 @@
+'S624.disagreement' depends on axioms: [propext, Quot.sound]
 'S624.split' depends on axioms: [propext, Quot.sound]
 'S624.domain' does not depend on any axioms
 'S624.oddBound' depends on axioms: [propext, Quot.sound]

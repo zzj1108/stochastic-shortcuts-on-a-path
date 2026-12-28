@@ -3,6 +3,9 @@ set_option autoImplicit false
 set_option maxHeartbeats 8000000
 set_option maxRecDepth 8000
 namespace S624
+theorem disagreement (e f g x y n : Int) (a : e=g+x) (b : f=g+y) (c : n=x+y) :
+    n=e+f-2*g := by omega
+#print axioms disagreement
 def sq (m : Int) := (m-28)*(m-28)
 def mix (m : Int) := m*(56-m)
 theorem split (m : Int) : mix m + sq m = 784 := by
@@ -32,12 +35,12 @@ theorem sumBounds (L : List Int) (h : ∀ m ∈ L, 55 ≤ mix m ∧ mix m ≤ 78
     have b:=ih (fun x hx => h x (by simp [hx]))
     simp [total] at b ⊢
     omega
-theorem localCount (sqSum swaps even p a : Int)
-  (op : even+sqSum=3192*784) (cell : swaps+3*p=1596*1540)
-  (rel : a=swaps-even) : 3*p+a=sqSum-44688 := by omega
-theorem globalCount (sqSum swaps even p a : Int)
-  (op : even+2*sqSum=2*5187000*784) (cell : swaps+30*p=5187000*1540)
-  (rel : a=swaps-even) : 30*p=2*sqSum-145236000-a := by omega
+theorem localCount (sqSum swaps negHex p a : Int)
+  (op : negHex+sqSum=3192*784) (cell : swaps+3*p=1596*1540)
+  (rel : a=swaps-negHex) : 3*p+a=sqSum-44688 := by omega
+theorem globalCount (sqSum swaps negHex p a : Int)
+  (op : negHex+2*sqSum=2*5187000*784) (cell : swaps+30*p=5187000*1540)
+  (rel : a=swaps-negHex) : 30*p=2*sqSum-145236000-a := by omega
 theorem lower (p s a u : Int) (h : 30*p=2*s-145236000-a)
   (ha : a≤u) (hs : 145236000+u<2*s) : 1≤p := by omega
 #print axioms split

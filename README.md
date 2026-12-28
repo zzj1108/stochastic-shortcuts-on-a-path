@@ -6,7 +6,7 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[新长篇 · Studies 621–624](studies/621-640/README.md)**　[第 624 篇 · Latest](papers/624.md)　把每点的彼得森副本数化为端点五圈平方和与中心格点修正之差。 [中文 PDF](studies/624/ZH.pdf) · [English PDF](studies/624/EN.pdf)
+**[新长篇 · Studies 621–624](studies/621-640/README.md)**　[第 624 篇 · Latest](papers/624.md)　修订版按两组交替运输的奇偶差异计算修正，得到逐点彼得森计数公式。 [中文 PDF](studies/624/ZH.pdf) · [English PDF](studies/624/EN.pdf)
 
 **[Studies 601–620](studies/601-620/README.md)**　[第 620 篇](papers/620.md)　无需附加循环长度限制，证明 R+2H+180P≥17117100000+D₀/8。若 R+2H≤17117099999 则 P≥1。另给出总量模型中 P=0 的 Lean 证人。尚未获得无条件正下界。 [中文 PDF](studies/620/ZH.pdf) · [English PDF](studies/620/EN.pdf)
 

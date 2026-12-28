@@ -54,8 +54,8 @@ Revised. Under all odd concurrent transports the even-cell count takes both pari
 
 **Squared pentagon deviations and vertexwise Petersen counts**
 
-把每点的彼得森副本数化为端点五圈平方和与中心格点修正之差。
+修订版按两组交替运输的奇偶差异计算修正，得到逐点彼得森计数公式。
 
-Vertex Petersen counts follow from endpoint pentagon squares and centred cell corrections.
+Revised. A vertex Petersen formula uses disagreement of both alternating transports in the correction.
 
 [中文 PDF](../624/ZH.pdf) · [English PDF](../624/EN.pdf) · [Lean](../624/P624.lean) · [Log](../624/build.log) · [复现包 · Reproduce](../624/proof.zip)
