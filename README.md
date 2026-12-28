@@ -6,7 +6,7 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[新长篇 · Studies 621–626](studies/621-640/README.md)**　[第 626 篇 · Latest](papers/626.md)　确定所有 57 点图上最佳线性系数 271/6859，改进第625篇的异常代价。 [中文 PDF](studies/626/ZH.pdf) · [English PDF](studies/626/EN.pdf)
+**[新长篇 · Studies 621–627](studies/621-640/README.md)**　[第 627 篇 · Latest](papers/627.md)　异常分离三点的有向关联消去全部彼得森项，在全奇条件下给出非空偶度子图。 [中文 PDF](studies/627/ZH.pdf) · [English PDF](studies/627/EN.pdf)
 
 **[Studies 601–620](studies/601-620/README.md)**　[第 620 篇](papers/620.md)　无需附加循环长度限制，证明 R+2H+180P≥17117100000+D₀/8。若 R+2H≤17117099999 则 P≥1。另给出总量模型中 P=0 的 Lean 证人。尚未获得无条件正下界。 [中文 PDF](studies/620/ZH.pdf) · [English PDF](studies/620/EN.pdf)
 

@@ -79,3 +79,13 @@ The inequality 30P+3D+3F at least 2548000 yields positivity for at most 849333 e
 Optimal coefficient 271/6859 on all graphs of order 57 improves the exception penalty in Study 625.
 
 [中文 PDF](../626/ZH.pdf) · [English PDF](../626/EN.pdf) · [Lean](../626/P626.lean) · [Log](../626/build.log) · [复现包 · Reproduce](../626/proof.zip)
+
+## [627　异常三点的有向边界与五圈符号重建](../../papers/627.md)
+
+**Directed incidence of exceptional triples and reconstruction of pentagon signs**
+
+异常分离三点的有向关联消去全部彼得森项，在全奇条件下给出非空偶度子图。
+
+Directed exceptional incidences cancel all Petersen terms and yield a nonempty even subgraph under all odd transports.
+
+[中文 PDF](../627/ZH.pdf) · [English PDF](../627/EN.pdf) · [Lean](../627/P627.lean) · [Log](../627/build.log) · [复现包 · Reproduce](../627/proof.zip)
