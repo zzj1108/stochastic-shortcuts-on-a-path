@@ -55,3 +55,13 @@ A reference path in the exterior forces a local degree-sum test on each nonedge 
 Under even multiplicities and table balance, for r at most 54 each partner degree plus r and the exceptional count is at least 62.
 
 [中文 PDF](../645/ZH.pdf) · [English PDF](../645/EN.pdf) · [Lean](../645/P645.lean) · [Log](../645/build.log) · [复现包 · Replay](../645/proof.zip)
+
+## [646　远点邻接的整数二阶矩与九十八个副本的条件下界](../../papers/646.md)
+
+**Integer second moments of remote incidence and a conditional bound of 98 copies**
+
+在逐表平衡且非边重数全偶的分支中，整数二阶矩推出 P 至少98。
+
+Integer second moments give P at least 98 under table balance and even nonedge multiplicities.
+
+[中文 PDF](../646/ZH.pdf) · [English PDF](../646/EN.pdf) · [Lean](../646/P646.lean) · [Log](../646/build.log) · [复现包 · Replay](../646/proof.zip)

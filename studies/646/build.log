@@ -1,0 +1,6 @@
+'S646.certA' does not depend on any axioms
+'S646.certB' does not depend on any axioms
+'S646.integerGap' depends on axioms: [propext, Quot.sound]
+'S646.threeNeighbors' depends on axioms: [propext, Quot.sound]
+'S646.incidence' depends on axioms: [propext, Quot.sound]
+'S646.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
