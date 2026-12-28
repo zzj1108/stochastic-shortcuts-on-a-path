@@ -89,3 +89,13 @@ Optimal coefficient 271/6859 on all graphs of order 57 improves the exception pe
 Directed exceptional incidences cancel all Petersen terms and yield a nonempty even subgraph under all odd transports.
 
 [中文 PDF](../627/ZH.pdf) · [English PDF](../627/EN.pdf) · [Lean](../627/P627.lean) · [Log](../627/build.log) · [复现包 · Reproduce](../627/proof.zip)
+
+## [628　非边投影与 760 个异常三点的必要性](../../papers/628.md)
+
+**The nonedge projection forces 760 exceptional triples**
+
+非边投影分解无条件迫使 D+F 至少为 760，并限制等号时的重复点对。
+
+Nonedge projection forces at least 760 combined exceptions and restricts repeated pairs at equality.
+
+[中文 PDF](../628/ZH.pdf) · [English PDF](../628/EN.pdf) · [Lean](../628/P628.lean) · [Log](../628/build.log) · [复现包 · Reproduce](../628/proof.zip)
