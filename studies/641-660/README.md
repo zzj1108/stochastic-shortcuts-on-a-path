@@ -135,3 +135,13 @@ Without balance, a nonzero odd-table count is at least 128.
 At least 128 tables differ from any nonnegative even baseline below 3080, without swap balance.
 
 [中文 PDF](../653/ZH.pdf) · [English PDF](../653/EN.pdf) · [Lean](../653/P653.lean) · [Log](../653/build.log) · [复现包 · Replay](../653/proof.zip)
+
+## [654　端点受限的交换修正与稳定副本下界](../../papers/654.md)
+
+**Endpoint-limited swap corrections and a stable copy bound**
+
+修正均偶且非零端点数为 a 时，十倍 P 至少为 18(57-a) 与 16(61-a) 的较小值。
+
+With even corrections on a distinct endpoints, ten times P is at least the smaller of 18(57-a) and 16(61-a).
+
+[中文 PDF](../654/ZH.pdf) · [English PDF](../654/EN.pdf) · [Lean](../654/P654.lean) · [Log](../654/build.log) · [复现包 · Replay](../654/proof.zip)
