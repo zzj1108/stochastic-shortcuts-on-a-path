@@ -99,3 +99,13 @@ Directed exceptional incidences cancel all Petersen terms and yield a nonempty e
 Nonedge projection forces at least 760 combined exceptions and restricts repeated pairs at equality.
 
 [中文 PDF](../628/ZH.pdf) · [English PDF](../628/EN.pdf) · [Lean](../628/P628.lean) · [Log](../628/build.log) · [复现包 · Reproduce](../628/proof.zip)
+
+## [629　投影取等的交叉邻接障碍](../../papers/629.md)
+
+**A cross-adjacency obstruction to projection equality**
+
+证明投影秩界不能取等。交叉表与谱界给出 D+F 至少为 761。
+
+Projection equality fails. Cross tables and the spectrum force D+F at least 761.
+
+[中文 PDF](../629/ZH.pdf) · [English PDF](../629/EN.pdf) · [Lean](../629/P629.lean) · [Log](../629/build.log) · [复现包 · Reproduce](../629/proof.zip)

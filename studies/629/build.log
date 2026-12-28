@@ -1,0 +1,7 @@
+'S629.lone' depends on axioms: [propext]
+'S629.nine' depends on axioms: [propext]
+'S629.check' depends on axioms: [propext, Quot.sound]
+'S629.size' depends on axioms: [propext, Quot.sound]
+'S629.mixing' depends on axioms: [propext, Quot.sound]
+'S629.contradiction' depends on axioms: [propext, Quot.sound]
+'S629.final' depends on axioms: [propext, Quot.sound]
