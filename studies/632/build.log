@@ -1,0 +1,8 @@
+'S632.cancel' does not depend on any axioms
+'S632.trim' depends on axioms: [propext, Quot.sound]
+'S632.cycleSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S632.small' depends on axioms: [propext, Quot.sound]
+'S632.measure' depends on axioms: [propext]
+'S632.allIncidence' does not depend on any axioms
+'S632.alternative' depends on axioms: [propext, Quot.sound]
+'S632.countBound' depends on axioms: [propext, Classical.choice, Quot.sound]

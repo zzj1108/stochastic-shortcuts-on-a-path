@@ -1,0 +1,9 @@
+'S628.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S628.denominator' does not depend on any axioms
+'S628.square' depends on axioms: [propext, Quot.sound]
+'S628.rankStep' depends on axioms: [propext, Quot.sound]
+'S628.rankBound' depends on axioms: [propext, Quot.sound]
+'S628.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S628.tight' depends on axioms: [propext, Quot.sound]
+'S628.nullity' depends on axioms: [propext, Quot.sound]
+'S628.addTwo' does not depend on any axioms

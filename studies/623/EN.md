@@ -2,7 +2,7 @@
 
 Zijia Zhang · 2026-12-28 · Working paper. Research, writing and formalization assisted by ChatGPT.
 
-Study 622 left one uniform hexagon excess among arbitrary edge signings. For the signing from neighbourhood matchings even this last possibility disappears if all concurrent transports are odd. The proof gives an entrywise formula allowing mixed concurrent signs.
+Revision 2. Study 622 left one uniform hexagon excess among arbitrary edge signings. For the signing from neighbourhood matchings even this last possibility disappears if all concurrent transports are odd. The proof gives an entrywise formula allowing mixed concurrent signs.
 
 ## 1   Definitions and result
 
@@ -44,15 +44,19 @@ The outer bundles contribute the sum of negative degrees at the endpoints less t
 
 ## 5   Consequences of all odd transports
 
-If every concurrent transport is odd then C=W. As W is a polynomial in A it commutes with A. Hence m is odd at every angle. A nonedge transport bit is now one plus two directed D bits. Three such transports for a separated triple sum to one plus the sum of hexagon edge bits, exactly the sign relation used in Study 621.
+If all concurrent transports are odd then C=W. As W is a polynomial in A it commutes with A. Hence m is odd at every angle.
 
-If the number e of even cells is uniform, so is the hexagon excess 3080 less twice e. Study 622 forces a signing switchable to a constant. All 56 pentagons through each angle then have the same sign and m is zero or 56, a contradiction. The corollary makes no assumption about vanishing Petersen count.
+Correction. We withdraw the earlier identification in Section 5 of one alternating transport with the full hexagon sign. The revised Study 621 gives the following identity with d the row sums of b. Write L for B switched by d.
+
+    L(ou) = B(ou)+d(o)+d(u)      e(uv) = 1+L(ou)+L(ov) mod 2
+
+If e has constant parity, adding around three neighbours forces this parity to be odd. Then all incident L values agree at every vertex and connectivity makes L constant. Switching preserves pentagon signs, so m is zero or 56, a contradiction. Even the parity of e cannot be uniform.
 
 ## 6   Controls and coverage
 
 At degrees 3 and 7 the Latin order is d minus one and coordinate exchange is odd. Add W to the second identity and thus add one on nonedges in the main formula. The program builds the disjointness graph of two-subsets and the modular construction with two sets of five pentagons. It verifies every common-neighbour count before computing matching permutations and pentagon products.
 
-Both small graphs give C equal to one on nonedges and identically zero m. Omitting the correction would fail. The appendices give entrywise checks at the first eight centres and summaries for every centre. Lean checks component arithmetic in elimination, outer corrections and parity incompatibility. The Latin square, matrix interpretation and application of Study 622 are written arguments.
+Both small graphs give C equal to one on nonedges and identically zero m. Omitting the correction would fail. The appendices give entrywise checks at the first eight centres and summaries for every centre. Lean checks component arithmetic in elimination, outer corrections and parity incompatibility. The Latin square, matrix interpretation and switching argument are written arguments.
 
 ## A   Small graph    d = 3
 

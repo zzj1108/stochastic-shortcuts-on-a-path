@@ -1,0 +1,9 @@
+'S630.small' depends on axioms: [propext, Quot.sound]
+'S630.short' depends on axioms: [propext, Quot.sound]
+'S630.count' does not depend on any axioms
+'S630.logBound' depends on axioms: [propext, Quot.sound]
+'S630.rankLoss' depends on axioms: [propext, Quot.sound]
+'S630.support' depends on axioms: [propext, Quot.sound]
+'S630.positive' depends on axioms: [propext, Quot.sound]
+'S630.threshold' depends on axioms: [propext, Quot.sound]
+'S630.kernelStep' depends on axioms: [propext, Quot.sound]

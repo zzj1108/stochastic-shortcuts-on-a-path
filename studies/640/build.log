@@ -1,0 +1,13 @@
+'S640.allMasks' depends on axioms: [propext]
+'S640.proper' depends on axioms: [propext, Quot.sound]
+'S640.smallTable' does not depend on any axioms
+'S640.expand' depends on axioms: [propext, Quot.sound]
+'S640.large' depends on axioms: [propext, Quot.sound]
+'S640.cost' depends on axioms: [propext, Quot.sound]
+'S640.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S640.force' depends on axioms: [propext, Quot.sound]
+'S640.noFour' depends on axioms: [propext, Quot.sound]
+'S640.high' depends on axioms: [propext, Quot.sound]
+'S640.budget' depends on axioms: [propext, Quot.sound]
+'S640.global' depends on axioms: [propext, Quot.sound]
+'S640.gap' depends on axioms: [propext, Quot.sound]

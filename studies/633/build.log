@@ -1,0 +1,8 @@
+'S633.spec' does not depend on any axioms
+'S633.multiplicity' does not depend on any axioms
+'S633.twoStep' depends on axioms: [propext, Quot.sound]
+'S633.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S633.evenGram' depends on axioms: [propext, Quot.sound]
+'S633.doubleCount' does not depend on any axioms
+'S633.squareCount' depends on axioms: [propext, Quot.sound]
+'S633.spectralBudget' depends on axioms: [propext, Quot.sound]

@@ -2,7 +2,9 @@
 
 Zijia Zhang · 2026-12-28 · Working paper. Research, writing and formalization assisted by ChatGPT.
 
-In a hypothetical degree-57 Moore graph of diameter two, for any signing we recover the number of negative hexagons through a vertex from pentagons at angles with that vertex as endpoint. In the all-odd setting of Study 623 this gives a Petersen test at each vertex and quantitative bounds for the total number of even cells.
+Revision 2. We withdraw the first version's identification of even cells with negative hexagons in Section 3. The correction now uses disagreement between both alternating transports.
+
+In a hypothetical degree-57 Moore graph of diameter two, for any signing we recover the number of negative hexagons through a vertex from pentagons at angles with that vertex as endpoint. In the all-odd setting of Study 623 this gives a Petersen test at each vertex and quantitative bounds for the number of negative hexagon incidences.
 
 ## 1   Two different domains of summation
 
@@ -22,9 +24,13 @@ The opposite vertex on a hexagon through v cannot be adjacent to v since there w
 
 ## 3   Introducing genuine matchings
 
-Now use the signs of Study 623 and assume all concurrent transports odd. At each nonedge let e count even cell permutations and T count all transpositions in the cell permutations. Study 621 gives e=n because the cell permutation sign reverses the hexagon sign.
+Now use the signs of Study 623 and assume all concurrent transports odd. At each nonedge let e count even cell permutations and T count all transpositions in the cell permutations. A hexagon has two alternating triples. Each transport bit adds three nonedge bits, each one plus two directed D bits by Study 623. Adding both triples cancels the constants and uses each edge in both directions. Thus a negative hexagon is exactly a disagreement of the two transport parities.
 
-Let p count Petersen copies through this nonedge and put a=T-e. Classifying centres of reversed arcs as in Study 443 gives T+p=1540. The value of a can be negative because an even permutation may have no transposition.
+Let f count even transports on the other triple and g count simultaneous even transports. Then
+
+    n = e + f - 2g
+
+Let p count Petersen copies through this nonedge and put a=T-n. Classifying centres of reversed arcs as in Study 443 gives T+p=1540. The correction a retains the information of the second triple.
 
 Each Petersen copy through v gives three angles centred there. Conversely a copy containing both endpoints contains their unique centre by diameter two of the Petersen graph. Writing P(v) for copies through v, we obtain
 
@@ -42,7 +48,7 @@ For instance if every endpoint angle has m at distance at least five from 28 and
 Summing over vertices counts endpoint terms twice and centre terms once. Study 623 makes m odd, so the product of m and its complement lies between 55 and 783 and is seven modulo eight. Sums below run over unordered nonedges.
 
     30P = 2 sum Q - 145236000 - sum a
-    110M <= sum e <= 1566M         sum e = 14M mod 16
+    110M <= sum n <= 1566M         sum n = 14M mod 16
 
 If all centred corrections and P vanish, the 3192 odd squares at every point have mean 14. This alone has no divisibility contradiction. Taking 2194 nines and 998 copies of 25 overshoots by eight, with 997.5 copies of 25 required. Replacing one nine by one gives 2193 nines, one unit and 998 copies of 25, totalling 44688.
 

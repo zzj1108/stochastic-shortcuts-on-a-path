@@ -1,0 +1,9 @@
+'S636.missing' depends on axioms: [propext, Quot.sound]
+'S636.weighted' depends on axioms: [propext, Quot.sound]
+'S636.point' depends on axioms: [propext, Quot.sound]
+'S636.range' does not depend on any axioms
+'S636.interval' depends on axioms: [propext, Quot.sound]
+'S636.lower' depends on axioms: [propext, Quot.sound]
+'S636.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S636.near' depends on axioms: [propext, Quot.sound]
+'S636.zeroBound' depends on axioms: [propext, Quot.sound]

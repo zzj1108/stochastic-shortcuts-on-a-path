@@ -1,0 +1,14 @@
+Study 635
+Verified Lean log and reproduction archive including the computations. The PDF hashes below identify this revision.
+
+# 十个枢轴生成全部偶边偶度图|Ten pivots generate all even-degree graphs of even size
+de7faadf9fac7f641d9d7027c55b769a9302a8fcb2bd37b384ade4058ebe5f7e  SHA256SUMS
+ca25d55ab8dacfe8b57136d3d01fa1a41db33dcf516e48abbfda4c3254c1dc90  P635.lean
+eb06203379411896377038cf61dbc7bd3db352f01c79ae8dcf059ced4dcfd314  build.log
+772cb32b79dd981719580071ce4184a10a21e3cde9bc53037b455831a2891e8c  check.log
+8406dd0a265cd3eb35a8893629508426c925cb80d1c06007136b2db30861974e  visual.log
+b9ec3b8ffbad04d4222a7f909c27290b84ab7828ed9ac9b7f4e663ff2aebb4d2  proof.zip
+c6ce3a1d151e4381872b11f07281e68d46adf3cde91d9b78f82248bdbfb2f480  ZH.md
+cbdfa963610d633859fe3b3ba69d6630a11d9b5a0c3433779feeed793f2125e5  EN.md
+5ce7bb5d2de6820dbfc62fd64cdc7440b40c4b4f11ac115f97f2e8ae18c02ff7  ZH.pdf
+934362141f50c0341985c0389d4d693dc132c1b8e005fefbea16a6459697182d  EN.pdf

@@ -1,0 +1,10 @@
+'S627.degree' depends on axioms: [propext, Quot.sound]
+'S627.reconstruct' depends on axioms: [propext, Quot.sound]
+'S627.symmetric' depends on axioms: [propext, Quot.sound]
+'S627.defects' depends on axioms: [propext, Quot.sound]
+'S627.twoEnds' depends on axioms: [propext, Quot.sound]
+'S627.split' depends on axioms: [propext, Quot.sound]
+'S627.globalCost' depends on axioms: [propext, Quot.sound]
+'S627.switchConst' depends on axioms: [propext]
+'S627.noDefect' depends on axioms: [propext, Quot.sound]
+'S627.tableBound' does not depend on any axioms
