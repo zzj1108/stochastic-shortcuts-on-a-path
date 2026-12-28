@@ -190,3 +190,13 @@ A nonempty even-degree set of at most 56 nonedges leaves at least 56 matching ed
 At the 57-pair boundary the forced orbits have least-common-multiple lengths, and at least 33 triples are needed.
 
 [中文 PDF](../637/ZH.pdf) · [English PDF](../637/EN.pdf) · [Lean](../637/P637.lean) · [Log](../637/build.log) · [复现包 · Reproduce](../637/proof.zip)
+
+## [638　偶格点数逐中心恒定的完全分类](../../papers/638.md)
+
+**Classification of centrewise uniform even-cell counts**
+
+即便偶格点数只依赖中心，也必处处为 3080，且可以重排邻域使所有非边匹配均偶。
+
+Even-cell counts depending only on the centre must all be 3080. Neighbourhood orders making all matchings even exist in that case.
+
+[中文 PDF](../638/ZH.pdf) · [English PDF](../638/EN.pdf) · [Lean](../638/P638.lean) · [Log](../638/build.log) · [复现包 · Reproduce](../638/proof.zip)

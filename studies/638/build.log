@@ -1,0 +1,12 @@
+'S638.killCentre' depends on axioms: [propext, Quot.sound]
+'S638.propagate' depends on axioms: [propext, Quot.sound]
+'S638.odd' depends on axioms: [propext]
+'S638.uniform' does not depend on any axioms
+'S638.switch' does not depend on any axioms
+'S638.hex' does not depend on any axioms
+'S638.coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S638.skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S638.trial' does not depend on any axioms
+'S638.nonIntegral' depends on axioms: [propext, Quot.sound]
+'S638.final' depends on axioms: [propext, Quot.sound]
+'S638.oddPentagon' depends on axioms: [propext, Quot.sound]
