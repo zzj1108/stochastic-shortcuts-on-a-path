@@ -15,3 +15,13 @@ Working papers on a hypothetical degree-57 Moore graph of diameter two. See the 
 The specific partitions in Study 620 cannot coexist. Every edge signing has an unbalanced two-edge path for signed hexagons. Other zero-count partitions remain possible at this stage.
 
 [中文 PDF](../621/ZH.pdf) · [English PDF](../621/EN.pdf) · [Lean](../621/P621.lean) · [Log](../621/build.log) · [复现包 · Reproduce](../621/proof.zip)
+
+## [622　六圈符号恒定时的四次谱分类](../../papers/622.md)
+
+**Quartic spectral classification for uniform signed hexagons**
+
+任意边赋号若在每条二步路上的六圈正负差恒定，则全部六圈为正，且赋号可经顶点切换化为常号。
+
+Constant hexagon excess through each two-edge path forces all hexagons positive and a signing switchable to a constant.
+
+[中文 PDF](../622/ZH.pdf) · [English PDF](../622/EN.pdf) · [Lean](../622/P622.lean) · [Log](../622/build.log) · [复现包 · Reproduce](../622/proof.zip)

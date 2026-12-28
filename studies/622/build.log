@@ -1,0 +1,7 @@
+'S622.evenCase' does not depend on any axioms
+'S622.zeroImpossible' depends on axioms: [propext, Quot.sound]
+'S622.trMixed' depends on axioms: [propext, Quot.sound]
+'S622.trPairs' depends on axioms: [propext, Quot.sound]
+'S622.allPairs' does not depend on any axioms
+'S622.covered' depends on axioms: [propext, Quot.sound]
+'S622.conclude' depends on axioms: [propext, Quot.sound]

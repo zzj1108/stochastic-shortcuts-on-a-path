@@ -6,7 +6,7 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[新长篇 · Studies 621–621](studies/621-640/README.md)**　[第 621 篇 · Latest](papers/621.md)　第 620 篇的具体循环分拆无法整体实现。任意边赋号下至少有一条二步路所经过的正负六圈数不同。尚未排除其他 P=0 分拆。 [中文 PDF](studies/621/ZH.pdf) · [English PDF](studies/621/EN.pdf)
+**[新长篇 · Studies 621–622](studies/621-640/README.md)**　[第 622 篇 · Latest](papers/622.md)　任意边赋号若在每条二步路上的六圈正负差恒定，则全部六圈为正，且赋号可经顶点切换化为常号。 [中文 PDF](studies/622/ZH.pdf) · [English PDF](studies/622/EN.pdf)
 
 **[Studies 601–620](studies/601-620/README.md)**　[第 620 篇](papers/620.md)　无需附加循环长度限制，证明 R+2H+180P≥17117100000+D₀/8。若 R+2H≤17117099999 则 P≥1。另给出总量模型中 P=0 的 Lean 证人。尚未获得无条件正下界。 [中文 PDF](studies/620/ZH.pdf) · [English PDF](studies/620/EN.pdf)
 
