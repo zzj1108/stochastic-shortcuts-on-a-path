@@ -139,3 +139,13 @@ Two symmetric differences agree on host edges. Any uncancelled edge forces a Pet
 Full matching differences recover the transport cycle graph. Exceptions and their complement give the same edge test.
 
 [中文 PDF](../632/ZH.pdf) · [English PDF](../632/EN.pdf) · [Lean](../632/P632.lean) · [Log](../632/build.log) · [复现包 · Reproduce](../632/proof.zip)
+
+## [633　非边匹配矩阵的精确实谱与方差界](../../papers/633.md)
+
+**Exact real spectrum and variance bounds for nonedge matchings**
+
+求出匹配矩阵行格拉姆谱并给出逐边彼得森出现次数的方差上界。
+
+The exact row Gram spectrum controls edgewise variance of Petersen occurrences.
+
+[中文 PDF](../633/ZH.pdf) · [English PDF](../633/EN.pdf) · [Lean](../633/P633.lean) · [Log](../633/build.log) · [复现包 · Reproduce](../633/proof.zip)
