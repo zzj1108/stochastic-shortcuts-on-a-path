@@ -6,6 +6,62 @@
 
 Working papers on a hypothetical degree-57 Moore graph of diameter two. See the scope in each paper for the formal inputs and written arguments. No peer review is claimed.
 
+## 本组结论与适用条件 / Results and assumptions
+
+以 P 计假想 57 度直径二摩尔图中的无标号彼得森副本。每张表对应一个非边，T 计其 3,080 个分离运输中所有二循环，e 计其中偶置换的个数。这里用 e 的定义贯穿各篇，矩阵和辅助量的字母在各篇局部使用。
+
+Let P count unlabelled Petersen copies in a hypothetical degree-57 diameter-two Moore graph. At each nonedge T totals all transpositions among the 3,080 separated transports and e counts even permutations. Other auxiliary symbols are local to each study.
+
+| 结论 / Result | 前提 / Hypotheses | 证明入口 / Where to read |
+| --- | --- | --- |
+| e 必处处为 3,080 / Every e equals 3,080 | e 只依赖中心 / e depends only on the centre | [638](../../papers/638.md) |
+| 偏离 1,540 的非边涉及至少 57 个端点 / At least 57 vertices meet deviations from 1,540 | 仅原图参数 / Host parameters only | [639](../../papers/639.md) |
+| P ≥ 1 | T 与 e 不等的非边总共至多涉及 56 个端点 / Discrepancies touch at most 56 vertices | [639 §7](../639/EN.md) |
+| P ≥ 24 | 每张表 T = e / Exact balance in every array | [640](../../papers/640.md) |
+| P ≥ 32 | 每张表 T 与 e 同奇偶，且某非边经过奇数个副本 / Parity agreement everywhere and odd multiplicity somewhere | [640 §4](../640/EN.md) |
+
+**缺口仍在逐表条件。** 单个 54 循环与两个 27 循环都没有二循环，但是只在后者取偶号。一个二循环加一个 52 循环、一个二循环加两个 26 循环都有一次交换，只有前者取偶号。因此不能用总交换数替代 e。我们未证明无条件 P ≥ 1，也未解决该摩尔图是否存在。
+
+**The array condition remains open.** A 54-cycle and two 27-cycles have no swaps but opposite signs. A transposition with a 52-cycle and a transposition with two 26-cycles each have one swap, again with opposite signs. Swap counts alone do not determine e. Neither unconditional positivity nor existence of the host has been established.
+
+### 阅读顺序 / Reading paths
+
+- [621](../../papers/621.md) → [623](../../papers/623.md) → [638](../../papers/638.md) → [639](../../papers/639.md) → [640](../../papers/640.md) 为主线。[622](../../papers/622.md) 的谱分类用于第 638 篇的对称分支，共心奇偶的原始拉丁方证明见 [352](../../papers/352.md)，交换计数见 [443](../../papers/443.md)。
+- [624](../../papers/624.md)–[630](../../papers/630.md) 给出逐点计数、异常代价、二元投影和秩界。第 628–629 篇对异常总数给出的是下界，不能直接代入第 625–626 篇需要控制上界的项。
+- [631](../../papers/631.md)–[637](../../papers/637.md) 从原图上的匹配边出发，给出另一套正性检验及其局限。第 635 篇明确区分任意选择三点与真实运输决定的选择。
+
+The direct argument runs through 621, 623 and 638–640, using the symmetric classification in 622, the Latin argument in 352 and the count in 443. Studies 624–630 develop vertex and rank bounds. The lower bounds on exceptions in 628–629 cannot replace the upper estimates needed for positivity in 625–626. Studies 631–637 give alternative matching tests and distinguish free choices from actual transports.
+
+### 核验记录 / Verification record
+
+各篇分别运行 Lean 4.19.0、独立计算与 PDF 逐页渲染检查，再在空目录从复现包重放并比对结果。形式化范围由每篇末节和 Lean 命题的具体前提界定。图论归约、谱论证等仍含书面证明。下表将正文页数与含附录总页数分列，最后一列是校验清单的 SHA-256 前缀。
+
+Each study was built with Lean 4.19.0, checked computationally, rendered page by page and replayed from its archive in a fresh directory. Formal coverage is set by the actual Lean hypotheses and each final scope section. Graph reductions and spectral arguments include written proofs. Page counts show body and total separately. The final column identifies each checksum manifest.
+
+| 篇 / Study | 中文正文 / 总页 | EN body / total | Axiom reports | SHA-256 |
+| --- | ---: | ---: | ---: | --- |
+| [621](../../papers/621.md) | [5 / 40](../621/ZH.pdf) | [6 / 41](../621/EN.pdf) | [11](../621/build.log) | [a567c2558f21](../621/SHA256SUMS) |
+| [622](../../papers/622.md) | [4 / 31](../622/ZH.pdf) | [6 / 33](../622/EN.pdf) | [7](../622/build.log) | [b2a433349b67](../622/SHA256SUMS) |
+| [623](../../papers/623.md) | [3 / 17](../623/ZH.pdf) | [4 / 18](../623/EN.pdf) | [5](../623/build.log) | [e943379b5bcf](../623/SHA256SUMS) |
+| [624](../../papers/624.md) | [3 / 11](../624/ZH.pdf) | [4 / 12](../624/EN.pdf) | [9](../624/build.log) | [97b26de9e74c](../624/SHA256SUMS) |
+| [625](../../papers/625.md) | [3 / 9](../625/ZH.pdf) | [4 / 10](../625/EN.pdf) | [10](../625/build.log) | [9cebbf745460](../625/SHA256SUMS) |
+| [626](../../papers/626.md) | [3 / 19](../626/ZH.pdf) | [4 / 20](../626/EN.pdf) | [7](../626/build.log) | [9e2ef6b94ff0](../626/SHA256SUMS) |
+| [627](../../papers/627.md) | [3 / 15](../627/ZH.pdf) | [4 / 16](../627/EN.pdf) | [10](../627/build.log) | [9ea7ab61e677](../627/SHA256SUMS) |
+| [628](../../papers/628.md) | [3 / 12](../628/ZH.pdf) | [4 / 13](../628/EN.pdf) | [9](../628/build.log) | [a2cb585c07a5](../628/SHA256SUMS) |
+| [629](../../papers/629.md) | [3 / 9](../629/ZH.pdf) | [4 / 10](../629/EN.pdf) | [7](../629/build.log) | [448f15a1f970](../629/SHA256SUMS) |
+| [630](../../papers/630.md) | [3 / 12](../630/ZH.pdf) | [4 / 13](../630/EN.pdf) | [9](../630/build.log) | [6b5656988437](../630/SHA256SUMS) |
+| [631](../../papers/631.md) | [3 / 21](../631/ZH.pdf) | [4 / 22](../631/EN.pdf) | [8](../631/build.log) | [7978946c8407](../631/SHA256SUMS) |
+| [632](../../papers/632.md) | [3 / 17](../632/ZH.pdf) | [3 / 17](../632/EN.pdf) | [8](../632/build.log) | [6cb8014e9c6e](../632/SHA256SUMS) |
+| [633](../../papers/633.md) | [3 / 14](../633/ZH.pdf) | [4 / 15](../633/EN.pdf) | [8](../633/build.log) | [66b22ba9e617](../633/SHA256SUMS) |
+| [634](../../papers/634.md) | [3 / 17](../634/ZH.pdf) | [3 / 17](../634/EN.pdf) | [9](../634/build.log) | [09b185cc97ac](../634/SHA256SUMS) |
+| [635](../../papers/635.md) | [3 / 9](../635/ZH.pdf) | [4 / 10](../635/EN.pdf) | [10](../635/build.log) | [de7faadf9fac](../635/SHA256SUMS) |
+| [636](../../papers/636.md) | [3 / 14](../636/ZH.pdf) | [3 / 14](../636/EN.pdf) | [9](../636/build.log) | [d17e82e13839](../636/SHA256SUMS) |
+| [637](../../papers/637.md) | [3 / 15](../637/ZH.pdf) | [4 / 16](../637/EN.pdf) | [8](../637/build.log) | [1687259c9c77](../637/SHA256SUMS) |
+| [638](../../papers/638.md) | [4 / 12](../638/ZH.pdf) | [5 / 13](../638/EN.pdf) | [12](../638/build.log) | [c119a3c3b7dd](../638/SHA256SUMS) |
+| [639](../../papers/639.md) | [3 / 14](../639/ZH.pdf) | [4 / 15](../639/EN.pdf) | [11](../639/build.log) | [5e7e5dcb0e2a](../639/SHA256SUMS) |
+| [640](../../papers/640.md) | [5 / 20](../640/ZH.pdf) | [6 / 21](../640/EN.pdf) | [13](../640/build.log) | [9bb338fcd83d](../640/SHA256SUMS) |
+| 合计 / Total | 66 / 328 | 84 / 346 | 180 | |
+
 ## 修订记录 / Revision history
 
 **第621至624篇第一版含错误，请采用标明第二版的文件。** 一个交替三点组的运输不足以确定六圈边号。第621篇改用拉丁方奇偶性单独排除第620篇的指定分拆。第623篇改用切换证明。第624篇改为比较两个交替三点组。第622篇的谱分类不使用该步骤，其第9节的应用已撤回。
