@@ -115,3 +115,13 @@ Exact table balance gives at least 98 copies. Parity agreement with an odd noned
 Nonzero odd-table support costs at least 112 tables. Below 116 only a complete bipartite graph with parts two and 56 survives.
 
 [中文 PDF](../651/ZH.pdf) · [English PDF](../651/EN.pdf) · [Lean](../651/P651.lean) · [Log](../651/build.log) · [复现包 · Replay](../651/proof.zip)
+
+## [652　奇表图的边割约束与一百二十八张表的门槛](../../papers/652.md)
+
+**An edge-cut constraint and a threshold of 128 odd tables**
+
+无需平衡。若有奇表，则奇表总数至少128。
+
+Without balance, a nonzero odd-table count is at least 128.
+
+[中文 PDF](../652/ZH.pdf) · [English PDF](../652/EN.pdf) · [Lean](../652/P652.lean) · [Log](../652/build.log) · [复现包 · Replay](../652/proof.zip)

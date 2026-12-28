@@ -1,0 +1,7 @@
+'S652.edgeCut' does not depend on any axioms
+'S652.smallSide' depends on axioms: [propext, Quot.sound]
+'S652.noTwo' depends on axioms: [propext, Quot.sound]
+'S652.long' depends on axioms: [propext, Quot.sound]
+'S652.caseBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S652.rankTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S652.fan' depends on axioms: [propext, Quot.sound]
