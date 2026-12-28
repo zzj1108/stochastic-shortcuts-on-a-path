@@ -69,3 +69,13 @@ Revised. A vertex Petersen formula uses disagreement of both alternating transpo
 The inequality 30P+3D+3F at least 2548000 yields positivity for at most 849333 exceptional triples.
 
 [中文 PDF](../625/ZH.pdf) · [English PDF](../625/EN.pdf) · [Lean](../625/P625.lean) · [Log](../625/build.log) · [复现包 · Reproduce](../625/proof.zip)
+
+## [626　57 点奇三角形代价的最优线性系数](../../papers/626.md)
+
+**The optimal linear penalty for odd triples on 57 points**
+
+确定所有 57 点图上最佳线性系数 271/6859，改进第625篇的异常代价。
+
+Optimal coefficient 271/6859 on all graphs of order 57 improves the exception penalty in Study 625.
+
+[中文 PDF](../626/ZH.pdf) · [English PDF](../626/EN.pdf) · [Lean](../626/P626.lean) · [Log](../626/build.log) · [复现包 · Reproduce](../626/proof.zip)

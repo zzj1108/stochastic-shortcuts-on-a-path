@@ -1,0 +1,7 @@
+'S626.valid' does not depend on any axioms
+'S626.arc' depends on axioms: [propext, Quot.sound]
+'S626.bound' depends on axioms: [propext, Quot.sound]
+'S626.optimum' depends on axioms: [propext, Quot.sound]
+'S626.threshold' depends on axioms: [propext, Quot.sound]
+'S626.finalIneq' depends on axioms: [propext, Quot.sound]
+'S626.exactPair' does not depend on any axioms
