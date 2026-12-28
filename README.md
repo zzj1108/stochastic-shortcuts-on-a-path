@@ -6,7 +6,7 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[研究与核验目录 · Studies 641–658](studies/641-660/README.md)**　[第 658 篇 · Latest](papers/658.md)　至多六张奇修正且方向非零时，至少162个未受奇修正影响的点活动，P 至少53。 [中文 PDF](studies/658/ZH.pdf) · [English PDF](studies/658/EN.pdf)
+**[研究与核验目录 · Studies 641–659](studies/641-660/README.md)**　[第 659 篇 · Latest](papers/659.md)　奇修正至多六张且方向图非空时，结合远点配对与圈点关联得 P 至少76。 [中文 PDF](studies/659/ZH.pdf) · [English PDF](studies/659/EN.pdf)
 
 **[Studies 621–640](studies/621-640/README.md)**　[第 640 篇](papers/640.md)　若每张表二循环总数等于偶格点数，则 P 至少为 24。另有非边经过奇数个副本时至少为 32。逐表条件尚未消除。 [中文 PDF](studies/640/ZH.pdf) · [English PDF](studies/640/EN.pdf)
 

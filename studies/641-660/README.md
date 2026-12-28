@@ -185,3 +185,13 @@ With all even counts even, correction endpoints cost at most one per table. At m
 At most six odd corrections with nonzero directions force 162 clean active points and at least 53 copies.
 
 [中文 PDF](../658/ZH.pdf) · [English PDF](../658/EN.pdf) · [Lean](../658/P658.lean) · [Log](../658/build.log) · [复现包 · Replay](../658/proof.zip)
+
+## [659　方向圈旁的远点配对与七十六个副本下界](../../papers/659.md)
+
+**Remote pairings beside a direction cycle and a lower bound of 76 copies**
+
+奇修正至多六张且方向图非空时，结合远点配对与圈点关联得 P 至少76。
+
+With at most six odd corrections and nonzero directions, remote pairing and cycle incidence yield at least 76 copies.
+
+[中文 PDF](../659/ZH.pdf) · [English PDF](../659/EN.pdf) · [Lean](../659/P659.lean) · [Log](../659/build.log) · [复现包 · Replay](../659/proof.zip)
