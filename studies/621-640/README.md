@@ -59,3 +59,13 @@ Revised. Under all odd concurrent transports the even-cell count takes both pari
 Revised. A vertex Petersen formula uses disagreement of both alternating transports in the correction.
 
 [中文 PDF](../624/ZH.pdf) · [English PDF](../624/EN.pdf) · [Lean](../624/P624.lean) · [Log](../624/build.log) · [复现包 · Reproduce](../624/proof.zip)
+
+## [625　由长偶循环异常得到彼得森副本的下界](../../papers/625.md)
+
+**Lower bounds for Petersen copies from exceptional even cycles**
+
+证明 30P+3D+3F 至少为 2548000。若异常三点总数不超过 849333 即得正下界。
+
+The inequality 30P+3D+3F at least 2548000 yields positivity for at most 849333 exceptional triples.
+
+[中文 PDF](../625/ZH.pdf) · [English PDF](../625/EN.pdf) · [Lean](../625/P625.lean) · [Log](../625/build.log) · [复现包 · Reproduce](../625/proof.zip)
