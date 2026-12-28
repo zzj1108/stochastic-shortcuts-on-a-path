@@ -75,3 +75,13 @@ Integer second moments give P at least 98 under table balance and even nonedge m
 Under parity agreement and nonzero Z, support at most 216 forces every active column to have weight two or at least 54.
 
 [中文 PDF](../647/ZH.pdf) · [English PDF](../647/EN.pdf) · [Lean](../647/P647.lean) · [Log](../647/build.log) · [复现包 · Replay](../647/proof.zip)
+
+## [648　外部二重接触与奇偶支撑的孪生行下界](../../papers/648.md)
+
+**Exterior double contacts and a twin-row bound on parity support**
+
+逐表同奇偶且 Z 非零时活动顶点至少102，所有活动列重至少56时 P 至少102。
+
+Under parity agreement, nonzero Z needs 102 active vertices. If all active weights reach 56 then P is at least 102.
+
+[中文 PDF](../648/ZH.pdf) · [English PDF](../648/EN.pdf) · [Lean](../648/P648.lean) · [Log](../648/build.log) · [复现包 · Replay](../648/proof.zip)

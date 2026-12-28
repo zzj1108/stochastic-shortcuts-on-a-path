@@ -1,0 +1,7 @@
+'S648.exteriorTwins' depends on axioms: [propext, Quot.sound]
+'S648.twinUnion' depends on axioms: [propext, Quot.sound]
+'S648.jointExists' depends on axioms: [propext, Quot.sound]
+'S648.smallK' does not depend on any axioms
+'S648.order' depends on axioms: [propext, Quot.sound]
+'S648.cost' depends on axioms: [propext, Quot.sound]
+'S648.rowCost' depends on axioms: [propext, Quot.sound]
