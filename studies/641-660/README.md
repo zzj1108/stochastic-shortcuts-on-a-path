@@ -15,3 +15,13 @@ Working papers on a hypothetical degree-57 Moore graph of diameter two. Each lis
 With even nonedge counts each used edge lies in at least four copies. Balance in addition gives at least 35 copies.
 
 [中文 PDF](../641/ZH.pdf) · [English PDF](../641/EN.pdf) · [Lean](../641/P641.lean) · [Log](../641/build.log) · [复现包 · Replay](../641/proof.zip)
+
+## [642　四方向顶点上的五圈配对与完全图覆盖](../../papers/642.md)
+
+**Pentagon pairings and complete graph covers at a vertex of degree four**
+
+非边重数全偶时四度点诱导无三圈四点完全图覆盖，每个已用点至少在八个副本内。
+
+Under even nonedge multiplicities each degree-four point yields a triangle-free cover of K4 and every used point lies in at least eight copies.
+
+[中文 PDF](../642/ZH.pdf) · [English PDF](../642/EN.pdf) · [Lean](../642/P642.lean) · [Log](../642/build.log) · [复现包 · Replay](../642/proof.zip)
