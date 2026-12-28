@@ -1,0 +1,3 @@
+3 [((0, True), 10), ((3, False), 79), ((3, True), 141), ((4, False), 35), ((4, True), 12), ((5, False), 17), ((6, False), 126), ((6, True), 74), ((7, False), 98), ((7, True), 33), ((8, False), 32), ((8, True), 1), ((9, False), 101), ((9, True), 35), ((10, False), 58), ((10, True), 16), ((11, False), 48), ((11, True), 2), ((12, False), 29), ((12, True), 7), ((13, False), 30), ((13, True), 8), ((15, False), 6), ((15, True), 2)]
+7 [((3, False), 200), ((4, False), 2), ((6, False), 198), ((7, False), 5), ((9, False), 195), ((10, False), 12), ((12, False), 188), ((13, False), 8), ((15, False), 192)]
+tables 3 records 207

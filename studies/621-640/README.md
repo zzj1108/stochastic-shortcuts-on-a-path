@@ -169,3 +169,13 @@ The binary matching rank is 91104, with explicit row relations and image charact
 At most ten common pivots generate every even-size even-degree target. Free exception choices alone cannot force positivity.
 
 [中文 PDF](../635/ZH.pdf) · [English PDF](../635/EN.pdf) · [Lean](../635/P635.lean) · [Log](../635/build.log) · [复现包 · Reproduce](../635/proof.zip)
+
+## [636　稀疏非边集合必然留下的匹配边](../../papers/636.md)
+
+**Matching edges that must survive a sparse nonedge set**
+
+非空偶度非边集若至多 56 对，匹配对称差至少有 56 条边。给出 57 对临界结构。
+
+A nonempty even-degree set of at most 56 nonedges leaves at least 56 matching edges, with rigidity at 57 pairs.
+
+[中文 PDF](../636/ZH.pdf) · [English PDF](../636/EN.pdf) · [Lean](../636/P636.lean) · [Log](../636/build.log) · [复现包 · Reproduce](../636/proof.zip)
