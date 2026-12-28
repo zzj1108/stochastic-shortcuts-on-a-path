@@ -6,7 +6,7 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[研究与核验目录 · Studies 641–654](studies/641-660/README.md)**　[第 654 篇 · Latest](papers/654.md)　修正均偶且非零端点数为 a 时，十倍 P 至少为 18(57-a) 与 16(61-a) 的较小值。 [中文 PDF](studies/654/ZH.pdf) · [English PDF](studies/654/EN.pdf)
+**[研究与核验目录 · Studies 641–655](studies/641-660/README.md)**　[第 655 篇 · Latest](papers/655.md)　奇修正不超过28张时方向图对称且为偶度，六张以内只有局部偶度、五圈或六圈三种方向情形。 [中文 PDF](studies/655/ZH.pdf) · [English PDF](studies/655/EN.pdf)
 
 **[Studies 621–640](studies/621-640/README.md)**　[第 640 篇](papers/640.md)　若每张表二循环总数等于偶格点数，则 P 至少为 24。另有非边经过奇数个副本时至少为 32。逐表条件尚未消除。 [中文 PDF](studies/640/ZH.pdf) · [English PDF](studies/640/EN.pdf)
 

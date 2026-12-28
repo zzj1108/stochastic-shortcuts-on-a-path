@@ -1,0 +1,7 @@
+'S655.cutSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S655.edgeMask' does not depend on any axioms
+'S655.four' depends on axioms: [propext, Quot.sound]
+'S655.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S655.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S655.singleCorner' depends on axioms: [propext, Quot.sound]
+'S655.projection' depends on axioms: [propext]

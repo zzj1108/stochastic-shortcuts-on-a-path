@@ -145,3 +145,13 @@ At least 128 tables differ from any nonnegative even baseline below 3080, withou
 With even corrections on a distinct endpoints, ten times P is at least the smaller of 18(57-a) and 16(61-a).
 
 [中文 PDF](../654/ZH.pdf) · [English PDF](../654/EN.pdf) · [Lean](../654/P654.lean) · [Log](../654/build.log) · [复现包 · Replay](../654/proof.zip)
+
+## [655　奇修正的方向矩阵及六张表以内的分类](../../papers/655.md)
+
+**The direction matrix of odd corrections and classification through six tables**
+
+奇修正不超过28张时方向图对称且为偶度，六张以内只有局部偶度、五圈或六圈三种方向情形。
+
+Up to 28 odd corrections give symmetric even-degree directions. Through six the direction graph is empty, a pentagon or a hexagon.
+
+[中文 PDF](../655/ZH.pdf) · [English PDF](../655/EN.pdf) · [Lean](../655/P655.lean) · [Log](../655/build.log) · [复现包 · Replay](../655/proof.zip)
