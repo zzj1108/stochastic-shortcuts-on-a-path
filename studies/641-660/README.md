@@ -95,3 +95,13 @@ Under parity agreement, nonzero Z needs 102 active vertices. If all active weigh
 Parity agreement and nonzero Z imply at least 102 copies for support through 259.
 
 [中文 PDF](../649/ZH.pdf) · [English PDF](../649/EN.pdf) · [Lean](../649/P649.lean) · [Log](../649/build.log) · [复现包 · Replay](../649/proof.zip)
+
+## [650　逐副本分摊与交换平衡下的统一下界](../../papers/650.md)
+
+**Charging individual copies and a uniform lower bound under swap balance**
+
+逐表数值平衡时 P 至少98。逐表仅同奇偶且有奇重非边时 P 至少102。
+
+Exact table balance gives at least 98 copies. Parity agreement with an odd nonedge gives at least 102.
+
+[中文 PDF](../650/ZH.pdf) · [English PDF](../650/EN.pdf) · [Lean](../650/P650.lean) · [Log](../650/build.log) · [复现包 · Replay](../650/proof.zip)

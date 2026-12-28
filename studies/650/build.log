@@ -1,0 +1,7 @@
+'S650.load' depends on axioms: [propext, Quot.sound]
+'S650.remote' depends on axioms: [propext, Quot.sound]
+'S650.tangent' depends on axioms: [propext, Quot.sound]
+'S650.packing' depends on axioms: [propext, Quot.sound]
+'S650.shortPack' depends on axioms: [propext, Quot.sound]
+'S650.small' does not depend on any axioms
+'S650.endgame' depends on axioms: [propext, Classical.choice, Quot.sound]
