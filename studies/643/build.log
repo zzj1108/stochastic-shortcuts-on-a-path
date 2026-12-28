@@ -1,0 +1,7 @@
+'S643.period' depends on axioms: [propext, Quot.sound]
+'S643.noFourReturn' depends on axioms: [propext, Quot.sound]
+'S643.seamBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S643.twoSeamsImpossible' does not depend on any axioms
+'S643.normalTwo' depends on axioms: [propext]
+'S643.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S643.localRoom' depends on axioms: [propext, Classical.choice, Quot.sound]

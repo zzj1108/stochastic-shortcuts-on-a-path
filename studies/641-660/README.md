@@ -25,3 +25,13 @@ With even nonedge counts each used edge lies in at least four copies. Balance in
 Under even nonedge multiplicities each degree-four point yields a triangle-free cover of K4 and every used point lies in at least eight copies.
 
 [中文 PDF](../642/ZH.pdf) · [English PDF](../642/EN.pdf) · [Lean](../642/P642.lean) · [Log](../642/build.log) · [复现包 · Replay](../642/proof.zip)
+
+## [643　从完全图覆盖恢复局部副本族及其奇偶缺口](../../papers/643.md)
+
+**Reconstructing a local family from a complete graph cover and measuring its parity deficit**
+
+由无三圈覆盖构造围长五的部分图，指定副本族恰余 60k 个奇非边。
+
+Triangle-free covers give partial graphs of girth five with exactly 60k odd nonedges for the designated family.
+
+[中文 PDF](../643/ZH.pdf) · [English PDF](../643/EN.pdf) · [Lean](../643/P643.lean) · [Log](../643/build.log) · [复现包 · Replay](../643/proof.zip)
