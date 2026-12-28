@@ -6,7 +6,7 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[研究与核验目录 · Studies 641–643](studies/641-660/README.md)**　[第 643 篇 · Latest](papers/643.md)　由无三圈覆盖构造围长五的部分图，指定副本族恰余 60k 个奇非边。 [中文 PDF](studies/643/ZH.pdf) · [English PDF](studies/643/EN.pdf)
+**[研究与核验目录 · Studies 641–644](studies/641-660/README.md)**　[第 644 篇 · Latest](papers/644.md)　交换矩阵的非边支撑若在外部留有参照路，则每条异常对满足局部度和约束。 [中文 PDF](studies/644/ZH.pdf) · [English PDF](studies/644/EN.pdf)
 
 **[Studies 621–640](studies/621-640/README.md)**　[第 640 篇](papers/640.md)　若每张表二循环总数等于偶格点数，则 P 至少为 24。另有非边经过奇数个副本时至少为 32。逐表条件尚未消除。 [中文 PDF](studies/640/ZH.pdf) · [English PDF](studies/640/EN.pdf)
 

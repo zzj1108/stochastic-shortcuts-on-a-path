@@ -35,3 +35,13 @@ Under even nonedge multiplicities each degree-four point yields a triangle-free 
 Triangle-free covers give partial graphs of girth five with exactly 60k odd nonedges for the designated family.
 
 [中文 PDF](../643/ZH.pdf) · [English PDF](../643/EN.pdf) · [Lean](../643/P643.lean) · [Log](../643/build.log) · [复现包 · Replay](../643/proof.zip)
+
+## [644　交换矩阵在五圈上的单项消去障碍](../../papers/644.md)
+
+**A singleton obstruction for commuting matrices on pentagons**
+
+交换矩阵的非边支撑若在外部留有参照路，则每条异常对满足局部度和约束。
+
+A reference path in the exterior forces a local degree-sum test on each nonedge of the commuting support.
+
+[中文 PDF](../644/ZH.pdf) · [English PDF](../644/EN.pdf) · [Lean](../644/P644.lean) · [Log](../644/build.log) · [复现包 · Replay](../644/proof.zip)
