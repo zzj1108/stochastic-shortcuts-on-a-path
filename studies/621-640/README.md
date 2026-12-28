@@ -8,15 +8,16 @@ Working papers on a hypothetical degree-57 Moore graph of diameter two. See the 
 
 ## 修订记录 / Revision history
 
-**第621、623、624篇第一版有误，请采用标明第二版的文件。** 一个交替三点组的运输不足以确定六圈边号。第621篇改用拉丁方奇偶性单独排除第620篇的指定分拆。第623篇改用切换证明。第624篇改为比较两个交替三点组。第622篇的谱分类不使用该步骤。
+**第621至624篇第一版含错误，请采用标明第二版的文件。** 一个交替三点组的运输不足以确定六圈边号。第621篇改用拉丁方奇偶性单独排除第620篇的指定分拆。第623篇改用切换证明。第624篇改为比较两个交替三点组。第622篇的谱分类不使用该步骤，其第9节的应用已撤回。
 
-**The first versions of 621, 623 and 624 contain an error. Use Revision 2.** A single alternating transport does not determine the hexagon edge product. The corrections use Latin parity in 621, switching in 623 and disagreement of both alternating transports in 624. The spectral classification in 622 is independent.
+**The first versions of 621 through 624 contain an error. Use Revision 2.** A single alternating transport does not determine the hexagon edge product. The corrections use Latin parity in 621, switching in 623 and disagreement of both alternating transports in 624. The spectral classification in 622 is independent. The application in its Section 9 is withdrawn.
 
 第二版已本地独立重放。下列 SHA-256 为对应第二版校验清单的摘要，用于区分版本。
 
 Revision 2 was independently replayed locally. The following SHA-256 values identify the corrected checksum manifests.
 
     621    a567c2558f21114ee405fc4148742784c62cd165dc3c0debb962ff440d266bf8
+    622    b2a433349b6764829035a980a0167434887327d8482cb64ae688a2d2c301304f
     623    e943379b5bcf9af5099f246119d429a83377c00a6dc8217822c7a6e602f9e5d5
     624    97b26de9e74cad76a242fc45bf7bd3e5b86bbb66c037a837fc5dd753a3059943
 
@@ -34,9 +35,9 @@ Revised. Latin parity excludes the partitions of Study 620. A separate trace the
 
 **Quartic spectral classification for uniform signed hexagons**
 
-任意边赋号若在每条二步路上的六圈正负差恒定，则全部六圈为正，且赋号可经顶点切换化为常号。
+第二版撤回旧第9节的运输应用。任意边赋号若在每条二步路上的六圈正负差恒定，则全部六圈为正，且赋号可经顶点切换化为常号。
 
-Constant hexagon excess through each two-edge path forces all hexagons positive and a signing switchable to a constant.
+Revision 2 withdraws the old application in Section 9. Constant hexagon excess through each two-edge path forces all hexagons positive and a signing switchable to a constant.
 
 [中文 PDF](../622/ZH.pdf) · [English PDF](../622/EN.pdf) · [Lean](../622/P622.lean) · [Log](../622/build.log) · [复现包 · Reproduce](../622/proof.zip)
 

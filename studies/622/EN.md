@@ -85,9 +85,9 @@ Conversely a vertex switch contributes paired factors around cycles and global n
 
 ## 9   Returning to branch and cell counts
 
-If branch transports are all odd and the number of even cells is constant per array, Study 621 writes the excess as 3080 less twice that number. The classification forces that count to vanish. Thus even a small positive uniform count is impossible.
+Revision 2. Sections 1 through 8 treat arbitrary undirected signs and are independent of the transport error in the first version of Study 621. We withdraw the conversion in the original Section 9 from one alternating transport to a negative hexagon. A single triple supplies only six directed values.
 
-This is a sign result. An odd permutation on 54 symbols can still contain transpositions, and even-cell counts could vary across arrays. Positivity of P does not follow yet.
+Under all odd concurrent transports, the revised Study 623 uses pentagon parity and local cuts to exclude a uniform even-cell count. Applying the undirected classification to other transports requires a proof that opposite directions agree after a suitable transformation. This does not follow merely from odd branch transports.
 
 ## 10   Verification
 
