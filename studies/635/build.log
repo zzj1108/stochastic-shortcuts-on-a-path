@@ -1,0 +1,10 @@
+'S635.cone' does not depend on any axioms
+'S635.residual' does not depend on any axioms
+'S635.forbidden' depends on axioms: [propext, Quot.sound]
+'S635.fixed' does not depend on any axioms
+'S635.smaller' does not depend on any axioms
+'S635.target' does not depend on any axioms
+'S635.kernels' does not depend on any axioms
+'S635.parity' does not depend on any axioms
+'S635.star' depends on axioms: [propext, Quot.sound]
+'S635.coverSize' depends on axioms: [propext, Quot.sound]

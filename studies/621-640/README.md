@@ -159,3 +159,13 @@ The exact row Gram spectrum controls edgewise variance of Petersen occurrences.
 The binary matching rank is 91104, with explicit row relations and image characterization.
 
 [中文 PDF](../634/ZH.pdf) · [English PDF](../634/EN.pdf) · [Lean](../634/P634.lean) · [Log](../634/build.log) · [复现包 · Reproduce](../634/proof.zip)
+
+## [635　十个枢轴生成全部偶边偶度图](../../papers/635.md)
+
+**Ten pivots generate all even-degree graphs of even size**
+
+至多十个共同枢轴足以生成全部偶边偶度目标。自由异常选择无法单独证明正性。
+
+At most ten common pivots generate every even-size even-degree target. Free exception choices alone cannot force positivity.
+
+[中文 PDF](../635/ZH.pdf) · [English PDF](../635/EN.pdf) · [Lean](../635/P635.lean) · [Log](../635/build.log) · [复现包 · Reproduce](../635/proof.zip)
