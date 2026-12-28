@@ -1,0 +1,14 @@
+Study 636
+Verified Lean log and reproduction archive including the computations. The PDF hashes below identify this revision.
+
+# 稀疏非边集合必然留下的匹配边|Matching edges that must survive a sparse nonedge set
+d17e82e1383979c81ebda933f416bf24ddb6056e3b19287d2b9c956b7198d6a7  SHA256SUMS
+c9cfa9479ec50d7c814237ab92c10a85b89bc4e66b274695f0ae6ce57c84b578  P636.lean
+6b67f6405d01879b284c2af681f250749812815ccc40c9fb344290cdb9fb5955  build.log
+f660fa9a55b75a27ffc05dbd6728c78ce5e322b1228b46a008571b808d43c176  check.log
+9d21e45b28034d08eddc2c149fbafb1d61b0a58ad5a1e077da5cad1667f95cce  visual.log
+547e86a69eb906669108f1048668689981379e5acbf0787ec2ea4489700af2b2  proof.zip
+4a2ddf1701a3a41b27679bd9477be4c963ed148842c7b703ebd6bedb46baf22b  ZH.md
+9855a788a5bf55fd8c4039bf2fe612b7b78bd103b0e3ec13c871dcdea74d1e0b  EN.md
+e2b961ba2757326676a035aa8ff1e61d9378096e83f9936f167d76a566ae47e0  ZH.pdf
+d0781473a7c2c84f012b88dc2d343118e1202db6432f2e5409312368e7ae25ea  EN.pdf
