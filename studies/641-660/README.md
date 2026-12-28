@@ -165,3 +165,13 @@ Up to 28 odd corrections give symmetric even-degree directions. Through six the 
 With an odd table and even degrees in every odd-correction angle graph, P plus the odd endpoint count is at least 102.
 
 [中文 PDF](../656/ZH.pdf) · [English PDF](../656/EN.pdf) · [Lean](../656/P656.lean) · [Log](../656/build.log) · [复现包 · Replay](../656/proof.zip)
+
+## [657　全偶运输计数下的实数守恒与局部修复](../../papers/657.md)
+
+**Real conservation and local recovery when even counts are even**
+
+若每张表的偶运输数都为偶数，则非零修正端点数不超过修正表数，至多六张修正给出 P 至少85。
+
+With all even counts even, correction endpoints cost at most one per table. At most six corrections force at least 85 copies.
+
+[中文 PDF](../657/ZH.pdf) · [English PDF](../657/EN.pdf) · [Lean](../657/P657.lean) · [Log](../657/build.log) · [复现包 · Replay](../657/proof.zip)

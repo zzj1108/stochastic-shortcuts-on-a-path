@@ -6,7 +6,7 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[研究与核验目录 · Studies 641–656](studies/641-660/README.md)**　[第 656 篇 · Latest](papers/656.md)　有奇表且奇修正角图度全偶时，P 加奇修正端点数至少102。 [中文 PDF](studies/656/ZH.pdf) · [English PDF](studies/656/EN.pdf)
+**[研究与核验目录 · Studies 641–657](studies/641-660/README.md)**　[第 657 篇 · Latest](papers/657.md)　若每张表的偶运输数都为偶数，则非零修正端点数不超过修正表数，至多六张修正给出 P 至少85。 [中文 PDF](studies/657/ZH.pdf) · [English PDF](studies/657/EN.pdf)
 
 **[Studies 621–640](studies/621-640/README.md)**　[第 640 篇](papers/640.md)　若每张表二循环总数等于偶格点数，则 P 至少为 24。另有非边经过奇数个副本时至少为 32。逐表条件尚未消除。 [中文 PDF](studies/640/ZH.pdf) · [English PDF](studies/640/EN.pdf)
 
