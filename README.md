@@ -6,7 +6,7 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[新长篇 · Studies 621–636](studies/621-640/README.md)**　[第 636 篇 · Latest](papers/636.md)　非空偶度非边集若至多 56 对，匹配对称差至少有 56 条边。给出 57 对临界结构。 [中文 PDF](studies/636/ZH.pdf) · [English PDF](studies/636/EN.pdf)
+**[新长篇 · Studies 621–637](studies/621-640/README.md)**　[第 637 篇 · Latest](papers/637.md)　临界两圈间强制出现最小公倍数长度的轨道，57 对零输出至少需要 33 组三点填充。 [中文 PDF](studies/637/ZH.pdf) · [English PDF](studies/637/EN.pdf)
 
 **[Studies 601–620](studies/601-620/README.md)**　[第 620 篇](papers/620.md)　无需附加循环长度限制，证明 R+2H+180P≥17117100000+D₀/8。若 R+2H≤17117099999 则 P≥1。另给出总量模型中 P=0 的 Lean 证人。尚未获得无条件正下界。 [中文 PDF](studies/620/ZH.pdf) · [English PDF](studies/620/EN.pdf)
 

@@ -179,3 +179,13 @@ At most ten common pivots generate every even-size even-degree target. Free exce
 A nonempty even-degree set of at most 56 nonedges leaves at least 56 matching edges, with rigidity at 57 pairs.
 
 [中文 PDF](../636/ZH.pdf) · [English PDF](../636/EN.pdf) · [Lean](../636/P636.lean) · [Log](../636/build.log) · [复现包 · Reproduce](../636/proof.zip)
+
+## [637　五十七对临界情形中的双圈网格](../../papers/637.md)
+
+**Two-cycle grids at the 57-pair boundary**
+
+临界两圈间强制出现最小公倍数长度的轨道，57 对零输出至少需要 33 组三点填充。
+
+At the 57-pair boundary the forced orbits have least-common-multiple lengths, and at least 33 triples are needed.
+
+[中文 PDF](../637/ZH.pdf) · [English PDF](../637/EN.pdf) · [Lean](../637/P637.lean) · [Log](../637/build.log) · [复现包 · Reproduce](../637/proof.zip)

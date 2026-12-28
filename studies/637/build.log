@@ -1,0 +1,8 @@
+'S637.small' does not depend on any axioms
+'S637.consistent' depends on axioms: [propext]
+'S637.missing' depends on axioms: [propext, Quot.sound]
+'S637.filling' depends on axioms: [propext, Quot.sound]
+'S637.nineteen' depends on axioms: [propext, Quot.sound]
+'S637.addVertex' depends on axioms: [propext, Quot.sound]
+'S637.sparseOdd' depends on axioms: [propext, Quot.sound]
+'S637.evenFour' does not depend on any axioms
