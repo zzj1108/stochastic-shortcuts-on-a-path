@@ -1,0 +1,7 @@
+'S645.reference' does not depend on any axioms
+'S645.exteriorSum' depends on axioms: [propext, Quot.sound]
+'S645.maximumLoss' depends on axioms: [propext, Quot.sound]
+'S645.centerTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S645.branches' depends on axioms: [propext, Quot.sound]
+'S645.lowRow' depends on axioms: [propext, Quot.sound]
+'S645.support' depends on axioms: [propext, Quot.sound]

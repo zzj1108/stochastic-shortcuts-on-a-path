@@ -45,3 +45,13 @@ Triangle-free covers give partial graphs of girth five with exactly 60k odd none
 A reference path in the exterior forces a local degree-sum test on each nonedge of the commuting support.
 
 [中文 PDF](../644/ZH.pdf) · [English PDF](../644/EN.pdf) · [Lean](../644/P644.lean) · [Log](../644/build.log) · [复现包 · Replay](../644/proof.zip)
+
+## [645　允许内部中点的五圈估计与异常方向预算](../../papers/645.md)
+
+**Pentagon estimates with internal centers and a budget for exceptional directions**
+
+全偶且逐表平衡时，若远点数 r 至多54，则每个伙伴的内部度加 r 和例外方向数至少为62。
+
+Under even multiplicities and table balance, for r at most 54 each partner degree plus r and the exceptional count is at least 62.
+
+[中文 PDF](../645/ZH.pdf) · [English PDF](../645/EN.pdf) · [Lean](../645/P645.lean) · [Log](../645/build.log) · [复现包 · Replay](../645/proof.zip)
