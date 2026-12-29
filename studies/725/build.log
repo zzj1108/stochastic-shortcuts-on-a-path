@@ -1,0 +1,2 @@
+'S725.selected' depends on axioms: [propext, Quot.sound]
+'S725.other' depends on axioms: [propext, Quot.sound]
