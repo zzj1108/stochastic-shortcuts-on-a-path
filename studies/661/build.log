@@ -1,0 +1,6 @@
+'S661.distance' depends on axioms: [propext, Quot.sound]
+'S661.visible' depends on axioms: [propext, Quot.sound]
+'S661.localMass' depends on axioms: [propext, Quot.sound]
+'S661.foldBudget' depends on axioms: [propext, Quot.sound]
+'S661.product' depends on axioms: [propext, Quot.sound]
+'S661.lowPair' depends on axioms: [propext, Quot.sound]
