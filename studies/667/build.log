@@ -1,0 +1,5 @@
+'S667.evaluations' does not depend on any axioms
+'S667.quartets' depends on axioms: [propext, Quot.sound]
+'S667.paired' depends on axioms: [propext, Quot.sound]
+'S667.skewEven' depends on axioms: [propext, Quot.sound]
+'S667.contraction' depends on axioms: [propext, Quot.sound]
