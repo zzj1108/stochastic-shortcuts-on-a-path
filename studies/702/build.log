@@ -1,0 +1,3 @@
+'S702.recover' depends on axioms: [propext]
+'S702.uniqueWord' depends on axioms: [propext, Quot.sound]
+'S702.crossing' depends on axioms: [propext, Quot.sound]
