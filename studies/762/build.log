@@ -1,0 +1,2 @@
+'S762.grid' does not depend on any axioms
+'S762.push' depends on axioms: [propext, Quot.sound]
