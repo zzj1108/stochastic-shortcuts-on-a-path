@@ -1,0 +1,5 @@
+'S694.appendSum' depends on axioms: [propext]
+'S694.flatten' depends on axioms: [propext, Quot.sound]
+'S694.layer' depends on axioms: [propext, Quot.sound]
+'S694.disjointBudget' depends on axioms: [propext, Quot.sound]
+'S694.scan' does not depend on any axioms
