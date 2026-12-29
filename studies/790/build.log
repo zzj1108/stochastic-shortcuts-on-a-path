@@ -1,0 +1,3 @@
+'S790.cancel' depends on axioms: [propext, Quot.sound]
+'S790.saving' depends on axioms: [propext, Quot.sound]
+'S790.monotone' depends on axioms: [propext, Quot.sound]
