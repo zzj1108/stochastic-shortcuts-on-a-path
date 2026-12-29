@@ -1,0 +1,3 @@
+'S706.row' depends on axioms: [propext, Quot.sound]
+'S706.add' depends on axioms: [propext, Quot.sound]
+'S706.coincide' depends on axioms: [propext, Quot.sound]
