@@ -1,0 +1,3 @@
+'S698.price' depends on axioms: [propext, Quot.sound]
+'S698.localCost' depends on axioms: [propext, Quot.sound]
+'S698.volume' depends on axioms: [propext, Quot.sound]
