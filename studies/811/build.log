@@ -1,0 +1,2 @@
+'S811.toggle' does not depend on any axioms
+'S811.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

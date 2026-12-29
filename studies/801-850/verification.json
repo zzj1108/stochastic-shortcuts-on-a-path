@@ -1,0 +1,1652 @@
+[
+  {
+    "n": "801",
+    "title": [
+      "从逐表修正到分离三元组的边界",
+      "From table corrections to boundaries of separated triples"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "ce727f29879c6ebe9faa3d0416e51f0aea9925643f120525717068642ebe32b1",
+    "blobs": {
+      "P801.lean": "5df106182c468c492a5e5bd115b6a0981319f87c",
+      "build.log": "982b8515e747588a9cc1550329b393f0ab376658",
+      "check.log": "4bdc488f0e5147001e83d719420e8ec9b8f7766f",
+      "visual.log": "c122b94280f525423cfbb0b46acb931e6f676f68",
+      "proof.zip": "5c5d0df77f68cbef8fd1cd5016b403771faeef90",
+      "ZH.md": "6c01f3147f715e264552ce96c7f31eb0acc132f7",
+      "EN.md": "58c8b7d477ddd99893d8a2e2d36ae6b388697f2a",
+      "ZH.pdf": "3e30e83aa96b1213417540f8b210f5417d8158e3",
+      "EN.pdf": "1e278e2efb0094835bf80da7f0cd58665b71460b",
+      "SHA256SUMS": "cfebff417777b02a34d770a56d6b240ecd44c704"
+    },
+    "brief": [
+      "把奇修正图写成分离三元组的模二边界。对每一个点集的割，给出含抵消余量的局部公式，副本重数的影响可逐项扣除。",
+      "The odd correction graph is a binary boundary of separated triples. A cut formula retains the exact cancellations and isolates the contribution from copy multiplicities.",
+      "Lean 对任意次数列验证折叠及割公式的整数推论。匹配复合及副本计数沿用修订第621篇和第798篇。",
+      "Lean verifies parity aggregation on lists and the integer cut implications. Transport composition and copy counting use revised Study 621 and Study 798."
+    ]
+  },
+  {
+    "n": "802",
+    "title": [
+      "彼得森副本内允许的三元组",
+      "Admissible triples inside a Petersen copy"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "7eb8389a8883e791fa260100bd3387364cc2c7d9ca0aa41d059ad1728bfdac9f",
+    "blobs": {
+      "P802.lean": "9bbcf04e70e94444db710ed6972d31674fadd480",
+      "build.log": "ca39367a850960c7b126fa733e541959ab1dc301",
+      "check.log": "d25e3a39d9548acad65eac127be9a55196e09960",
+      "visual.log": "42115ac30ffc6e062dfc0e886477060765c4e286",
+      "proof.zip": "785e0b192bc9f01761951c38e49037916c86a476",
+      "ZH.md": "691ef91c34296789c2aa06ec0828d4ef9e858b15",
+      "EN.md": "d2084571b52d63aeb44fa0b6b2ff7bb020eb77c3",
+      "ZH.pdf": "d94d4339a495c8ad1666aa8cef59cde7b95de185",
+      "EN.pdf": "44f7509074a30bc1c3693860ca9cf30ac901899a",
+      "SHA256SUMS": "acdfece274c2b1a3daa830da2ea48544b7f8f941"
+    },
+    "brief": [
+      "一个诱导彼得森副本的30条非边分成五个四点完全图。内部分离三元组恰为五个完全图中各四个面。",
+      "The thirty nonedges inside an induced Petersen copy partition into five complete graphs of order four. The separated triples inside are precisely their twenty triangular faces.",
+      "Lean 用十个标号的位掩码验证每条非边的唯一星及独立三元组的分类。宿主唯一中心给出嵌入解释。",
+      "Lean uses masks on ten labels to check unique stars and classify independent triples. The host interpretation uses uniqueness of a common neighbor."
+    ]
+  },
+  {
+    "n": "803",
+    "title": [
+      "四点星的精确代价函数",
+      "The exact cost function on a four-point star"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "a9bc3a3c64fede3a3920dcdb985182c85125d141e7d55b8510739225e005a99a",
+    "blobs": {
+      "P803.lean": "666984272a75bc6e072251033eb47875a23e15ca",
+      "build.log": "c546dbd701ae950e4fba9d0b4359113ad6c0cacb",
+      "check.log": "684165fde18fe3c3bb572f84aca7ac7f97c04751",
+      "visual.log": "796e36d193205710e81ce6c1aa82945325593954",
+      "proof.zip": "55818b0baef154f01130f8fb955a90051069667e",
+      "ZH.md": "77f383d07b523ce4246090c3bf96489c17cfeca3",
+      "EN.md": "c5b148e735b9d302c7271d1ff28b95effaa3d656",
+      "ZH.pdf": "1d6e636a9135aa61da96ffab71edea4db4313e9d",
+      "EN.pdf": "dbf2568dc9a94ce142fe56897991cf2dd0269275",
+      "SHA256SUMS": "3dbc475bfc2d3e06a9a653967c1c0fc317ead647"
+    },
+    "brief": [
+      "对星内任意六位需求，最少内部面数与剩余单边数之和等于不选面、选一个面、选两个面的最小值。给出只读交数的公式。",
+      "For any six-bit demand on a star the minimum number of internal faces plus residual single edges can be found with zero, one or two faces. An intersection formula suffices.",
+      "Lean 检查六十四种需求和十六种选择的互补性与截断。",
+      "Lean checks complementarity and truncation for 64 demands and 16 selections."
+    ]
+  },
+  {
+    "n": "804",
+    "title": [
+      "把局部最优同时提升到全图",
+      "Realizing all five local optima simultaneously"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 4,
+    "sha": "4e55844cf7d17dc7fac4315154ea0599227e8e59446e1fe79d1551b666cf38ec",
+    "blobs": {
+      "P804.lean": "64602ab87a8b728394caf5f3f28d8d1cf59c0022",
+      "build.log": "8fc764c09db2b873f83d186567ae7ad2b57b559d",
+      "check.log": "80b9a9be8a592a81880be3131169394bbf130f2f",
+      "visual.log": "eaca00427e8d50ba51b5059d872754aff8a3d87c",
+      "proof.zip": "5d8002f9042e8150936f0b7babd14324cfc1b935",
+      "ZH.md": "dcc8093f1dcb3a87b4bd8730bbbf0c3a379ce162",
+      "EN.md": "2fec09e8375a946a9abe2cf216f687b0651fdbe1",
+      "ZH.pdf": "1016f2b32cddc3af3325d684f8ba5522df15b6da",
+      "EN.pdf": "a00841fb0c8b9382576949faf41b3430b38018d0",
+      "SHA256SUMS": "72ae69ec75a07b43dad563e7f55646354795f8d2"
+    },
+    "brief": [
+      "给定支撑在一个彼得森副本非边上的偶度图，分离三元组的最小表示长度恰为五个局部费用之和。上界构造只需一个外点。",
+      "For an even-degree graph supported on the nonedges of a Petersen copy, the minimum separated-triple representation length equals the sum of five local costs. One external vertex suffices for attainment.",
+      "Lean 核验局部奇位恢复、偶度保持和外点容量。构造在正文，程序检查七度图的外点数并在另加独立顶点的局部模型上执行。",
+      "Lean checks local parity restoration, degree preservation and apex availability. The text gives the construction and the program checks the degree-seven obstruction and uses an extra isolated apex for the local test."
+    ]
+  },
+  {
+    "n": "805",
+    "title": [
+      "三十条非边的最短表示恰需二十项",
+      "Exactly twenty triples for the thirty nonedges"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "eb0da64ba3bd02abbd30450028ee57cc83bce312b4a60d343dd20ac71fc5420e",
+    "blobs": {
+      "P805.lean": "4174a9dd83512c2deb0396de5e2df7e9749347f8",
+      "build.log": "ea90477cbde7fda1ed6481b0a27880ab50316d89",
+      "check.log": "2b94333e28207ec6452ac95b106b352aed247044",
+      "visual.log": "23b4b26b09edb3a2af2bb9672874ad2f15860c83",
+      "proof.zip": "ef594ae6ce0158ec4bf6fb7753482f760a837d40",
+      "ZH.md": "5fefde5bb75b9bfc1d0b8fbe7870427503e5ae36",
+      "EN.md": "13953bf297975bbc5c0753ecbac97f1de615f2c3",
+      "ZH.pdf": "11e97d0400bf0052a7d90c3bae54cd497b3c8da7",
+      "EN.pdf": "03e2e6eb907a163c96b3c1ee7d95b54d10d7bca1",
+      "SHA256SUMS": "597536637c16e8cc0a30a56a036f29f30572f7f3"
+    },
+    "brief": [
+      "在假设的57度宿主中，彼得森副本非边集的最短分离三元组表示长度恰为20。任意表示至少十项只含两个副本点。",
+      "In the hypothetical degree-57 host the nonedges of a Petersen copy have separated filling length exactly twenty. Every representation uses at least ten triples with exactly two vertices in the copy.",
+      "Lean 证明五个局部预算的累加和等号分类。可达性使用第804篇。",
+      "Lean proves aggregation of the five local budgets and classifies equality. Attainment uses Study 804."
+    ]
+  },
+  {
+    "n": "806",
+    "title": [
+      "最短表示的内部选法与剩余图",
+      "Internal choices and residual graphs in shortest fillings"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "be576961ef5d7fb506ce728e1f560586a70934b01fd4f881567be98bef69ccbb",
+    "blobs": {
+      "P806.lean": "4c1fbf067044c9cc83a866be611a4db7ab18d2f5",
+      "build.log": "1bb481c4c7ee6e02d3280e91530b93ae00dca914",
+      "check.log": "6c746e22c81424a3e84e196a8abe3b6eea7f0f4d",
+      "visual.log": "db1f95c5e146f733614b84f10d36df6c84e761cb",
+      "proof.zip": "a4a07b4c16e56e27b3c174d033bf4183d25a02ae",
+      "ZH.md": "421b09b8461e6faaedb30018d9ba6585d955acd4",
+      "EN.md": "088ca330d9445e92a2a63df0fcc72b9c07b9ad9c",
+      "ZH.pdf": "18a73bd9b26c6eebeafe3e20c12021e33edaba95",
+      "EN.pdf": "0629a0192c2d83ecfd5fc071a7a8169641d0f334",
+      "SHA256SUMS": "c49bd41ecb179a6e05716f11911a3c42c442535d"
+    },
+    "brief": [
+      "固定标号后有十万种最优内部选择，恰产生16807张不同剩余图。给出两种计数的二元分布。",
+      "There are 100000 optimal internal choices on fixed labels, producing exactly 16807 different residual graphs. The two counts have distinct distributions.",
+      "Lean 检查局部计数及五次乘积。程序按实际边集枚举全部选择。",
+      "Lean checks the local counts and fifth powers. The program enumerates all choices as actual edge sets."
+    ]
+  },
+  {
+    "n": "807",
+    "title": [
+      "最优外点分配的偶度分解",
+      "Even subgraphs classify optimal apex assignments"
+    ],
+    "pages": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "checks": 3,
+    "sha": "7cf08eae1d7ff24c98bbd9bc77055e82a4b6585a193f166beb207e1f07dd2923",
+    "blobs": {
+      "P807.lean": "9fb37734f496ad191a81188190ae80befffaeb09",
+      "build.log": "5b689c532b26a4b31377c7590ba0e85985ed15bc",
+      "check.log": "c6d1914167fb05d1f4fe03edeb93766cb2c352f5",
+      "visual.log": "dcd5eb071eec7c8a952db6dbf0d93ff86cb5ee28",
+      "proof.zip": "2b7e4d30dfc09c67ab7086c7734542a22a1a4614",
+      "ZH.md": "103c0119e5677c4b3fbf87cc31d587ae50e396d9",
+      "EN.md": "b42f855d87ddbc9ae82c1446d85388508c558438",
+      "ZH.pdf": "cb061627f02626d9b028fb6d76d12d51fc7ab863",
+      "EN.pdf": "4d94115dde4c25a75e2b62a8646316ee02ca590a",
+      "SHA256SUMS": "58d80c2daa1ced53d51e66721e9fb65718da630c"
+    },
+    "brief": [
+      "固定最优内部选择后，最短表示与一种受限制的边着色一一对应。每种颜色诱导一个偶度图，且有精确的可用性判别。",
+      "For fixed optimal faces shortest fillings correspond to constrained edge colorings. Each color induces an even graph and has an exact eligibility test.",
+      "Lean 从残余计数推出无重复，并检查颜色数上限。逐边的双射在正文。",
+      "Lean derives absence of repetitions and a color cap from residual counts. The edgewise bijection is in the text."
+    ]
+  },
+  {
+    "n": "808",
+    "title": [
+      "五种外点颜色为何不可能",
+      "Why five apex colors cannot occur"
+    ],
+    "pages": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "cfb1f26be9829d5e00540a570a93591fe14142f288eeefb4720fb91f2fb339f1",
+    "blobs": {
+      "P808.lean": "3b101dda3f8d43b4819e967b29755da868330614",
+      "build.log": "0ee9982bca9780cbaaa24b78ed22c55325fe2d90",
+      "check.log": "213d574fc448baa3efc3a07fa40c95a5fc118ffa",
+      "visual.log": "7552d91c26410ce5ee52863cb27c5719a157ed31",
+      "proof.zip": "de7ce3b6fdee5f794d394e6f68e6946d990c9128",
+      "ZH.md": "168a8e08e38d66bdd3ab23d3475062d07e2ffcb7",
+      "EN.md": "bfccc7cf9abae04ead5bbd99259b4127fa12d7db",
+      "ZH.pdf": "0311e77b13f0f1c1879ea4406a2b4c1c86846113",
+      "EN.pdf": "8d10ee948550dab61d760409e59818594f5a8eba",
+      "SHA256SUMS": "86a15052178d7f750ddfb6a14303e4204779d28d"
+    },
+    "brief": [
+      "最短表示至多使用四个外点。第五种颜色会迫使五元标签上出现无不动点的对合。",
+      "A shortest representation uses at most four exterior vertices. A fifth color would force a fixed-point-free involution on five labels.",
+      "Lean 检查极端边数和五点对合的矛盾，程序独立枚举全部指派。",
+      "Lean checks the extremal size and the involution contradiction. The program enumerates all assignments independently."
+    ]
+  },
+  {
+    "n": "809",
+    "title": [
+      "全部剩余图的最大颜色数",
+      "Maximum colors for every residual graph"
+    ],
+    "pages": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "a7fb08e1cb095b403c1753b9728d8df22aa74165d054ce36137d1ba7809a8abc",
+    "blobs": {
+      "P809.lean": "fd2f87e740e55270f41524c92d0cc5663bc5e694",
+      "build.log": "5904c3e594e5b4f62edf2f2f295896212b64f606",
+      "check.log": "71411430d2ed922ba77c78173d2e1f5d0d37cdd7",
+      "visual.log": "d1f93b42dc5cd4a5104ab56ad189e70e0c1a6cb9",
+      "proof.zip": "71ea52f8b547a898437ce4be1bf665efde7c9d82",
+      "ZH.md": "1dd5dd912ea02ea15a8c1253f4c6f78e300d1680",
+      "EN.md": "8e715a2219556504c325a9713bdfd92c10a20c86",
+      "ZH.pdf": "b7a0266a3feb1cd306c1353a7cf98e1418135dec",
+      "EN.pdf": "e7cca9918474d80dae5cf21d0e9a9c85a05daed7",
+      "SHA256SUMS": "e8d71256c9a49ed28195aa743e4ad0cd0b6f87e9"
+    },
+    "brief": [
+      "允许不同外点时，最优表示的最大颜色数等于剩余图可分解的最多简单圈数。对16807种图作无同构约化的穷举。",
+      "The largest number of apices in an optimal filling equals the maximum number of simple cycles partitioning the residual graph. We enumerate all 16807 graphs without identifying isomorphic cases.",
+      "Lean 验证圈长度的加总界。完整分布由 Python 的递归穷举给出。",
+      "Lean verifies the sum bound for cycle lengths. Python recursion computes the complete distribution."
+    ]
+  },
+  {
+    "n": "810",
+    "title": [
+      "四个外点的显式实现与精确延拓数",
+      "Four apices and an exact extension count"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "50e4a35e554f6a2c7e0b1b91f0fb4843cc55de9f510c53201e96da3369ad2076",
+    "blobs": {
+      "P810.lean": "dc15ee0af64ec43ca392037ffb8ba878968bf9d1",
+      "build.log": "929fa0b9e4e5acadf12231c9d27a893a53d7d9e1",
+      "check.log": "f6db4cb7b7185ae46b347266d5f3e45630c9ce54",
+      "visual.log": "ed3dc15ce6e5713921b303d9ebb98ad46fe5b530",
+      "proof.zip": "75333810a0fdbd0a8ce85b6d75fb7d9d275eba98",
+      "ZH.md": "5c011bb9d9f6ae0eb4247edc9b6bfa7e1223e319",
+      "EN.md": "9cf1b259910e7a4dfb8cd7d41761b76374cfbe97",
+      "ZH.pdf": "5d85d2368f3f2ae02ad020ca96ce840d7f1844cc",
+      "EN.pdf": "d8fed53a9346b36d2644fc9665f2a5d2652af9e6",
+      "SHA256SUMS": "50c35c4f37ed36514ac07eae5c223b1bf5a2dbf8"
+    },
+    "brief": [
+      "展示一个十二边剩余图。固定其内部面选择后，所有最短表示恰有3024的四次方种，且可以用满四个外点。",
+      "For an explicit twelve-edge residual graph and fixed internal faces there are exactly 3024 to the fourth power shortest completions. Four distinct apices are attainable.",
+      "Lean 检查颜色容量与按颜色数的分拆。程序验证三角形及可用点分类。",
+      "Lean checks color capacity and a partition by number of colors. The program verifies the triangles and apex classes."
+    ]
+  },
+  {
+    "n": "811",
+    "title": [
+      "任意副本族的奇偶误差界",
+      "Parity errors for an arbitrary family of copies"
+    ],
+    "pages": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "1743ac572a7f743b122604390f234b0c03d76dcc6515d98654a0a68c2abe92bd",
+    "blobs": {
+      "P811.lean": "3ed9320d158340524a4e20e5eb1b3e9099682e30",
+      "build.log": "05e9e4621510c2c245d5e3def82570f399aad3a3",
+      "check.log": "ff45ab3a72a2a5c90b21018d51ec5dd7f0e2c0b1",
+      "visual.log": "48b7e6d9776d97ca0345df5612679928dee01958",
+      "proof.zip": "12526ae9baa7dbed1317fd89b705d48a5a36bcf4",
+      "ZH.md": "97fae6bbe50853b4933f57c52f32f26811eab1e2",
+      "EN.md": "88622106bf5f1dd5e259455c4735c01a25329de4",
+      "ZH.pdf": "d289b75f802d907592010312ca6b86767448c691",
+      "EN.pdf": "d484b759da1ea9cbb104d245055b0d0449191c59",
+      "SHA256SUMS": "987d12d41097cd262e999b30b9b903c41090d4ff"
+    },
+    "brief": [
+      "把修正的奇权族转换成表示奇表图的分离三元组族，或者沿相反方向转换。两种最短长度相差至多二十倍副本数。",
+      "One can convert an odd correction filling into an odd-table filling and conversely. The two minimum lengths differ by at most twenty times the copy count.",
+      "Lean 核对模二转换与最短长度的两侧比较。实际构造调用第805篇。",
+      "Lean checks parity conversion and both length comparisons. Construction uses Study 805."
+    ]
+  },
+  {
+    "n": "812",
+    "title": [
+      "缺边扰动下的局部稳定性",
+      "Local stability under missing demands"
+    ],
+    "pages": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "ea6f1bc992ac6255209fd07d314b1807bb83752779db9bee3c09cf98fe9c04fd",
+    "blobs": {
+      "P812.lean": "51c640e2cc1ae0d3787d23ce38cd98fc53fb1dd8",
+      "build.log": "7f23ecd5c761e2cf4cdbe461b4e08ab60524169a",
+      "check.log": "6c314bbc148aced4dac061256ba76d247d67156b",
+      "visual.log": "c92ed125212f4d826e150be2f522076756e90755",
+      "proof.zip": "a605f3df15ff6771e6bc52d0a327ff5d20f534fe",
+      "ZH.md": "e7b6531d69370d6c43d6b24e824ae31d74b91112",
+      "EN.md": "2c2d2f7920b3874e6e7955c1f42c6ead9e883c7f",
+      "ZH.pdf": "0e92aa654a8f80a9b8282896510240d0fda31d73",
+      "EN.pdf": "5eecf079229b3346a3a401bffa860e1de770a4e1",
+      "SHA256SUMS": "974388631aa89b471f03647468fa68e980438249"
+    },
+    "brief": [
+      "副本内相对完全需求少 r 条边时，至少需要二十减 r 个接触两个或三个副本点的三元组。另有十减 r 的纯外接下界。",
+      "If r edges are missing from full demand inside a copy, at least twenty less r triples meet it in two or three vertices. At least ten less r meet it in exactly two.",
+      "Lean 证明每星的扰动收费及五项求和。程序检验最坏缺边位置。",
+      "Lean proves the perturbed star charge and aggregation. Computations check worst placements."
+    ]
+  },
+  {
+    "n": "813",
+    "title": [
+      "不重复非边的副本族与共享三元组",
+      "Copies with disjoint nonedge sets and shared triples"
+    ],
+    "pages": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "d5dd97a35d7813fcddba40e16bca96cdb10609e34c568df9710be2c9ed1eec29",
+    "blobs": {
+      "P813.lean": "ee74f7eeaf022017ad1ee9714e9e9ea0cc73b35a",
+      "build.log": "bc9482df6269683a494b707dc754b82b7cb7df68",
+      "check.log": "58634d496b84d9ae5b7203e43655bd130bf9a0a6",
+      "visual.log": "e07c0c92537bd2f9ae6f519bac705c9c42becfe4",
+      "proof.zip": "1d8ea344e0fe9f29dab698be8325d522c3894c4c",
+      "ZH.md": "d2b4a5afe60c6d567d9a9505376d335888598767",
+      "EN.md": "9b42710b23b4afc305095a602d507ff13b7d4207",
+      "ZH.pdf": "1b10f08f346c7e623f0d0dd239ad538f396dcc67",
+      "EN.pdf": "e4d35c381de9bd6dddcb09b07b0136f40b2b9fa8",
+      "SHA256SUMS": "ccdbe0e5d80c512605040d370ac9d8a6cf01b98c"
+    },
+    "brief": [
+      "若选中的副本没有共同非边，奇权三元组的外部贡献最多共享三次。保留共享次数得到带精确余量的打包界。",
+      "Among copies sharing no nonedge, exterior contributions from an odd-weight triple can be shared at most three times. Counting shared uses yields a packing bound with slack.",
+      "Lean 检验多重计费的消元及取整。共享上限使用非边不交。",
+      "Lean verifies elimination and rounding of repeated charges. Disjoint nonedge sets give the sharing cap."
+    ]
+  },
+  {
+    "n": "814",
+    "title": [
+      "分离三元组唯一确定所在的彼得森副本",
+      "A separated triple determines its Petersen copy"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "ab60554ec3027e3d7c44d0e5a2465da2bc240ef16ad35fc87164679d84960021",
+    "blobs": {
+      "P814.lean": "c579be92a87a3bb69eee4997bd97fdfda0133994",
+      "build.log": "7f348b12bf3d0fcc98a33d2dc7a825c0686bdc83",
+      "check.log": "5c32375fe878f511beb357e7f543814bca1587b3",
+      "visual.log": "9cd6f493dab08bde6a2c92dd7e33002d870e0629",
+      "proof.zip": "5637ada01b1b3e03ac4dcfb0841baca1286a7167",
+      "ZH.md": "d01d8c98d23c9e2045c18a95cca4e04f629902a9",
+      "EN.md": "13be3d12ab0dd6eabcf61626bc15b6774183eb28",
+      "ZH.pdf": "910f286e245bd985655f28b89cce4d0e6cedc78d",
+      "EN.pdf": "905e387275488e391cc40894970b420f737c7941",
+      "SHA256SUMS": "61e81d99a5753b6843ca344a8c85cb07dbed8664"
+    },
+    "brief": [
+      "两个不同的诱导彼得森副本不能同时包含一个分离三元组。它们至多共享五条非边，达到五条时交集是五圈。",
+      "Distinct induced Petersen copies cannot both contain a separated triple. They share at most five nonedges and equality forces a pentagon.",
+      "Lean 在固定标号上从一组三点递推闭包。全部交集类型另由程序穷举和正文分类。",
+      "Lean propagates closure from a labeled triple. The full intersection types are classified in the text and enumerated by code."
+    ]
+  },
+  {
+    "n": "815",
+    "title": [
+      "有重叠时的奇权总量与内部面",
+      "Odd weights and internal faces with overlapping copies"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "430f615029b9a27e245e610b2e2b0ef779d8be3e8e0733a2fd66a321a71c57e4",
+    "blobs": {
+      "P815.lean": "dff684a0c1c8a656b6fdb8dbf484ef69caad0939",
+      "build.log": "5fd4f28ba7dcf65ade973b33bde06091da3f228b",
+      "check.log": "5cc6fa762362476a30c8b8dd1a34039f8de36d1f",
+      "visual.log": "4e49c2220fe3ae58751e7857efab560121731201",
+      "proof.zip": "49b03bcac26dbb60ef6955b2dca84258cd6da5f0",
+      "ZH.md": "0393fcc10ebdc9029070f6f2b3c0ac2f801e0fb7",
+      "EN.md": "30d9154449616b88051e566bfe529d05746890e8",
+      "ZH.pdf": "6d21ff0f786f0ca052d2d5221c84b129697e6639",
+      "EN.pdf": "563d446871c34e6d97c27962cf4b85f913b80340",
+      "SHA256SUMS": "74277beaedec3b3016326e47d04f70a100352615"
+    },
+    "brief": [
+      "允许任意重叠，记 I 为落在某个副本内的奇权三元组数，E 为副本非边的重复次数。则二十倍副本数加二倍 I 不超过三倍奇权数加奇表数加二倍 E。",
+      "Allow arbitrary overlaps. Let I count odd triples inside a copy and E count repeated copy nonedges. Twenty times the copy count plus twice I is at most three times the odd triple count plus the odd table count and twice E.",
+      "Lean 核验重复项上界、三元组支出和与总损失的联立推论。",
+      "Lean verifies the repeat allowance, triple budget and combination with aggregate loss."
+    ]
+  },
+  {
+    "n": "816",
+    "title": [
+      "由外部二重接触强制大孪生类",
+      "Exterior double contacts force a large twin class"
+    ],
+    "pages": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "15357fcf5e19686bad6632fa9c3e4280cdac722f9559a4260c601dd369f9c419",
+    "blobs": {
+      "P816.lean": "2f3c6e1d8a7794d4a77c197bc61c5e07e9b8bbaf",
+      "build.log": "b56fc683730413b146cd6914c197e406d1d6f56d",
+      "check.log": "401bd151e035529f7708976868bb6f888e72909c",
+      "visual.log": "2ed7b58e5cdb2dea879c8f26a5834a07b8645c4e",
+      "proof.zip": "6ac14ed08ae9e92bd2f1926916bf308974f6ae3d",
+      "ZH.md": "d4ee6c7602cff5017c0f4991785d62755c881cc4",
+      "EN.md": "273d17aaa31d18e98980bbf32b7c6333028a1c47",
+      "ZH.pdf": "6784c2d865fec43f4ce843e5034c8d6885ad32b0",
+      "EN.pdf": "53824afb4ecb5d17b32b36600c89c17143737d85",
+      "SHA256SUMS": "d8692195a7a0919f3936f30ef526d64cec1038c2"
+    },
+    "brief": [
+      "方向全零时，奇表活动集外的二重接触给出最大孪生类大小的二阶下界。内部中心越多，强制相同的行越多。",
+      "With zero directions, exterior double contacts give a second-moment lower bound on the largest class of equal active rows. Internal centres increase the required number of row coincidences.",
+      "Lean 验证接触次数不等式和两次总量消元。孪生行识别沿用第648篇。",
+      "Lean checks the multiplicity inequality and two eliminations. Twin identification uses Study 648."
+    ]
+  },
+  {
+    "n": "817",
+    "title": [
+      "孪生完全二部图的中心排斥",
+      "Centre exclusion for a complete bipartite twin cut"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "0409e4f58817880b6963a22237623af757e66b424a3ec0f0ce09268d7117eb72",
+    "blobs": {
+      "P817.lean": "d39af746c442c055df951ac83324b2506109e2b8",
+      "build.log": "a43c1b0898563d1812b91d0036cfa64c1167278a",
+      "check.log": "c939d6ac867bf63cc98dbfdd49c3a70cc3ca9004",
+      "visual.log": "ed2302f808e9067d705f35c6227e96ffda99af8e",
+      "proof.zip": "06ebd017544e9c373281ce28b00a33d8fdc3528e",
+      "ZH.md": "2f5a7c457ac75e5914f813a1bbd9196ad35c9ad5",
+      "EN.md": "409484e0417496b5891c011b61a50267a5035976",
+      "ZH.pdf": "e5d96d54eae24aa87b6d93791afd625f8a229232",
+      "EN.pdf": "acd4bb2ed40827459c6b962b27dc284b9384aa0f",
+      "SHA256SUMS": "4e18d5e25cef6c82bf0335ccc801c03ec28a88a4"
+    },
+    "brief": [
+      "若所有活动行重至少58，则孪生类及其奇表邻域同时不能为两者之间的奇表提供中心。由每个中心三角形的割容量得到新费用。",
+      "If every active row has weight at least 58, neither a twin class nor its odd neighborhood can centre an odd edge between them. The triangle cut capacity gives a new charge.",
+      "Lean 证明三角割容量并由中心关联记录推出孪生类上限。",
+      "Lean proves the triangle cut capacity and deduces the twin cap from centre incidences."
+    ]
+  },
+  {
+    "n": "818",
+    "title": [
+      "全重列的孪生矛盾",
+      "A twin contradiction for all heavy rows"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "a8cbced4a68033f7d6865246852831b41fcd9ecbe242c4e38fdb8098e3889216",
+    "blobs": {
+      "P818.lean": "72f0a6d15eb16ec4e2ede8009d6efa533341631e",
+      "build.log": "220ff9d82a7490cdedd9578bee0d58a642ba8d44",
+      "check.log": "c80cb609a16adfaa3185aba80b44135851f47174",
+      "visual.log": "eb23bb6f84d9f3adef0a02e60ea7f4749b638475",
+      "proof.zip": "7ed9ca0a8c82ecf67e1cd376e0f836c3c0e7ec13",
+      "ZH.md": "8a0c525e7906cec0f2480822b47ee6718bea095e",
+      "EN.md": "0facc5624394aa81e4a68d2f285bb14107e20e1f",
+      "ZH.pdf": "a722ccac817b961aa1285476dfcaacad25ad4738",
+      "EN.pdf": "b67c3e2e374289fec1ba9ce073ccadd197e941c7",
+      "SHA256SUMS": "c143a70c32bd7b1daf0b5e35d362c85a2933d07f"
+    },
+    "brief": [
+      "方向为零且每个活动列至少58重时，彼得森副本数加奇修正表数至少142。",
+      "With zero directions and every active column of weight at least 58, the copy count plus the number of odd corrections reaches 142.",
+      "Lean 从支撑、中心、二阶接触和孪生割约束直接推导矛盾。",
+      "Lean derives contradiction from support, centre, second-moment and twin cut constraints."
+    ]
+  },
+  {
+    "n": "819",
+    "title": [
+      "二重列需要一个额外的活动邻点",
+      "A weight-two row needs an extra active neighbor"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "7478c5f4f0fdefd96c8dacd8a4839e2261714f5b37408781615cf476e18b36cb",
+    "blobs": {
+      "P819.lean": "c53ab557e1c9b927de20ab01871491795139629d",
+      "build.log": "a2551b2793ead4b2a4ebdde2105e4e43242f545e",
+      "check.log": "88a2bae1a09d0ed01e2be26f06ea499021581438",
+      "visual.log": "7e22fddc557048b7f5bbf7a3bcf851427d14977d",
+      "proof.zip": "93226a6669a43993a9a7380bba0e1a0bac80333e",
+      "ZH.md": "02e31a1a12746df25fd84f80a523fef88e81e40a",
+      "EN.md": "f43d1810dc4c10dda612381e0fd34b49d442f369",
+      "ZH.pdf": "cb0d8d8ca3ed36effd59db8ede669678c44acc6b",
+      "EN.pdf": "f5b5e7d240349d954d40e3999ac8787882d20d69",
+      "SHA256SUMS": "3d144be55f0e8843afb9054a68e7c17ebaa18ec8"
+    },
+    "brief": [
+      "零方向且所有二重列共享两个伙伴时，除两个伙伴及其外围邻点外，每个二重列还须占两个位置。",
+      "With zero directions and a common partner pair for all weight-two rows, each such row requires two positions outside the partners and their outer neighborhoods.",
+      "Lean 检验投影读数和单射后的基数不等式。几何上的不交性在正文。",
+      "Lean checks the projection reading and the post-injection cardinality inequality. Geometric disjointness is shown in the text."
+    ]
+  },
+  {
+    "n": "820",
+    "title": [
+      "不足165个活动点的142界",
+      "A bound of 142 below 165 active vertices"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "a7d04296f475bc0f86c550da562c9c8bbef2a6271fde366ef99fcf5254b610ee",
+    "blobs": {
+      "P820.lean": "cc486818a27c2969756b7be3efcefbe74dc6f5c1",
+      "build.log": "8fdffc95fe235cf5136bd70bff608984d67d059e",
+      "check.log": "a17c7fa0ba96f6d75db289f7b0ecfe0c0fc27853",
+      "visual.log": "afb010f64004d179c20c0135205abd912f840969",
+      "proof.zip": "e2a90bd274a670c7e9e049448c80fabce3af2331",
+      "ZH.md": "c514f610eed332c32c97f38b36a6ab615dd9e95e",
+      "EN.md": "5de445da9d5befd74285a3083e2cd203e315fc82",
+      "ZH.pdf": "d57cd8b12a20eb325ea5a2c79ffa8824fad9a5ec",
+      "EN.pdf": "85543092efc14c016a602161d8144120878ea6df",
+      "SHA256SUMS": "0b6e658396e38920754c03b8f56064aa669f4862"
+    },
+    "brief": [
+      "若奇表支撑非空、方向为零且支撑小于165，则副本数与奇修正数之和至少142。",
+      "Positive odd support of size below 165 with zero directions requires at least 142 copies plus odd corrections.",
+      "Lean 核验二重列分支的整数消元。无二重列时用第818篇。",
+      "Lean checks integer elimination in the weight-two case. Study 818 covers the absence of such rows."
+    ]
+  },
+  {
+    "n": "821",
+    "title": [
+      "奇表度与方向度的联合行费用",
+      "A joint row charge for odd and directed degrees"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "162b2b994d88b77f50130bc18313a5e44af5492681d29801e22180c9f06c57a3",
+    "blobs": {
+      "P821.lean": "c2b19a27e1cff9ac50cb0e4139205522e9c2b802",
+      "build.log": "a2777893be60b9687e4e49ea1f8ca1f79dfa3bcc",
+      "check.log": "e657261bab8ca780fa0a72bbe21b8aa09b4bb0e6",
+      "visual.log": "ab3e917afda6c25db1ff14b0539c555b87284c58",
+      "proof.zip": "3df73d888eeb6610851332e848bd4e4ae54a757f",
+      "ZH.md": "6c5477f9478cbf3b3b7247dd2e1b8f461a879ea1",
+      "EN.md": "1493b59fb544cb82c30f121294ed937e3d263489",
+      "ZH.pdf": "640e7eb3fb3dfd9336a501ef9ab11df035607775",
+      "EN.pdf": "f4c70b9c314da04dc0a5cb8b44dab3c3116953a5",
+      "SHA256SUMS": "45e8b31c59d79f8ac00185fe371827ba31a4fbb4"
+    },
+    "brief": [
+      "对称方向下，邻点处的投影若非零，两类邻域度数及本点奇表度的总费用至少114。若投影为零仍可区分两种情况。",
+      "With symmetric directions, a nonzero projection costs at least 114 in two neighborhood degree sums and one vertex degree. A zero projection still splits into two types.",
+      "Lean 从行重条件证明三种价格。投影及最小支撑条件引用第647、711、751至755篇。",
+      "Lean derives the three prices from weight conditions. Projection and minimum support use Studies 647, 711 and 751 to 755."
+    ]
+  },
+  {
+    "n": "822",
+    "title": [
+      "根上的双预算与遗漏的邻域项",
+      "Two root budgets and an unused neighborhood term"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "45d8ff5f851d21f64556d49df8fad5380c295a0d8fdd3cd7f67b009b1c039e7c",
+    "blobs": {
+      "P822.lean": "c389f4791796491029a0d2c193a66895fdfeb138",
+      "build.log": "ff3c4e8fc7f8e7f9c659cc7148ce250a46c61761",
+      "check.log": "8d7226e657d9a18e67be7c7095452df12b82a3fc",
+      "visual.log": "91f98da9656b3a4158e22dd9c7753e8fa2e8b5b9",
+      "proof.zip": "5fdd01118b9110c52d5f3f1657887e2a9f689101",
+      "ZH.md": "e4f2ed7d02ac42c529e126010d108d36a42dcfb1",
+      "EN.md": "492d5b77efdd03d9fbe45432c636ba40de36f11e",
+      "ZH.pdf": "0cafca49d6dd284216254b056af86b24c19c3cee",
+      "EN.pdf": "93c9413fba023db059454e721e99958abe3493d1",
+      "SHA256SUMS": "312b32e6c3302bf261f55f270863ae9ca609ef82"
+    },
+    "brief": [
+      "将联合行费用在57个邻点上相加，得到与第756篇同时成立的根不等式。保留一个非负邻域项可追踪等号。",
+      "Summing the joint row charge over 57 neighbors yields a root inequality alongside Study 756. A nonnegative neighborhood term tracks equality.",
+      "Lean 由各类行的总费用及二步矩推出联合预算。",
+      "Lean derives the combined budget from class charges and the two-step identity."
+    ]
+  },
+  {
+    "n": "823",
+    "title": [
+      "对称方向的两区定价原理",
+      "Pricing symmetric directions in two regions"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "47ed9b666ce9941862dcd3e8dfa0c9773a7ecefa4a66912b921d43b2a18f5555",
+    "blobs": {
+      "P823.lean": "64e2f766cf0e1af7da80afe7e4d7e2caec7a3370",
+      "build.log": "953d724f0ab37f56f89df2d32116df41b355757e",
+      "check.log": "d36aae531e10848100ee3f02c3cde4a8f5815885",
+      "visual.log": "5583ebf902c6451706dea88f96f85bbca1f30cc6",
+      "proof.zip": "44089835f5d69baac486ff525299cf5ffb03e9c9",
+      "ZH.md": "903d337884995a1870442939eaf96e196e4d9fc5",
+      "EN.md": "a3711f43ca297fdf3ef084139189e7680055f405",
+      "ZH.pdf": "b1f9a0ed25ec099ac101e3b44706ee9c50ba07fe",
+      "EN.pdf": "b4a8941f85f0eba6b1fcc7bb47af468dc552c201",
+      "SHA256SUMS": "37ec867be64686134a152d985d7710c45e12a457"
+    },
+    "brief": [
+      "按方向度是否达到六划分顶点。局部费用的两条直线与原图混合估计共同给出方向总度上界。",
+      "Split at direction degree six. Two linear local prices together with host mixing control the total direction degree.",
+      "Lean 证明一般整数消元式及单独的混合替换。复制守恒见第763篇。",
+      "Lean proves the general integer elimination and mixing substitution. Replication conservation is in Study 763."
+    ]
+  },
+  {
+    "n": "824",
+    "title": [
+      "两价不等式的整数反演",
+      "Inverting a two-price inequality over integers"
+    ],
+    "pages": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "56ef3d21c842bcc7c3a363585a72283bceb12bb18e793b8e035ae0c202c14343",
+    "blobs": {
+      "P824.lean": "e7b57ab8a686ae86d4a4e6b6de1d31323b7bbd79",
+      "build.log": "82e247523f79aa91e7d22b89c1b3c4969ff99de8",
+      "check.log": "5755556df1f872a5f59bb0002005b7cd1081fb6b",
+      "visual.log": "68b5a31df27156a42d95a17c609151b1731157c2",
+      "proof.zip": "778699ea72d3e7692661624c0090299ecfe7778e",
+      "ZH.md": "a3d8111858d7e16c17ea0b61312936618c6e5358",
+      "EN.md": "2d2898d0ae37a1b411fac27e92d57d6abf3117c4",
+      "ZH.pdf": "7962bebb063512da3ccba699ae3f3354656b4b08",
+      "EN.pdf": "7e4cb7ed3d87f5ee182a3ef09d3335fb90b67176",
+      "SHA256SUMS": "a67ee112007d36032ea3e81939f5db3375207b7f"
+    },
+    "brief": [
+      "将根的不等式变成零行数的下界。反演仅保留必要条件，明确区分原价、折扣和不可能情形。",
+      "Invert a root inequality into a lower bound on zero rows. This necessary test distinguishes the base price, a possible discount and outright impossibility.",
+      "Lean 对任意自然数证明带截断减法的反演，包含零分母分支。",
+      "Lean proves inversion for arbitrary natural prices including truncated subtraction and zero denominator."
+    ]
+  },
+  {
+    "n": "825",
+    "title": [
+      "从局部可行域提取三组线性下界",
+      "Three linear bounds from the local feasible region"
+    ],
+    "pages": [
+      2,
+      5,
+      2,
+      5
+    ],
+    "checks": 1,
+    "sha": "89a1478f11c758c075549e9e4ccddaddf7cb497e07b869abcecf3885e64b613f",
+    "blobs": {
+      "P825.lean": "22746cec5b0dfcb7fe71ece1b084fdcbe12459a2",
+      "build.log": "8d96faa848c1f2a7f459b94173d3336298473643",
+      "check.log": "e853fc4a73cd8fa8e6f8fe28619c897b3cccf842",
+      "visual.log": "ff28b7bfbadd082e88fb1a21004c694022cd112b",
+      "proof.zip": "bbe988f7562e96acca2f080df2fc594c1bdfdb89",
+      "ZH.md": "dabcf7da78e6ac91f4b6ef14fa0a1a01f5fa9935",
+      "EN.md": "8d21a6de836bc902c9721c5925b8160aace3aea5",
+      "ZH.pdf": "a65d8ceb37bf157aa7c37679cee8dfba27e84ced",
+      "EN.pdf": "615de8d26f986afe6c5a030826cc8acc2288f898",
+      "SHA256SUMS": "408e60016c51d984d78bcc6c388839a88b443587"
+    },
+    "brief": [
+      "假设奇表总度至多2588。核验三种方向预算下的逐点单价，其中方向度二和四统一按十二倍计。",
+      "Under an odd degree sum at most 2588 we certify three pointwise prices. Direction degrees two and four always cost at least twelve times their value.",
+      "Lean 内核在有限度数网格上验证线性下界。反演正确性见第824篇。程序直接试遍零行数。",
+      "Lean checks the linear floors on a finite grid. Study 824 verifies inversion. The program instead searches all zero counts directly."
+    ]
+  },
+  {
+    "n": "826",
+    "title": [
+      "方向总度的三次收紧",
+      "Three successive bounds on the direction degree sum"
+    ],
+    "pages": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "c21f93eb5e3bb34804fd3eaf97a1483bf694846caa3dfea9d53b5285cd1a9318",
+    "blobs": {
+      "P826.lean": "7081eb63547937ae4ed98c713963704fd1a886c4",
+      "build.log": "0e3bca38ab6fd0bc8c13a1954f78d07a264f4dea",
+      "check.log": "f52f64489e6d427a72799ac2a7e36b0afd48fb19",
+      "visual.log": "24f69dfe096e8288299332dcbc5ed61af2371e3c",
+      "proof.zip": "f82771ba746847f6679a1c9c5ea6614c6d4cf99a",
+      "ZH.md": "0da92f472dad8c183e7180fe2110888d911166e4",
+      "EN.md": "a29cb2aa8fd6bfb517f842259d3d078a81785105",
+      "ZH.pdf": "dbbe8ba7d601d5d5029a6826cf6b5cb9dfde3285",
+      "EN.pdf": "49d8081b824ae84c38e5e961a58cfb9c66c43a09",
+      "SHA256SUMS": "44de165361b96ee7f8e2e1b52455adafa1316c59"
+    },
+    "brief": [
+      "当 D 对称且 R 至多2588时，方向总度 T 至多466。每一步的局部前提由上一步产生。",
+      "For symmetric D and R at most 2588 the direction degree sum T is at most 466. Each round supplies the next local hypothesis.",
+      "Lean 由分段定价的总量与一次谱混合逐步导出三个上限。",
+      "Lean derives the three caps from aggregate prices and one mixing estimate."
+    ]
+  },
+  {
+    "n": "827",
+    "title": [
+      "小合度端点的方向排斥",
+      "Exclusion of two small endpoints on a direction edge"
+    ],
+    "pages": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "checks": 3,
+    "sha": "9b065eeb77d6ad1948111f796ee792e32ee39766a0c3a4c15467f7dfb21cf519",
+    "blobs": {
+      "P827.lean": "04a62518d8d7df20eaf892a100fd49e28962a7f6",
+      "build.log": "2bf7aec8b83f7412140ff56de88ccce6967e330c",
+      "check.log": "97ccab641d71d98f6570c1c833e67f6a494dfb45",
+      "visual.log": "def6a2c2bab31c604454a8104ddd73cb8aaf4fb9",
+      "proof.zip": "3324dd948059197c2609fc30d30ac9afea30efa7",
+      "ZH.md": "1a078a789256249d98c73b701c619bebf60b02a5",
+      "EN.md": "31d9a1478590dbc87f798fd9d617c17e8a1cfbcd",
+      "ZH.pdf": "815e8dc57b50318393b405e7c6bcab6921e01109",
+      "EN.pdf": "8a7564df09b9f59c6c01f6b1f5d7af292bde0b50",
+      "SHA256SUMS": "c5715423c7d8c537e1020990fd6ce5312f8f078c"
+    },
+    "brief": [
+      "在对称方向且 R 至多2588时，每条方向边至少有一端的合度达到62。还可同时提取两个外端点费用。",
+      "With symmetric directions and R at most 2588, each direction edge has an endpoint of combined degree at least 62. Two prices for exterior endpoints come from the same calculation.",
+      "Lean 验证反演后的全网格、向上奇数补位及两端矛盾。",
+      "Lean checks the entire inverted grid, rounding up to odd weight and the endpoint contradiction."
+    ]
+  },
+  {
+    "n": "828",
+    "title": [
+      "两张不交图的高合度集合",
+      "Large combined degrees in two edge-disjoint graphs"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "481b9435f54f939f0c65f09b8ec239994be565fa3322d16f502644d88bd8562a",
+    "blobs": {
+      "P828.lean": "3ea3c7f90216e9bcb69ea5d5c02c93952a1efed5",
+      "build.log": "f329251b641cd3a61748d46cd81905ab8014243c",
+      "check.log": "66962a0bb2d716f9d5cf781c8cabd0139b34dbfa",
+      "visual.log": "74e36e916bf9cef489e279b7a315ca7cd1217f2b",
+      "proof.zip": "85db00062663b1d91d85ff194c4f19c26abf98c8",
+      "ZH.md": "16fa6dc83bd8eaee718818e272616a8f89b4d1d1",
+      "EN.md": "e932e33265542c52b0b851860ea42fbdf4789472",
+      "ZH.pdf": "8bea869e81c704491b8630cae94ac189b61a8e7d",
+      "EN.pdf": "eaa73f2f552b403237787eb90a86c4ffb132e73e",
+      "SHA256SUMS": "0428fc28127519ef7a86b5c5570da1004a0c03db"
+    },
+    "brief": [
+      "奇表图和对称方向图的高合度点数受到总度的二次限制。两个阈值分别给出33和29的上限。",
+      "The number of large combined degrees in the odd and symmetric direction graphs obeys a quadratic constraint. Two thresholds give caps of 33 and 29.",
+      "Lean 证明度和消元及两个有限区间的排除。",
+      "Lean checks degree elimination and the exclusions on both finite intervals."
+    ]
+  },
+  {
+    "n": "829",
+    "title": [
+      "覆盖外的二步容量与分组费用",
+      "Two-step capacity and grouped costs outside a cover"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "e834cd6f137c85e7ddc22c3acb68b6b29c3df4de6b25eaeb211fa1c84c6fd3d2",
+    "blobs": {
+      "P829.lean": "b71a54da55c75fbeabb32dfc729b9570473ae681",
+      "build.log": "bfd7e911755892f1eb09646dd6a03ef7b6b45ec5",
+      "check.log": "80bec8995d998002a62952de1321ea75eaf9fc0a",
+      "visual.log": "07e8ad5763841fd79108b79f18210d5aa2ca8ce9",
+      "proof.zip": "3799cf38bf0a32c4f720ab95e1e80ac418652030",
+      "ZH.md": "914ccc932d561ac7008de3476e4bbbc2f1fd4913",
+      "EN.md": "fca9c43e0bf483c80991d4798543a5aff4b0178e",
+      "ZH.pdf": "8f731b76d05b0932aa475d611198c8b5623e65b5",
+      "EN.pdf": "595b47ae350f2332c8d34745935ede8de6e3beea",
+      "SHA256SUMS": "44b9bb9fa8be6c8d3eea5a1df2403b14ebe394e5"
+    },
+    "brief": [
+      "只在方向度正的点上计费，利用覆盖内的有向边和覆盖外的二阶矩，同时得到三条线性限制。",
+      "Pricing only positive direction degrees gives three simultaneous linear constraints using internal directed edges and an exterior second moment.",
+      "Lean 从二步容量及分组费用推出三条限制。路径唯一性在正文证明。",
+      "Lean derives three restrictions from path capacity and grouped costs. The text proves uniqueness of paths."
+    ]
+  },
+  {
+    "n": "830",
+    "title": [
+      "覆盖内外的联合消元",
+      "Elimination across a direction cover"
+    ],
+    "pages": [
+      1,
+      4,
+      2,
+      5
+    ],
+    "checks": 2,
+    "sha": "e4516477049d11b78851d3fae5c44928923cf87d137c98bc543e9f3730fae13b",
+    "blobs": {
+      "P830.lean": "d9217abf11627db840c6c342af6c4a694e442a25",
+      "build.log": "63e6b89f6b78669bbd3e68461408a7fce308bed5",
+      "check.log": "544190158c01185745792421d5234747b1b4df41",
+      "visual.log": "451d34cccd8cbead974ac0eda37e0852f83a3cf5",
+      "proof.zip": "c5b331b552d2b12b472e0b52845c1e1ee5afec8f",
+      "ZH.md": "c4ba43d60c83ddf0b8f3faf2c3c17531569fa258",
+      "EN.md": "26606f142f1b5bb0c16c4e7767e424ca713fcc2b",
+      "ZH.pdf": "86132ebbe891af9427b24324c2d249e67cb47be9",
+      "EN.pdf": "7b944897f6089ebff7d03988503e38e619fec91b",
+      "SHA256SUMS": "04023f3ce26a886faa33941ac325824c6dc83fe3"
+    },
+    "brief": [
+      "奇表总度至多2588时，对称方向总度至多322。二者之和因此至多2910。",
+      "At odd degree sum at most 2588 the symmetric direction degree sum is at most 322. Their sum is therefore at most 2910.",
+      "Lean 消去二阶矩与跨边数，再对34种覆盖规模核验严格界。",
+      "Lean eliminates the moment and crossing count and verifies strict bounds for 34 cover sizes."
+    ]
+  },
+  {
+    "n": "831",
+    "title": [
+      "用全部零投影行覆盖奇表边",
+      "Covering odd edges using all vanishing projection rows"
+    ],
+    "pages": [
+      2,
+      5,
+      2,
+      5
+    ],
+    "checks": 3,
+    "sha": "1d3c3a1aebbfeefcbfaa55d02041f7e9a441d07c48ef14b65ce524e1e095c7a2",
+    "blobs": {
+      "P831.lean": "67f6010fa25137fe09cb6216d5b9731966642fec",
+      "build.log": "c6d3550a383d32e789f53e4140576a6771538c48",
+      "check.log": "ef8c8edb587d584438482fa2cb63e1aadc8f0bb0",
+      "visual.log": "d170c4e8faf7a32de3b2180430e995841d607d7f",
+      "proof.zip": "f772bf63beb5ae6dbd60834ba70c47e13301b1b5",
+      "ZH.md": "d45e3d73cba93b278a0a2dc778abcfd8b5787fcb",
+      "EN.md": "37927dc604d0c0e9b7201ee3ce4d0ab1033b84d2",
+      "ZH.pdf": "f780ef03e366f4263e498367b7ec764cf1d2b696",
+      "EN.pdf": "18f3d0741c61e6d6d5579c09db4eba66a5a5a317",
+      "SHA256SUMS": "e4f2f7f4bd91ce0c90e6d31e97d94181498876a3"
+    },
+    "brief": [
+      "在对称方向及 R 至多2588时，合度至少64的点同时覆盖 H 和 D。关键是将零行单射用于 AH 的所有零行。",
+      "Under symmetric directions and R at most 2588 the vertices of combined degree at least 64 cover both H and D. The injection now uses every zero row of AH.",
+      "Lean 检查三类行的统一价格、低端点的二次下界和高端点的排除。",
+      "Lean checks a common price for the three row types, the quadratic estimate for low endpoints and the upper interval exclusion."
+    ]
+  },
+  {
+    "n": "832",
+    "title": [
+      "奇表的零或1296二分",
+      "A zero or 1296 dichotomy for odd tables"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "d1f902887ce9648115102822e3492115cd508a88cbc752c1ebdcd0072aa74840",
+    "blobs": {
+      "P832.lean": "4f771ac55ec2f124579787795e4f3baa375de978",
+      "build.log": "6bf9ac0f5b3fb90f097d184e98582cbf833098b3",
+      "check.log": "ab38eae6383caeebe5a0582c50cff043cb17204b",
+      "visual.log": "533c0dc9a5702da6a98d5496476544dca74d75a2",
+      "proof.zip": "f7f0a70d0d491ad72a4e2c1a2e1dda8b6ab19bc4",
+      "ZH.md": "cfe6c94beea9af5d9c6a52d3becf5c9373ed4c1d",
+      "EN.md": "96428a0e3774ae081e2929a02ab270707dff8fe7",
+      "ZH.pdf": "f38b20b0fd83070984ad5f5905b800052e54f928",
+      "EN.pdf": "ab18ec6183367b374345dade39e52b905907a1e7",
+      "SHA256SUMS": "a0f32cc73077b2ade9a58b75ae0eb28f3c3088b1"
+    },
+    "brief": [
+      "对假设的57度摩尔图，只要存在一张奇表，至少有1296张。由此所有情形的三十倍副本数加非零修正数至少1296。",
+      "In a hypothetical Moore graph of degree 57 one odd table implies at least 1296. Consequently thirty times the Petersen count plus the number of nonzero corrections reaches 1296 in every case.",
+      "Lean 由覆盖上限、刚性、奇偶性和两个旧分支完成推论。图论前提由正文列出的研究提供。",
+      "Lean combines the cover cap, rigidity, parity and two earlier branches. The cited studies supply the graph inputs."
+    ]
+  },
+  {
+    "n": "833",
+    "title": [
+      "新阈值上的无损分解与近等号",
+      "Lossless decomposition and near equality at the new threshold"
+    ],
+    "pages": [
+      1,
+      5,
+      2,
+      6
+    ],
+    "checks": 2,
+    "sha": "112799f26afa04afb301c550d6a7b329781a5f9183815a883d15b5a1f6210d9b",
+    "blobs": {
+      "P833.lean": "4569568d42ead1cf43e82da1aaaa6167edeae454",
+      "build.log": "71899cf7a793842747896a8f81e2f2c2d3f20615",
+      "check.log": "0bbf40c3851921850eb9fbee734c110eeea01b70",
+      "visual.log": "c3a2a17b97febdbb16a5ff1e4f48469b3ea5f4d2",
+      "proof.zip": "56875e1117045753efb714de8025b5877c1b475b",
+      "ZH.md": "ad7a7f13e5009cadab422473ad79f4bf700584f7",
+      "EN.md": "5874f34b7fc00db17ec94be180b10d7aaabf585b",
+      "ZH.pdf": "e24816f340e796ced44dc11571bb5ffa97138485",
+      "EN.pdf": "e1015fdc75d99d4d023053b37d26ae03d5162832",
+      "SHA256SUMS": "af576e0ddd7830f55236632bd18fd6f18db16346"
+    },
+    "brief": [
+      "总量取1296时，副本非边逐对不重，奇表恰由这些非边与非零修正表分割。还可定量控制近等号的例外。",
+      "At total 1296 the copy nonedges do not repeat. Together with nonzero corrections they partition the odd tables. Near equality also bounds the exceptions.",
+      "Lean 验证逐表费用、三种偏差的总量限制及等号时的参数范围。",
+      "Lean checks table costs, bounds for three kinds of excess and the equality parameters."
+    ]
+  },
+  {
+    "n": "834",
+    "title": [
+      "长割与六十点支撑的局部余量",
+      "Long cuts and local excess on sixty vertices"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "fa11b7ec9a66b33c57f78a94a5d0a40c1af2f2c4d4d4ba42d20999f68e6014b3",
+    "blobs": {
+      "P834.lean": "613a8d32c44b5cf1ee7a8ac912695fbc5fe2f1fc",
+      "build.log": "7e1a08fc0785227b29d9e3094185ba9964a4f96e",
+      "check.log": "ae4dc273c7e8c0b48c3ae595bfdb63c719584440",
+      "visual.log": "22a83c8d803256828650b53a70b15c41a420a168",
+      "proof.zip": "148e098ad1031947c0f03c7b64b2a97a97124a39",
+      "ZH.md": "a2df305445c18b1a3d7bb46a17ede5f2d9898eca",
+      "EN.md": "e46f2a22a942141074a75a28a38790e851b6a6fa",
+      "ZH.pdf": "7e6e59c2483957392cf584d8933a040d12fc18e7",
+      "EN.pdf": "62baa0afcbaa8707124e42bc7f5551da1fa0628b",
+      "SHA256SUMS": "a8673882c7da614ae5a90411417c2ca1ccffbc92"
+    },
+    "brief": [
+      "不对称方向的较小割侧若至少62点，则割边至少3390条。六十点情形中，每个内点恰好邻接一个超出基准的点。",
+      "An asymmetric cut with smaller side at least 62 has at least 3390 edges. At size sixty each interior point sees exactly one point exceeding its baseline.",
+      "Lean 验证两项割估计的交接及余量总数关系。",
+      "Lean checks the splice of the two cut bounds and the aggregate excess equations."
+    ]
+  },
+  {
+    "n": "835",
+    "title": [
+      "六十点割的外部投影与伙伴消失",
+      "Exterior projection and partner exclusion on a sixty-cut"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "56db63cf011b1995589b5da4fba912bb910c0c67345f0147a81e93c3dafc238c",
+    "blobs": {
+      "P835.lean": "7df1f31320728fdea6b65916c9fdaa1a74ea2f44",
+      "build.log": "61f64e498850b91747625d6bbcb914a66e7e6995",
+      "check.log": "cd1395b837ecc2c3dcf6379941c417ff37530cef",
+      "visual.log": "cf8a6cbb6dac6d381e739738775f0079c2b50f25",
+      "proof.zip": "f27987c44fdb533e034d8e5740ddf3d7609d860b",
+      "ZH.md": "17e592074dc0095372beb92707aab33535c5ea78",
+      "EN.md": "6a16c8b5821c93251ac848a9af78dd3b2cd8ef37",
+      "ZH.pdf": "a0589dd35785d5afc273f043cbc521e46ae07689",
+      "EN.pdf": "f3d8abb6f9ba4a5cf79f21a9d4390a48d1ab3973",
+      "SHA256SUMS": "1fba86bde518105c5b45ec9a35ef94cad5240ee6"
+    },
+    "brief": [
+      "六十点割若奇表至多1666，所有接触第一层的外点都不能在外部另有奇表伙伴。",
+      "On a sixty-cut with at most 1666 odd tables, every exterior point touching the first layer has no exterior odd partner.",
+      "Lean 核验两种缺陷参数、投影费用及见证数的冲突。",
+      "Lean checks the two defect cases, projection costs and conflicting witness counts."
+    ]
+  },
+  {
+    "n": "836",
+    "title": [
+      "六十点割的稠密行差矛盾",
+      "A dense row difference contradiction on sixty vertices"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "314693cc4f96e01ccf113fe46acbaf12dc524e95e27acd142d20d6f0b8e4dc55",
+    "blobs": {
+      "P836.lean": "5d5a9e96c6322bb6edebe10d92d5d8061ee040b8",
+      "build.log": "610071eef6bf026799fd8ceca374907a2d2a0dcc",
+      "check.log": "c6e33e6c68bbfa9677c4730c69b72b26d495964e",
+      "visual.log": "d6e895bca83b630d5023f60ebd7d732396624dde",
+      "proof.zip": "540c7b424f7d704c16279a19ccb507c872967912",
+      "ZH.md": "d02deb7431d41c56d699e6e4b67aad65b5cff02d",
+      "EN.md": "d05a09efb7e6d9b8c281227c54fed4a2f7ee25d9",
+      "ZH.pdf": "1e0393c9f2711612e282cdcc3fc9822494c3e30c",
+      "EN.pdf": "83622eb3464bdc52e775edaed32674f143353a26",
+      "SHA256SUMS": "d5d864844c01a65e3cbbbafbea85418ea490f939"
+    },
+    "brief": [
+      "六十点割迫使奇表至少1668张。证明把外部伙伴消失转成内部几乎全满，再从两个内点行的差构造过短核字。",
+      "A sixty-cut requires at least 1668 odd tables. Excluding exterior partners makes internal rows nearly full. Their differences would yield a kernel word that is too short.",
+      "Lean 验证例外点删除、行缺额总和与核字下界的矛盾。",
+      "Lean checks exceptional point removal, aggregate row deficits and the kernel weight contradiction."
+    ]
+  },
+  {
+    "n": "837",
+    "title": [
+      "最短割的三输出消去与例外定价",
+      "Three-output cancellation and exceptions on a shortest cut"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "70edd1d74630e179d16099c6c6c0c0033d8e0b2afa5bd7949c93bc5b9ff463b0",
+    "blobs": {
+      "P837.lean": "954a054fa0e301db7976d9af3f474f6e54490b2a",
+      "build.log": "58c0edf8932a036857372b5955c9acb84f885b1b",
+      "check.log": "fdb09020880567130b984d3de43f205d761ec9e9",
+      "visual.log": "27cad440db6206199104e6432a1b18ab8a751198",
+      "proof.zip": "22b6004767acf33ad0481c4837307d50bc03ddbd",
+      "ZH.md": "62c6fb0c32865ae6f5bf012fa99c72055dd8bfce",
+      "EN.md": "8d592abde8714747fbb728324e6c948ac2989b6f",
+      "ZH.pdf": "1886a197a03ebcd63b43a9a3b999d5729806f126",
+      "EN.pdf": "f92979cbc7b402fbd079503333148388cf6b83a4",
+      "SHA256SUMS": "18139b390bba28cead5ed578bf7acb19060404aa"
+    },
+    "brief": [
+      "当较小割侧有58点时，设余量为 s，从内向外的方向数为 t。则四倍 t 加十倍 s 至少3248。",
+      "For a smaller cut side of size 58, let s be the excess and t the number of outward directions. Four times t plus ten times s reaches 3248.",
+      "Lean 核验消去及例外预算的联立推论。程序另枚举小标号集合的实际输出。",
+      "Lean checks joint elimination and the exception budget. A separate enumeration computes actual outputs on small label sets."
+    ]
+  },
+  {
+    "n": "838",
+    "title": [
+      "二十一重见证的相交限制",
+      "Intersection constraints on twenty-one witnesses"
+    ],
+    "pages": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "a0285cce9976dbe7095bc99ae5f9544cd95e84e73aed530540401d3e62304bd1",
+    "blobs": {
+      "P838.lean": "75fe635c7588b6307132a98e2f9899af323a13fc",
+      "build.log": "3098a6f6fc02fb9fbfd0998c7b32f5870b650d75",
+      "check.log": "ab518ef64e2c2b5be5e3cb7766e32808eba871bb",
+      "visual.log": "af0fff734cbbfffe9e05e83a842c63f4f2b601e4",
+      "proof.zip": "a08e155edbd6abcd5f36481c34a49701950b100c",
+      "ZH.md": "83349ce4c1f6a1c55deed81a9dfe5ff0836be6c6",
+      "EN.md": "aeef4dfa73f76f0621f7aeb030f216a4fcc7ecc9",
+      "ZH.pdf": "47f3a4a1ece9668ec8d5d88982d9bdaabd410448",
+      "EN.pdf": "877a0a8f3c4003c82768acea4e6521009fb49b6e",
+      "SHA256SUMS": "07cb8a929497fc7ae3979d9397205df24cf8d30c"
+    },
+    "brief": [
+      "最短割上若余量至多87，第二层有同层低度伙伴的点至多十四个。单纯计算第三层容量会得到更大的数。",
+      "At excess at most 87 on a shortest cut, at most fourteen second-layer points have a small same-layer partner. Counting third-layer capacity alone permits more.",
+      "Lean 从见证对数及平方和条件推出规模限制。",
+      "Lean derives the size bound from witness pair counts and the sum of squares estimate."
+    ]
+  },
+  {
+    "n": "839",
+    "title": [
+      "最短割的1712张奇表界",
+      "A 1712-table bound on shortest cuts"
+    ],
+    "pages": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "1812555e01bcdd16c26d59e95fb54dc8206fc0481a9e6ab6aa9b2ea92ed232bf",
+    "blobs": {
+      "P839.lean": "e11c7130f8a7d1ce86cfc9e050d452fb87befbbf",
+      "build.log": "1b1037b8e8c03867f45686ba83939ae610d8dc64",
+      "check.log": "9ac3ab2d5f1e6bb425b4ffafb6991360b5d5274c",
+      "visual.log": "5b74f8e2345f9268396dd392eee18bceadfade79",
+      "proof.zip": "bc4750b9521a73354eeea90a66e3fd89e2f44a87",
+      "ZH.md": "5256ca84262d6a41a8e612d1eadd3c5f593a5511",
+      "EN.md": "3ffd9f130b7ec0a1dbb74c10159be7590d57a9ab",
+      "ZH.pdf": "44ae35a46ad3782cae213572ddf03727328d5728",
+      "EN.pdf": "119946d59906ff6a56067a25cbb08579a17a7b34",
+      "SHA256SUMS": "cd0c18d508402d7b87a0c35bd32dc9a24485920a"
+    },
+    "brief": [
+      "若不对称方向的较小割侧仅有58点，奇表数至少1712。这里同时计入重伙伴、无见证点和跨层边。",
+      "If the smaller side of an asymmetric cut has just 58 points, at least 1712 tables are odd. The accounting combines heavy partners, unmarked points and crossing edges.",
+      "Lean 从分类预算和前两篇的限制排除不足88的余量。",
+      "Lean excludes excess below 88 using the class budgets and the preceding two bounds."
+    ]
+  },
+  {
+    "n": "840",
+    "title": [
+      "不对称分支的分段界与零副本检验",
+      "Piecewise asymmetric bounds and a zero-copy test"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "38b7dbd4ae607bb8b26bdd5f8c10d8338ace0dd299ee3675051e223fd60a4763",
+    "blobs": {
+      "P840.lean": "74c40273bf63768d265f65985e2f775cb7b49368",
+      "build.log": "d2d338aad92cf1d51cdd0693253d0007481ef907",
+      "check.log": "b4a578a8fe07efde0a649ce79f1cb07192386ec5",
+      "visual.log": "5f1bb43554ffe65cfb0e675447640933e01e24cc",
+      "proof.zip": "733cb4f062c88a6aa9fa97c7f50249d7daa66158",
+      "ZH.md": "96d8bdb92b9a04c7d7201a92cfcd167ede096513",
+      "EN.md": "da80811faf4fcfe6fef433b188a5020f8d4c808e",
+      "ZH.pdf": "bf543c9234521522803295bb34e3f50a91947269",
+      "EN.pdf": "3fd79509993a6df2e896aa99e2f8838f92547044",
+      "SHA256SUMS": "64bd6ae4b9cda74fa1ffd0dac3d93fc8f1e76d98"
+    },
+    "brief": [
+      "方向不对称时奇表至少1668张。若副本为零，则奇权三元组至少556个。两个阈值可按较小割侧大小进一步区分。",
+      "With asymmetric directions at least 1668 tables are odd. If the copy count is zero at least 556 triples have odd weight. Both thresholds refine by smaller cut size.",
+      "Lean 合并割长、奇表与奇修正下界并以权重奇偶性取整。",
+      "Lean merges cut sizes and bounds on odd tables and corrections, then rounds by weight parity."
+    ]
+  },
+  {
+    "n": "841",
+    "title": [
+      "三名伙伴的路径中心与额外位置",
+      "Path centers and extra positions for three partners"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "b33c5df1a0c8329db7c668bae74d262a138e2d2b4b9de663845fc2c6ddb4689f",
+    "blobs": {
+      "P841.lean": "30a0d1f2383b05e65e661e87a22729c0768cedac",
+      "build.log": "8375086aa305df414ae1c1823458bbafedb59b49",
+      "check.log": "f6efa49b0efaa370f01c28cb09cc52cb518b1c4f",
+      "visual.log": "b44e6e3a1a2314009bca840537bcb9e302d8f39a",
+      "proof.zip": "081af1846449de0bbd30b84242d03b707624faec",
+      "ZH.md": "75995d2ab719f6852a4e1366b2a25d11fe6a6a99",
+      "EN.md": "299ad3581e314ef36b5de14c992d6f54deca59e8",
+      "ZH.pdf": "6633294a4952dc6ef66e148a22119ba52878ec30",
+      "EN.pdf": "f911f835901cfe91304748d45a13f2b12346835e",
+      "SHA256SUMS": "24cd68ce75e41c9d222965fe4013c485fbc55287"
+    },
+    "brief": [
+      "零方向下，若活动列重仅二或至少56，二重列恰用三名伙伴，则轻列数至多为活动点超出165的两倍再加二。",
+      "With zero directions and active weights two or at least 56, if light columns use exactly three partners, the light count is at most twice the excess support over 165 plus two.",
+      "Lean 合并邻域内外计数和额外位置条件。程序枚举三点上的所有森林。",
+      "Lean combines neighborhood counts and extra positions. The program enumerates all forests on three vertices."
+    ]
+  },
+  {
+    "n": "842",
+    "title": [
+      "从165至259个活动点的统一收费",
+      "Unified charges for supports from 165 through 259"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "0e9b4dd35345ecf3f23b403878286d6e7b1a98dd7bb8278d4077df5a82f3aa06",
+    "blobs": {
+      "P842.lean": "8ca6321252ef86eff5ad590e28d1c2e57897d8be",
+      "build.log": "9ed1c51b6611bde13e86283a6c73c5ddb875d249",
+      "check.log": "a8487fbdd968f0dca2f609dd98338f2425c4a1c1",
+      "visual.log": "dfe3598f50cc4e7887ca62dcacbdc7e8853cdd3b",
+      "proof.zip": "a84f318dd94ee684cf5021acf8faf801af67b080",
+      "ZH.md": "74b0c8219bf025e46f73fd1bbc36b7b66344f168",
+      "EN.md": "f78d953784c6f055520283825260047887de737d",
+      "ZH.pdf": "1a1a2d4be60cf2f377153ca8d58587f7d8ca880f",
+      "EN.pdf": "d3f12051b13160b4b9fa6e01ce8032ac15446e32",
+      "SHA256SUMS": "cddab5d21f1a015a6bc6573640e92f8923d4a8de"
+    },
+    "brief": [
+      "在方向为零时，支撑在165至259之间便有 P 加 m 至少142。分界220处列重禁区发生变化。",
+      "With zero directions, supports from 165 to 259 force P plus m at least 142. The weight gap changes just after 220.",
+      "Lean 由各森林及共享伙伴情形给出统一的整数下限。",
+      "Lean derives one integer floor for the forest and shared-partner cases."
+    ]
+  },
+  {
+    "n": "843",
+    "title": [
+      "不能由伙伴集覆盖的重列",
+      "Heavy columns missed by the partner set"
+    ],
+    "pages": [
+      1,
+      4,
+      2,
+      5
+    ],
+    "checks": 2,
+    "sha": "f5095af82fd4133e524255bed3fef00bb68722c4eee4b36c79299c3dbb55cf07",
+    "blobs": {
+      "P843.lean": "43b443d9a362da5a99dc17bafe1110397794bcfd",
+      "build.log": "a9952a5040f0b6f1e6fcf72aacd12ab2e2b72759",
+      "check.log": "ebae39fe02c577de49d348e1e508505c1185940c",
+      "visual.log": "a88304429aa0d50657676b1e15086181e7785d32",
+      "proof.zip": "27b85ba6d1038b39210dfc1d7b80f6e513ccb371",
+      "ZH.md": "2361e10aee7ed2a125a16013b7b198c610ab9886",
+      "EN.md": "b5cfcb9cc793dcfafd2dcd8b26fcde618495c5bb",
+      "ZH.pdf": "3fc619a522b0625dbb51f2380a43f79487c744b9",
+      "EN.pdf": "bf11be1f984e94a07ffc2d8cb52f09bb90c87d63",
+      "SHA256SUMS": "233f2e14417bdc8e5f204829c49a130af903cd39"
+    },
+    "brief": [
+      "在260至318点的非空零方向支撑内，至少55点为重列。该论证不要求伙伴集诱导森林。",
+      "A nonempty zero-direction support from 260 through 318 contains at least 55 heavy points. No forest hypothesis is needed on the partners.",
+      "Lean 验证重量禁区、伙伴集规模与覆盖外重列的费用。",
+      "Lean verifies the weight gap, partner size and cost of a heavy column beyond the cover."
+    ]
+  },
+  {
+    "n": "844",
+    "title": [
+      "五圈伙伴集强制全部轻列二重",
+      "A cyclic partner set forces all light columns to have weight two"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "59d1ea656134c3407ea2c2287f0a749a89d46ebb05c3d6d788b9f426657499a6",
+    "blobs": {
+      "P844.lean": "724f8c70114526cbb089a376a03cdf5677e2351c",
+      "build.log": "ea6e6ad5bffe72de3ad3ad4a454591ed1995dfec",
+      "check.log": "e5253ab38c17d6b9ab187a2fc669e29a091658a3",
+      "visual.log": "24dafd440978cdca1a138542bef6c7b486d80298",
+      "proof.zip": "fe93da44df9a8671def9943aa79ce3e9128d1c31",
+      "ZH.md": "873c839fbd5bfb1cf1a68f2a690b778e5b74c4fa",
+      "EN.md": "934819eddc238cc96533bd6ab931efe825eeaaeb",
+      "ZH.pdf": "ac489c55aee13eb8aa6aa8ba090335be08efe5bc",
+      "EN.pdf": "0b67c9670b7dc4d45636f4e9bb5cbd54bcb05b13",
+      "SHA256SUMS": "7e407256d88600d3c14bedae642ab1942ba75fe3"
+    },
+    "brief": [
+      "在260至286点区间，若伙伴集含圈，支撑至少275。此处连圈上的轻点也必须二重。",
+      "For support sizes from 260 to 286 a cyclic partner set forces at least 275 active points. Even a light point on the cycle must have weight two.",
+      "Lean 核验点位与配对容量，程序逐个比较五圈内外的可能中心。",
+      "Lean checks position and pairing capacities. The program tests the possible centers on and off a pentagon."
+    ]
+  },
+  {
+    "n": "845",
+    "title": [
+      "五圈外重列的回流费用",
+      "Heavy incidences returning to a pentagon"
+    ],
+    "pages": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "83702a2ff0a0204e83f4f1f0d1bf186815069793294cfaa17ddd9b90a9902fb1",
+    "blobs": {
+      "P845.lean": "a04593924c90dfeddcfe560d4c4fbdbcd22915fa",
+      "build.log": "e3f0486462c5fe3f85533be1cba35243ae0c8da0",
+      "check.log": "acd803be0ab3c9bfbc2d32fde9a903a1a9989a5e",
+      "visual.log": "4cd2d69c59462b0f0682269df496489620293f22",
+      "proof.zip": "1b64772973a1615b3015c5fe8c69eee963187aee",
+      "ZH.md": "c175a606ae5ddb65fb4482a4252f505fa448bbbc",
+      "EN.md": "69f82f308915b63e71720647e0607186953a8696",
+      "ZH.pdf": "1a4414e6c00612291d294555a66ef31032fcfce4",
+      "EN.pdf": "9a21aeb329894984a0cefb829bc2c56ad5d23c61",
+      "SHA256SUMS": "1235237390222d1e693747dbb1dfa039d5a89a07"
+    },
+    "brief": [
+      "五圈例外仍迫使 P 加 m 至少143。决定性的额外费用来自圈外重列无法在彼此之间容纳的伙伴。",
+      "The pentagon case still forces P plus m at least 143. The extra charge comes from exterior heavy columns unable to fit all partners among themselves.",
+      "Lean 合并外部预留、圈上费用和重列内部度上限。",
+      "Lean combines exterior reservations, cycle costs and internal heavy capacity."
+    ]
+  },
+  {
+    "n": "846",
+    "title": [
+      "大支撑的两次矩估计与截断",
+      "Two moment estimates and truncation for large supports"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "63fd51b1aa1f18c5f64b69a4489c6624dd2baa7f5ac14ddae5cba7b696692479",
+    "blobs": {
+      "P846.lean": "9eb924cc5fbc66d5df551dd47db0fe5c6a3821ff",
+      "build.log": "d884615d6620ae5066625fbfa7b38fbea3f9cc7c",
+      "check.log": "b847b72f745f6c55e83c711a59d485aa0a0e82a5",
+      "visual.log": "edf912c4f133a23e580b8a996cd3f729ddd364d3",
+      "proof.zip": "8f5830f9375f2a2e3fde10470cc9357f7b755012",
+      "ZH.md": "848984a6ec47e664591ddca6e58c457cdf2fabc1",
+      "EN.md": "fca3f11bea5ac9203c063ce00df3e2c9e83f0c67",
+      "ZH.pdf": "298f0d2d328958c4330d9c89583e33ce79b4de90",
+      "EN.pdf": "8cb6dcc8d1e2022071fd19547e4b34702652b454",
+      "SHA256SUMS": "7b122098e435398d365326127ba044394031d0c7"
+    },
+    "brief": [
+      "零方向且 P 加 m 至多141时，活动支撑至多360点。若达到319点，所有六重以下及六重轻点的伙伴并至多七点。",
+      "At zero directions and P plus m at most 141 there are at most 360 active points. From size 319 onward the partners of all light points of weight at most six occupy at most seven positions.",
+      "Lean 验证反馈上界与小支撑的伙伴容量。",
+      "Lean verifies the iterative bounds and the partner capacity at smaller sizes."
+    ]
+  },
+  {
+    "n": "847",
+    "title": [
+      "六个远点对唯一根的恢复",
+      "Recovering a unique root from six remote vertices"
+    ],
+    "pages": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "817ad30276d4c18696158492c387822af4dd9296d0b02f191efa309f63a5e89f",
+    "blobs": {
+      "P847.lean": "707d709098ad8a1368382d5caacde0e7685642bc",
+      "build.log": "aec6b5f019741e9f22a387ff93c6d9c9afc3cafa",
+      "check.log": "249c81ce0d75579c731f8454a074044e2806f507",
+      "visual.log": "f3156e94ae13d8ce522e8825bc383155de8446aa",
+      "proof.zip": "98596d3f3ae437372b02e9de69d93d34006d0bbf",
+      "ZH.md": "ead20fb749a0db248513f9df8fd3b46d0f2bd53d",
+      "EN.md": "22bdd12b8a28487edfba1cda36217bc8aa645a3f",
+      "ZH.pdf": "210c5a17b3592c192e21e98febfcac038c22059d",
+      "EN.pdf": "63ead9907594250c7b714ac84d989aa1df789861",
+      "SHA256SUMS": "22cde91a23b54b4f9dcc28eaa1a6e1623bea221c"
+    },
+    "brief": [
+      "若轻点的六个伙伴全部来自同一个彼得森副本，且恰为其全部远点，那么这六点决定根。七名候选伙伴最多容纳七个这样的根。",
+      "If the six partners of a light point are exactly the six remote vertices in one Petersen copy, they determine the root. Seven candidate partners allow at most seven such roots.",
+      "Lean 穷举六圈上的对面配对并验证补点编码容量。程序在彼得森图的十个根逐个重建。",
+      "Lean checks opposite pairing on the hexagon and the capacity of missing-point codes. The program reconstructs all ten roots in the Petersen graph."
+    ]
+  },
+  {
+    "n": "848",
+    "title": [
+      "大支撑上的六重列补价",
+      "Paying the shortfall on weight-six columns"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "19158549591246a4bf537cf8a8d39f4829e7ebb71c865d5d5e2b1997a8966c84",
+    "blobs": {
+      "P848.lean": "1e91dd4914eee1fb2944d1bb8a56dc56951a2c0a",
+      "build.log": "c351f7e34eecd99d7b0ddfb9123cb9f12529951d",
+      "check.log": "d5a4bc53074eaa442f9994b8613377687f137876",
+      "visual.log": "ebe4dc32861729c7fa72ce8b33cdff48adcc979a",
+      "proof.zip": "23bd0c5181e25226bc34527ccbe9b9bb36780d9f",
+      "ZH.md": "f8585abc853860eb76a45b6f10c84716904c53b3",
+      "EN.md": "a18dae8060790d85a8ddc307efaac26a60f1e806",
+      "ZH.pdf": "d3e233b53ce30706070a4914ce235e152f9f6b45",
+      "EN.pdf": "8f19c69cfd69e7431b27da50afbcc27449a49312",
+      "SHA256SUMS": "d5b2999e52efd945235c25c59e864ed8b7f573ff"
+    },
+    "brief": [
+      "活动点至少319且方向为零时，P 加 m 至少142。六重列中三次关联的不足可由伙伴端支付，单次关联用六圈恢复限制。",
+      "For at least 319 active points with zero directions, P plus m reaches 142. Partner incidences cover a shortfall at three copies. Hexagon reconstruction limits one-copy exceptions.",
+      "Lean 核验低关联分类及伙伴端费用的合并。",
+      "Lean verifies the low-incidence classification and combination with partner costs."
+    ]
+  },
+  {
+    "n": "849",
+    "title": [
+      "零方向下的142界与小修正区间",
+      "The 142 bound at zero directions and small corrections"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "ffce096892d7630ee368fae16622b1ad20813bd2794e1eb8fdce7553559934d3",
+    "blobs": {
+      "P849.lean": "916a58a74817195ee3c3fc27f62baa852959e324",
+      "build.log": "c48dc682c49f4f93d3f357466c37d383efe631d8",
+      "check.log": "92b98198ca57aa6ac22811e66ff6614195279efe",
+      "visual.log": "c8253260d086338ecebac18e9caa2e1602d51d62",
+      "proof.zip": "24704a5b5a0f7df86bfba32e07481e0d09295018",
+      "ZH.md": "31e22cfa83993c5af26107909b43b74f333913d5",
+      "EN.md": "56032d501b7aa1c9e194769c7ea93067c665a565",
+      "ZH.pdf": "151efcb83216b2e9901a5e0fd7766de9093fea90",
+      "EN.pdf": "41c115c7c8560d9bd44296a94ee05c7883f84dec",
+      "SHA256SUMS": "a4305b435be7d0f9948f8fb055a0eb0aab799ee8"
+    },
+    "brief": [
+      "若 H 非空且 D 为零，P 加 m 至少142。若非零修正表数至多五，无需对方向或奇表数附加条件便有 P 至少138。",
+      "If H is nonempty and D vanishes, P plus m reaches 142. With at most five nonzero corrections at least 138 copies are necessary regardless of the direction and odd support cases.",
+      "Lean 汇合五段支撑上限，随后在奇修正至多四和全偶两个分支分别取整。",
+      "Lean joins five support intervals and rounds separately for at most four odd corrections and for even tables."
+    ]
+  },
+  {
+    "n": "850",
+    "title": [
+      "彼得森计数的1296界与奇权三元组临界分解",
+      "The 1296 bound for Petersen counts and the critical odd-triple decomposition"
+    ],
+    "pages": [
+      3,
+      6,
+      3,
+      6
+    ],
+    "checks": 2,
+    "sha": "67133ff702b50ddd5e0cb424e999c1b6fae7b3422f128627079028c7b341335d",
+    "blobs": {
+      "P850.lean": "957d8409811a119699873ae5edbac3bf64a122e6",
+      "build.log": "50f7c4e88dce2e0fd99426a41f2b73b6731abe24",
+      "check.log": "a567cf812ee361e10a61e0184a2c5852a1d53a14",
+      "visual.log": "7d5a7676b705d4146b9c2ab5110d21c250bb7ed7",
+      "proof.zip": "fcdb4b6591c31936e009a10e46495ee21ab65bf2",
+      "ZH.md": "6822ec783890146ba317144b8caa5f31cc547fcd",
+      "EN.md": "f4d3dd18e0ccb41e23024e3cbb9c67720f89dcd2",
+      "ZH.pdf": "b1fc9016e4e035ff0148127fc104cc8a459685f9",
+      "EN.pdf": "da042dee5c115300c05411cf6309725d4a972ebf",
+      "SHA256SUMS": "03e5a945ca769e8056caa2a519cd79beae582a67"
+    },
+    "brief": [
+      "对假设的57度摩尔图，三十倍诱导彼得森副本数加非零修正表数至少1296。无修正时副本至少142个。零副本时，若有奇表，奇权三元组至少432个，取等强制奇表图有指定的三角形分解。",
+      "In a hypothetical Moore graph of degree 57, thirty times the induced Petersen count plus the number of nonzero corrections reaches 1296. With no corrections at least 142 copies occur. At zero copies and positive odd support, at least 432 triples have odd weight. Equality forces a prescribed triangle decomposition.",
+      "Lean 从两分支不等式证明三元组结论和取等数值。合订版的 Series.lean 另对任意有限表列证明计数转移，并列明图论输入。",
+      "Lean proves the triple bounds and equality values from the two branch inequalities. Series.lean in the collection also proves the transfer for finite table lists and specifies graph inputs."
+    ]
+  }
+]

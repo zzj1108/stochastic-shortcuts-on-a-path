@@ -1,0 +1,2 @@
+'S850.alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S850.pairFree' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,2 @@
+'S809.lengths' depends on axioms: [propext, Quot.sound]
+'S809.equal' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'S830.test' does not depend on any axioms
+'S830.bound' depends on axioms: [propext, Classical.choice, Quot.sound]

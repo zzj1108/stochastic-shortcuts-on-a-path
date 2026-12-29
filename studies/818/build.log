@@ -1,0 +1,2 @@
+'S818.grid' does not depend on any axioms
+'S818.heavy' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,2 @@
+'S801.splitCounts' depends on axioms: [propext, Quot.sound]
+'S801.cut' depends on axioms: [propext, Classical.choice, Quot.sound]

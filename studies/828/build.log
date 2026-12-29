@@ -1,0 +1,2 @@
+'S828.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S828.caps' does not depend on any axioms

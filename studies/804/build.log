@@ -1,0 +1,4 @@
+'S804.restore' depends on axioms: [propext, Quot.sound]
+'S804.apex' depends on axioms: [propext, Quot.sound]
+'S804.count' does not depend on any axioms
+'S804.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'S807.uniqueUse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S807.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S807.exclude' does not depend on any axioms

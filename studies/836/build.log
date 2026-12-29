@@ -1,0 +1,1 @@
+'S836.dense' depends on axioms: [propext, Quot.sound]
