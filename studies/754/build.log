@@ -1,0 +1,2 @@
+'S754.interval' does not depend on any axioms
+'S754.price' depends on axioms: [propext, Quot.sound]
