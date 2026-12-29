@@ -1,0 +1,1 @@
+'S824.invert' depends on axioms: [propext, Quot.sound]
