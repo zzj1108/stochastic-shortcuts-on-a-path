@@ -1,0 +1,2 @@
+'S767.mixed' depends on axioms: [propext, Quot.sound]
+'S767.combine' depends on axioms: [propext, Quot.sound]
