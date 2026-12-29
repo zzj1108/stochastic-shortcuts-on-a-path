@@ -1,0 +1,2 @@
+'S705.chooseDistinct' depends on axioms: [propext, Quot.sound]
+'S705.omission' depends on axioms: [propext, Quot.sound]
