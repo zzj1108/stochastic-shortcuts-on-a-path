@@ -1,0 +1,2 @@
+'S760.grid' does not depend on any axioms
+'S760.oddCharge' depends on axioms: [propext, Quot.sound]
