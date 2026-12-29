@@ -1,0 +1,2 @@
+'S772.internalMoment' depends on axioms: [propext, Quot.sound]
+'S772.scan' does not depend on any axioms
