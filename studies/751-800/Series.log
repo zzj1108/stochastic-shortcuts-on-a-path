@@ -1,0 +1,8 @@
+'Bridge.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.emptyLedger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S770.floor' depends on axioms: [propext, Quot.sound]
+'S788.rankFloor' depends on axioms: [propext, Quot.sound]
+'S791.scan' does not depend on any axioms
+'Bridge.four' depends on axioms: [propext, Quot.sound]
+'Bridge.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.finalBound' depends on axioms: [propext, Classical.choice, Quot.sound]
