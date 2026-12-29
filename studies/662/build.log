@@ -1,0 +1,7 @@
+'S662.rangeCheck' does not depend on any axioms
+'S662.highMin' does not depend on any axioms
+'S662.bigBudget' does not depend on any axioms
+'S662.lowCover' depends on axioms: [propext, Quot.sound]
+'S662.sizeCover' depends on axioms: [propext, Quot.sound]
+'S662.angles' depends on axioms: [propext, Quot.sound]
+'S662.packing' does not depend on any axioms
