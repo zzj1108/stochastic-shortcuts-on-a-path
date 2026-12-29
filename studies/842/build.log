@@ -1,0 +1,1 @@
+'S842.medium' depends on axioms: [propext, Classical.choice, Quot.sound]
