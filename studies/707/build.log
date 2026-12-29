@@ -1,0 +1,3 @@
+'S707.point' depends on axioms: [propext, Quot.sound]
+'S707.budget' depends on axioms: [propext, Quot.sound]
+'S707.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
