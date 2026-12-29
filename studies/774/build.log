@@ -1,0 +1,2 @@
+'S774.parity' depends on axioms: [propext, Quot.sound]
+'S774.layers' depends on axioms: [propext, Quot.sound]
