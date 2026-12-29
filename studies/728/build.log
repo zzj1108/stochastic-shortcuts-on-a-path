@@ -1,0 +1,2 @@
+'S728.scan' does not depend on any axioms
+'S728.middle' depends on axioms: [propext, Quot.sound]
