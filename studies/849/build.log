@@ -1,0 +1,2 @@
+'S849.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S849.few' depends on axioms: [propext, Classical.choice, Quot.sound]
