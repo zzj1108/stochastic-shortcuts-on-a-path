@@ -1,0 +1,30 @@
+01  Feedback. Columns are input, minimum, k, a, z.
+0 14 12 12 0
+14 16 14 14 0
+16 18 16 14 0
+02  High class. Columns are input T, slope, minimum, k, a, z.
+2700 0 160 16 16 0
+2700 40 700 22 12 0
+2700 29 568 22 12 0
+666 20 640 16 16 1
+666 10 480 16 16 1
+540 10 600 30 30 0
+540 5 450 30 30 0
+03  Integer maximization over h and l using the spectral bound.
+2700 maximum and witness (636, 20, 391, 245) max w 71
+666 maximum and witness (532, 6, 287, 245) max w 55
+540 maximum and witness (511, 3, 266, 245) max w 51
+04  Small endpoints. Entries use actual z, not its inverse bound.
+H endpoints 142 min k 32
+D endpoints 40 min k 32 min z 31
+bounds 39 85
+05  Kernel supports, private row pricing, and gaps.
+private cost and optimizing k,e,v (653, 653, 0, 20)
+06  Graph sanity tests. These do not build a degree-57 instance.
+valency 3 cycle basis size 6
+valency 7 cycle basis size 126
+07  Exterior tests on all matchings and alternating blocks up to size five.
+size 3 cases 8
+size 4 cases 320
+size 5 cases 16384
+PASS 32 theorems with axiom reports
