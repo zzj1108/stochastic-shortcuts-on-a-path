@@ -1,0 +1,5 @@
+'S663.linear' does not depend on any axioms
+'S663.bitEq' depends on axioms: [Quot.sound]
+'S663.recover' depends on axioms: [Quot.sound]
+'S663.expansion' does not depend on any axioms
+'S663.positions' depends on axioms: [propext, Quot.sound]
