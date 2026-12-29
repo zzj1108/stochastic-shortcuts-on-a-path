@@ -1,0 +1,2 @@
+'S799.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S799.even' depends on axioms: [propext, Classical.choice, Quot.sound]
