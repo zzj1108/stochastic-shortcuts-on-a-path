@@ -1,0 +1,4 @@
+'S674.rankCeiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S674.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S674.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S674.tight' depends on axioms: [propext, Classical.choice, Quot.sound]

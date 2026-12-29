@@ -1,0 +1,662 @@
+[
+  {
+    "n": "661",
+    "title": [
+      "二元双边消去与异常边的端点乘积界",
+      "Binary two-sided cancellation and an endpoint product bound"
+    ],
+    "pages": [
+      3,
+      8,
+      3,
+      8
+    ],
+    "checks": 6,
+    "sha": "540616f44f5bbb94232b89c234bf3059b84ca77abd6296421afea4d97305280b",
+    "blobs": {
+      "P661.lean": "458eec15931980d39eb90bc65040642dc671bc1d",
+      "build.log": "5bcaff4330f0e571882671c5b55fd88ac2d4bc5d",
+      "check.log": "cd7c16c0200268a5922a186d67a723a74f54247d",
+      "visual.log": "3fbc14e9438619fb9f660d5ba09370531fcaf5c5",
+      "proof.zip": "a2ba470ce0320d0fcb3a49f816daede4b87b3668",
+      "ZH.md": "ed41d4fa3d26effacefea28066a54bd91bcd0da5",
+      "EN.md": "3a140245d69fdfc8fbbc9c2e7f82f5922d65336b",
+      "ZH.pdf": "7b6f3b7762eb9ca465de0d810516a772daf8f340",
+      "EN.pdf": "fda2978ca8c96bd9c5ec0b5b64cc8c906fe7af44",
+      "SHA256SUMS": "b313f77fe5ddccd37be334fa423ebb7e123ad4c6"
+    },
+    "brief": [
+      "若奇表图非空，其每条边都受双向端点乘积界约束。",
+      "Every edge of the odd-table graph satisfies a two-sided endpoint product bound.",
+      "Lean 检查核距离计费、列表求和与乘积推论，矩阵解释见正文。",
+      "Lean checks distance charges, list sums and the product deduction. The matrix interpretation is proved in the text."
+    ]
+  },
+  {
+    "n": "662",
+    "title": [
+      "奇表图与方向图的共用顶点覆盖",
+      "A common vertex cover for odd tables and their directions"
+    ],
+    "pages": [
+      3,
+      8,
+      3,
+      8
+    ],
+    "checks": 7,
+    "sha": "60a3db487467378baf2498cbd1bb71527d2bbe4fc2059b9ebb2904e134dd71d4",
+    "blobs": {
+      "P662.lean": "85899333ea56b928b97fbf436421584ef2cd068f",
+      "build.log": "031a49967c5b60670f9e7987a4f2adc396c17ed8",
+      "check.log": "9eb4d5cd91368c0ed56c7041206326286cc37b03",
+      "visual.log": "8369a5cc03a769374bf02aa70854059879dfcfac",
+      "proof.zip": "65000373dfa2c78f74da92309ddb03ed3592f6e4",
+      "ZH.md": "12dd6f16f971f7e7458bba27c2d9e789171c33d7",
+      "EN.md": "829d361d7e0f96760863a298b13dd054d48520ae",
+      "ZH.pdf": "60738a270e2300bf539a4887e415b26b33a048fc",
+      "EN.pdf": "b01ec1d267e0ed531a642e392b4b608a1b5f3c35",
+      "SHA256SUMS": "bd3d2ad2b60f5fa9f9ee2ad3a1e2cbcfb83f3fd4"
+    },
+    "brief": [
+      "若奇表数在一至462之间，度至少30的至多28个点同时覆盖奇表图与方向图。",
+      "For one to 462 odd tables, at most 28 vertices of degree at least 30 cover both graphs.",
+      "Lean 检查容量和有限区间。删行与方向计数在正文证明。",
+      "Lean checks capacities and finite ranges. The row restriction and direction count are proved in the text."
+    ]
+  },
+  {
+    "n": "663",
+    "title": [
+      "从独占邻点恢复覆盖上的有向矩阵",
+      "Recovering a directed matrix on a cover from private neighbors"
+    ],
+    "pages": [
+      2,
+      8,
+      3,
+      9
+    ],
+    "checks": 5,
+    "sha": "3df2193b8b5fccf3a34f89e144c542368a8b510c64091352235b951ab5b66666",
+    "blobs": {
+      "P663.lean": "c039e490f0f09c71bcd9b8379986cc9ecebfe33c",
+      "build.log": "21abb25b192d3e05d2d175bb4292f7fa7b72d190",
+      "check.log": "7d1bfb9a27355c633d93fb7ea000577c8d15dc55",
+      "visual.log": "c850176a7590f67d0e0317e50e9faef4aad6b97b",
+      "proof.zip": "8e9b4bf0d4459c2af241814176e47281c45bb202",
+      "ZH.md": "044c0b9c757f13fedf9e64a2d2da52b21dabf9a6",
+      "EN.md": "0008cb16e5ef1e00e86104d8545e8ed9cfdddd82",
+      "ZH.pdf": "2f7c185de9b0cc6682524240fb30010de5cb6e57",
+      "EN.pdf": "3726c871c566f0e109aebc1ddfb1b97362931a8c",
+      "SHA256SUMS": "2f241bc9723d0fa159b9bd92171a5e7c3b76be1d"
+    },
+    "brief": [
+      "共同覆盖不超过57点时，外部方程等价于 X=BS 和 S 加转置等于内部方向块，S 唯一。",
+      "A common cover through size 57 yields a unique directed recovery X=BS with prescribed symmetrization.",
+      "Lean 证明列表求和及独占行恢复，正文提供图的分块。",
+      "Lean proves list summation and private-row recovery. The graph decomposition is in the text."
+    ]
+  },
+  {
+    "n": "664",
+    "title": [
+      "从重复读数到原图边支撑",
+      "From repeated readings to support on host edges"
+    ],
+    "pages": [
+      2,
+      6,
+      3,
+      7
+    ],
+    "checks": 3,
+    "sha": "b43a97cf17a4da5be7fe2e9741d85a451ea81da6fefb03456cc8dc276b3742f9",
+    "blobs": {
+      "P664.lean": "5a3c6638f61546521f6c4b8cdbabf410e00adec4",
+      "build.log": "335c38da6052cf15196c95e6e1f80297db7fee08",
+      "check.log": "3fff1050acda264217fa20323fde7c0ef53df1c0",
+      "visual.log": "1f578d2ae631b6670a493178f9eeb2b8efb0123d",
+      "proof.zip": "19e1a838596ded2e33531362040d64d9dbc472fd",
+      "ZH.md": "0b898a0edd3b97342130a062cc0c48557cea81d8",
+      "EN.md": "ccb1c356722e3275393053d57e3ebb777839e4ab",
+      "ZH.pdf": "e71e1ebcd63efc58f9a79c745c7696357ac5d49b",
+      "EN.pdf": "60a68c93bacb98a5297f499ee695ad8ada8030b7",
+      "SHA256SUMS": "bdb6dd3e558e863a0ad2bf6ac5dc67522b9cd8fa"
+    },
+    "brief": [
+      "共同覆盖至多29点时，恢复矩阵仅用原图边，行列均偶且方向跨块为零。",
+      "For covers through size 29 the recovered matrix lies on host edges, has even margins and kills the direction cross block.",
+      "Lean 证明伙伴单射容量与逐位回代。",
+      "Lean proves the companion injection bound and entrywise substitution."
+    ]
+  },
+  {
+    "n": "665",
+    "title": [
+      "小共同覆盖的刚性与464张奇表门槛",
+      "Rigidity of small common covers and the 464 odd-table threshold"
+    ],
+    "pages": [
+      2,
+      7,
+      3,
+      8
+    ],
+    "checks": 4,
+    "sha": "236861530f4a15bfff69e68c94e98626d407b8b9cc039ffeb59a9efde5ed1239",
+    "blobs": {
+      "P665.lean": "3b5e0180ebcd87050fe8dfd992f8c9633ac24f62",
+      "build.log": "a2225389eba02c540ee177faa889925729debe8f",
+      "check.log": "dd2afb72299ec7e3e18e0e6ae7ae409b669b28d1",
+      "visual.log": "449aca226b533d727243af8b22eb38d87bd9ce64",
+      "proof.zip": "40166826d3c660f1a94ca8c7f40f584b91a743fe",
+      "ZH.md": "4d3e8a1c29ed77894313c00127cf54216c312e7f",
+      "EN.md": "3463588dc882e03979c150e168936cacb2f3f343",
+      "ZH.pdf": "d6e87deed1eb647e13f9dcd89cb4da44a31bc2d7",
+      "EN.pdf": "1615c25941b861cebe26116ca18a60a7e5df74cb",
+      "SHA256SUMS": "75cd8be091fd3808f3cc5f189c326ff99922121f"
+    },
+    "brief": [
+      "奇表数为零或至少464，共同覆盖不超过29且方向对称时必为零。",
+      "The odd count vanishes or is at least 464. A common cover through 29 with symmetric directions forces zero.",
+      "Lean 检查独占检测、边读回及偶数进位。",
+      "Lean checks private detection, edge recovery and even rounding."
+    ]
+  },
+  {
+    "n": "666",
+    "title": [
+      "任意实偏差的角图守恒与端点预算",
+      "Angle conservation and endpoint budgets for real deviations"
+    ],
+    "pages": [
+      2,
+      5,
+      3,
+      6
+    ],
+    "checks": 5,
+    "sha": "0ac5538cc6ca588cdd79aef00287ba06baae0a0a52ade85f88c113b189d16fd0",
+    "blobs": {
+      "P666.lean": "5039b6693f99a308ba735e7ba3ec2890d042e13f",
+      "build.log": "63122e04005a4a3f804b8ead2ed5896be9286d3a",
+      "check.log": "7bc14dda6e9868f393a83fd3580c444618ddb12e",
+      "visual.log": "1232e67b7eb5f4bded2541035c089939b134920e",
+      "proof.zip": "e20a7a27b1f0ff0cf6daa69f9b3649434746a79d",
+      "ZH.md": "e2f63b2988c9ea7eb63b21274cf7882e7b519b81",
+      "EN.md": "0373e23c3bfc774368e5b0e2b69bfc1660fcc634",
+      "ZH.pdf": "ed666ad6c2e5f970446c506be93a8463fd892d22",
+      "EN.pdf": "c3d258e1d0d30d6e7942b2c13fcc99cea4fefcb5",
+      "SHA256SUMS": "571437cd88d4facfb094e800cbab312611a52325"
+    },
+    "brief": [
+      "全偶时实偏差端点数加非零流的逐中心附加项不超过偏差对数。",
+      "With even tables the endpoint count plus local flow surcharges is at most the number of deviations.",
+      "Lean 核验局部余量及列表累加，守恒用正文的交换式。",
+      "Lean checks local slack and list accumulation. Conservation uses the textual commutation proof."
+    ]
+  },
+  {
+    "n": "667",
+    "title": [
+      "赋号邻接的四次余项与成组谱秩界",
+      "Quartic residuals of signed adjacency and spectral packet bounds"
+    ],
+    "pages": [
+      2,
+      6,
+      3,
+      7
+    ],
+    "checks": 5,
+    "sha": "72764b2e6c548c886cce72089c0e13ec823ffa7c84ad3614c701805dc1b420e2",
+    "blobs": {
+      "P667.lean": "c469ebe839b21fd385f85d9b734afd98612a74ae",
+      "build.log": "0d627ba05d862d2cebd22754b50ceab868590df6",
+      "check.log": "3b9117f8e812127e70793a13e67416338963b3e4",
+      "visual.log": "596a8d3aa668ad6c39f8494f36192a678d7a195a",
+      "proof.zip": "937600242f8e59f62c00c3a91cdb3d40fce40d45",
+      "ZH.md": "7968f798f928cc8f60c7e3d9cee9b8161edba038",
+      "EN.md": "5e93ee5c9b65ec08feca0b11c9f3e3f20632ee77",
+      "ZH.pdf": "9bd75a7dd87a3c6fb44db80e3a2eaef9ef7e52d7",
+      "EN.pdf": "59f06c0a16092c23159362bc1b01179a46f55321",
+      "SHA256SUMS": "bacd13cd3889209aee7aac5f073a2f68d367ee65"
+    },
+    "brief": [
+      "不可约对称分支与零比值反对称分支的余项秩至少1426。",
+      "The irreducible symmetric and zero-ratio skew branches have residual rank at least 1426.",
+      "Lean 核验迹、判别式、重数和进位。",
+      "Lean verifies traces, discriminant, multiplicities and rounding."
+    ]
+  },
+  {
+    "n": "668",
+    "title": [
+      "边比值允许的四次分解与实根分类",
+      "Quartic factorizations and real roots allowed by edge ratios"
+    ],
+    "pages": [
+      2,
+      7,
+      2,
+      7
+    ],
+    "checks": 6,
+    "sha": "94b06db522f5a7f824260c9e936ab785b634eca2be017c7dad0d6ec699b51b7c",
+    "blobs": {
+      "P668.lean": "b94849304ee634bcbda0a1008825cfe6a7cae6e1",
+      "build.log": "7f17a8fb777615bdbe07b173fbafa8cfbf7c35ef",
+      "check.log": "f50da2a66b46d9852b060d0b063d387e1bca84e5",
+      "visual.log": "209bdecf28f5ffbcf82ef122fff3d20c3e3d22a8",
+      "proof.zip": "06a339c909c8a220a109f94ff78d76824e80fd1a",
+      "ZH.md": "f54c1a8a1ae21cb2aa7764c4e3253eab2e8b2ee0",
+      "EN.md": "a50bdd6677c181195d5ce0e3c3cf4ac74eae0c2c",
+      "ZH.pdf": "d70d19c1a54ac3eabf507a966d79a6231e450972",
+      "EN.pdf": "ab64945184b1528bba1b6b8b84b9ecf3dd8e9556",
+      "SHA256SUMS": "555317044e2d7f8c9d0c4c9d09f2c441483cb401"
+    },
+    "brief": [
+      "对称赋号可约时，合并反号只余八种整根，四种允许实三次族。",
+      "Up to sign eight reducible cases survive, four with totally real cubic families.",
+      "Lean 检查二次配对及整根与判别式的有限筛选。",
+      "Lean checks quadratic pairings and the finite root and discriminant filters."
+    ]
+  },
+  {
+    "n": "669",
+    "title": [
+      "用整数平方证书控制混合谱的重数",
+      "Integral square certificates for mixed spectral multiplicities"
+    ],
+    "pages": [
+      2,
+      7,
+      2,
+      7
+    ],
+    "checks": 14,
+    "sha": "483b8faadd4a3525ec420930ee7e3aaaffbba757ad5540db25e1ff82c2a838b8",
+    "blobs": {
+      "P669.lean": "7a35582f6ae3eaf49ac0543245019da7e4b2e4f3",
+      "build.log": "bc32ed30ba7b67f8bfbd1526ed0ed3334556c87c",
+      "check.log": "ab16f3b13fded53c9f312d656b74c07f7e5a5e9f",
+      "visual.log": "e360390ea797a7ea6d026e44e3c563c8cf4ccd51",
+      "proof.zip": "0cd3a765f77f398d30e9b088384a0deb18ec882d",
+      "ZH.md": "9d989a7810fe82e3d2bc8119df2ff12f5cccb466",
+      "EN.md": "b64c0f77b44a333d27ceb44c990de63c21bdf340",
+      "ZH.pdf": "b974fb58cb38183ac7f3341d5e5d4a6fcb51ac8d",
+      "EN.pdf": "e29c34f4ec3d8221948260b6943fdc5aeb488775",
+      "SHA256SUMS": "736e1d42d54ed11fb186235c7946f63b74e661aa"
+    },
+    "brief": [
+      "整根四以外七种的秩至少1103，比值为四的倍数时至少1227。",
+      "Seven cases outside root four have rank at least 1103, rising to 1227 for ratios divisible by four.",
+      "Lean 对每一行重算成本并证明整数维数界。",
+      "Lean recomputes each cost and proves the integral dimension bounds."
+    ]
+  },
+  {
+    "n": "670",
+    "title": [
+      "模二特征多项式与整根四的维数障碍",
+      "Characteristic polynomials modulo two and the root-four obstruction"
+    ],
+    "pages": [
+      2,
+      7,
+      2,
+      7
+    ],
+    "checks": 6,
+    "sha": "7bced7cebe2c3727fe912eadf35da82e8213a5ae6e6c06c47c9e859249f43f48",
+    "blobs": {
+      "P670.lean": "ec39bd0c61c943986cbdab298cdc4df7ed29b2cf",
+      "build.log": "ed10fc1b3b4d43ff7b96c11fb04b07d85f93e89d",
+      "check.log": "bda98d3ef5856009aa3a2c7535b6bb97ab881e42",
+      "visual.log": "d16a5630d8d43ce5b9287a1312d4f8f83a9912d6",
+      "proof.zip": "f28f1db1d4b06fb07846775d3d6c8ac06885054f",
+      "ZH.md": "3a6e91501cbf12361c3f1b2fbcda3d5cb65b02f5",
+      "EN.md": "ae176eacb030844d48a7750cb034922dccce9e2a",
+      "ZH.pdf": "4152d64c3e58f3d17dc321b4df93a5c4c9c7c233",
+      "EN.pdf": "1409ccbb12694d8af33c2d3218fb253141f189e5",
+      "SHA256SUMS": "b1dafee7228445c53a380de33d23acefa325ccc5"
+    },
+    "brief": [
+      "实对称余项在实际边比值下秩至少904，四整除时至少1227。",
+      "At any actual edge ratio the symmetric residual has rank at least 904, or 1227 for multiples of four.",
+      "Lean 检查重数算术、迹消元及数值边界可行点。",
+      "Lean checks multiplicity arithmetic, trace elimination and a feasible budget point."
+    ]
+  },
+  {
+    "n": "671",
+    "title": [
+      "删除1065个顶点后仍有大连通核",
+      "A large connected core after 1065 vertex deletions"
+    ],
+    "pages": [
+      2,
+      6,
+      2,
+      6
+    ],
+    "checks": 4,
+    "sha": "b8e232457de38dc18d7639131b0d08e101ed35ca3b2ffb6b8ac752c99f85fa6a",
+    "blobs": {
+      "P671.lean": "b1612d5032508d52ddca749b33723bde3eed71e7",
+      "build.log": "c28d3458bd9c9eb7b4bdf78e48b72a19847a89cb",
+      "check.log": "c704094b3a49bce42685483c19477487ef311467",
+      "visual.log": "6ffdf43ed125157054368417eabf5fced349ea68",
+      "proof.zip": "434a1f30a7ccfdf534062b5e264892d47669ef9a",
+      "ZH.md": "8fe6d29f2261dd82022ea00012828aa56dcb70be",
+      "EN.md": "bac716940bf331dc495b707b5f1b0a5b292ee235",
+      "ZH.pdf": "a6f85009641ddcea0aaa181c8a98d0be473b3317",
+      "EN.pdf": "01093ceec966701e51b62ca88cf2678d61cdc679",
+      "SHA256SUMS": "a5aabc86764bb02cac11cfdf989b3db01a1cc707"
+    },
+    "brief": [
+      "任删至多1065点后再删至多73点可得最小度13以上的连通诱导子图。",
+      "After at most 1065 arbitrary deletions, at most 73 more give a connected induced graph of minimum degree at least 13.",
+      "Lean 核验混合式的单调性、剥离与分量矛盾。",
+      "Lean checks mixing monotonicity, peeling and component contradictions."
+    ]
+  },
+  {
+    "n": "672",
+    "title": [
+      "交换矩阵在连通核上的传播与边界秩压缩",
+      "Propagation on a connected core and a boundary rank bound"
+    ],
+    "pages": [
+      2,
+      6,
+      3,
+      7
+    ],
+    "checks": 5,
+    "sha": "aa699187181eb2ac9e4cebf3aa1553732905b4dedb8c139e7ef8f4f7ae54a4dc",
+    "blobs": {
+      "P672.lean": "7a5d51b69f42c85d1b0eb20adbff146449894f75",
+      "build.log": "39d0dde024ebdbc2a82b66f6fc994e5978a3cb21",
+      "check.log": "5b58c51ce811d4f0beaa45425f2843cd9cab6b79",
+      "visual.log": "d65501610a29e0c22d1d5fa1d275babe4c48615c",
+      "proof.zip": "15fc91a4d01ca2f5c80dd87b101cc0ad5b351709",
+      "ZH.md": "b90f007917f8b25602e82cefeeac2fbafb60fe2a",
+      "EN.md": "281e879025ba8286e174325b3f984effef0af232",
+      "ZH.pdf": "5e962d3668a38ce1f5fa7a14001148c765182ae8",
+      "EN.pdf": "37ba60189a5407f688705f27ccad2dd1ded56cba",
+      "SHA256SUMS": "b9e4d75a17f823ed7c27a145c23b5361a49c084d"
+    },
+    "brief": [
+      "连通好点核最小度 k 时，每条非零边界行需至少 k 个异常伙伴，秩至多补集大小加边界行数。",
+      "For minimum core degree k each nonzero boundary row needs k partners and rank costs the complement size plus boundary rows.",
+      "Lean 核验单射、非零和及边界计费。",
+      "Lean verifies injection, nonzero sums and boundary accounting."
+    ]
+  },
+  {
+    "n": "673",
+    "title": [
+      "负五圈的局部奇偶与边界覆盖障碍",
+      "Local parity of negative pentagons and a boundary covering obstruction"
+    ],
+    "pages": [
+      2,
+      6,
+      2,
+      6
+    ],
+    "checks": 5,
+    "sha": "416172779cb9c4c4d632fe4aa9d69703772fd55089486acabcbe93bc9ac0cd85",
+    "blobs": {
+      "P673.lean": "172e958c603f6c02468a638d93ba9bacba5eb81c",
+      "build.log": "299bc3c455d34e16b6f10a2182c1eea876d11ad7",
+      "check.log": "c4feaec49e20a9d0a46575bdd6a932d24a490fc6",
+      "visual.log": "2a94546d50095394575709991a30c7c36f3a75c5",
+      "proof.zip": "21bab08bd2fcff40be537aabed9882f4ce341c0d",
+      "ZH.md": "549fa61357462dc8a4affa8f1eae6a4424f671e5",
+      "EN.md": "40b4df3c92976aecd7bc234a2672d79b2210778d",
+      "ZH.pdf": "91d6e2c81076c66c7339f9fc8342bba18a0a76ce",
+      "EN.pdf": "7ae3a463b48a076a8f18b549338dd70b2ad0faf6",
+      "SHA256SUMS": "3b5133b6ca16bfbf10fbe3553ee358ef8d9eca11"
+    },
+    "brief": [
+      "全偶分支若偏差对至多1065，则对称赋号的核内比值被四整除。",
+      "At most 1065 deviations in the even branch force a symmetric core ratio divisible by four.",
+      "Lean 核验五圈奇偶算术与边界覆盖预算。",
+      "Lean checks pentagon parity arithmetic and boundary coverage budgets."
+    ]
+  },
+  {
+    "n": "674",
+    "title": [
+      "全偶分支中至少1066张表偏离1540",
+      "At least 1066 deviations from 1540 in the even branch"
+    ],
+    "pages": [
+      2,
+      5,
+      3,
+      6
+    ],
+    "checks": 4,
+    "sha": "4566920bc1c6053f4d5f98d653dc1dfe446ba7468411c1f0438fd3a859505124",
+    "blobs": {
+      "P674.lean": "78aea3bc455da4845f417fdf9c2d33b3c9c11b61",
+      "build.log": "ed5296f32f4771253c0440f1af829147734949b0",
+      "check.log": "7f7fb7d5f90e33d8df26cadfede4d4874c5d80fc",
+      "visual.log": "0ddb3903ac583afbee59ab3771998c56747eba82",
+      "proof.zip": "83e48eab0419e4e134715297136b0ce2dbc068a3",
+      "ZH.md": "61798554ea117a83f5bd30b892e0da1c049e8d2d",
+      "EN.md": "6912a685a385fe18475e60ba89a3348698eae390",
+      "ZH.pdf": "eaf53c3519f3c16c860f6c342e38ec98190403b8",
+      "EN.pdf": "6cbade1533f152a41dacbc44fe48e756ac20e40c",
+      "SHA256SUMS": "d70290cf05a61967cabdd565f6e3738521cc6e67"
+    },
+    "brief": [
+      "全偶时至少1066张表偏离1540，且15P+d至少1066。",
+      "In the even branch at least 1066 tables deviate from 1540 and 15P+d is at least 1066.",
+      "Lean 检查秩与副本预算的最终合并。",
+      "Lean checks the final rank and copy budgets."
+    ]
+  },
+  {
+    "n": "675",
+    "title": [
+      "逐点删除后的短支撑分类与度数下界",
+      "Short support classification and degree floors after successive deletions"
+    ],
+    "pages": [
+      2,
+      7,
+      3,
+      8
+    ],
+    "checks": 5,
+    "sha": "7784d32f972218f26c0c983ccf60b71706fcadc68c7a5df168a8b2b353ec665b",
+    "blobs": {
+      "P675.lean": "81134e34e09b0dadf0b1668607691460dfd1f00e",
+      "build.log": "f9ca02e6814828240115559a59c9921c502168d0",
+      "check.log": "84a189538465733f2429fb850d30176ad732b477",
+      "visual.log": "b10c3d83b03d3e6d0e6dfe26b6571858eee103ea",
+      "proof.zip": "aab956cbd9c18f230214366852d07cf6caf0e387",
+      "ZH.md": "4b650a512262271f9e7ab1891f6bfcca9044821f",
+      "EN.md": "c08a2fc3a1f4ef3d003e5da028d050b1cd53670d",
+      "ZH.pdf": "8937ac36ad195df6823cb50c265f58f7703a01fa",
+      "EN.pdf": "e84603a5220699c97a14a0f17cd126dcd0727b8d",
+      "SHA256SUMS": "3c545eb03e408292b1c4a6ed88f788f9890abe81"
+    },
+    "brief": [
+      "删除任意 w 点后以58减 w 为距离，得到短支撑分部分类及长支撑双重度数限制。",
+      "After w deletions the distance 58 minus w gives a short support classification and two long support tests.",
+      "Lean 检查核字计费、分部大小及最轻邻点约束。",
+      "Lean checks kernel word accounting, class sizes and lightest-neighbor constraints."
+    ]
+  },
+  {
+    "n": "676",
+    "title": [
+      "最大度删除的二十层整数证书",
+      "A twenty-level integer certificate for maximum-degree deletion"
+    ],
+    "pages": [
+      2,
+      10,
+      2,
+      10
+    ],
+    "checks": 24,
+    "sha": "3621cdc41b16e58bfb624ec63444d9ababace5f134df32109003237dcbfd420c",
+    "blobs": {
+      "P676.lean": "ebb761ae74e2f9e39d8f171eedcbe2aa4a55d00d",
+      "build.log": "f59dc0c2cd93efcf70b8468e826ceff116a5b305",
+      "check.log": "b3022901bea7a8d94e93220ac77cdf09f31a4403",
+      "visual.log": "b853e05eaee0bc922743cd342083b6b63d2880b7",
+      "proof.zip": "ee4c1e6816c07090a01565f121cb2160eeddc426",
+      "ZH.md": "ab09a1cb3668cfb21e587e6ee0560b0b43a1cf2d",
+      "EN.md": "1de01e5f01ee2e82005f33c5c0a61d01e191185c",
+      "ZH.pdf": "9fad2105da98da1c5afdb99a91c36bcb27c995a6",
+      "EN.pdf": "fbf6599ca96946e0cdf1197d1f3519f013a1a2a4",
+      "SHA256SUMS": "da9fca98e441cbcd4d31042a3706ec04d8e451ad"
+    },
+    "brief": [
+      "奇表至多720时，十九步后若非空则余边至多256且最大度至少25。",
+      "With at most 720 odd tables, a nonempty remainder after nineteen steps has at most 256 edges and maximum degree at least 25.",
+      "Lean 证明逐行判据并归约全部二十层。",
+      "Lean proves the row criteria and reduces all twenty layers."
+    ]
+  },
+  {
+    "n": "677",
+    "title": [
+      "最大度的反向约束与十九点奇表覆盖",
+      "Backward constraints on maximum degree and a nineteen-point cover"
+    ],
+    "pages": [
+      2,
+      7,
+      2,
+      7
+    ],
+    "checks": 12,
+    "sha": "dc4f29e846016691e2c9c5471561c164872b3ae676a66e680eb849a19e469ce6",
+    "blobs": {
+      "P677.lean": "2a176fc7702b655aa86d5136f78f5535fb21df23",
+      "build.log": "0f23155a9a8fbe127a4f7056d8395ee0bc243879",
+      "check.log": "474f7602f9037292523ebb50985c5cc6986edda1",
+      "visual.log": "3f87c6b9614718f798d891d71d423b6d052b7a7b",
+      "proof.zip": "1ec8bfaed644f0d27069b4b27d856fabc0292f4a",
+      "ZH.md": "cae0364caf30782658170c1c03e0758daeb85579",
+      "EN.md": "6896f836daa61edd5624a742543f90f2aa4fdf6d",
+      "ZH.pdf": "3bb6ed33f4eecfabbfc418642951f5964791b67e",
+      "EN.pdf": "954076c7e8078da5dab3848628f0dc5e1cfc336c",
+      "SHA256SUMS": "c18dd554be4b0a759c7270fd4e5b9344fe6173c0"
+    },
+    "brief": [
+      "奇表至多720时，任意最大度删除均产生至多十九点的覆盖。",
+      "With at most 720 odd tables every maximum-degree deletion sequence gives a cover of size at most nineteen.",
+      "Lean 串联支撑析取、八次收紧及最终矛盾。",
+      "Lean chains the support alternatives, eight tightenings and final contradiction."
+    ]
+  },
+  {
+    "n": "678",
+    "title": [
+      "两层邻点计费排除720张以内的非零奇表",
+      "Two-layer neighbor accounting excludes nonzero odd counts through 720"
+    ],
+    "pages": [
+      2,
+      6,
+      2,
+      6
+    ],
+    "checks": 5,
+    "sha": "8d28ab44f1f67a7ef67359f35a3ac81b424f5b26700b993501aab707b74e516a",
+    "blobs": {
+      "P678.lean": "446008abeb582eae0defb183e5e33cdc8f3ceb7e",
+      "build.log": "436697a83b663e408e4c95eb34a4752ff9b7198c",
+      "check.log": "3d1cda2c110a0113e5e8601b1000a3bf94bc4d6d",
+      "visual.log": "f82153b16734c8ba11f88d330dcfe0c641644f80",
+      "proof.zip": "e8e9e3740d6f7263a648638aab814f9d65472b99",
+      "ZH.md": "aae978a0b7d5c1e70ab96806bb9f499ca60f2709",
+      "EN.md": "6a9143ef0340d1a0865256b2a8b976c3eb4cdbcb",
+      "ZH.pdf": "18fa99c441a9eecbf3eba03965c7fd6dec18eccf",
+      "EN.pdf": "d46b40dfb4af4d7570d593a0bb48b3efee8a4efe",
+      "SHA256SUMS": "f2189c57a45a3bfbddead616da3b47569e5b0810"
+    },
+    "brief": [
+      "奇表数非零则至少722。",
+      "Any positive odd-table count is at least 722.",
+      "Lean 证明双成本排除和偶性进位，图的截取与恢复见正文。",
+      "Lean proves the two-cost exclusion and rounding. Restriction and recovery are textual."
+    ]
+  },
+  {
+    "n": "679",
+    "title": [
+      "彼得森副本交集的闭包与全偶分支的322界",
+      "Closure of Petersen intersections and the bound 322 in the even branch"
+    ],
+    "pages": [
+      2,
+      8,
+      3,
+      9
+    ],
+    "checks": 6,
+    "sha": "161d37184f3e96d8227ab42dd72709811a0cf6681f629fb2e370a0c1b4c3d024",
+    "blobs": {
+      "P679.lean": "0a6c789feedbd0b57afa7f1ce7dba576b749fb08",
+      "build.log": "cabd0ae7937b7616faab46b8dec854596a10078d",
+      "check.log": "f2437b234e468f3bc135b358b6f601af8c3294be",
+      "visual.log": "081b4043f0fbc318a257eb5a4c1d69879549b8e8",
+      "proof.zip": "c1151f7d3ecf56aa62a644f15d328132b8f78d57",
+      "ZH.md": "7ee27bc54b1e5f9234ff8d14558c16e131d33b2a",
+      "EN.md": "d27d76dabb61c22abfcfe55ae51be0c35138f90a",
+      "ZH.pdf": "7b14eeb7209b3e048de8c3a74cb544312386ff0a",
+      "EN.pdf": "3ac93bc7c0ee388ac65d18526d7c89abeb6251d7",
+      "SHA256SUMS": "4cb189ee6d2d77f0ca523057ccd0bb0dd20bf132"
+    },
+    "brief": [
+      "全偶分支有10P+8d至少3220，无修正时至少322个副本。",
+      "In the even branch 10P+8d is at least 3220, giving 322 copies under zero correction.",
+      "Lean 穷举九位闭包并检查局部负担、混合与维数算术。",
+      "Lean exhausts nine-bit closure and checks local, mixing and dimension budgets."
+    ]
+  },
+  {
+    "n": "680",
+    "title": [
+      "彼得森计数与交换修正的722界及两分支定理",
+      "The 722 bound and a two-branch theorem for Petersen counts and exchange corrections"
+    ],
+    "pages": [
+      2,
+      7,
+      3,
+      8
+    ],
+    "checks": 4,
+    "sha": "76acbf871a617eda92fdf32814ece22aa60f7fc6c7264cba6579a60d4199fb6b",
+    "blobs": {
+      "P680.lean": "d55de3a4e837ea0c06d0f545ffacdbe79da0085e",
+      "build.log": "57b61e1a526ee2589ae5e0e7de21f10187c94459",
+      "check.log": "1290bc7b1cf9bfef3571c1f84e310d713346df8f",
+      "visual.log": "6b5911628a447f936f878e21bed364d782ecad95",
+      "proof.zip": "2fe2d9dc05e3078285d0e77d93d7427c639d32f7",
+      "ZH.md": "bb96bd36e2190164fe0df434e6e78f5145262a43",
+      "EN.md": "2ae796b3de317decc802856adff825c3b24e0281",
+      "ZH.pdf": "a94d2a1028d7015663144d66a76eb8c2ab6644c3",
+      "EN.pdf": "14d3410de1677ac9dd1e8cc5889a90761f8814c2",
+      "SHA256SUMS": "7cb5d6eb2496a210347dbd01fa0e461bfff1422c"
+    },
+    "brief": [
+      "至少722张表偏离1540且30P+d至少722。零副本要求至少722张奇修正，或全偶且至少1066张非零修正。",
+      "At least 722 deviations force 30P+d at least 722. Zero copies require 722 odd corrections or entirely even corrections with 1066 nonzero.",
+      "Lean 在明确的分支下界前提下证明任意列表的逐项、求和与合并结论。",
+      "Lean proves entry, sum and synthesis for arbitrary lists under explicit branch bounds."
+    ]
+  }
+]

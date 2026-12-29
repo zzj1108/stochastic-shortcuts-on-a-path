@@ -1,0 +1,4 @@
+'S665.remove' does not depend on any axioms
+'S665.detect' depends on axioms: [Quot.sound]
+'S665.edge' depends on axioms: [propext]
+'S665.gap' depends on axioms: [propext, Classical.choice, Quot.sound]

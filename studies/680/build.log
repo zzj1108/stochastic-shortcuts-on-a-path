@@ -1,0 +1,4 @@
+'S680.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S680.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S680.synthesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S680.zeroCase' depends on axioms: [propext, Quot.sound]

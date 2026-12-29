@@ -1,0 +1,6 @@
+'S668.roots' does not depend on any axioms
+'S668.types' does not depend on any axioms
+'S668.trialLimit' depends on axioms: [propext, Quot.sound]
+'S668.noPairs' does not depend on any axioms
+'S668.divisorBound' depends on axioms: [propext, Quot.sound]
+'S668.signs' depends on axioms: [propext, Classical.choice, Quot.sound]

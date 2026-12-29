@@ -1,0 +1,12 @@
+'S677.floorShort' depends on axioms: [propext, Quot.sound]
+'S677.floorLong' depends on axioms: [propext, Quot.sound]
+'S677.extract' depends on axioms: [propext, Quot.sound]
+'S677.at256' does not depend on any axioms
+'S677.at243' does not depend on any axioms
+'S677.at226' does not depend on any axioms
+'S677.at207' does not depend on any axioms
+'S677.at188' does not depend on any axioms
+'S677.at150' does not depend on any axioms
+'S677.at112' does not depend on any axioms
+'S677.at74' does not depend on any axioms
+'S677.finish' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,5 @@
+'S678.tree' depends on axioms: [propext, Quot.sound]
+'S678.comparison' does not depend on any axioms
+'S678.scan' does not depend on any axioms
+'S678.impossible' depends on axioms: [propext, Quot.sound]
+'S678.nextEven' depends on axioms: [propext, Quot.sound]

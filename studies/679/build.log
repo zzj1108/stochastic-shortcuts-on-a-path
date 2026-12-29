@@ -1,0 +1,6 @@
+'S679.remote' does not depend on any axioms
+'S679.load' depends on axioms: [propext, Quot.sound]
+'S679.boundary' depends on axioms: [propext, Quot.sound]
+'S679.growth' depends on axioms: [propext, Quot.sound]
+'S679.obstruction' depends on axioms: [propext, Quot.sound]
+'S679.conclusion' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,5 @@
+'S672.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S672.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S672.witness' depends on axioms: [propext]
+'S672.crossBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S672.rows' depends on axioms: [propext, Quot.sound]
