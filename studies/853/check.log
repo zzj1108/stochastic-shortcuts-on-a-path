@@ -1,0 +1,15 @@
+Lean axiom reports audited 46
+Deranged cycle types 56224 distinct (t,sign) 52
+Absolute K W, W-max row, K bound there 6922916000 7773584000 4496 5646914000
+O positive, K W 6922646192 7773268196
+All e even and O positive, K W 6922617528 7772942508
+Arithmetic and all-even cut tests passed
+Degree 3 | separated, central, fan incidences, Petersen, odd 20 10 20 1 0
+Observed (t,bit) [((0, 0), 20)]
+Synthetic pair adjacent True one/two marks 8 0
+Synthetic pair adjacent False one/two marks 4 2
+Degree 7 | separated, central, fan incidences, Petersen, odd 10500 1750 178500 525 10500
+Observed (t,bit) [((0, 1), 10500)]
+Synthetic pair adjacent True one/two marks 360 0
+Synthetic pair adjacent False one/two marks 300 30
+PASS. No graph of degree 57 is used in the finite-model checks.

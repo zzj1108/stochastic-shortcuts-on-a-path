@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 852 篇 · Latest](papers/852.md)**　[核验与复现 · Verification](studies/852/README.md)　修正表的两个全局上界取决于三元组权重及重叠。全偶分支中，若无彼得森副本，则非零修正表至少 2408 张，截断绝对权重至少 1714。若无修正，则副本至少 660 个。零副本两分支仍待排除。Lean 核验范围见第 13 节。
+**[第 853 篇 · Latest](papers/853.md)**　[核验与复现 · Verification](studies/853/README.md)　真实运输的截断绝对权重总和至多 **6,922,916,000**，未截断总和至多 **7,773,584,000**。奇运输若存在，至少有 338,800 个无序分离三元组为奇，全偶表分支至少 813,000 个。
+
+**[第 852 篇](papers/852.md)**　[核验与复现 · Verification](studies/852/README.md)　修正表的两个全局上界取决于三元组权重及重叠。全偶分支中，若无彼得森副本，则非零修正表至少 2408 张，截断绝对权重至少 1714。若无修正，则副本至少 660 个。零副本两分支仍待排除。Lean 核验范围见第 13 节。
 
 **[第 851 篇](papers/851.md)**　[核验与复现 · Verification](studies/851/README.md)　彼得森副本与修正表的联合下界提高至 **30P+d ≥ 1352+L**。若无副本且有奇表，奇权分离三元组至少452个。第7–8节用外部邻接矩阵消去残余边。两类零副本情形仍待排除。Lean 从列明的图论输入核验条件推导。
 
