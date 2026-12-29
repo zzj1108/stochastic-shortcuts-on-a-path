@@ -1,0 +1,3 @@
+'S827.costs' does not depend on any axioms
+'S827.mono' depends on axioms: [propext, Quot.sound]
+'S827.cover' depends on axioms: [propext, Quot.sound]
