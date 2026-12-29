@@ -1,0 +1,2 @@
+'S729.tree' depends on axioms: [propext, Quot.sound]
+'S729.short' depends on axioms: [propext, Classical.choice, Quot.sound]
