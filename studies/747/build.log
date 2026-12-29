@@ -1,0 +1,1 @@
+'S747.endgame' depends on axioms: [propext, Quot.sound]
