@@ -1,0 +1,1 @@
+'S841.path' depends on axioms: [propext, Quot.sound]
