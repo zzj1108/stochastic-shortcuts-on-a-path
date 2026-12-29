@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[研究与核验目录 · Studies 641–660](studies/641-660/README.md)**　[第 660 篇 · Latest](papers/660.md)　无条件有 30P+d 至少128。非零修正至多七张时 P 至少76，至多36张时至少17。 [中文 PDF](studies/660/ZH.pdf) · [English PDF](studies/660/EN.pdf)
+**[研究与核验目录 · Studies 661–680](studies/661-680/README.md)**　[第 680 篇 · Latest](papers/680.md)　假设存在 57 度直径二摩尔图，彼得森副本数 P 与非零交换修正表数 d 满足 30P+d ≥ 722。无条件正下界尚未证明。 [中文合订本](studies/661-680/Moore-661-680-ZH.pdf) · [English volume](studies/661-680/Moore-661-680-EN.pdf) · [复现包 · Replay](studies/661-680/Moore-661-680-Verified.zip)
+
+**[Studies 641–660](studies/641-660/README.md)**　[第 660 篇](papers/660.md)　无条件有 30P+d 至少128。非零修正至多七张时 P 至少76，至多36张时至少17。 [中文 PDF](studies/660/ZH.pdf) · [English PDF](studies/660/EN.pdf)
 
 **[Studies 621–640](studies/621-640/README.md)**　[第 640 篇](papers/640.md)　若每张表二循环总数等于偶格点数，则 P 至少为 24。另有非边经过奇数个副本时至少为 32。逐表条件尚未消除。 [中文 PDF](studies/640/ZH.pdf) · [English PDF](studies/640/EN.pdf)
 
