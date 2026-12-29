@@ -1,0 +1,6 @@
+'S681.cancelUnit' depends on axioms: [propext, Quot.sound]
+'S681.step' depends on axioms: [propext, Quot.sound]
+'S681.path' depends on axioms: [propext, Quot.sound]
+'S681.oddDegree' depends on axioms: [propext, Quot.sound]
+'S681.symCount' depends on axioms: [propext, Quot.sound]
+'S681.skewReverse' depends on axioms: [propext, Quot.sound]
