@@ -1,0 +1,1652 @@
+[
+  {
+    "n": "701",
+    "title": [
+      "边两端到半距的乘积与稀疏覆盖",
+      "Endpoint deficits from half distance and a sparse cover"
+    ],
+    "pages": [
+      2,
+      6,
+      2,
+      6
+    ],
+    "checks": 2,
+    "sha": "4562a0c33b92d1d553f4784e28ae55f47a69261e5b2d20b6de97d847791a88f1",
+    "blobs": {
+      "P701.lean": "5720ae3df8f57d7ed21be411078e2ad521fe03e3",
+      "build.log": "6171d8cd76681e7f7b0777624a8e4fb6595ff017",
+      "check.log": "f202b89cd519c26f280bb8251c6b1206b48feaee",
+      "visual.log": "427dbde0d52032c1c433c386ff930184dd6882e1",
+      "proof.zip": "9802edf327fe174803b9d4b0d706fd11067b90ac",
+      "ZH.md": "bd46127b1178d4ee491c817ff808fa2033074100",
+      "EN.md": "156700ca8cd68932b080fd56cacd5ece41359fdf",
+      "ZH.pdf": "e4226f848b0e86a8d5c4f9860af1fea24dc573d5",
+      "EN.pdf": "78ed622baeee2240639fe53e4f63d76de93290c9",
+      "SHA256SUMS": "bfe1c423587590dc532c659f3a07b10d395ea8a9"
+    },
+    "brief": [
+      "矩形消去图中，若边数的四倍小于核距离参数的平方，所有度数严格超过半距的点组成一个顶点覆盖。还可逐边保留两端的度数缺口。",
+      "In a rectangular annihilation problem, vertices of degree strictly above half distance cover every edge when four times the edge count is below the squared distance parameter. A product retains the individual degree deficits.",
+      "Lean 用整数恒等式核验局部预算向覆盖判据的转换。矩形的列交条件用于正文的预算推导。",
+      "Lean checks the integer conversion from a local budget to a cover. Column intersections enter the derivation in the text."
+    ]
+  },
+  {
+    "n": "702",
+    "title": [
+      "覆盖外列的核字延拓与唯一性",
+      "Unique kernel extensions across a cover"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 3,
+    "sha": "a794270632e3b31cb568b4e974515123f0cf56ac9af91d56bc5c3bb3db39f6cf",
+    "blobs": {
+      "P702.lean": "30295fea16fcfea3cb10a434b8978ea928063c51",
+      "build.log": "6765096a34d2431ee03b7b4e96468af0f2fce9dd",
+      "check.log": "4efd352e0359394fe02093f601a09a0ebc4ebb7b",
+      "visual.log": "d437646e649b78fb1e1658dc6933de6bbc985a5a",
+      "proof.zip": "8bbe5bf4604684e917a775a88f398a2371a77576",
+      "ZH.md": "c6acf41aa477e00ffc0d331095f5ad78b2c284ac",
+      "EN.md": "e4e27e9665f08b1b61c0e1eb9f2522056011d77e",
+      "ZH.pdf": "f18d6285268135c500cbdf9eaef1dd0e28a49609",
+      "EN.pdf": "2baf2261430df5f740af3ccec1e472987247e32c",
+      "SHA256SUMS": "fd5257a9f01808c7e8cec3abe4e198e03a587b6f"
+    },
+    "brief": [
+      "只要覆盖大小 w 小于 g，覆盖外的每个交叉列就唯一地延拓为全坐标核字。该结论同时控制主块中的重叠。",
+      "For any cover of size w below g, each crossing column outside the cover has a unique extension to a full kernel word. The extension also controls overlaps in the principal block.",
+      "Lean 从有限布尔坐标验证延拓的相消律和短支撑唯一性推论。",
+      "Lean checks binary coordinate cancellation and the short-support uniqueness implication."
+    ]
+  },
+  {
+    "n": "703",
+    "title": [
+      "重顶点不能只在覆盖内部连边",
+      "Why a heavy vertex needs a crossing edge"
+    ],
+    "pages": [
+      2,
+      5,
+      2,
+      5
+    ],
+    "checks": 2,
+    "sha": "dda2ab89676603ad765eed8b1630d46958b211162eb88da119a9a9333b0938e5",
+    "blobs": {
+      "P703.lean": "a1d1c00be8a325e534241e60e39a73e5a49d833d",
+      "build.log": "25d28bae2e39031e94662bba9db795c3b07de33e",
+      "check.log": "4199f3ea2b768ea2972138c09bf4905734113df0",
+      "visual.log": "d042119b5471846dc2ccfbbfcd325037670c506e",
+      "proof.zip": "f34c7b92a8e17ef5a0df4d730659eead55dc733c",
+      "ZH.md": "0b0f5ba021cb4887e9bdd16c0e3ee8273395a7cc",
+      "EN.md": "cb3b1520b5c4fa9779a95c19990e41528eb26855",
+      "ZH.pdf": "b035d268b767bccbbbcb23cee0dea08f6cf29ce2",
+      "EN.pdf": "57c954d18e70e2646c00d9635ab6332985ac6b61",
+      "SHA256SUMS": "06b0ed5f177ad3fdf97c98a626832e6749346360"
+    },
+    "brief": [
+      "在严格稀疏区间，度数超过半距的每个顶点都必须接触低度点。证明使用独占行的全部相消成本。",
+      "Under strict sparsity every vertex above half distance must meet a low vertex. The proof charges every cancellation at its private rows.",
+      "Lean 验证总度的两个不交来源及相消带来的矛盾。",
+      "Lean checks the two disjoint degree budgets and the cancellation contradiction."
+    ]
+  },
+  {
+    "n": "704",
+    "title": [
+      "小于四分之一平方的覆盖定理",
+      "The cover theorem below a quarter square"
+    ],
+    "pages": [
+      2,
+      5,
+      2,
+      5
+    ],
+    "checks": 2,
+    "sha": "7fd01ac1997cb8d4cfe6d280518b29016359aecfec288db0e3b51f9b6d172026",
+    "blobs": {
+      "P704.lean": "de37a84ea69e93b3ceb867fe54cedc231b55591b",
+      "build.log": "ef8d76ca39ec5b273ecf3f0bd4c4b8985cf99d97",
+      "check.log": "e1e7a2a3eb0b994c1900767221c138bf777caa02",
+      "visual.log": "f7b45a527b32fb80d8411989fa99b7b7c27ed3fe",
+      "proof.zip": "e4a03210d74df096a3762d472bf69eb00100b247",
+      "ZH.md": "afdc8d8ff032f80ddd7c82c6c96cd9fd2dbeb5f0",
+      "EN.md": "c11d69b3dda4bf87777e6c6e0bfb1076bfe3b0b1",
+      "ZH.pdf": "189e8b81a48f42e0af6f0f67391c66d6dce23332",
+      "EN.pdf": "2e67e192b4ff013ca99201d368a36c548eada149",
+      "SHA256SUMS": "a15c3eacc363a7f6c0e57194b6d8253fbdf168a5"
+    },
+    "brief": [
+      "若四倍边数小于距离参数的平方，则高于半距的顶点不足半距。它们覆盖所有边，且覆盖的每个成员在外部至少有 g 减 w 个邻点。",
+      "Below the quarter-square threshold the vertices above half distance number less than half distance. They cover all edges and each has at least g minus w neighbours outside the cover.",
+      "Lean 证明带交叉预算的半距排除和乘积结论。",
+      "Lean proves the half-distance exclusion and product bound from crossing budgets."
+    ]
+  },
+  {
+    "n": "705",
+    "title": [
+      "一次确定的最小覆盖和匹配",
+      "A canonical minimum cover and matching"
+    ],
+    "pages": [
+      2,
+      6,
+      2,
+      6
+    ],
+    "checks": 2,
+    "sha": "4a24aed28cf543661aa244a35a28b4e572e52d7a0eb5f9f3356c791f1993b4e3",
+    "blobs": {
+      "P705.lean": "5297abfc4f700cfae0478d46e9fb08262907c0d4",
+      "build.log": "0d35833edb3d67821675e840ff581ee6b8077205",
+      "check.log": "87cb00947c23e28d8fab9512ed1e2b0be37db28c",
+      "visual.log": "c8f0807c4e378233bfaa706a0de1ff808bd4f6af",
+      "proof.zip": "083e1e957bbbce05cdd2f7816e7d81e68450fd7c",
+      "ZH.md": "53e14ca446eefbe709760509f9985ddebeeb7850",
+      "EN.md": "449f91b325737a99260a2c29561872fc91f01648",
+      "ZH.pdf": "ee512bd4ddfad26d641d45b6a4e9f4657961546a",
+      "EN.pdf": "338794b7c6bf69e1c8de26d1d8f019be6db5dbc7",
+      "SHA256SUMS": "eb4f657d5f53386c86422f0c3dbb2cbf80d833f6"
+    },
+    "brief": [
+      "严格稀疏时，重顶点集是唯一最小覆盖，最大匹配数等于其大小，即使重顶点之间仍有边。",
+      "Under strict sparsity the heavy set is the unique minimum cover and its size equals the matching number, even if heavy vertices interact.",
+      "Lean 通过列表递归构造不同代表，并核验较小覆盖不能漏掉一行。",
+      "Lean constructs distinct representatives by list recursion and checks exclusion of an omitted row."
+    ]
+  },
+  {
+    "n": "706",
+    "title": [
+      "覆盖乘积式的等号与稳定余量",
+      "Equality and stability in the cover product"
+    ],
+    "pages": [
+      2,
+      5,
+      2,
+      5
+    ],
+    "checks": 3,
+    "sha": "81072ff1d9d470458a84617c4bde87f5018f8696950127c25b0d7e56e8e25283",
+    "blobs": {
+      "P706.lean": "e12f0522a450568cb25b7de2c16cf3ec9190b9c9",
+      "build.log": "6f57b7a026b88d5efb82d91ac90c8c94aa724504",
+      "check.log": "c702458f162972263ba7d7b77d5d3bda65db369e",
+      "visual.log": "4fcbf60fb2091b20100e1ec2c07c075cceb5f373",
+      "proof.zip": "4c82702838f067e3b77d7f41dd0dd9e81e258fc1",
+      "ZH.md": "ab5aaf5cc0c0012e17d202e17a6cca65fe59cc84",
+      "EN.md": "4213a9f33784af11ef97dd56901c368261e29923",
+      "ZH.pdf": "215ecb7ddc37db27bd66e02385aa8af9f268cb9b",
+      "EN.pdf": "8d47d8ffb1ab596afae0116ecd2ae9bacf6a2883",
+      "SHA256SUMS": "1953636402fccdc9dbbfb82be1fd1674ccdac2b3"
+    },
+    "brief": [
+      "超出覆盖乘积的边数精确分成三项。由此得到等号分类，以及短支撑下的完整行重合判据。",
+      "The surplus over the cover product splits into three exact terms. This yields equality classification and a coincidence test for intact rows on short supports.",
+      "Lean 核验逐行分解、总量传递及完整行的距离估计。",
+      "Lean checks per-row splitting, summation and the repetition estimate."
+    ]
+  },
+  {
+    "n": "707",
+    "title": [
+      "极小覆盖在偶度约束下的价格",
+      "Pricing minimal covers under even degrees"
+    ],
+    "pages": [
+      1,
+      4,
+      2,
+      5
+    ],
+    "checks": 3,
+    "sha": "35a2019bdf529a9ba226689bd56c2179ddf5ebf54f9be2174289f1f28a349db5",
+    "blobs": {
+      "P707.lean": "f6eaa6d7a93f2f5a04bcb8392caaaf774aa0799c",
+      "build.log": "f2f700172b08f062ba830d1af12a95caa6bc1f37",
+      "check.log": "a4d89ee9e42b8095d000a62a1ef66095865f6810",
+      "visual.log": "774a72585bf8be69317d03edda3bc5eaab2942b0",
+      "proof.zip": "455263c9d302fcbd28a591c1e3cb2b62d05ce276",
+      "ZH.md": "e6b53b9ae43bc522b2258c87e8f15c123170de55",
+      "EN.md": "2c498573db1d50ba3c3185adc0fef4aff5fcb173",
+      "ZH.pdf": "c9dd5d292190c093cbf1da9e808fcad8ed8086ec",
+      "EN.pdf": "c372866a9266aecb1dcdaa74917da6fe2a25a4bc",
+      "SHA256SUMS": "8d908c18e8293d37883a2c521fac98755fa73152"
+    },
+    "brief": [
+      "任意小于距离的极小覆盖都满足乘积界。距离与覆盖大小之差为奇数时，偶度条件迫使额外的半覆盖费用。",
+      "Any inclusion-minimal cover smaller than the distance satisfies the product bound. An odd distance gap and even degrees force an extra half-cover cost.",
+      "Lean 核验奇交叉基准给出的逐点与总量不等式。",
+      "Lean checks the local and aggregate odd-gap inequalities."
+    ]
+  },
+  {
+    "n": "708",
+    "title": [
+      "有限列集上的核字与内部度",
+      "Kernel words and internal degrees on a Moore graph"
+    ],
+    "pages": [
+      2,
+      5,
+      2,
+      5
+    ],
+    "checks": 3,
+    "sha": "494b7cbeac62377ecd4e2c9c043f2656fd12f63c826ac99af5ba41b8468a7c8a",
+    "blobs": {
+      "P708.lean": "495e77f053a0e5014c8653286d9f603a49d3d533",
+      "build.log": "af4da59d0567aa79ad8cdb07c8e39459a3b0f555",
+      "check.log": "ec878e8b0ae3786fa9cf263c3009313f8000aaff",
+      "visual.log": "f89bb800191f6abc03564c6e8efa224ac4900c6f",
+      "proof.zip": "de52c16a16bd04771aa9b61a24a7b1faced5f2cb",
+      "ZH.md": "28c857c358282b889e05f06471b0ba2ebb54c2e6",
+      "EN.md": "e64a80c85aa4548c25494719510eb49e1ca0f8d5",
+      "ZH.pdf": "f759e432ebde289ded1301083058c9dee48d8a2b",
+      "EN.pdf": "d918899c1d45dd4d5c2f4a52bb1c488cabff9016",
+      "SHA256SUMS": "972cb20e8f8991b10e8bcc3fb45b5859c172e13d"
+    },
+    "brief": [
+      "在57度摩尔图上，重量58的邻接核字支撑独立。任意更重核字的重量余量控制其诱导最大度及三重以上的外部接触。",
+      "A weight-58 adjacency kernel word on a Moore graph of degree 57 is independent. Extra weight bounds its induced maximum degree and higher exterior contacts.",
+      "Lean 核验分层计数和两次求和后的余量恒等式。",
+      "Lean checks the layer count and aggregated surplus identity."
+    ]
+  },
+  {
+    "n": "709",
+    "title": [
+      "方向边只能使用有缺损的交叉列",
+      "Direction edges can spend only defective columns"
+    ],
+    "pages": [
+      1,
+      4,
+      2,
+      5
+    ],
+    "checks": 2,
+    "sha": "4c1e19b996ccbc7573b21011d65c67e217acfbe7200682eac63a6149d6138390",
+    "blobs": {
+      "P709.lean": "ed501afb21c3b0a6002e0b1555110d61a80c965f",
+      "build.log": "b6238af25a11c99fbf470a78d008bc988df42525",
+      "check.log": "0ed0100305bb1a83988d9c5c346f0607775c8e6b",
+      "visual.log": "182a79a309dc92d06debffd2c5fb8af90a76f871",
+      "proof.zip": "1351ce9a61087d71205fa5397a8b676f42f89a86",
+      "ZH.md": "b630f4976ad756c51847ca6a721b7c5adf238237",
+      "EN.md": "841713cd6c62baed333a669a3627f9bcb2dfb541",
+      "ZH.pdf": "18144b9b5218b6aaa92361ec749275045c660303",
+      "EN.pdf": "eb3e7e4eaa48474c89c6db276898d1977cb86018",
+      "SHA256SUMS": "4df1a8e9add9ebe2d72648b431539e05a6d72526"
+    },
+    "brief": [
+      "当奇表图 H 有一个小于58点的极小覆盖时，覆盖外方向图的度数和至多为覆盖乘积余量乘以59减覆盖大小的差。",
+      "For a minimal odd-table cover of size below 58 the exterior direction degree sum is at most the product surplus times 59 minus the cover size.",
+      "Lean 证明完整列排斥和逐列费用的列表汇总。",
+      "Lean checks exclusion for intact columns and sums the column charges."
+    ]
+  },
+  {
+    "n": "710",
+    "title": [
+      "从小覆盖到奇表的直接排除区间",
+      "A direct exclusion interval from small covers"
+    ],
+    "pages": [
+      2,
+      5,
+      2,
+      5
+    ],
+    "checks": 3,
+    "sha": "aaedda6d728f25933cfe609a82c99f741785861c47b9066454499484359b1c67",
+    "blobs": {
+      "P710.lean": "afc62837d374f119018b97da3119ea51c77b7b77",
+      "build.log": "87de07e8c45d72b449fdd0e4f91d350a214488f0",
+      "check.log": "53aa0278affeaf080d646bbde9c0c2a2842d4eba",
+      "visual.log": "5e5b238d26b5717c4b1dc6067cc752c829d73568",
+      "proof.zip": "8c032749c2592988ee2eeb94668d40c29b69c574",
+      "ZH.md": "b787da4c46219196b1193eb98b594fc87f8b45dc",
+      "EN.md": "15e95d94c3f6c79d308d2403fa1fb4048005b53e",
+      "ZH.pdf": "ffce6c856067cd4262dbfbcf5fa9e51b396aabd9",
+      "EN.pdf": "bc68d249dc2a062003d3474ae5a89c4fa4541d8e",
+      "SHA256SUMS": "94145f0a09ec872f5666e2ffba2af0873a65f268"
+    },
+    "brief": [
+      "在假设的57度摩尔图中，若奇表数为正且至多854，则每个顶点覆盖至少有30个点。作为无覆盖假设的推论，正奇表数至少842。",
+      "In a hypothetical Moore graph of degree 57, a positive odd-table count at most 854 requires every cover to have at least 30 vertices. Without a cover hypothesis the positive count is at least 842.",
+      "Lean 核验三个覆盖区间的算术、半距取整和总边数进位。",
+      "Lean checks three cover ranges, half-distance rounding and the total parity step."
+    ]
+  },
+  {
+    "n": "711",
+    "title": [
+      "闭邻域奇性与外部二步路的余量",
+      "Closed-neighbourhood parity and exterior two-step slack"
+    ],
+    "pages": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "checks": 3,
+    "sha": "f198b32969485509c23a92d5f5a36c11f05c00482fa95ff2532e0868a5765369",
+    "blobs": {
+      "P711.lean": "b78ba6bba0c1f9c72c6c00eb918ca10aeebf189a",
+      "build.log": "5f05b945454c76d3ba4e96b1fc440cb373364d2c",
+      "check.log": "69d4ae16c9bcbcea199b8bdfbaf4379dd89638d9",
+      "visual.log": "1967ec2b96e7167f30065bd7d7bfd5242dbe6cc3",
+      "proof.zip": "35d6786e3d1cc1e33556a8f46f6a59dc9510786c",
+      "ZH.md": "01576f7b42942dd5a3046a272774732a13775d7d",
+      "EN.md": "18b7d4bded1d94f602495201ccc63173afc65295",
+      "ZH.pdf": "38c73a00157be1237f3c43ac5a3333398c8ad097",
+      "EN.pdf": "7a06dd804559dcf693fcc54f688ce341d4f73c54",
+      "SHA256SUMS": "4597704f66b00f0f6be25d43d8b42ea2851e209e"
+    },
+    "brief": [
+      "在度 r 的直径二摩尔图中，t 个闭邻域的对称差至少含 t 乘 r 加一减 t 的积那么多点。只计所选点外面的奇邻点也有这个下界。",
+      "In a diameter-two Moore graph of degree r the symmetric difference of t closed neighbourhoods has size at least t times r plus one minus t. Even the exterior odd neighbours alone satisfy the bound.",
+      "Lean 核验奇数指示的整数估计与内外矩消元。",
+      "Lean checks the odd-indicator estimate and elimination of interior and exterior moments."
+    ]
+  },
+  {
+    "n": "712",
+    "title": [
+      "支撑外的一行如何分解成闭邻域",
+      "Decomposing an exterior row into closed neighbourhoods"
+    ],
+    "pages": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "fb0957b44cfc35bbae4793df551e10e5f8c5e7a45a7cb78dfda79662182a5f2d",
+    "blobs": {
+      "P712.lean": "1b01eb3d883c3e0a3a5d6867ddd897c2e0217e6a",
+      "build.log": "cd925565d9e4ca60c2fd48775f2790a770eeec0d",
+      "check.log": "be564566c8719f4f32ce9421039751d9e2d09d4b",
+      "visual.log": "4152d1032a1fc09e7a25506ccee18fde6916f313",
+      "proof.zip": "71cc8cb550b2ce6802560e6303f73ccb224362a9",
+      "ZH.md": "0c6d39e52208fd52401b10672b21f447b5003e98",
+      "EN.md": "dcd6dee9613bce18742b136abfdbfeaade8bcac1",
+      "ZH.pdf": "f5adf1c4d7d336bbfbd86a8ff01f90de2f90363b",
+      "EN.pdf": "28119fa62fb5a60984f27de0727f6e7daa2cc73c",
+      "SHA256SUMS": "951c50dd13ad462bf3f065a638d94c0616c99985"
+    },
+    "brief": [
+      "方向图对称时，支撑外任意行的 AH 由一组互不重复的方向终点的闭邻域异或给出。方向终点数可以直接相加。",
+      "With symmetric directions every exterior row of AH is an exclusive sum of closed neighbourhoods of distinct direction endpoints. The endpoint count adds without cancellation.",
+      "Lean 核验二元行等式与列表上的奇偶提取。",
+      "Lean checks the binary row identity and extraction of parity on lists."
+    ]
+  },
+  {
+    "n": "713",
+    "title": [
+      "每次外部非零命中的额外成本",
+      "An extra cost for each nonzero exterior hit"
+    ],
+    "pages": [
+      1,
+      4,
+      2,
+      5
+    ],
+    "checks": 1,
+    "sha": "6730fcc61ec7f8f16f5a6a6142205c906dfd4d348ef93cc3ea86afd9cc00f2af",
+    "blobs": {
+      "P713.lean": "fbacd6dbb6c10b773bc06db22cac2fd7be644025",
+      "build.log": "63c2dfe3bb3346e385e2ea1ad36a788796a85d75",
+      "check.log": "6ab49c5d9963f5b0ad3d4ce38fd98e55b3bda741",
+      "visual.log": "75929e00bbcaedd5f0ab37e110d617781e494459",
+      "proof.zip": "a29bca5a56df5b098bd87358a2e5b980689028c5",
+      "ZH.md": "0fed3e0733d5a42bfe4ed67fb616afc1fb0464ff",
+      "EN.md": "dd45b94f90319354baf8e45a5243b6b7eae8fc62",
+      "ZH.pdf": "c66e80c632c01dbb7d610682e4b930bc7bf0198c",
+      "EN.pdf": "ac768ae3ad8d6e7d341ad72564aadaaa70b13892",
+      "SHA256SUMS": "c6200f78da39ccb16c698766f449341770e93dc7"
+    },
+    "brief": [
+      "若活动根 x 的奇表度 k 不超过28，外部邻点 z 的 AH 行非零，则 z 的邻点奇表度之和至少58加 k 减根的方向度。",
+      "For an active root x of odd-table degree k at most 28, any exterior neighbour z with nonzero AH row has neighbour degree sum at least 58 plus k minus the root direction degree.",
+      "Lean 从闭邻域下界和根的度数差证明局部门槛。",
+      "Lean derives the threshold from the closed bound and the root deficit."
+    ]
+  },
+  {
+    "n": "714",
+    "title": [
+      "带原图邻点扣款的逐边预算",
+      "An edge budget reserving host neighbours"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "5f0ec7f5de0f391c78ad25249289eb50e30cea07a60d6f01101df86f771100b8",
+    "blobs": {
+      "P714.lean": "6502b8c5c4957638a95021032178864fcec70b2c",
+      "build.log": "96e93d04b0451a204e83dff3f653d6d451d03b33",
+      "check.log": "6c6740323458291efbd24050414b9670579b58db",
+      "visual.log": "8df29cdeddad119997a6e9f18bd25952952948e7",
+      "proof.zip": "19eeb244dc577b7cdf569dd068a4fcc3ae732d7c",
+      "ZH.md": "e4de7d568d625d00609f3da3a1d35d972d3c3fd4",
+      "EN.md": "d1f5671b8b042382f8a3b0df0d295efd0ffa034b",
+      "ZH.pdf": "a1fa4e5f868f088d9146ebb73f0a9af1824215b2",
+      "EN.pdf": "3546c2c05077301c3eec5ac1bf052f62a92ce52f",
+      "SHA256SUMS": "dc083b52e5b4aa7df5a6256ad491942ab6b7ab5f"
+    },
+    "brief": [
+      "把外部行附加费与不能参与任何读数的原图邻点合并，得到奇表边的四参数下界。",
+      "An edge of the odd-table graph obeys a four-parameter bound combining exterior charges with neighbours unavailable to the readings.",
+      "Lean 验证扣除根的常数项及从逐类求和到强化式的转化。",
+      "Lean verifies root subtraction and the arithmetic transition from grouped costs."
+    ]
+  },
+  {
+    "n": "715",
+    "title": [
+      "双轻端点的最低费用和等号分类",
+      "Minimum cost and equality for two light endpoints"
+    ],
+    "pages": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "47b52c1795dea6130bb25fcf3b5c9f0b1fd12f5508adc82b70d34c06ddd71696",
+    "blobs": {
+      "P715.lean": "2642eacbd0835cc27cc4d47f6ff08a23367189ab",
+      "build.log": "8d354a41ecff7e5025f82e3e736f54ad700453f3",
+      "check.log": "458d803c20d18019cf04ba153f60a4bb09ffd36e",
+      "visual.log": "2e5cb578b3b4b873dad8be3801cd15072d7af57b",
+      "proof.zip": "4c7a8064fbcaf8a9592dc72e3fa85407a41264b7",
+      "ZH.md": "bd797e60b6a85ba8042d8c0a313ccbd85e56653f",
+      "EN.md": "51ae663d54df804983fcf2ad7f5f23b946b8a510",
+      "ZH.pdf": "4a2f5612f47cba1a18b0b3d140eb65fb2ca377df",
+      "EN.pdf": "3cde63111662bcd84bfa4056878001dbf2b41ae8",
+      "SHA256SUMS": "6622ccb5aaa268db4b0dc6210351656b2539c410"
+    },
+    "brief": [
+      "若奇表边两端的度数至多28，方向对称，则奇表数至少870。等号要求两端各有恰好等于自身奇表度的内部邻点，且这些邻点都只有两条奇表边。",
+      "An odd edge with both degrees at most 28 costs at least 870 odd tables under symmetric directions. Equality requires each end to have as many internal neighbours as its odd degree, each such neighbour of odd-table degree two.",
+      "Lean 验证邻点数的整数最小值及等号约束。",
+      "Lean checks the integer minimum and its equality constraints."
+    ]
+  },
+  {
+    "n": "716",
+    "title": [
+      "用中心角排除双轻边临界等号",
+      "An angular obstruction to equality for a light edge"
+    ],
+    "pages": [
+      1,
+      4,
+      2,
+      5
+    ],
+    "checks": 2,
+    "sha": "3d2814ee7d5c205c5d6b18bb693cbd197c9f8b84e54337149357b5ae675ffb3b",
+    "blobs": {
+      "P716.lean": "e3b8eb7cba6c0911d69683160e1e43aafc89b8b7",
+      "build.log": "d1af0ce7149214a0d1ef544d4a6c0176c309ee60",
+      "check.log": "e709c71e9f73b5b1b6878d802a10227a1e1ba5b0",
+      "visual.log": "e9bc5c7e67afb60a7f52c0f3e20a21a13a87e5ed",
+      "proof.zip": "a779593864ee1b164b941f302ab6b06849863fb1",
+      "ZH.md": "b895f3db886d10ab7db0936afc8f76b7140140a3",
+      "EN.md": "e69c3a0be283fc069b451451fa72f681431dc00f",
+      "ZH.pdf": "8d7287ad78477a938d114562acf733d121f85840",
+      "EN.pdf": "4ed5a6787797e3adc6bd3013f00b83370f7e35af",
+      "SHA256SUMS": "d95271ad09123bd924a7989d838edf1c84350c79"
+    },
+    "brief": [
+      "奇表数不超过870时，不存在两端度数都在28以内的奇表边。更一般地，只要根的方向度为正，它的邻点费用就不能按每人两次取等。",
+      "With at most 870 odd tables no odd edge has both degrees at most 28. More generally a root with positive direction degree cannot attain the two-per-neighbour price.",
+      "Lean 核验中心相邻对的度数余量和双轻边排除。",
+      "Lean checks the surplus from a centred pair and light-edge exclusion."
+    ]
+  },
+  {
+    "n": "717",
+    "title": [
+      "大度覆盖的压缩与端点冗余",
+      "Compressing a heavy cover and removing redundancy"
+    ],
+    "pages": [
+      1,
+      4,
+      2,
+      5
+    ],
+    "checks": 2,
+    "sha": "98c4916cc9c63ba946e152ed3756e69999622a177ecb6f61211e748b8aae10d9",
+    "blobs": {
+      "P717.lean": "ec23c9a5312439512423c074a37aa558fa431d65",
+      "build.log": "9c2c25453e2bfa65a78ffa434a2c292537c83286",
+      "check.log": "a28ee57b8d2e1fe9190b3391c72ae471e452acf2",
+      "visual.log": "86816f444fe75b91f9a4c92dbde3c7e5e57cdd2f",
+      "proof.zip": "58ae38e2427210bede3e09ae24dc155ae059f591",
+      "ZH.md": "c2e83703fedc658e29dbbb340522e714f6f0263b",
+      "EN.md": "67badadac079e1e495e53e8a044b218c52b17062",
+      "ZH.pdf": "eaf8e89acc79811f75fb252bf0557ef611c35e46",
+      "EN.pdf": "89be94395e97168596a866b899f9bb988d49d890",
+      "SHA256SUMS": "cbc1c529839289e1e92794751d7cf77917fcfb32"
+    },
+    "brief": [
+      "若至少一张奇表且总数至多870，度数至少30的顶点中存在一个大小至多29的覆盖。论证在压缩前不需要所有重顶点都有外邻点。",
+      "With a positive count of at most 870 odd tables, vertices of degree at least 30 contain a cover of size at most 29. Compression does not assume that every heavy vertex initially has an outside neighbour.",
+      "Lean 检查覆盖大小的凹二次式、临界度数与内部空图矛盾。",
+      "Lean checks the concave quadratic, boundary degrees and the empty-interior contradiction."
+    ]
+  },
+  {
+    "n": "718",
+    "title": [
+      "利用核字的奇偶性削减方向预算",
+      "Kernel parity cuts the direction budget"
+    ],
+    "pages": [
+      2,
+      5,
+      2,
+      5
+    ],
+    "checks": 2,
+    "sha": "561c1f7e8cf63188b4d417363d0438686c4ae99317d5abf17ec759cfae6082d3",
+    "blobs": {
+      "P718.lean": "51ed7a1c3080dc3f106a45b20e408530288c7e3b",
+      "build.log": "351471a5200878873e59330cfac9ab439d206ac1",
+      "check.log": "7547f947024e4b3a7f7f4df6813bd84f01ee5501",
+      "visual.log": "d26b2c923c1024afb834085acd892d65a4d26dcd",
+      "proof.zip": "1e1f01b639900fa6c359f67f6637e3359865b877",
+      "ZH.md": "ab751d086df080a03bf278403a787c9a6dcfd775",
+      "EN.md": "9de0110c8a8184455178e7c9ef53eefa4baa8487",
+      "ZH.pdf": "93d6b54f9f018a65032119915dae06f14dc124c0",
+      "EN.pdf": "7d352110d5bf2742010745e49526762ab9fd60cc",
+      "SHA256SUMS": "7606a929dee58f95b8b170a23ddf2d1e24520bd6"
+    },
+    "brief": [
+      "覆盖余量控制外部方向图总度的系数可以从 g 加一减到 g 的一半加一，其中 g 是58减覆盖大小，假定 g 至少二。",
+      "The multiplier on cover surplus for exterior direction degree falls from g plus one to half g plus one, where g is 58 minus the cover size and at least two.",
+      "Lean 核验两种缺损在同一斜率下的上界及其线性合并。",
+      "Lean checks the common slope for two types of defect and its linear aggregation."
+    ]
+  },
+  {
+    "n": "719",
+    "title": [
+      "跨越四个覆盖规模的方向图消失判据",
+      "A direction-vanishing test across four cover sizes"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "1fd7e570605540269dab729348838511a7b70fbb764ffef2e155b5c3b5f81213",
+    "blobs": {
+      "P719.lean": "9f44d17b0b3575f66f005405bbfb2f4777a21dde",
+      "build.log": "3ab03d5cee2de55b0d1348ae5498d922fde55303",
+      "check.log": "e2ae8f76e721f5e0221aba688680df538145b8c8",
+      "visual.log": "80fb4df3095bf7e9ed51edeb41175abd46b9d7d7",
+      "proof.zip": "681d1d615e16e476626175fee7947c25d53117fd",
+      "ZH.md": "ab30c4d4d081edc6b1454be51579ed20ef9de58f",
+      "EN.md": "f64844ebc9274b54e53c8a64817c25a97cc8d240",
+      "ZH.pdf": "4d2507c997b5b2ecf67a6d3c0dbf4245dfcbb092",
+      "EN.pdf": "46cffffa611a8bcafdbd117fc0eec71026988472",
+      "SHA256SUMS": "2fe7d700f03dff687d4e7c914a04deae6d14635c"
+    },
+    "brief": [
+      "若存在至多29点的极小覆盖且奇表至多870，覆盖外的方向图必空。在二十六点与二十七点之间需要切换估计。",
+      "With a minimal cover through size 29 and at most 870 odd tables the exterior direction graph vanishes. The effective estimate changes between sizes 26 and 27.",
+      "Lean 证明极小度全扫描与覆盖余量的组合。",
+      "Lean checks all minimum degrees and combines the cover surplus constraints."
+    ]
+  },
+  {
+    "n": "720",
+    "title": [
+      "正奇表数的872界及非零方向分支",
+      "The 872 bound for positive odd support"
+    ],
+    "pages": [
+      2,
+      6,
+      2,
+      6
+    ],
+    "checks": 5,
+    "sha": "cfc6a6e838deb95d815b438c0150028f3da7d640f70168e81d0a4b4c039414b5",
+    "blobs": {
+      "P720.lean": "6e48e27a4d29a4fe6a641f7e18fdcc636ab5423a",
+      "build.log": "9f771c9e246cbce52a37a19a767f6d401b62284c",
+      "check.log": "86ac326f087703719bf9f57f35eaae157de784da",
+      "visual.log": "1d38ee0935a3916bbf47b20b2fa95aa4a0fbf5d2",
+      "proof.zip": "0580d6e3d51958b05701ae189b1eb484d6bbce2a",
+      "ZH.md": "88a906c9c941daef04eac93e735fcb4f17de348f",
+      "EN.md": "342fefac7cc224a19a960c707a5566373512da44",
+      "ZH.pdf": "f72022d4617361888e847b3e46d326906ee9b630",
+      "EN.pdf": "ad397ee737fb00de2e7d66ea60df4e6d58e3165d",
+      "SHA256SUMS": "ef844bd6db115f846c8e565f8a3e44acb66ce865"
+    },
+    "brief": [
+      "在假设的57度直径二摩尔图上，若偶运输数为奇数的表非空，则至少有872张。该结论不要求交换修正为零，也不要求事先知道方向图是否为空。",
+      "In a hypothetical degree-57 diameter-two Moore graph, a nonempty set of tables with odd even-transport count has size at least 872. This requires neither vanishing corrections nor prior knowledge of the direction graph.",
+      "Lean 组合轻边、重覆盖及外部方向的排除接口。主包还将这些接口与前篇的数值推导连接。",
+      "Lean combines exclusion interfaces for light edges, heavy covers and exterior directions. The collected proof links these to earlier quantitative arguments."
+    ]
+  },
+  {
+    "n": "721",
+    "title": [
+      "零方向的小覆盖为何要付两次投影费用",
+      "Two projections behind the price of a zero-direction cover"
+    ],
+    "pages": [
+      1,
+      4,
+      2,
+      5
+    ],
+    "checks": 2,
+    "sha": "fea6a178936733773ddf5e7c3f7e20ef591b6db19bfbbe50b4394a60c8964193",
+    "blobs": {
+      "P721.lean": "a207cc5fb6f5b0aedc16e8034e4ec3b91f88183c",
+      "build.log": "2ff6d92ab011d4f04779113d5e23f86817af2e8e",
+      "check.log": "e7c9526e579aec432a5987eb47e4e29992b6818d",
+      "visual.log": "82701ac6f2675b8072c628147b711d0b6713611b",
+      "proof.zip": "bc86dfba5bbc1128b2d779a99fc28a01fa1ffc69",
+      "ZH.md": "1ce182bdbed230a49c5b1868163ad8c2867b0121",
+      "EN.md": "6d23c7f6b4ed0ce5af956ef57455ee1cfbc6dc29",
+      "ZH.pdf": "afbd1e1f901af1f453c67810d6de657514da31d6",
+      "EN.pdf": "0174cc97fa0bbaf8c6786592306bcb9e1fada0cc",
+      "SHA256SUMS": "c008145899b569763ac91a5579bda5894fc76562"
+    },
+    "brief": [
+      "奇表非空且方向全零时，若极小覆盖大小 w 至多57，奇表数 B 至少为 w 乘112减 w 的积。",
+      "For nonempty odd support with zero directions, a minimal cover of size w through 57 forces B at least w times the difference of 112 and w.",
+      "Lean 核验允许的全部偶重量与投影转回交叉块时的损耗。",
+      "Lean checks the even weights and the cost of restricting the projection back to crossings."
+    ]
+  },
+  {
+    "n": "722",
+    "title": [
+      "覆盖的加权阈值与可选子集",
+      "Weighted cover thresholds and selectable subsets"
+    ],
+    "pages": [
+      1,
+      4,
+      2,
+      5
+    ],
+    "checks": 2,
+    "sha": "297200da402be8fab2baecff50c514438fededd8d8990f7d9d54a7aeda5f5fe1",
+    "blobs": {
+      "P722.lean": "f0681c26992e7d8ab30a560c47eaa568ddc61107",
+      "build.log": "0d0ddb5fcbf98c514a402a751e448760ab995ba7",
+      "check.log": "b3cfe9667e34db75f0f84092b2c2a7cb45452d1f",
+      "visual.log": "bb1f19816f8cedd183e185145d26c8137b8b3831",
+      "proof.zip": "149e2daa695c1a4f57885a24caa95d8d988114f1",
+      "ZH.md": "674d89f91ba59aea2dca43729738f5d7353396cc",
+      "EN.md": "e13ab5ceaa485e8f8471589f7b0543cf35c32035",
+      "ZH.pdf": "3ecf85c609ff64813efd10d18b983482f6f51c8b",
+      "EN.pdf": "cbc2a118780382f4bbbaf55b59153e8e8dfc88de",
+      "SHA256SUMS": "72b47380da6fba33fbd27e40b725d2f7757283b0"
+    },
+    "brief": [
+      "当方向全零且奇表数在一至2459之间，每个顶点覆盖至少有58点。尤其存在58个点的奇表度加内部原图度至少58。",
+      "For zero directions and between one and 2459 odd tables every cover has at least 58 vertices. In particular 58 vertices have odd degree plus internal host degree at least 58.",
+      "Lean 核验覆盖禁区与交换两端的逻辑。",
+      "Lean verifies the forbidden cover range and reversal of endpoints."
+    ]
+  },
+  {
+    "n": "723",
+    "title": [
+      "只使用五十八个点的整数矩界",
+      "An integer moment bound on just 58 vertices"
+    ],
+    "pages": [
+      1,
+      4,
+      2,
+      5
+    ],
+    "checks": 2,
+    "sha": "d1de72dfcd0e2021a459936eee106a4bb07abfcdae86200fa1a301379b62fb0f",
+    "blobs": {
+      "P723.lean": "ee09d09c6c1cf174b02c5ed8ce7d3fd18779e046",
+      "build.log": "5d48996789fab973d8dac70cd2b4769cf3688840",
+      "check.log": "b2f30c6c206adc73a2ff024584ed960fc97ce96c",
+      "visual.log": "9d8c26b95bc348f6101dca7942e5bbd174116442",
+      "proof.zip": "a7ad1f45d1fe77ddd6e5e411a0517b496c310dfa",
+      "ZH.md": "d5ced438fb65f2977a02f716cda6b4e4e954afa9",
+      "EN.md": "744d13ee6ebf1730f97315220bc3ff5eedac00f1",
+      "ZH.pdf": "aeabf60fdec4af4eae2b4b98663815405cce1435",
+      "EN.pdf": "be5e3dd519c73d8c6d05f27b929a14811abb1599",
+      "SHA256SUMS": "d141fb4686667b9808d39b6f594db3debf60c772"
+    },
+    "brief": [
+      "零方向时若奇表非空，则至少1350张。仅需取一个覆盖中的58点，不需知道最小覆盖本身的结构。",
+      "With zero directions a nonempty odd-table graph has at least 1350 edges. Only 58 points of a cover are needed, without knowing the structure of a minimum cover.",
+      "Lean 证明一般整数切线及选定斜率下的消元。",
+      "Lean proves the discrete tangent bound and eliminates the chosen slope."
+    ]
+  },
+  {
+    "n": "724",
+    "title": [
+      "每个活动列的投影需求与总度供给",
+      "Column demand and total degree supply"
+    ],
+    "pages": [
+      1,
+      3,
+      1,
+      3
+    ],
+    "checks": 2,
+    "sha": "564d9dc91b70194b05840e7df590a3b3a97c21fd01a6e066622bf56a0afbd54d",
+    "blobs": {
+      "P724.lean": "caca876798f51ff6f657de2bdb83bc4f76f8a6ef",
+      "build.log": "1007819f3c2db081802904845acbff7c834198b7",
+      "check.log": "20beca866d5c2313af8516686ceee52eca1db988",
+      "visual.log": "db17054472c512f6b00c1557fa5971e7eff78b2f",
+      "proof.zip": "89336dc6d63d7e546a32b988e8e6a1f108005b97",
+      "ZH.md": "9bff27e99931cdeb3e8c8ecb28ce79d99b27a2ad",
+      "EN.md": "d2ff077cccfb588a79dab79fab7bcf4c7ad79a63",
+      "ZH.pdf": "d55e57c7ddbb34cff098f17de484d2476d446498",
+      "EN.pdf": "6b54ddfef6d2212469eeda3259f19b84b5c5db92",
+      "SHA256SUMS": "d56f22fb407bbe93267286ac3f1cbbb6019bde72"
+    },
+    "brief": [
+      "方向全零时，各点的列重代价 k 乘58减 k 的正部之和至多为 k 与内部原图度的乘积和。",
+      "With zero directions the sum of k times the positive part of 58 minus k is bounded by the sum of k times internal host degree.",
+      "Lean 检查正部截断与列表求和的单调性。",
+      "Lean checks truncation and monotonicity of list summation."
+    ]
+  },
+  {
+    "n": "725",
+    "title": [
+      "两个计价函数与最小公共斜率",
+      "Two local prices and a minimal common slope"
+    ],
+    "pages": [
+      1,
+      5,
+      2,
+      6
+    ],
+    "checks": 2,
+    "sha": "77c2bedda8b0f626621bc606ee75a4fcb34ed3610df7bddf3e5d6a03cf51eeaf",
+    "blobs": {
+      "P725.lean": "6aa82620fcecb2df3d51a569c6c538baf8ce2897",
+      "build.log": "5bce3feec460d48f8cfc85dda4e5aa08066c6b14",
+      "check.log": "516e1787c9601315de59323f7466f51ba9bb3ad9",
+      "visual.log": "351a42c9e7df83bd83ea1063a09f3afdf5713d82",
+      "proof.zip": "6cabfd4a59209c9131ec96c0b7c50f1d466d7bd9",
+      "ZH.md": "5a4a393824a89789671146f6b3f4d0dd6c6175c3",
+      "EN.md": "18373ca573a6eba0cea1b75128ac405d9c109c93",
+      "ZH.pdf": "9d797627c9b15ef9894d69c107602481ab9d28a3",
+      "EN.pdf": "c81588cb7b039133f052290ffec31fa308db1088",
+      "SHA256SUMS": "39c36ff752b71792972c906c6478319243b8591a"
+    },
+    "brief": [
+      "将投影需求与高和覆盖联合计价，可用斜率59的两个线性函数控制全部局部项。对未选点的指定截距，整数斜率58不够。",
+      "Combining projection demand with the high-sum cover gives two linear prices of slope 59. For the prescribed intercept outside the selection, integer slope 58 fails.",
+      "Lean 证明适用于无上界偶度的两式，单独处理高于58的尾部。",
+      "Lean proves both inequalities without an upper bound on even degree, separating the tail above 58."
+    ]
+  },
+  {
+    "n": "726",
+    "title": [
+      "大支撑的线性证书与谱修正",
+      "A linear certificate and spectral correction on large supports"
+    ],
+    "pages": [
+      1,
+      4,
+      2,
+      5
+    ],
+    "checks": 1,
+    "sha": "f0a448470d21ac16789628547d38e2168e82031fc20eb6380c57278417ed47d0",
+    "blobs": {
+      "P726.lean": "23db6281c4d4b63c8f47126a39560640fbfe2e39",
+      "build.log": "f17b0df657d36d57adf6897d8f96d714941d61dc",
+      "check.log": "1b7205a6ace8b7dae5d5dc5ada550cba81eafe90",
+      "visual.log": "941431fc8226813a19c8d4796e59018b57c89729",
+      "proof.zip": "d681cf24f2f185bd1b2327ee7b674c612f5a2d82",
+      "ZH.md": "2dafd2f8f3437ec6b4e58701b2fbab8c0eac3330",
+      "EN.md": "0fa0818d020c0d867749c417e48fd6f178ff9510",
+      "ZH.pdf": "2aec77a64fe9cb41e99be38a77466420fad9ad97",
+      "EN.pdf": "f58b846737e4b900b74601d06c0b48bb8c04ecef",
+      "SHA256SUMS": "0970e48a1b189e12ebc25b1f465aff9df7272941"
+    },
+    "brief": [
+      "方向为零且活动点至少760个时，奇表数至少1858。估计同时使用58点的局部接触上限和整个支撑的内部边数。",
+      "With zero directions and at least 760 active vertices, there are at least 1858 odd tables. This uses both a local contact cap on 58 points and the internal edges of the entire support.",
+      "Lean 检验两个矩界和局部价格总和的整数矛盾。",
+      "Lean checks the integer contradiction from the two moments and aggregate prices."
+    ]
+  },
+  {
+    "n": "727",
+    "title": [
+      "把低度外点的两端费用分开",
+      "Charging both ends of a light exterior incidence"
+    ],
+    "pages": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "341aa16f7f48b677284efc8279360d3b9b986ac49e12c417e35eb29b98646e53",
+    "blobs": {
+      "P727.lean": "71956e12c39d5c5537e843ee2d4fb3f1a081fa9c",
+      "build.log": "1347b1e5b480a993b593e419277b20a88429b936",
+      "check.log": "2ddc83c4f2539ce3f8074cf4c5c7ab14b28f989b",
+      "visual.log": "1f17e8f2a3560d474d13e29a3bb97ab56e37fd6a",
+      "proof.zip": "fc17b86f888f8bd13bd17452cfd3be386deb99ad",
+      "ZH.md": "1257ada9faf7f568d0c47c7b43bd1a0910bfdb64",
+      "EN.md": "188e85f766ddf24c9d7cc7ba1bed2221ee157098",
+      "ZH.pdf": "8a399869388b9d87bd95e40307d0f02c74c342a0",
+      "EN.pdf": "051c8b5c1f317aa4d45da111cf0c76df103e9628",
+      "SHA256SUMS": "bbf717099c2c906fc5dfc1e310f20c3dc1bfbbb9"
+    },
+    "brief": [
+      "令 W 为内部度至少58减 a 的活动点。若 W 外所有奇表度超过 a 的点都达到 K，则在零方向、小于2460张奇表的非空分支，二倍 B 至少为 K 乘58减 w 再加四倍 u 减58的差，其中 K 至少四且 w 不超过58。",
+      "Let W contain active vertices of internal degree at least 58 minus a. Suppose odd degrees above a outside W reach K. For nonempty zero-direction support below 2460 tables, twice B is at least K times the gap from w to 58 plus four times the excess of u over 58, for K at least four and w at most 58.",
+      "Lean 验证三个不交点集的费用合成。",
+      "Lean verifies aggregation on three disjoint sets."
+    ]
+  },
+  {
+    "n": "728",
+    "title": [
+      "中段支撑的列重禁区与整数证书",
+      "Forbidden weights and integer certificates for intermediate supports"
+    ],
+    "pages": [
+      1,
+      6,
+      2,
+      7
+    ],
+    "checks": 2,
+    "sha": "6dd04b820a6cc430c8f5b97a01b05e8a33c42b8823ff573f93fe192b810144df",
+    "blobs": {
+      "P728.lean": "1e875a8d83846ce8393ab0f33a569f5c184dbfad",
+      "build.log": "2604d23cdb0d18f0c5842deef08bffb874fa9eb2",
+      "check.log": "7fa2847e9d55da7c2b0039f1fda85687eff1eefc",
+      "visual.log": "a5c14c037bb196eff940637cdd21e2d1d23bc09b",
+      "proof.zip": "b041acaa439567d1f821f8b154907a42eaf9cf54",
+      "ZH.md": "5dc3c4aca0e88b755fffe3d12f4cd93b3884d4b4",
+      "EN.md": "54fc6eebd90edddcc1e5e46a76f89a5b934dc989",
+      "ZH.pdf": "b7c3bf7078ef7850febb0684f73e725c271ed5e0",
+      "EN.pdf": "8ebafadf1bc514ddd4c2d975fe99041a36331db2",
+      "SHA256SUMS": "63f7b75eb6c2d43d46e333a0482c2b362af722d2"
+    },
+    "brief": [
+      "方向为零且活动集大小在260至759之间时，奇表数至少1858。证书用列重禁区两侧的端点，避免逐图搜索。",
+      "With zero directions and support size 260 through 759, there are at least 1858 odd tables. The certificate uses endpoints of forbidden weight intervals to avoid searching hosts.",
+      "Lean 逐一检查500个支撑数上的间隔端点、邻域并及费用下界。",
+      "Lean checks gap endpoints, neighbourhood union and pricing for all 500 sizes."
+    ]
+  },
+  {
+    "n": "729",
+    "title": [
+      "短支撑上的两列森林与高重量密度",
+      "Two low-degree forest vertices force dense short supports"
+    ],
+    "pages": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "849f882b59b5618dcacfc2eaa520fc0dd905ea1f2a8cd8a50a54050de8e36eb1",
+    "blobs": {
+      "P729.lean": "e1e98994f8cc2032f6ff83a2129b72e2ec762afa",
+      "build.log": "2ef3529e03226c15cf6e9d0ec0949b954c38160c",
+      "check.log": "7a69dc0fd7eb113d8fd6db0726764681a278e0c1",
+      "visual.log": "ed2801262062ac0354f4f2f7e264630efd65f4e5",
+      "proof.zip": "08a61d2c2c683fb6c446e6e69a15170d832e717e",
+      "ZH.md": "2f0e1839b92519a21287d423602684d0f9bfbcbe",
+      "EN.md": "4042fd366e1fdcfab31643a657504eb02f7bc26e",
+      "ZH.pdf": "4b4d557e9bd2a8cdc85002b95cf9939789cbd106",
+      "EN.pdf": "8174f2e9feed0aeff300ca8b381d40819f57123f",
+      "SHA256SUMS": "3a77e409574c3afe3cd624371e23bbaefcfce0a4"
+    },
+    "brief": [
+      "方向为零时，若活动集不足260点且非空，则至少有2842张奇表。这里直接计奇表关联，无需假设修正全零。",
+      "With zero directions, nonempty support below 260 forces at least 2842 odd tables. We count odd-table incidences directly without requiring zero corrections.",
+      "Lean 检查两组邻点并的扣款和各区间度数预算。",
+      "Lean checks the two-neighbourhood deductions and the interval budgets."
+    ]
+  },
+  {
+    "n": "730",
+    "title": [
+      "零方向分支的1858界与短支撑排除",
+      "The 1858 bound with zero directions and exclusion of short support"
+    ],
+    "pages": [
+      2,
+      5,
+      2,
+      5
+    ],
+    "checks": 2,
+    "sha": "4a0fdb1b1a94a3a3a0dd187f414cc9a6faa82a92eab006e29dbbb13a45b1393d",
+    "blobs": {
+      "P730.lean": "17c1bcfbdc9d75147629d893ff9b14f0b604e14c",
+      "build.log": "347017c2bf3d09361e647dc4c18fd72c9050a67c",
+      "check.log": "027ffc0f2bd6e5764ef2ff9884dfd91a2079808a",
+      "visual.log": "d5b8a8c61013c5c079189bb7017ab9296e50ec8a",
+      "proof.zip": "76e4989cfbeca0f31ff29cbacfb989eef6de4235",
+      "ZH.md": "326f4b60160c4edbf7054578ce4782783922449e",
+      "EN.md": "885cc1e53b991cffad2cbabab9e3d2fb098a9805",
+      "ZH.pdf": "dddca6fb16d3308c9e7d0ee4cf00ca972f2edf59",
+      "EN.pdf": "f2231a8ae873920a0c20ee87d5aea8f7201e9591",
+      "SHA256SUMS": "197fa03533d8c56680dc5a7739216c93a052cae3"
+    },
+    "brief": [
+      "非空奇表图若方向为零，至少有1858条边。若只知道修正为奇的表至多四张，也能在有奇表时使用这一下界。",
+      "A nonempty odd-table graph with zero directions has at least 1858 edges. With at most four odd corrections this also applies whenever there are odd tables.",
+      "Lean 检查区间拼合、奇修正数与副本重数的独立约束。",
+      "Lean checks interval assembly and separate constraints on odd corrections and copy multiplicities."
+    ]
+  },
+  {
+    "n": "731",
+    "title": [
+      "非零流与截断损失的联合费用",
+      "Joint cost of flow support and truncation"
+    ],
+    "pages": [
+      1,
+      5,
+      2,
+      6
+    ],
+    "checks": 1,
+    "sha": "0bdaf5c4ba58b1cadc2d88e2c7b062f6f7700ae5eb04fb4c523d19cc38284b2b",
+    "blobs": {
+      "P731.lean": "194f9c3e6488480283ee666789e3cf2b93a062fd",
+      "build.log": "d76ade53a34ff25c498ba80ac34b8432daa7c3b1",
+      "check.log": "f9b522680417abca0f80bd4b679249e98398b660",
+      "visual.log": "2eb5cbf22ede46b1408c718c959e9dcf3b60440f",
+      "proof.zip": "acdd6005c2a71c08d008e238f87937ea06994040",
+      "ZH.md": "485d94dbca3b14fea2eacee34e58202cd59e3948",
+      "EN.md": "33c09c6f2e837047448b27e0aa62ca2e0b0ac4fa",
+      "ZH.pdf": "2f4fc6ba2c0e3a866848d54e2f087d44c25444a4",
+      "EN.pdf": "237690d835b5f12ae6cfa40d6b7146e5b3437ab1",
+      "SHA256SUMS": "515e30f225ec996ec6879f555c20c1038213c38b"
+    },
+    "brief": [
+      "对满足角图双向守恒的实权非边图，一个中心的额外流量位置与被截掉的度数可以共用四倍局部余量。",
+      "For real nonedge weights with bilateral angular conservation, excess flow positions and truncated degrees share four times the local slack at a centre.",
+      "Lean 检查是否发生截断的两种预算和联合不等式。",
+      "Lean checks both truncation cases and their joint bound."
+    ]
+  },
+  {
+    "n": "732",
+    "title": [
+      "双向守恒下的四倍度数尾界",
+      "A factor-four degree tail under bilateral conservation"
+    ],
+    "pages": [
+      2,
+      5,
+      2,
+      5
+    ],
+    "checks": 2,
+    "sha": "96662dafc3d25ad09a6466d222a024d475533c3349a711ac53eed140878564fa",
+    "blobs": {
+      "P732.lean": "78d04a55fa38c8f32d21e8ded2ef046b0fc24043",
+      "build.log": "56a63a9e807ef683120fc705c1a4ce43de9dab90",
+      "check.log": "792ff68735169efb751e30d2819788d39f0ef166",
+      "visual.log": "26cd5e7e3bea564d05d187739f835413d2c5aaf3",
+      "proof.zip": "8bfa36d173bad0c5dbcad1b7423b22af4dda01bc",
+      "ZH.md": "776af5dd078d5a9a349e130682bfe2d79cfa7fc0",
+      "EN.md": "c4b66ab3f452ee81c4306a060d9bc226857efdf7",
+      "ZH.pdf": "37c70e044fadfae5aa3adee036579a118780cbda",
+      "EN.pdf": "3416ea3bd1efb3c8261439ea9796d99f175aa975",
+      "SHA256SUMS": "8124da19e0e5c1e7418c27ec5831cf9424ae25d9"
+    },
+    "brief": [
+      "记非零实权非边数为 b，端点数为 s，各点普通度为 r。满足双向角图守恒时，超过四的度数总量至多为四倍边点差。第686篇的系数是六。",
+      "For b nonzero real nonedges on s endpoints with degrees r, bilateral angular conservation bounds total degree above four by four times the edge-vertex gap. Study 686 used six.",
+      "Lean 核验从中心计数切换到端点计数的标量合并。",
+      "Lean verifies scalar aggregation after switching from centres to endpoints."
+    ]
+  },
+  {
+    "n": "733",
+    "title": [
+      "四倍系数的极值构造与适用限制",
+      "Sharpness of the factor four under conservation alone"
+    ],
+    "pages": [
+      1,
+      4,
+      2,
+      5
+    ],
+    "checks": 2,
+    "sha": "cd3b5665939ad2414e3d07b94753749e4a9c619f670523440372ab620e21635d",
+    "blobs": {
+      "P733.lean": "854ecd2ae9b10297844e8df51dca876f8abb4904",
+      "build.log": "fa6f6e12143393c402a70499bdb6e5e1aa0f4a62",
+      "check.log": "b06c3206057556035cf8949fd8db44491c64201b",
+      "visual.log": "75cc345b066be2d56f977259bcd151559048d84d",
+      "proof.zip": "44a0469325eb807e3791e99dbb9983da5890985c",
+      "ZH.md": "c6c5cf8a17fe588fbe2b17dda4d544d29c1e7609",
+      "EN.md": "ab12c7fe143d2cedf87cb49a0139f3d26cf87fcc",
+      "ZH.pdf": "6647b6516ac4711957c642082cd168f863bc453c",
+      "EN.pdf": "96e62b823b96850caa2906749efa194d22992c75",
+      "SHA256SUMS": "e8529dcdde1266779f28d9339d2a6c0c474d33aa"
+    },
+    "brief": [
+      "在允许一般围长五宿主的守恒问题中，四倍系数已不可下降。达到等号的构造同时显示仅靠守恒不足以给出摩尔图上的最佳估计。",
+      "With general hosts of girth five allowed, the coefficient four cannot decrease under conservation alone. Equality constructions identify the limits of this relaxation for Moore graphs.",
+      "Lean 核验任意参数下的计数以及角图局部权重的守恒值。",
+      "Lean checks the parametrized counts and local conservation weights."
+    ]
+  },
+  {
+    "n": "734",
+    "title": [
+      "保留逐点异常度的六百点覆盖",
+      "A 600-vertex cover retaining individual departure degrees"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "451de832fa0a6646fa5a8f15e99d3022d968b96d9ce573ff29de4928619fe836",
+    "blobs": {
+      "P734.lean": "8dfbaa6849197bfca7f910e7bc71ea30dd4cb4f3",
+      "build.log": "c736361f50c245d67b4658ade99a3a3f48c82c6c",
+      "check.log": "4c816ecc7fb11353745f136775a1da7ea6acc4c0",
+      "visual.log": "fd1998c7d7500b42e38ba454c104ca86bf266141",
+      "proof.zip": "635223e4f8ec3a33124b53f796c8d22e8632ba43",
+      "ZH.md": "6b289e56101d731d95c1134fb26c6286b9b53e71",
+      "EN.md": "a3e73d4b973c8b9da98507d6d512815380b587c3",
+      "ZH.pdf": "5be832704f668972628dcc1c2127bce2d64e0482",
+      "EN.pdf": "18ad31dada8f1096e29d40a7ccf5638e94c5d9c2",
+      "SHA256SUMS": "36b439881290ce3c12cbc7df14cf893212ea2b45"
+    },
+    "brief": [
+      "全偶分支中，对任意二至56的门槛 k，将异常度超过门槛的点、三项和至少57的点与坏方向中心合并，至少得到600个点。",
+      "In the even branch the union of vertices with departure degree above k, local sum at least 57 and deficient centres has size at least 600, for every threshold k from two through 56.",
+      "Lean 证明两端排斥及删除中心后可用邻点的门槛。",
+      "Lean checks endpoint exclusion and the residual neighbour threshold."
+    ]
+  },
+  {
+    "n": "735",
+    "title": [
+      "两类邻接计数的精确协方差",
+      "Exact covariance of two neighbour counts"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "3619099cca1ad038ac86a9e1ba5ed6a0d8675d553dc2237533c307b329c072bb",
+    "blobs": {
+      "P735.lean": "834e3e07dcbf817d978e15f1a2e454b4c4797c48",
+      "build.log": "d8e78f715603f59a1c76693a0791e27a70adebfe",
+      "check.log": "a792074746299a88ccc3cb1dab53832192b39f23",
+      "visual.log": "7dd47eba328df0b2ed2c0814a5138ccd2ee50847",
+      "proof.zip": "66a6e0eaea3181a51e16263f9a3a6be22d054dc6",
+      "ZH.md": "ccb91f80890551f513593bba3bdb935911b5651f",
+      "EN.md": "33cba26d323d793284fa3a031f863602b7f0c3a6",
+      "ZH.pdf": "dfec79714efac80521f31fbe0030db89083db097",
+      "EN.pdf": "58072f6cdf700083e3214dfffd0a49011d312c19",
+      "SHA256SUMS": "055f1eeae4b2d87311f7cb9ce6ca19c607508f74"
+    },
+    "brief": [
+      "把第734篇的中心集同时作为第二个邻接目标，混合二次项可由中心门槛直接控制。",
+      "When the centres of Study 734 are the second target, their defining threshold bounds the mixed quadratic term.",
+      "Lean 核验中心化后的整系数恒等式与上界。",
+      "Lean checks the cleared identity and its upper estimate."
+    ]
+  },
+  {
+    "n": "736",
+    "title": [
+      "从中心协方差到任意点集的总超额",
+      "From centre covariance to aggregate excess on an arbitrary set"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "2980f0faa8551c5066af3be8e496280915d37fb255d4798e14b06eccde8d4fbd",
+    "blobs": {
+      "P736.lean": "29fb53c1f599dc215500be18f4ab5ec0a44781a1",
+      "build.log": "118d5a1aebf9f0b2351620fcfb200d7af05855a7",
+      "check.log": "d412834623f1361996d6316b4af47db63e955d20",
+      "visual.log": "b06ff2f9734ce989c68a479a2584d53990fad7d2",
+      "proof.zip": "967a0d46135d59e1be6a8c3c1ec0d5a153a11550",
+      "ZH.md": "068ebef5695c164a5903a43032a15413511a65b3",
+      "EN.md": "01d753e7f807fb2995cc563a81a1716f11040ccf",
+      "ZH.pdf": "bfa31c3130fe98b5b3416077293239bab0f13022",
+      "EN.pdf": "3c1452347bc6de517cce77c1a9e9e6caba027eae",
+      "SHA256SUMS": "171f5b22ca9f931bed5a76e9f6332acf16cf3ab5"
+    },
+    "brief": [
+      "对邻接和的超额采用任意集合上的质心估计，允许用一个显式整数替代未知的中心数。",
+      "An estimate for aggregate excess of the neighbour sum on any set permits an explicit integer replacement for the unknown number of centres.",
+      "Lean 核验方差相加及二次项单调的整数步骤。",
+      "Lean checks variance addition and the integer monotonicity step."
+    ]
+  },
+  {
+    "n": "737",
+    "title": [
+      "中心例外与高次数点的联合扣除",
+      "Joint deductions for centres and high degrees"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 3,
+    "sha": "e3fdb0733e8bebe6f4fe59763647ab7e501dd51d3c8803c090688dbe75371ab8",
+    "blobs": {
+      "P737.lean": "36329ad5c62c3ed48ccef0a685d482aeb1dff9b5",
+      "build.log": "3f7ab2a38c2aca758767f440d1ad0e85158a1993",
+      "check.log": "02d24b86a57ac4b04e01118a88650023b708b67b",
+      "visual.log": "ef9df9ed96ec6bc6799b4daf122d2c889b4f736a",
+      "proof.zip": "c3efabcc0a5a249299fc5140ffb35f6337097e92",
+      "ZH.md": "b70a7431da2a68eeb9d8137bba8c34df1864d262",
+      "EN.md": "63fae2e16699222a979d8432befb13e22e309206",
+      "ZH.pdf": "b796c96e57515e4af0a83642980faa9d6ab386ef",
+      "EN.pdf": "30c0a7acd53b94ecd25a09b46bea1ab656e1b55a",
+      "SHA256SUMS": "0859b32fda7809fa140e91db2d6aaa6ca0d0e20f"
+    },
+    "brief": [
+      "在六百点覆盖中优先纳入全部高次数点，可给其余点的邻接和建立与剩余人数成仿射关系的下界。",
+      "Prioritising all high-degree vertices in the 600-point cover gives an affine lower bound for the neighbour mass of the remainder.",
+      "Lean 检查两类逐点门槛及总扣除的消元。",
+      "Lean checks the two local thresholds and elimination of aggregate deductions."
+    ]
+  },
+  {
+    "n": "738",
+    "title": [
+      "仿射下界与平方根界的一端判据",
+      "A one-end test for an affine minorant against a square root"
+    ],
+    "pages": [
+      2,
+      5,
+      2,
+      5
+    ],
+    "checks": 2,
+    "sha": "25cd97b7db745fc57eeff04bfa08cb9eaf17055a871cf4c8adc7295fbbcea36f",
+    "blobs": {
+      "P738.lean": "3cdd3e8540571484d5ad053a376abe7c4b1013b0",
+      "build.log": "fc768ae6bd8efaccfde95a071d561df346abcc82",
+      "check.log": "54f67e52dffc02d36d96b51480d0ef4040da4f9f",
+      "visual.log": "169e6ab398f1d07095d523e1882738a4ad28bc7f",
+      "proof.zip": "c081b9d4d45dbd818cf6881e286ccd16d9c3a778",
+      "ZH.md": "8f69e87f12ce40273158c707deb261325e6e6e1d",
+      "EN.md": "8dcf09ac79a61445a49c3fc67a7c12d649843c3f",
+      "ZH.pdf": "61de991385f6f8a72da794cfc300f19777a7a903",
+      "EN.pdf": "dd9b8dd2e89290aed6909f186c729ffd2c51f016",
+      "SHA256SUMS": "3beee30b88963bbdf0fcd6b929efc77e89e5a7aa"
+    },
+    "brief": [
+      "只需检验最小轻点数处的斜率和间隙，就能同时排除所有可能的高点数。",
+      "Slope and separation at the minimum light count rule out all possible high counts at once.",
+      "Lean 证明平方比较及严格间隙沿整个区间传递。",
+      "Lean proves the squared comparison and propagation of strict separation."
+    ]
+  },
+  {
+    "n": "739",
+    "title": [
+      "四段整数证书与2223的排除",
+      "Four integer intervals excluding 2223"
+    ],
+    "pages": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "d8102cd3cc1b2d925f7c7815beef1e1ea0ac1e8d08c500e1f41581e36eab39f3",
+    "blobs": {
+      "P739.lean": "b562fe2bb426752e66e6872e987f9a27a9428319",
+      "build.log": "fcff7c8d394e849e6a9ecd863521d99b1b7c75eb",
+      "check.log": "bbcd6159b422d1f20265af47b00e3a850da7f51c",
+      "visual.log": "537dc90daaf16f6322926172b72f168303d21081",
+      "proof.zip": "7e7ff162bdef8a57dc00e59e3d4f7a21fef9a83e",
+      "ZH.md": "483a306a0612da409d110588aedbcb6142333988",
+      "EN.md": "78f4fba72e69019650b463f8cf0c87c82e3ba94e",
+      "ZH.pdf": "fe014787b455787ad3c6950d69ce7d20e0d33252",
+      "EN.pdf": "c094a49526888654070f7ebceb06ada969c0f1ce",
+      "SHA256SUMS": "299e7089819e9625051475b086dfc7fa75b05c9d"
+    },
+    "brief": [
+      "对从零到2223的每个端点规模，给出一个门槛使第738篇严格分离成立。",
+      "For each endpoint size from zero to 2223 a threshold yields strict separation in Study 738.",
+      "Lean 内核枚举2224个参数值，同时检查除法前提、正性、单调区间和严格平方比较。",
+      "The Lean kernel enumerates 2224 inputs, checking denominator conditions, positivity, monotonicity range and strict comparison."
+    ]
+  },
+  {
+    "n": "740",
+    "title": [
+      "全偶表的精确损失与等号条件",
+      "Exact loss and equality conditions on even tables"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "6f78f25180e2308e86d5af5ce7341c05befcdedd82e88e1321977e0029cbc464",
+    "blobs": {
+      "P740.lean": "0cba5618f097be48bbc6754b757bdfb6b58cee0b",
+      "build.log": "1beaf1c7e333548aee3273fffd4a7a7cc4175e14",
+      "check.log": "37dda1304be4b42de18c06f2b89e94d257cae47b",
+      "visual.log": "a082ed66cd4e5ecb1db90c73483090dd5dd25baa",
+      "proof.zip": "139259685bf13c12b19468c49042b6deb979f1d9",
+      "ZH.md": "c8f27976eb4537c10e0724cc77f10adf9eeae352",
+      "EN.md": "92ec8b9c57ebc4f19c89ccf9bb6880146a90b5dc",
+      "ZH.pdf": "1b29169ed11725f693dc331cc6a1a4712853fd77",
+      "EN.pdf": "d2f8b39564bf989003f462e3509b61329362e05a",
+      "SHA256SUMS": "76bb711705936a61fc8a4efd9cda3615470efc93"
+    },
+    "brief": [
+      "全偶时，三十倍彼得森数加二倍修正数至少4448加奇修正数。所有浪费可分成两类整数损失。",
+      "With all tables even, thirty times the Petersen count plus twice the correction count is at least 4448 plus the odd correction count. Two integer losses account for all slack.",
+      "Lean 验证逐表分解、零损失分类和合计消元。",
+      "Lean verifies the table decomposition, zero-loss classification and aggregate elimination."
+    ]
+  },
+  {
+    "n": "741",
+    "title": [
+      "按实际次序计算被删边",
+      "Charging peeled edges in their actual order"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "d5403539e4e83f3162773384956b3639ce0d9bb7fcec70dafb9b2543e8ed50d7",
+    "blobs": {
+      "P741.lean": "ae39e12d974453c95911c4b791ceda613b716203",
+      "build.log": "cfe67bf23deb2d141bab9d527d2e804d85b3c922",
+      "check.log": "332c3c09edd903031f4c1d4ad16ef7364b376b66",
+      "visual.log": "1d5d76bc7c111aeec562223fc97f8978e6da4c65",
+      "proof.zip": "4b29012e924b153588d3ee52771c43c9f4cef044",
+      "ZH.md": "de24be57abcce07a61ebbff0b165cb83e1edc002",
+      "EN.md": "9cebd357dfa1eecd6cca97fab0486a1d58726646",
+      "ZH.pdf": "6017aa19098181efecb528607764ce5d92025158",
+      "EN.pdf": "0a4cf2c350e0138220bb0ba9dc73719614304bdf",
+      "SHA256SUMS": "3c78828648d3a38283f918dd338e1bb89903a96a"
+    },
+    "brief": [
+      "把逐点删除的见证邻点分为起始集和先删点，得到仅按一次计入内部边的混合估计。",
+      "Splitting witnesses between the initial set and earlier deletions gives a mixing bound counting internal edges just once.",
+      "Lean 对任意逐步记录证明前缀收费，并检查移谱系数。",
+      "Lean proves prefix accounting for arbitrary records and checks the shifted coefficients."
+    ]
+  },
+  {
+    "n": "742",
+    "title": [
+      "二倍起始权的移谱不等式",
+      "Shifted mixing with doubled initial weight"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "bcc15a22cfc4573cf7fce09283178a09722bc0f38f4bc9de2a67327c997fb6be",
+    "blobs": {
+      "P742.lean": "0da29eba824f0343e7a980138c5049a10708aa32",
+      "build.log": "452f6cb3847804cb89599ed11b9085ecb5de7773",
+      "check.log": "05093de229bddf92fdc7365e1d9c3d300edb4c2a",
+      "visual.log": "d73b7b38d16af43832e6e79cb43a8cc21e5780c2",
+      "proof.zip": "5f52c5e9ca53253929d99a64af4d53ae41f6ef79",
+      "ZH.md": "ecd8ee32832c895992a3b8723d3b7e5d8ecf743d",
+      "EN.md": "7bb54ef2e4717e6327fa8796b640baa6eff60f5c",
+      "ZH.pdf": "d9eaae9dc77e307409828cfc03dc588193fbdecc",
+      "EN.pdf": "b1f08c5983706f57173908140a4c347d1d01861d",
+      "SHA256SUMS": "bce6bbf84cf547f5a5378de4b462209e7f6430d1"
+    },
+    "brief": [
+      "用两种权的真实方差检验删除前缀，在22度门槛下同时排除起始集至多1076点的全部151步记录。",
+      "Using the true variance of the two weights excludes every 151-step prefix with at most 1076 initial points at the degree 22 threshold.",
+      "Lean 核验全部1077个规模的正间隙与严格比较。",
+      "Lean checks positive gaps and strict separation for all 1077 sizes."
+    ]
+  },
+  {
+    "n": "743",
+    "title": [
+      "连通余图与高异常度端点的1077界",
+      "A connected remainder and the endpoint bound of 1077"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 2,
+    "sha": "fdda8affc09b8e1fe4737ededdb1310bba88591fda399e6ef440b39acecda247",
+    "blobs": {
+      "P743.lean": "509666e31b4f72edfc5e6a1241a13c005368d303",
+      "build.log": "62a636f7f8466c6ce7ccad840e82d13082dd5f47",
+      "check.log": "59afd4ec2071fc0c3b3eb7e7c72cad31044568b1",
+      "visual.log": "ddf4ef9c47d86f8550dabe078a1f15ece4d2f60e",
+      "proof.zip": "b7ca6176f7a1cf61c8a738e19b69d6993cf8f3e8",
+      "ZH.md": "ff6d6fcf2e82f6fd4c02b80ace48ec29ce70b9cf",
+      "EN.md": "d1a347aaf5d825fc0dd06a04d668886348988050",
+      "ZH.pdf": "5e242a77e143a9fc46a1be486cd8802364b41854",
+      "EN.pdf": "abc185834c785e5f5199a25ba36700b581296675",
+      "SHA256SUMS": "fa898ebc742c21d7f6629f10e1df684759a3154d"
+    },
+    "brief": [
+      "全偶分支中，异常端点数加上其中异常度至少22的端点数至少为1077。若接近下界，非零边界行与剥离步数均受限制。",
+      "With even tables, departure endpoints plus those of departure degree at least 22 total at least 1077. Near equality restricts both nonzero boundary rows and peeling length.",
+      "Lean 检查无边混合矛盾以及秩上下界给出的总松弛。",
+      "Lean checks separation by mixing and total slack from the two rank bounds."
+    ]
+  },
+  {
+    "n": "744",
+    "title": [
+      "保留修正集中度的431副本界",
+      "A 431-copy bound retaining correction concentration"
+    ],
+    "pages": [
+      2,
+      5,
+      2,
+      5
+    ],
+    "checks": 2,
+    "sha": "3dee1c6c98183fbce472410f9261014bad56903be8f268aa96d863069090ba94",
+    "blobs": {
+      "P744.lean": "fba2c7271dc4462424d9f17275ceb98da0ac976f",
+      "build.log": "d5e57e322aaa349d487f123be8cbd764c57f8d4b",
+      "check.log": "368d0fa630e891dca00671766f80d633ea9932a7",
+      "visual.log": "64556886fb4dd22821085a47f13e082a1e03cc0d",
+      "proof.zip": "c64e83586286fea33f18a8ecf9549875848848ee",
+      "ZH.md": "50849daf4dc59a1f236da4d6f52b03b7d1f8e8d1",
+      "EN.md": "80ea192d9de20e92728168315945f898fcbeb9d4",
+      "ZH.pdf": "76527860af331700ffa09fbb5ebf7abdeca70ed7",
+      "EN.pdf": "055413d7c5201cc5fd6801fe81ca303cc61801aa",
+      "SHA256SUMS": "b868f2fe53d8705c5e3a1ce2a41d7f9ebbeb0078"
+    },
+    "brief": [
+      "全偶时五倍副本数加二倍修正数至少2154。非零修正向少数端点集中或接触高度端点时可再增加。无修正时至少431个副本。",
+      "With even tables five times the copy count plus twice the corrections is at least 2154. Concentration of corrections or contact with high endpoints adds a surcharge. Zero corrections imply at least 431 copies.",
+      "Lean 证明局部收费、集中度扣除和取整。",
+      "Lean proves local charges, the concentration adjustment and rounding."
+    ]
+  },
+  {
+    "n": "745",
+    "title": [
+      "共同中心的三角容量与整数包络",
+      "Triangle capacity and an integer envelope at a common centre"
+    ],
+    "pages": [
+      2,
+      7,
+      2,
+      7
+    ],
+    "checks": 2,
+    "sha": "af2e12f2a4e354315842f77e43ca2177fb625c5b2774253f8d37216154378128",
+    "blobs": {
+      "P745.lean": "aa1e3f7802d6e316315caaf0dece91c337f08e97",
+      "build.log": "4c9f7e2ce47ac1ddb298641658fde6283156d7eb",
+      "check.log": "a662253dd0784e4408f0d2ba8bb51f092c786b54",
+      "visual.log": "b22d3f050831b83b74eaf225441ef82f6f760f16",
+      "proof.zip": "7e70763534658e4dbcc04643b7dd1fc400af379f",
+      "ZH.md": "3d827f193f2d26002d7f59a1e0f022bc56959bc2",
+      "EN.md": "1fa385183ad805b0d8d41eeb0083f78b291f692e",
+      "ZH.pdf": "de285bb6a56a35ffa901a8062afbe5f87772b895",
+      "EN.pdf": "23997d5f80f163c91c01b61de730a559895a4e18",
+      "SHA256SUMS": "795b58e0f89de382f7e030be1de8ba1d9000e09d"
+    },
+    "brief": [
+      "方向为零时，把一个中心接到的奇表数同其副本数联系起来，在七个与九个活动邻点之间得到一条局部线性上界。",
+      "With zero directions, linking assigned odd pairs to incident copies gives a local linear majorant pinned at seven and nine active neighbours.",
+      "Lean 检查58种邻点数的局部上界及超额转移。",
+      "Lean checks the local bound for all 58 possible neighbour counts and the transfer of excess."
+    ]
+  },
+  {
+    "n": "746",
+    "title": [
+      "外部中心的扣除与副本余量的分配",
+      "External centres and allocation of surplus incidences"
+    ],
+    "pages": [
+      2,
+      5,
+      2,
+      5
+    ],
+    "checks": 1,
+    "sha": "49eeb7daf37296d48a9a3789705196841c8a9128af1f5a2a712b315a2ee7d56a",
+    "blobs": {
+      "P746.lean": "97b81aeb42619e6ab249d84de67becfa299167ee",
+      "build.log": "30b18e8b2a537b6090cefdc8088fc338d137d9fc",
+      "check.log": "f441654fc93a469da7f012e0b8ec4b5b16efb3b3",
+      "visual.log": "cd0a58a6f7195283a8097c9397221087ad5dde6b",
+      "proof.zip": "89c7adde25734b3524d5e27f01e384d9c216a8e1",
+      "ZH.md": "5c638805ddf63855bcefb33a3b084ee8eda837d8",
+      "EN.md": "47ef266ef054a6e74f72b7f7c82bb00fca925f5b",
+      "ZH.pdf": "d33eb82c5baeb9f71d829c280bee65ab32896305",
+      "EN.pdf": "7b49321c96c850e91dd4af918b0647847043a678",
+      "SHA256SUMS": "6ad47860d9e10b37565adcf154d3923fbbdd41a7"
+    },
+    "brief": [
+      "支撑内中心的超额副本与外部中心副本共用同一余量，将二阶约束转成只含支撑、奇表及修正数的必要条件。",
+      "Surplus copies at internal centres share one allowance with external centre incidences, converting a second moment to a constraint on support, odd pairs and corrections.",
+      "Lean 检查从中心矩、内部与外部容量、联合余量到合计不等式的消元。",
+      "Lean eliminates the centre moment, internal and external capacities and the shared allowance."
+    ]
+  },
+  {
+    "n": "747",
+    "title": [
+      "两名高接触伙伴与短支撑的126界",
+      "Two high-contact partners and a bound of 126 on short supports"
+    ],
+    "pages": [
+      2,
+      6,
+      2,
+      6
+    ],
+    "checks": 1,
+    "sha": "68681ea5c334470519d714807366b0eae3d767b11e69f596c550bb78119c828b",
+    "blobs": {
+      "P747.lean": "ed272de1239594796884255630b7b42b6e040017",
+      "build.log": "9e93a5e3fbc69bbf77b6eb267793460b458c2793",
+      "check.log": "c494f97f66bca7a6a61d4a15ec733e04f3cdd344",
+      "visual.log": "ea3797ce3277d07540f1b40759206c245564db6d",
+      "proof.zip": "d23490eeb7a9fe9ca26e8b49c7b446939ca4c82b",
+      "ZH.md": "70ba86e791406ce23725402624cf28f7f42f49b9",
+      "EN.md": "1a437c75555edc18281be33e4d742b22b74cc9b6",
+      "ZH.pdf": "4091773d24aa63f73471c0949225a4beea55ea11",
+      "EN.pdf": "d98a743281895d8fc4ec4bbf1bdf40c84e17953b",
+      "SHA256SUMS": "c550f0bd23816c5b581712f39d6e280a4f2a5fb7"
+    },
+    "brief": [
+      "零方向、有奇表且支撑不足165时，副本数与奇修正表数之和至少126。",
+      "With zero directions, positive odd support and fewer than 165 active vertices, copies plus odd corrections total at least 126.",
+      "Lean 验证全重列的二次消元及两伙伴情形的计数矛盾。",
+      "Lean verifies quadratic elimination for heavy columns and the counting contradiction for two partners."
+    ]
+  },
+  {
+    "n": "748",
+    "title": [
+      "用三十点覆盖约束五圈费用",
+      "A thirty-vertex cover constraint on pentagon costs"
+    ],
+    "pages": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "checks": 1,
+    "sha": "6c6010097c01d2fc31d4ec1c1e6cf90fa5668be46cdf982dfc2b3f8295c6ca13",
+    "blobs": {
+      "P748.lean": "c2c5e083dbd5ee16e7617685dc328244b5d4ba5d",
+      "build.log": "1d35a1312233956bc44335ecabe4d06c9b11fa2d",
+      "check.log": "c54669b8bb5fbd39f41d5e231151c81d2b3bbb1d",
+      "visual.log": "6395dcf16d901a6574e791033483a2b2d9f1ff78",
+      "proof.zip": "9252dd5580c62eb367c719fa2469bd0cfd9d23f5",
+      "ZH.md": "6e79d9f2e840fcce2abd48e89aa944cffc42995e",
+      "EN.md": "1e9ac966030ee5f6d6839aee900313b908b351d7",
+      "ZH.pdf": "1a07a6284215c273476ba2b0ddc6d48ad7900fac",
+      "EN.pdf": "dbe9fc804130074dd8f4c06956af03a17b41a07c",
+      "SHA256SUMS": "a02a5f335e0e328064e97acf11f60b12d894e0e2"
+    },
+    "brief": [
+      "在165至318个活动点的零方向情形中，覆盖下限迫使五圈以外保留足够多的重列，副本数与奇修正数之和至少126。",
+      "At 165 to 318 active vertices with zero directions, the cover floor forces enough heavy columns outside a pentagon to give at least 126 copies plus odd corrections.",
+      "Lean 核验分段的森林、五圈及覆盖预算。",
+      "Lean checks the interval budgets for forests, pentagons and covers."
+    ]
+  },
+  {
+    "n": "749",
+    "title": [
+      "大支撑上低副本关联点的伙伴数",
+      "Partners of low-incidence vertices on large supports"
+    ],
+    "pages": [
+      2,
+      5,
+      2,
+      5
+    ],
+    "checks": 1,
+    "sha": "634a313b39fc0933ce319ec9c282e7557bd3c91b3a84943aa2295159a484d9f7",
+    "blobs": {
+      "P749.lean": "8e5ec49323e4444c8b8557b4353eb86e848638f0",
+      "build.log": "b7002edcbe38245d4a4cc7fd292dccb20c84aff6",
+      "check.log": "5181bdccc0e36b2fd310741bb1b31e4399b8cec8",
+      "visual.log": "1a064593bfc89987a3ecf80cc786998cbbec3ad9",
+      "proof.zip": "0edcb75c7642de2a2189c4ebb4719e6847e40e12",
+      "ZH.md": "c18054a4e49221b42db128427c33fc135a32361a",
+      "EN.md": "1bceb0208a7cf8efb29ea2e969f6552bd5813c21",
+      "ZH.pdf": "5d9e8c741944f9c3887e2331725b02a62ef83941",
+      "EN.pdf": "2de3a124ba2c2d6893b13b0986ac3bdf4d9f6f88",
+      "SHA256SUMS": "4e18029c9488226941b7f9af2c6b780f95ea3a29"
+    },
+    "brief": [
+      "零方向且支撑至少319时，副本数与奇修正数之和至少126。通过两次使用接触二阶矩，不必把伙伴数的最坏上限用于全部长度。",
+      "With zero directions and support at least 319, copies plus odd corrections total at least 126. Using the contact second moment twice avoids a single worst-case bound on the partner count.",
+      "Lean 核验两个小区间以及大区间内两次收紧的整数推导。",
+      "Lean checks the two shorter intervals and the two successive integer bounds on the longer one."
+    ]
+  },
+  {
+    "n": "750",
+    "title": [
+      "彼得森副本、交换修正与零副本障碍",
+      "Petersen copies, exchange corrections and obstructions to zero copies"
+    ],
+    "pages": [
+      2,
+      5,
+      3,
+      6
+    ],
+    "checks": 2,
+    "sha": "159cc1ccf07275536ba8841a79e7a91c339d28d33d9a115e3761ab3c213d3269",
+    "blobs": {
+      "P750.lean": "f90cf42cc57cb36f580c3732d05135768f6fe8ea",
+      "build.log": "a33dbf6b7bc82254acca8f35952dcb0229cbf7f8",
+      "check.log": "848923fd0e4d29178bbae574af1b2d0c2055f756",
+      "visual.log": "75115d5679fba6ab9390ac5c48bf54b041b81397",
+      "proof.zip": "f9c6b1beee141be4a6ba4e7400d77f459cb5313a",
+      "ZH.md": "122737d16caa697cb62f809dad4219500a6c6ac4",
+      "EN.md": "ebe25341e24300800bf88ede575d2fe6d56b7459",
+      "ZH.pdf": "509c6a8f31d91d7112f9ef3b10976e9c3f4b0f5a",
+      "EN.pdf": "4bd96955e9352db02a965f0cfb733ca2ffb8e66e",
+      "SHA256SUMS": "66dfa370927054cb7d56e2bbd9d4bfd236da4aa1"
+    },
+    "brief": [
+      "任一假设的57度直径二摩尔图满足三十倍彼得森数加非零修正数至少872。修正全零时至少126个副本。我们给出零副本仍需满足的两套条件。",
+      "Every hypothetical degree-57 diameter-two Moore graph requires thirty times its Petersen count plus nonzero corrections to reach 872. Zero corrections force at least 126 copies. Two sets of necessary conditions remain for zero copies.",
+      "Lean 在本篇合并计数接口并排除低修正下的零副本。合订证明另接入逐表恒等式、分段证书和删除预算。",
+      "Lean combines count interfaces and excludes zero copies at low correction levels. The collected proof additionally links table identities, interval certificates and deletion budgets."
+    ]
+  }
+]

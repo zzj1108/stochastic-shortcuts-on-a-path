@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[研究与核验目录 · Studies 681–700](studies/681-700/README.md)**　[第 700 篇 · Latest](papers/700.md)　假设存在 57 度直径二摩尔图，彼得森副本数 P 与非零交换修正表数 d 满足 30P+d ≥ 822。若 d = 0，则 P ≥ 116。无条件正下界尚未证明。 [中文合订本](studies/681-700/Moore-681-700-ZH.pdf) · [English volume](studies/681-700/Moore-681-700-EN.pdf) · [复现包 · Replay](studies/681-700/Moore-681-700-Verified.zip)
+**[研究与核验目录 · Studies 701–750](studies/701-750/README.md)**　[第 750 篇 · Latest](papers/750.md)　若存在57度直径二摩尔图，诱导彼得森副本数 P 与非零修正表数 d 满足 30P+d ≥ 872。d 为零时 P ≥ 126，若偶运输数还全部为偶数，则 P ≥ 431。无条件正下界仍待解决。五部分双语合订，Lean 仅核验所列推导及条件接口。
+
+**[Studies 681–700](studies/681-700/README.md)**　[第 700 篇](papers/700.md)　假设存在 57 度直径二摩尔图，彼得森副本数 P 与非零交换修正表数 d 满足 30P+d ≥ 822。若 d = 0，则 P ≥ 116。无条件正下界尚未证明。 [中文合订本](studies/681-700/Moore-681-700-ZH.pdf) · [English volume](studies/681-700/Moore-681-700-EN.pdf) · [复现包 · Replay](studies/681-700/Moore-681-700-Verified.zip)
 
 **[Studies 661–680](studies/661-680/README.md)**　[第 680 篇](papers/680.md)　假设存在 57 度直径二摩尔图，彼得森副本数 P 与非零交换修正表数 d 满足 30P+d ≥ 722。无条件正下界尚未证明。 [中文合订本](studies/661-680/Moore-661-680-ZH.pdf) · [English volume](studies/661-680/Moore-661-680-EN.pdf) · [复现包 · Replay](studies/661-680/Moore-661-680-Verified.zip)
 
