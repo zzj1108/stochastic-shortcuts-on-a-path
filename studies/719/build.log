@@ -1,0 +1,2 @@
+'S719.grid' does not depend on any axioms
+'S719.vanish' depends on axioms: [propext, Quot.sound]
