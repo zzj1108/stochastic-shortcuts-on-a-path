@@ -1,0 +1,3 @@
+'S708.layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S708.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S708.total' depends on axioms: [propext, Quot.sound]
