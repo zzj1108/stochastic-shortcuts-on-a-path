@@ -1,0 +1,3 @@
+'S664.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S664.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S664.cross' does not depend on any axioms
