@@ -1,0 +1,6 @@
+'S670.multiplicities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S670.reduction' does not depend on any axioms
+'S670.cost' does not depend on any axioms
+'S670.elimination' depends on axioms: [propext, Quot.sound]
+'S670.rank' depends on axioms: [propext, Quot.sound]
+'S670.witness' does not depend on any axioms
