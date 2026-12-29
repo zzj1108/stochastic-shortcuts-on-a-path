@@ -1,0 +1,4 @@
+'S671.growth' depends on axioms: [propext, Quot.sound]
+'S671.obstruction' depends on axioms: [propext, Quot.sound]
+'S671.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S671.connected' depends on axioms: [propext, Quot.sound]
