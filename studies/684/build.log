@@ -1,0 +1,5 @@
+'S684.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S684.reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S684.cancel' depends on axioms: [propext, Quot.sound]
+'S684.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S684.forced' depends on axioms: [propext, Quot.sound]
