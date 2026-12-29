@@ -1,0 +1,2 @@
+'S794.tailBound' depends on axioms: [propext, Quot.sound]
+'S794.combine' depends on axioms: [propext, Quot.sound]
