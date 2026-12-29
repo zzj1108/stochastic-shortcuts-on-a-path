@@ -1,0 +1,10 @@
+Lean declarations checked 36
+group 1 intervals 41 tests 113 minimum and first witness (9629, 1400)
+group 2 intervals 7 tests 11 minimum and first witness (2571, 1400)
+group 3 intervals 25 tests 152 minimum and first witness (6600, 706)
+threshold tests 278 center counts checked 73448
+component splits and permutation losses verified
+proper closed sets through a root 23 maximum far vertices 2
+signed abstract face assignments 2401
+local degree tests 14400
+PASS. No degree-57 graph is assumed to have been constructed.
