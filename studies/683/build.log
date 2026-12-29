@@ -1,0 +1,5 @@
+'S683.rankFloor' depends on axioms: [propext, Quot.sound]
+'S683.cover' depends on axioms: [propext, Quot.sound]
+'S683.matching' depends on axioms: [propext, Quot.sound]
+'S683.cycleCost' depends on axioms: [propext, Quot.sound]
+'S683.combine' depends on axioms: [propext, Quot.sound]
