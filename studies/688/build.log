@@ -1,0 +1,3 @@
+'S688.scan' does not depend on any axioms
+'S688.tail' depends on axioms: [propext, Quot.sound]
+'S688.conclusion' depends on axioms: [propext, Quot.sound]
