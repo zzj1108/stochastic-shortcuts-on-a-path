@@ -1,0 +1,3 @@
+'S793.order' depends on axioms: [propext, Quot.sound]
+'S793.tree' depends on axioms: [propext, Quot.sound]
+'S793.connected' depends on axioms: [propext, Quot.sound]

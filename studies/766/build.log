@@ -1,0 +1,2 @@
+'S766.localBound' depends on axioms: [propext, Quot.sound]
+'S766.total' depends on axioms: [propext, Quot.sound]

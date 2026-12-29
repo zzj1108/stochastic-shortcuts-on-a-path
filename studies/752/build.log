@@ -1,0 +1,2 @@
+'S752.collision' does not depend on any axioms
+'S752.weight' depends on axioms: [propext, Classical.choice, Quot.sound]

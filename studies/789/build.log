@@ -1,0 +1,3 @@
+'S789.cuts' does not depend on any axioms
+'S789.prefixSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S789.cover' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'S770.grid' does not depend on any axioms
+'S770.floor' depends on axioms: [propext, Quot.sound]

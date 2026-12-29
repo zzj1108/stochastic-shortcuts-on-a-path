@@ -1,0 +1,2 @@
+'S756.collect' depends on axioms: [propext, Quot.sound]
+'S756.eliminate' depends on axioms: [propext, Quot.sound]

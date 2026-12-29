@@ -1,0 +1,1 @@
+'S787.restore' depends on axioms: [propext, Classical.choice, Quot.sound]

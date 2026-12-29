@@ -1,0 +1,3 @@
+'S779.grid' does not depend on any axioms
+'S779.large' depends on axioms: [propext, Quot.sound]
+'S779.join' depends on axioms: [propext, Classical.choice, Quot.sound]

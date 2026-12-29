@@ -1,0 +1,2 @@
+'S758.witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S758.separate' does not depend on any axioms

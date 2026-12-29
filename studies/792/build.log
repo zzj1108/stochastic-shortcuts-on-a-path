@@ -1,0 +1,2 @@
+'S792.variance' depends on axioms: [propext, Quot.sound]
+'S792.back' depends on axioms: [propext, Quot.sound]

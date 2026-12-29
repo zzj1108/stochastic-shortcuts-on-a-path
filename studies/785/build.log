@@ -1,0 +1,2 @@
+'S785.margin' does not depend on any axioms
+'S785.clear' depends on axioms: [propext, Quot.sound]
