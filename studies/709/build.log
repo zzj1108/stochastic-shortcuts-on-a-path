@@ -1,0 +1,2 @@
+'S709.charge' depends on axioms: [propext, Quot.sound]
+'S709.sums' depends on axioms: [propext, Quot.sound]
