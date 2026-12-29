@@ -1,0 +1,5 @@
+'S697.external' depends on axioms: [propext, Quot.sound]
+'S697.capacity' depends on axioms: [propext, Quot.sound]
+'S697.scan' does not depend on any axioms
+'S697.dense' depends on axioms: [propext, Quot.sound]
+'S697.oneLight' depends on axioms: [propext, Quot.sound]
