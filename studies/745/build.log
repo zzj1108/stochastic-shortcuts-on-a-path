@@ -1,0 +1,2 @@
+'S745.grid' does not depend on any axioms
+'S745.envelope' depends on axioms: [propext, Quot.sound]
