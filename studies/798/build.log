@@ -1,0 +1,2 @@
+'S798.losses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S798.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
