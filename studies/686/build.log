@@ -1,0 +1,4 @@
+'S686.localCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S686.point' depends on axioms: [propext, Quot.sound]
+'S686.sumCost' depends on axioms: [propext, Quot.sound]
+'S686.high' depends on axioms: [propext, Quot.sound]
