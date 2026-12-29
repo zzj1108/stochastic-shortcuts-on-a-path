@@ -1,0 +1,2 @@
+'S736.addVar' depends on axioms: [propext, Quot.sound]
+'S736.grows' depends on axioms: [propext, Quot.sound]
