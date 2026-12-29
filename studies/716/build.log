@@ -1,0 +1,2 @@
+'S716.pairs' does not depend on any axioms
+'S716.contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
