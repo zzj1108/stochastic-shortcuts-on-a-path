@@ -1,0 +1,2 @@
+'S744.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S744.total' depends on axioms: [propext, Classical.choice, Quot.sound]
