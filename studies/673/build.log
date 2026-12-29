@@ -1,0 +1,5 @@
+'S673.parity' depends on axioms: [propext, Quot.sound]
+'S673.oddValency' depends on axioms: [propext, Quot.sound]
+'S673.localObstruction' depends on axioms: [propext, Quot.sound]
+'S673.excess' depends on axioms: [propext, Quot.sound]
+'S673.exclusion' depends on axioms: [propext, Quot.sound]
