@@ -1,0 +1,4 @@
+'S690.growth' depends on axioms: [propext, Quot.sound]
+'S690.cutoff' depends on axioms: [propext, Quot.sound]
+'S690.endpoint' depends on axioms: [propext, Quot.sound]
+'S690.copies' depends on axioms: [propext, Classical.choice, Quot.sound]
