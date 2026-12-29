@@ -1,0 +1,3 @@
+'S711.indicator' depends on axioms: [propext, Quot.sound]
+'S711.outside' depends on axioms: [propext, Quot.sound]
+'S711.rangeBound' does not depend on any axioms

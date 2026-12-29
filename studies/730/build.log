@@ -1,0 +1,2 @@
+'S730.assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S730.count' depends on axioms: [propext, Classical.choice, Quot.sound]

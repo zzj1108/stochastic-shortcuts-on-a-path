@@ -1,0 +1,2 @@
+'S717.middle' does not depend on any axioms
+'S717.compress' depends on axioms: [propext, Classical.choice, Quot.sound]

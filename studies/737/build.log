@@ -1,0 +1,3 @@
+'S737.light' depends on axioms: [propext, Quot.sound]
+'S737.centre' depends on axioms: [propext, Quot.sound]
+'S737.aggregate' depends on axioms: [propext, Quot.sound]

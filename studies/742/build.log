@@ -1,0 +1,2 @@
+'S742.checkAll' does not depend on any axioms
+'S742.cutoff' depends on axioms: [propext, Quot.sound]

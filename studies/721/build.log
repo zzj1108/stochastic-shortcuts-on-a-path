@@ -1,0 +1,2 @@
+'S721.rangeCost' does not depend on any axioms
+'S721.cross' depends on axioms: [propext, Quot.sound]

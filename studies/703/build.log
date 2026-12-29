@@ -1,0 +1,2 @@
+'S703.short' depends on axioms: [propext, Quot.sound]
+'S703.essential' depends on axioms: [propext, Quot.sound]

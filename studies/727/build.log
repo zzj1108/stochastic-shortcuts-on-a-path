@@ -1,0 +1,1 @@
+'S727.price' depends on axioms: [propext, Quot.sound]

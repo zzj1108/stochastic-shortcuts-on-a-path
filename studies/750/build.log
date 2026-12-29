@@ -1,0 +1,2 @@
+'S750.results' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S750.noCopy' depends on axioms: [propext, Classical.choice, Quot.sound]

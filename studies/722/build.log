@@ -1,0 +1,2 @@
+'S722.price' does not depend on any axioms
+'S722.covers' depends on axioms: [propext, Classical.choice, Quot.sound]

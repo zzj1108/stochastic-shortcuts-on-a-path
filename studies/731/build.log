@@ -1,0 +1,1 @@
+'S731.localCost' depends on axioms: [propext, Classical.choice, Quot.sound]

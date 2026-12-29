@@ -1,0 +1,3 @@
+'S710.floorCost' does not depend on any axioms
+'S710.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S710.lower' depends on axioms: [propext, Classical.choice, Quot.sound]

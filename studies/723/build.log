@@ -1,0 +1,2 @@
+'S723.tangent' depends on axioms: [propext, Quot.sound]
+'S723.floor' depends on axioms: [propext, Quot.sound]

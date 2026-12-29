@@ -1,0 +1,2 @@
+'S741.price' depends on axioms: [propext, Quot.sound]
+'S741.weight' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,2 @@
+'S734.cross' depends on axioms: [propext, Quot.sound]
+'S734.centre' depends on axioms: [propext, Quot.sound]
