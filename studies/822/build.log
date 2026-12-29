@@ -1,0 +1,1 @@
+'S822.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
