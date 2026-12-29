@@ -1,0 +1,2 @@
+'S701.splitCost' depends on axioms: [propext, Quot.sound]
+'S701.cover' depends on axioms: [propext, Quot.sound]
