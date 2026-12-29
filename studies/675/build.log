@@ -1,0 +1,5 @@
+'S675.support' depends on axioms: [propext, Quot.sound]
+'S675.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S675.large' depends on axioms: [propext, Quot.sound]
+'S675.neighborCost' depends on axioms: [propext, Quot.sound]
+'S675.capStep' depends on axioms: [propext, Quot.sound]
