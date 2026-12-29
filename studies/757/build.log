@@ -1,0 +1,2 @@
+'S757.large' depends on axioms: [propext, Quot.sound]
+'S757.normal' depends on axioms: [propext, Quot.sound]
