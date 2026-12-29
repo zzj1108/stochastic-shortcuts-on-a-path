@@ -1,0 +1,5 @@
+'S666.angle' depends on axioms: [propext, Quot.sound]
+'S666.surcharge' depends on axioms: [propext, Quot.sound]
+'S666.sumBudget' depends on axioms: [propext, Quot.sound]
+'S666.incidence' depends on axioms: [propext, Quot.sound]
+'S666.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
