@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[研究与核验目录 · Studies 661–680](studies/661-680/README.md)**　[第 680 篇 · Latest](papers/680.md)　假设存在 57 度直径二摩尔图，彼得森副本数 P 与非零交换修正表数 d 满足 30P+d ≥ 722。无条件正下界尚未证明。 [中文合订本](studies/661-680/Moore-661-680-ZH.pdf) · [English volume](studies/661-680/Moore-661-680-EN.pdf) · [复现包 · Replay](studies/661-680/Moore-661-680-Verified.zip)
+**[研究与核验目录 · Studies 681–700](studies/681-700/README.md)**　[第 700 篇 · Latest](papers/700.md)　假设存在 57 度直径二摩尔图，彼得森副本数 P 与非零交换修正表数 d 满足 30P+d ≥ 822。若 d = 0，则 P ≥ 116。无条件正下界尚未证明。 [中文合订本](studies/681-700/Moore-681-700-ZH.pdf) · [English volume](studies/681-700/Moore-681-700-EN.pdf) · [复现包 · Replay](studies/681-700/Moore-681-700-Verified.zip)
+
+**[Studies 661–680](studies/661-680/README.md)**　[第 680 篇](papers/680.md)　假设存在 57 度直径二摩尔图，彼得森副本数 P 与非零交换修正表数 d 满足 30P+d ≥ 722。无条件正下界尚未证明。 [中文合订本](studies/661-680/Moore-661-680-ZH.pdf) · [English volume](studies/661-680/Moore-661-680-EN.pdf) · [复现包 · Replay](studies/661-680/Moore-661-680-Verified.zip)
 
 **[Studies 641–660](studies/641-660/README.md)**　[第 660 篇](papers/660.md)　无条件有 30P+d 至少128。非零修正至多七张时 P 至少76，至多36张时至少17。 [中文 PDF](studies/660/ZH.pdf) · [English PDF](studies/660/EN.pdf)
 
