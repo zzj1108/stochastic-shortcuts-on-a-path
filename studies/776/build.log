@@ -1,0 +1,2 @@
+'S776.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S776.total' depends on axioms: [propext, Quot.sound]
