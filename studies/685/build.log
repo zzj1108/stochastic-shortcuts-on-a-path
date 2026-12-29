@@ -1,0 +1,5 @@
+'S685.combined' depends on axioms: [propext, Quot.sound]
+'S685.cap' depends on axioms: [propext, Quot.sound]
+'S685.partition' depends on axioms: [propext, Quot.sound]
+'S685.giant' depends on axioms: [propext, Quot.sound]
+'S685.floorSize' depends on axioms: [propext, Quot.sound]
