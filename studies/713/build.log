@@ -1,0 +1,1 @@
+'S713.exterior' depends on axioms: [propext, Quot.sound]
