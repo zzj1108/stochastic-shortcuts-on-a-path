@@ -1,0 +1,1 @@
+'S839.shortCut' depends on axioms: [propext, Classical.choice, Quot.sound]
