@@ -1,0 +1,2 @@
+'S843.gap' does not depend on any axioms
+'S843.heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
