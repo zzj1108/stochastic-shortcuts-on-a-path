@@ -1,0 +1,5 @@
+'S720.minimumCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S720.grid' does not depend on any axioms
+'S720.vanish' depends on axioms: [propext, Quot.sound]
+'S720.oddFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S720.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
