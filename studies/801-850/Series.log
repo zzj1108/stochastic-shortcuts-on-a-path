@@ -1,0 +1,3 @@
+'Bridge.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.finalBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.zeroTest' depends on axioms: [propext, Classical.choice, Quot.sound]

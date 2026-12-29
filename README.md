@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[研究与核验目录 · Studies 751–800](studies/751-800/README.md)**　[第 800 篇 · Latest](papers/800.md)　对假设的57度直径二摩尔图，诱导彼得森副本数 P 与非零修正表数 d 满足 30P+d ≥ 1208。d 为零时 P ≥ 126，若每张表的偶置换数也为偶数，则 P ≥ 454。尚未排除 P 为零。五部分双语合订，Lean 证明范围及所需前提见目录。
+**[研究与核验目录 · Studies 801–850](studies/801-850/README.md)**　[第 850 篇 · Latest](papers/850.md)　对假设的57度直径二摩尔图，诱导彼得森副本数 P 与非零修正表数 d 满足 30P+d ≥ 1296。d 为零时 P ≥ 142。若无副本且有奇表，至少432个分离三元组的权为奇数。两种零副本情形仍待排除。五部分双语合订，Lean 的前提与证明范围见目录。
+
+**[Studies 751–800](studies/751-800/README.md)**　[第 800 篇](papers/800.md)　对假设的57度直径二摩尔图，诱导彼得森副本数 P 与非零修正表数 d 满足 30P+d ≥ 1208。d 为零时 P ≥ 126，若每张表的偶置换数也为偶数，则 P ≥ 454。尚未排除 P 为零。五部分双语合订，Lean 证明范围及所需前提见目录。
 
 **[Studies 701–750](studies/701-750/README.md)**　[第 750 篇](papers/750.md)　若存在57度直径二摩尔图，诱导彼得森副本数 P 与非零修正表数 d 满足 30P+d ≥ 872。d 为零时 P ≥ 126，若偶运输数还全部为偶数，则 P ≥ 431。无条件正下界仍待解决。五部分双语合订，Lean 仅核验所列推导及条件接口。
 
