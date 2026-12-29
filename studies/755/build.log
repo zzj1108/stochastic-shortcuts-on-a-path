@@ -1,0 +1,2 @@
+'S755.coord' depends on axioms: [propext, Quot.sound]
+'S755.exactSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
