@@ -1,0 +1,2 @@
+'S783.constants' does not depend on any axioms
+'S783.charges' depends on axioms: [propext, Quot.sound]
