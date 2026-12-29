@@ -1,0 +1,2 @@
+'S724.clip' depends on axioms: [propext, Quot.sound]
+'S724.monotone' depends on axioms: [propext, Quot.sound]
