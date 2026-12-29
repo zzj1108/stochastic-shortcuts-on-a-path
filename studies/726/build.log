@@ -1,0 +1,1 @@
+'S726.long' depends on axioms: [propext, Quot.sound]
