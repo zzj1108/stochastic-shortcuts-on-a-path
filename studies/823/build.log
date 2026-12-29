@@ -1,0 +1,2 @@
+'S823.eliminate' depends on axioms: [propext, Quot.sound]
+'S823.mixing' depends on axioms: [propext, Quot.sound]
