@@ -1,0 +1,3 @@
+'S687.ratio' depends on axioms: [propext, Quot.sound]
+'S687.twoStage' depends on axioms: [propext, Quot.sound]
+'S687.relax' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,907 @@
+[
+  {
+    "n": "681",
+    "title": [
+      "全偶运输迫使每条边的比值被四整除",
+      "Even transport counts force divisibility by four on every edge"
+    ],
+    "pages": [
+      2,
+      5,
+      3,
+      6
+    ],
+    "checks": 6,
+    "sha": "56bae555d3b64fea9ccc0211b8957a1a369d056a47188f2f03803c3e0193b40f",
+    "blobs": {
+      "P681.lean": "ca1d4fcae18a55f5ccb10423477fa08ce72896ae",
+      "build.log": "adbabb229ece311e63547438131f53f036f88d90",
+      "check.log": "914882a52d14a2d2347671dd1ca67b83bc3effda",
+      "visual.log": "de5397b76118c9dba5894349953d2cfef164db1b",
+      "proof.zip": "e042985485eec1d8695ca5136622452e994f7894",
+      "ZH.md": "8d1a444a80d01daaba9a077c6e229a64e64bd4b6",
+      "EN.md": "2813828e1ec39be56e381b57aca21630ac123fff",
+      "ZH.pdf": "315c8645d3888b365a3e3f787639edbab5bf17c8",
+      "EN.pdf": "3079a7d9c9fab114a7ee95b506cec5fc59d25660",
+      "SHA256SUMS": "c246df6b8a305d6ea70afc696eeb251b6fed8b4c"
+    },
+    "brief": [
+      "全偶时每条原图边上的四次余项比值被四整除，偏差表数不限。",
+      "Even tables force divisibility of every edge ratio by four with no sparsity assumption.",
+      "Lean 核验传递中的模四运算及奇度求和。",
+      "Lean checks modular transfer and odd-degree summation."
+    ],
+    "sha256": {
+      "P681.lean": "fec90eb442b835f3c9612160c2335c951d4eb414dd3ab21e71545a72b670f0cc",
+      "build.log": "87e0d6e263cfc0995bc439b0a7fb159e502628d6244291ab1b9e066b8ef8b6ca",
+      "check.log": "e754559ed3200bd4aeb3601151d478b00cacabe338e56f7f9a0889ab90dd22f1",
+      "visual.log": "2e861acb5b4dc418cdadbe7a3da44c28c2aa09854b7bf920f149e97c39230628",
+      "proof.zip": "7d50fa044966eb2041fa3ac0e7085b19a8f8e2985cbddaf232ffec6af84c9ab3",
+      "ZH.md": "14bab522a62e724910591ddb1cd3b3bbd8e27f4e330c10bf89a67b3e0bac9c40",
+      "EN.md": "f58359a6a85da4ad303b18b21ffe39a187548a9b461388cf9c10ef1c5a528be5",
+      "ZH.pdf": "2f427da4e969d5fd178fc5f72ad6ca6b270d1a4a7eda7c03595e8eb5ceb1d85c",
+      "EN.pdf": "fdaf92ea1f6b38e2625a5e1706ce215ade5908ee7766753e56210ba3d0ead4ec",
+      "SHA256SUMS": "56bae555d3b64fea9ccc0211b8957a1a369d056a47188f2f03803c3e0193b40f"
+    }
+  },
+  {
+    "n": "682",
+    "title": [
+      "余项除四后的二元交换空间",
+      "The binary commutant after dividing the residual by four"
+    ],
+    "pages": [
+      2,
+      5,
+      2,
+      5
+    ],
+    "checks": 4,
+    "sha": "b8b4db3a38384c8b77665620a51469b2647625a5de366a8c2e71d8797b621d45",
+    "blobs": {
+      "P682.lean": "ffa07f45caad5f67161e7ea1cdc1342826219547",
+      "build.log": "456121f762237e5386dda5aeba590125d1dce03e",
+      "check.log": "6efcc24a21c8463a18ee33fe834c6c25b3c7b2d3",
+      "visual.log": "3dc17feba5dac58642cb7be9618b70afca02f803",
+      "proof.zip": "504feb8df23979ccaa321e44d76b8b84affe9218",
+      "ZH.md": "60fb46c9a54b6971081b21f6ccd4d77b138c6781",
+      "EN.md": "18740f0e4ac020e7c61b055cba8c012bc0c660c1",
+      "ZH.pdf": "2a308cee954351b9ad1700cfcea67e87c4b18ad5",
+      "EN.pdf": "6f092b10a504f0ca7450d2e2f7077bacef4709a9",
+      "SHA256SUMS": "7b39cbdfedbc0ac2e17eaa0ac0cf8316a58d1d1a"
+    },
+    "brief": [
+      "全偶时 e 同余二模四的表组成偶度图，并决定边标签至多相差一次整体翻转。",
+      "In the even branch the tables at residue two modulo four form an even-degree graph determining edge labels up to complementation.",
+      "Lean 核验成对抵消、行和及提升。",
+      "Lean checks cancellation, row sums and lifting."
+    ],
+    "sha256": {
+      "P682.lean": "02c896bce9b4bcc2ded986d9822d50e52c8d7edb36525e88abdc472fda4907ec",
+      "build.log": "b1081c6f26aa5c0288aa20959aad905ff2403951e1ebf1b265f9064f1ee35660",
+      "check.log": "5cd578ae133876626dcc61c762c8b4447b816bafa7e3847494bce584db7a838c",
+      "visual.log": "ebe17ef2004674b65884d747f252175b9f00e9d8329a0b420d2cbe4afae0677d",
+      "proof.zip": "d2adb0e0b2412a2ff761a638c8969a268d70c12aa05ca105f30c233155cf3359",
+      "ZH.md": "1dd79728aff342260a3c2a34d15f4a0bd4f2a70c075e9c8b8a72ff5620c2518c",
+      "EN.md": "d6ff85c9acc32cd300a0f3847d63366f7198a010f7063b9fda2d8a30f69ba3c6",
+      "ZH.pdf": "684ba50720c012a7a1da6aca3a32208aeff2bc2bd816abb8de939fecda18660a",
+      "EN.pdf": "5046a9b5f60a72c2e948456b003cf082149149d5797e204415be1c0e74287792",
+      "SHA256SUMS": "b8b4db3a38384c8b77665620a51469b2647625a5de366a8c2e71d8797b621d45"
+    }
+  },
+  {
+    "n": "683",
+    "title": [
+      "四次余项的顶点覆盖与不交位置下界",
+      "Vertex covers and disjoint entries of a quartic residual"
+    ],
+    "pages": [
+      2,
+      6,
+      2,
+      6
+    ],
+    "checks": 5,
+    "sha": "c46240916ccf3f7b2491d0c85384d590ba8f702b03bbe86ea0337b9936c03209",
+    "blobs": {
+      "P683.lean": "87a3fe444a2e0212aa4331bc717c7c9c886eb664",
+      "build.log": "676b1a992f2a23822a629d856cdd818091e08c82",
+      "check.log": "c3f8a49bccfd4286130b54a7f984b2c884a49e08",
+      "visual.log": "6c965c8663d4a75bbfe0433bc6618d5298af5761",
+      "proof.zip": "5fcb00ffd422428449732a75143ed57f3fefd1ad",
+      "ZH.md": "32a7b015347d47cf13bbf90ddc7096e71a1c6b2d",
+      "EN.md": "bea33c82fc52b2a796ee0f9e40343f98e3f074bb",
+      "ZH.pdf": "294647b72b0c9d47a19ad701f4f05933718650bf",
+      "EN.pdf": "4f887db3205f0506a70dd2ba4cef9cd4d55a7448",
+      "SHA256SUMS": "4019881d3abfecea0adb8763f5ca633bfcb21dc8"
+    },
+    "brief": [
+      "全偶分支的归一化余项至少需614点覆盖，并有409个不交位置。",
+      "The normalized residual in the even branch needs 614 covering vertices and has 409 disjoint entries.",
+      "Lean 证明四种谱预算下的秩、覆盖和圈列计费。",
+      "Lean checks rank, cover and cycle costs under four spectral budgets."
+    ],
+    "sha256": {
+      "P683.lean": "57c586f161b5c752784a3d1879768dfe7ec309367ccc92af38bc97d133c209f8",
+      "build.log": "73146ae2aa62549c3911e046b781660020d731c5558e3ef82c9d8dec978cc1cb",
+      "check.log": "33612e65a543828b9b99178ea416024d42439f64ae2e99e70d3567a8d629c9ab",
+      "visual.log": "4dc0222a283d50bafb8c27ee56a3b9e3730b3195aa056d1a5007cbb27b08ab75",
+      "proof.zip": "661165e80237183cac6cfbc8c42d85dd3479693be4edb32d0b78d5a4ba264203",
+      "ZH.md": "b99a9793e68b08556bc78567bc642d3f24fef997000640a747316658b42f792c",
+      "EN.md": "05cb6e5ca8a1a28a07809680711cc810cf375ccce7127beee7cd5cc2e9229687",
+      "ZH.pdf": "1a84e9c42e77ea348a9224826f7c40735ed90b46f1a3b57f4eacddabf6e880cc",
+      "EN.pdf": "a6c83205b2c1bb2a5797ba11f0e87a40dc429cadc00805cb89a55615b28dd168",
+      "SHA256SUMS": "c46240916ccf3f7b2491d0c85384d590ba8f702b03bbe86ea0337b9936c03209"
+    }
+  },
+  {
+    "n": "684",
+    "title": [
+      "任意中点的参考路与异常伙伴的局部价格",
+      "Reference paths at arbitrary centers and the local cost of a partner"
+    ],
+    "pages": [
+      2,
+      6,
+      2,
+      6
+    ],
+    "checks": 5,
+    "sha": "9eb4579f4e44d032bde79cad1111d1df35dde8dcd507dda59a3c3bd882732c73",
+    "blobs": {
+      "P684.lean": "5a0b94aca7eb5cb57ab2d731996c45c0bd94afab",
+      "build.log": "11038bdf32cf9874bd766c7a29e53c011e5c527d",
+      "check.log": "6d78a331e64465940f71029bb15a129045d70743",
+      "visual.log": "2231821ce0ac0e0734a53c88a3bc6a697c697ac0",
+      "proof.zip": "41b35b094b54bd2d6084c322b6e4ea077e5bbcfd",
+      "ZH.md": "f8703644217f76300dd04ed026e251ec0f5dd5eb",
+      "EN.md": "ca95979fbfb15a3df4acc46c34880030f99b1dd6",
+      "ZH.pdf": "d3ca3b4fc3b4b50d1053224d0ea04ab9811386dd",
+      "EN.pdf": "62c094c617c43217e3b40ae104d04dc73d9c2e4d",
+      "SHA256SUMS": "4feb13c9b34d81756c28123f0defb90b3bbb0f8a"
+    },
+    "brief": [
+      "若 r(v) 至多 k，则每个异常伙伴 u 满足 q(u)+r(v)+a(v) 至少57。",
+      "For r(v) at most k each exceptional partner u satisfies q(u)+r(v)+a(v) at least 57.",
+      "Lean 核验单射、参照与消去计费。",
+      "Lean checks injections, references and cancellation accounting."
+    ],
+    "sha256": {
+      "P684.lean": "8ed89a2f7840757dd2c43d8879e6e8acc48aec49c8a288f6840b0b85d344301e",
+      "build.log": "95f5ceae6bff70e0b25e8b40804ae5fb0c7ce5893170494a69e5bb4c45dee123",
+      "check.log": "95cf2559cc2f2864b02ba435597acd1deed7104f8e9dcfa868839a280ac7e828",
+      "visual.log": "a7446655ca4bdaab3715fa017e6d0f0c47553988e5b658a37c80b3e211b583ff",
+      "proof.zip": "ffefcf8828d5c2afdc7466ad928d19b1affe03854dace155ad0a1911528d8942",
+      "ZH.md": "1dd49b274ee5572b4660650d04997e80a8f55c10ede358d0c725c99b7d462ccd",
+      "EN.md": "3fa399de5227e2a20cea6d1299f249a0305ca41625950f897d1eee9589482c3f",
+      "ZH.pdf": "718e0a7ed8e839a74bca678bd3d9b276889750ba1e09967e1a6e1bbbc1b223f8",
+      "EN.pdf": "37158a884f39377d5e577d02c0b6f435cbfc339fd11b7f94e531db2d8ca47709",
+      "SHA256SUMS": "9eb4579f4e44d032bde79cad1111d1df35dde8dcd507dda59a3c3bd882732c73"
+    }
+  },
+  {
+    "n": "685",
+    "title": [
+      "用同一顶点集覆盖异常非边并统一边比值",
+      "One vertex set covers deviations and unifies edge ratios"
+    ],
+    "pages": [
+      2,
+      6,
+      3,
+      7
+    ],
+    "checks": 5,
+    "sha": "67e576f5a01be1aeb78e5fb09ba25706ab7b7a612b29e56819cabbbe343ef8e3",
+    "blobs": {
+      "P685.lean": "5ba0d90e37efac3a53037dc8f50e9e4d939cc1fb",
+      "build.log": "362e4a9b47156cc2d5a49afaf0212f3ce11e0a74",
+      "check.log": "53771abb356c435c1122c640c58b1ba64e4dad57",
+      "visual.log": "b74cea91ba2c3260e36b5e06b73a066403149f24",
+      "proof.zip": "3687fc1ce3a4bbae61657a906d7ac26820865c9d",
+      "ZH.md": "706a6248b7629b7720c273693579be5bf4feef76",
+      "EN.md": "47749723a634ae43233b374aec2b0ad57b63b287",
+      "ZH.pdf": "c25cf5ee558f039da01a59048291888c141f1c60",
+      "EN.pdf": "0152f68cbce90dbea96c7ba4cb308b9d5afb19fa",
+      "SHA256SUMS": "02e0c74774399682a17e66a9441d141f78eccc88"
+    },
+    "brief": [
+      "全偶时，异常度超过 k 或两种邻接数之和至少57减 k 的点至少600个。",
+      "In the even branch at least 600 vertices cross the exceptional or combined neighborhood threshold.",
+      "Lean 核验双向计费、混合式与覆盖下界。",
+      "Lean checks bilateral costs, mixing and cover bounds."
+    ],
+    "sha256": {
+      "P685.lean": "c14ff3473e1d989f4de2d8884b517f4befe0eb871c57e4f9ee1c0a5820e033cd",
+      "build.log": "133cb9a1cce714775f6c8be7dc84450772e60a260efc9cd0e0d25f437ab67f51",
+      "check.log": "3ae16b9441a82e16c9ef79e3237ca22165e21910ddd629fa782cfa07e82afb7d",
+      "visual.log": "8054396840c795b5d4e55b5384f2c05c32655c0a1b8371482b5e1a22533f1d9b",
+      "proof.zip": "39619fee02021be02a4bcc8041de9b573aa75d5416e853b2973ca13ac63610c3",
+      "ZH.md": "2861f992ec0b803bb1628ee7fc7fe92c1abef377f3930f57fd11f138f36e9a96",
+      "EN.md": "48a7685a78391abe28fce2cfd869d44e0a01411ae948d17b0178ee9f51328b9b",
+      "ZH.pdf": "0085733b2ad3a43b2f75f619c8f9917b81a674414591305f07f6b38ace9bdb4b",
+      "EN.pdf": "c42886afeee6493c51515e66c21cbb4ff8f3000c86faaaaf31ea998500dfdbb8",
+      "SHA256SUMS": "67e576f5a01be1aeb78e5fb09ba25706ab7b7a612b29e56819cabbbe343ef8e3"
+    }
+  },
+  {
+    "n": "686",
+    "title": [
+      "守恒式的余量控制异常度尾部",
+      "Conservation slack controls the exceptional degree tail"
+    ],
+    "pages": [
+      2,
+      6,
+      2,
+      6
+    ],
+    "checks": 4,
+    "sha": "ef9ffdfed30a02e871ea7955eb1c616817580a8566212dd30e0eb40c69849c89",
+    "blobs": {
+      "P686.lean": "d9d0c7779865cea333dd40946463c05d9b8c2700",
+      "build.log": "53302d53114fdf6dd2aa52872a9c939effcc8425",
+      "check.log": "348c999c2cca7c556afb75ae9d08b7a3913d2179",
+      "visual.log": "2398fed89ebbb11b292415694e1730503d679e91",
+      "proof.zip": "c5d6da7dcbb36601cd3f913d5a9f8564cbeada16",
+      "ZH.md": "bfc856a212a183e03aa677eca0ea46fa27ef6282",
+      "EN.md": "5853e0c11e67de2b24f43ba4c47ae68fd7c16d8f",
+      "ZH.pdf": "9bd60a6bb49777e1e427ff708a495ea2dfd08a46",
+      "EN.pdf": "c9c2fd33785fb90d2cfe115b7ba5a7676cafb280",
+      "SHA256SUMS": "ad3d485eb2793f7210539dbecc2dd230b12d3c04"
+    },
+    "brief": [
+      "全偶分支中异常度超过四的总量至多为六倍边点差。",
+      "In the even branch total excess above degree four is at most six times the edge-vertex gap.",
+      "Lean 核验截断、逐点余量和总计费。",
+      "Lean checks truncation, endpoint slack and aggregate cost."
+    ],
+    "sha256": {
+      "P686.lean": "86db80b7d67c06c990f2294e269b0a9f806cabce53bc0b59e46531fb7df93f30",
+      "build.log": "0800017004f1961e31d43563b2d0fdae54f33018ad3aeae426f59bd4c8346b26",
+      "check.log": "b78dceacc38ac7ace37c1739cab5e7cce9dd242b395d6a63be1bf0a9ce17e7eb",
+      "visual.log": "3f92652a164738b6b327f63caf6d150fec3234d93d7c20f1420a4e7cbcdc86d6",
+      "proof.zip": "c5f62854a70f160aa388be6517d50ec65f11c05775ca9badf4852e8852c0659d",
+      "ZH.md": "92e293d392dc864d481de00c0e60ee1d722d79d813fed2e653170f12cb012266",
+      "EN.md": "4084900e1961486e99131770392a26d7cd8dfe756e0f0cfd9fdba8516adc570e",
+      "ZH.pdf": "37162da806b687e7119282fca0fbb309321c78908bdcf441ca5305507f1837f2",
+      "EN.pdf": "0e4d9d18ee2fcbcfa3f2cf74cb386faa2c4ffb05fab4a97bb520f0d5ee348a7d",
+      "SHA256SUMS": "ef9ffdfed30a02e871ea7955eb1c616817580a8566212dd30e0eb40c69849c89"
+    }
+  },
+  {
+    "n": "687",
+    "title": [
+      "对重叠邻域计数的两次谱估计",
+      "Two spectral estimates for overlapping neighborhood counts"
+    ],
+    "pages": [
+      2,
+      5,
+      2,
+      5
+    ],
+    "checks": 3,
+    "sha": "ff7ae0a2a59a2c4b6859277c566608ac08a1f0cc05f630c3b2320287459e6206",
+    "blobs": {
+      "P687.lean": "e27cf23ba56f2695cec1150bcb2fb49963376f0b",
+      "build.log": "adef60051984621d4ff366fb733f3c6ba4fa6c22",
+      "check.log": "b899db5f61f38170d3ee4c4d2554968362d81a60",
+      "visual.log": "69816e78795698b2503ca3a74d70a635675332ca",
+      "proof.zip": "f08d4783f5de3eceb56fd1c0e1873ca53b45752b",
+      "ZH.md": "37d3d736b0bafddd49c6e2d495a04285e32d5c0e",
+      "EN.md": "9e93a92fddb4b21fbf725b17a2dc41816b7bb9a3",
+      "ZH.pdf": "9eb73169f6defd5fa1be4c047385d963095a47f5",
+      "EN.pdf": "fc23da42426df9c5f2d58ef6753a145f042569a9",
+      "SHA256SUMS": "2c0d872eb6726ebb2267c0a00eab467e46fa8134"
+    },
+    "brief": [
+      "重叠邻域的两次谱尾界可用整数有理式计算，显式保留交集代价。",
+      "A two-stage spectral tail bound for overlapping neighborhoods retains an explicit intersection cost.",
+      "Lean 核验尾界取整与放宽。",
+      "Lean checks tail rounding and relaxation."
+    ],
+    "sha256": {
+      "P687.lean": "7d3b70e30b530154e0f21da9a15f5c495acf6c7a0403de23bb9343b47a8784e1",
+      "build.log": "decb266ee8423a7ca43416479143cc33715550a07e22f1fba091127de9e87b98",
+      "check.log": "a8319c1bb5aca7a50f27cf81d81bea64292ccd06dea20bb76402eedb32f11902",
+      "visual.log": "71896cb0792ad7a241dafd53b33fb9f2108b7e507a2ecf0438050c26e9a50a14",
+      "proof.zip": "0271132f91b4b2145bc9612844df0c04e0b4022b683c6799e886456058103a74",
+      "ZH.md": "afc6c027efd1038469226fa1dc3a4f38de4aa0cf0327500ae3dc7eadad63ee18",
+      "EN.md": "13edc85b87a19da42526cc00bab11f510474bdc97d948584dbc2bdabcb46e5c5",
+      "ZH.pdf": "9a4a8d14e5a0864a741cbff96536f110d395dc5d02ae572edb7ffd9af298861f",
+      "EN.pdf": "2bc2f0c971f8c6fd0c09ed5ca4662c706bbc1a15f08cd8db2086f449096cb075",
+      "SHA256SUMS": "ff7ae0a2a59a2c4b6859277c566608ac08a1f0cc05f630c3b2320287459e6206"
+    }
+  },
+  {
+    "n": "688",
+    "title": [
+      "全偶分支的2058张偏差表下界",
+      "At least 2058 deviating tables in the even branch"
+    ],
+    "pages": [
+      2,
+      6,
+      2,
+      6
+    ],
+    "checks": 3,
+    "sha": "0e8bce5c5e1a52851bf1b178582f8e21e04936d9e769a74a116c4999925da324",
+    "blobs": {
+      "P688.lean": "2e54a0fd02edd43e136d3883bf73313155e10935",
+      "build.log": "4bf4d0dea56e55b79eb31c200b934d97300043a9",
+      "check.log": "e465acf76f6aa0dd695341afff21ed58c7f00146",
+      "visual.log": "51bfe687c5c86f512cb0e4c6f9d238e838daef53",
+      "proof.zip": "b8c1bc7a0af5c0e85e21b09d54a12645b8688d84",
+      "ZH.md": "6457434c3fb552b9ce14d8d5b9b118b99abb91d2",
+      "EN.md": "f305e91a22a17f58356a075dc6a17874175f46b8",
+      "ZH.pdf": "2e5b18328869d5af82b2af26e548f856d80ff2ab",
+      "EN.pdf": "1c5b9e2d22fe77d2d2b62eef22d8d998f1909a9d",
+      "SHA256SUMS": "8c6308df814d96d8abba48ce068ca1b8d57f3f97"
+    },
+    "brief": [
+      "全偶时偏离1540的表至少2058张，30P+2d至少4116加奇修正数。",
+      "The even branch forces at least 2058 deviations and 30P+2d at least 4116 plus the odd correction count.",
+      "Lean 验证全部端点数及显式输入下的最终推论。",
+      "Lean checks every endpoint count and the final implication from explicit inputs."
+    ],
+    "sha256": {
+      "P688.lean": "c8a1d7bce1609c3a1b2801d3f026b30946a0dd0a8ec55b85cf8b56dc13bf201d",
+      "build.log": "ff8c49ad8b0d408227633053112fa78ab507b0b8da2d6a2c5cec22e2eafb6e1e",
+      "check.log": "1b35069bcfda07249b7646ab146a0f91463c7977d94c7a83712588d3c83dffcf",
+      "visual.log": "9c8847005367305ac8e8e3b3a70217e2435fdca416f0b7d5c9096e5556f3c313",
+      "proof.zip": "2546a81b1716ae22bd13f05ecd7adb4f26e24e689d63fc5f8d8a2ae1b79115aa",
+      "ZH.md": "141736e7afbf05da4df0f312943bac0763238c24c03a4f15dacce9c0e6e43a65",
+      "EN.md": "5760b12fbdd5ce56686ec9eae5a927dbc0097be6edda2f72e0f6e437386d0356",
+      "ZH.pdf": "21aff92b40ff697adc33d1ba2ae81273fea1cf6c30a2c12420067cb4266d2c18",
+      "EN.pdf": "b8aca25d2f3472b1c07ffacb230fe96f9c80abc18f9aa2b558c4e8accf04ef56",
+      "SHA256SUMS": "0e8bce5c5e1a52851bf1b178582f8e21e04936d9e769a74a116c4999925da324"
+    }
+  },
+  {
+    "n": "689",
+    "title": [
+      "用修正度的尾部替代逐边收费",
+      "Replacing per-edge charges by correction degree tails"
+    ],
+    "pages": [
+      2,
+      8,
+      2,
+      8
+    ],
+    "checks": 4,
+    "sha": "5feebd91f70d9da2d1c527ff9b61f291ac0d84793fc6f92ab2569434bab87d0a",
+    "blobs": {
+      "P689.lean": "24002184b0b96d55283e6fe91cc69173384a7087",
+      "build.log": "e110a658350ff664aaac212d43682050744d07b2",
+      "check.log": "ea9b97954c0381fbbf8c5eec318c36740dbbcd23",
+      "visual.log": "bdc5fdd666b2ad706b9d798c03a3f6fec81b96c2",
+      "proof.zip": "fffec90e65b1abdb250051ba780131acb736b3c6",
+      "ZH.md": "66e02d1df3e40b9f626ecea6466d781fb8b07440",
+      "EN.md": "e8ce31983836cf23be8ac39655be28dd6bb2bbe9",
+      "ZH.pdf": "570ccc3c59b628e5c6a75aba04d43b95db7efe26",
+      "EN.pdf": "5048f33d4ae0491826731bb0a0fc2c11a1aaefbb",
+      "SHA256SUMS": "541e04947e8a3e6c63c9cc5fcf44da69ee584a40"
+    },
+    "brief": [
+      "全偶时四倍偏差端点数及22度以上点数之和至多10P+4d。",
+      "In the even branch four times the endpoint count plus four times the count at degree at least 22 is at most 10P+4d.",
+      "Lean 核验局部与总成本。",
+      "Lean verifies local and aggregate charges."
+    ],
+    "sha256": {
+      "P689.lean": "37830d5616681f85f4993da5541a72fedaeaec36e4d1cdaf097b84a7e132dd4b",
+      "build.log": "b13841dee37fc5112a3b86bcc817f4a10d52cd4e962d01c73838dcc0dfc2e80a",
+      "check.log": "2ffa4435f8630b1015306b4c3bebae9b717565623e9ee3aa013ecb739716dd04",
+      "visual.log": "c3dcaa58f1d1ce9a3edf8e9caece94c66a65b5d759693f2679ef301e24523882",
+      "proof.zip": "4a74f5a6506501b766c1ad0d0da0ba71f1d6e83f8e26581be9aa1a05b2a8e704",
+      "ZH.md": "b74f93e1cffff1afe8681ca251aa2d69a4abe2d787acf9207b2988ee7dcd20b4",
+      "EN.md": "a4fbd6a184d0ad400cffa144f30430a16973f5f3734fb5a7c07f56c983a0385e",
+      "ZH.pdf": "045b93f1bb7810743526d78ed23aa624ac2da6c78e0359a100b46f189cc17e9c",
+      "EN.pdf": "e6a6645d5ab73dee6dba08c973674ae77c0c7efac95b790e198f82ad1c0fd228",
+      "SHA256SUMS": "5feebd91f70d9da2d1c527ff9b61f291ac0d84793fc6f92ab2569434bab87d0a"
+    }
+  },
+  {
+    "n": "690",
+    "title": [
+      "嵌套集合的移谱剥离与全偶分支的417界",
+      "Shifted mixing for nested deletions and the even-branch bound of 417"
+    ],
+    "pages": [
+      2,
+      6,
+      2,
+      6
+    ],
+    "checks": 4,
+    "sha": "f50a7ce56740d743113f51132d3dcc49fb7eb1141e611affeade99ec597cc752",
+    "blobs": {
+      "P690.lean": "e5bb3630110c9f3e7ebab61d8250a9d3a627ce81",
+      "build.log": "4dfa1c05cbcd9c2ebbbf7e074214ccbcba180bdb",
+      "check.log": "f09b526aa92fac302f54d79102dd4f594666addd",
+      "visual.log": "5c11c03a2444b2f597f8a953808f3e9817111856",
+      "proof.zip": "fb25dfde86c9cfe00b49802fe0bab6a926f11721",
+      "ZH.md": "a06841c90270101e4d25e55900167e4dcc0975c8",
+      "EN.md": "15a66a3e4dc4077d073b12084e9f4137d8670806",
+      "ZH.pdf": "44e7dbeafd325114f55b4bd1dc8bdfb16d14e396",
+      "EN.pdf": "231e38c21e879addb9bccee1b5cda46c3cc7111b",
+      "SHA256SUMS": "17504fe4db13fee67c2f1d62f58a21df1819bbe5"
+    },
+    "brief": [
+      "全偶时5P+2d至少2084，若修正全零则至少417个副本。",
+      "In the even branch 5P+2d is at least 2084, giving at least 417 copies if there are no corrections.",
+      "Lean 核验移谱剥离的数值矛盾及副本消元。",
+      "Lean checks the numerical peeling contradiction and copy elimination."
+    ],
+    "sha256": {
+      "P690.lean": "5f94db80433dac796737a5456531ddd658f781124dc87db4d6bf5aed1afdc35e",
+      "build.log": "b308fc1a77c409e4e485c7ec1a5761cdd1c50f4ff87f10367323b231725cbadf",
+      "check.log": "5f6409b2e2b6427b453baf00147a7b3fcae7c45231e54f49bb1e008a4bb601eb",
+      "visual.log": "cd549c5ca121d31ce2a03e2e5383bce7d622d3952507d12c9a92186cb3ce6ada",
+      "proof.zip": "1658ee2ce6a47f620131631111649acd0b0d74c210f8142ebd2d35f2d56072ae",
+      "ZH.md": "e7404133bf43e7371324f384dad0ea7d98beff553e722bf11bfbe00d249aaee6",
+      "EN.md": "ab80b68fee51e39d1d14cfd343a45b8f716fc35dd62f029a5833f0d49a16b48a",
+      "ZH.pdf": "e7bedb40b30a035a3fb85efeeda5fe7703d650101dd840ceeaa9bdae9fe7d0d6",
+      "EN.pdf": "1dd449d0732707c0b965f05a71dc1f631036b315a8e7017b2208d53facce79be",
+      "SHA256SUMS": "f50a7ce56740d743113f51132d3dcc49fb7eb1141e611affeade99ec597cc752"
+    }
+  },
+  {
+    "n": "691",
+    "title": [
+      "删除后矩形消去式中的零行成本",
+      "The cost of vanishing rows after rectangular restriction"
+    ],
+    "pages": [
+      2,
+      9,
+      3,
+      10
+    ],
+    "checks": 2,
+    "sha": "17b81478eed01766f698c28ff8da68bd55281fd7f4b330089ba29e107f583cca",
+    "blobs": {
+      "P691.lean": "598ea1b1b64685d1c12bf0a81f9995e4a7834bb4",
+      "build.log": "b41e44fa0445a4b5a160f2fd2ecc8c8f37aae2ec",
+      "check.log": "1d54f1d0d9c04bf087052df00e4db82a267f80c7",
+      "visual.log": "cdfad29513014d7786c4bb32ed25602c3fa00107",
+      "proof.zip": "7ff1f9270381ae171cdac723445bb7f629e9a723",
+      "ZH.md": "59f33bde9885024e12c725d6fc63aa606169bcee",
+      "EN.md": "6fc02228b59b04761f790da2373e3283dc63a57d",
+      "ZH.pdf": "3e9089af91f50a3bd51c91f436e8272771000c04",
+      "EN.pdf": "8225911524f8179c4d0255708279f199b5b7106f",
+      "SHA256SUMS": "1c95f3d3d0a0dd3799c97d796939989525ce7fa5"
+    },
+    "brief": [
+      "删点后的矩形消去式给出按零行数分解的度数下界。",
+      "A cancellation-sensitive degree budget holds after vertex deletion.",
+      "Lean 核验逐行归纳及轻根消元。",
+      "Lean checks the row induction and light-root elimination."
+    ],
+    "sha256": {
+      "P691.lean": "8490cc7852075c8f9e4c85a4a09d0b33c34fd3141e313ef8b5143ace1e4f4526",
+      "build.log": "bcc31a81873ceb13e0d8ae97832992622dad147d39b41306c9c5bd78677b1247",
+      "check.log": "51906c4c6fbc771642cff815179a46c47475227192f40c66c442a86ff5886206",
+      "visual.log": "6a8bf2b986dc084a6a77ae97227bc64fcbf7eab3351c726482c240349bf8a433",
+      "proof.zip": "9bb79b839334964b903e268cb1eff47354bdd61166c67aa5e69d52cc5c7b581a",
+      "ZH.md": "bcc6f6cebe754f431d69b42f2d09c099afc3b199e645096ee615a48f13820ef8",
+      "EN.md": "f997df112c83f41b9ffc02d55b2c2ea45dc2be3242669641261fd5b8a2f757d6",
+      "ZH.pdf": "98a611622187031929e2af17a573c0919e37e9ffd8f231a9435f748522437cd9",
+      "EN.pdf": "d0dff84ff27dabe996c5f87221883618d82138edc7dff346edeeae8885427b1b",
+      "SHA256SUMS": "17b81478eed01766f698c28ff8da68bd55281fd7f4b330089ba29e107f583cca"
+    }
+  },
+  {
+    "n": "692",
+    "title": [
+      "一个与支撑长度无关的最大度定理",
+      "A maximum-degree theorem independent of support length"
+    ],
+    "pages": [
+      2,
+      10,
+      2,
+      10
+    ],
+    "checks": 1,
+    "sha": "e1097ff8f65c11ca5b76fe5c769d6d19579d420d93decbc1c7e59d8536eb2f68",
+    "blobs": {
+      "P692.lean": "572af5dd6c07403682cba6bc40d8cea7248a5409",
+      "build.log": "45fe514c2bcc5e16cf62f9773925200aa8e7da3a",
+      "check.log": "55d69dd87bef31cea91e6f0cfb88e26010b9e485",
+      "visual.log": "b37ebd002741221236d9e1150d7a372e0e4baacc",
+      "proof.zip": "2e3c02703e028e6201d64f9cf45d864d26bd7bad",
+      "ZH.md": "02548ebf7c23a20e198924fc4379ab2779fdb047",
+      "EN.md": "067135c29b9a32cfa3f4d7cc3135272eae0dd1d5",
+      "ZH.pdf": "c359460ed1c00589a219dd5f33d97fda286656ce",
+      "EN.pdf": "aad18ca5ed6fc88f2d8703c608c62f30f477cf05",
+      "SHA256SUMS": "3b135e0caa20a1ee9900cd2eadc33c3b42f7cc7a"
+    },
+    "brief": [
+      "严格稀疏时最大度超过半距，并有统一的线性下界。",
+      "Strict sparsity forces maximum degree above half distance with a uniform linear bound.",
+      "Lean 从相消预算核验两个结论。",
+      "Lean derives both bounds from the cancellation budget."
+    ],
+    "sha256": {
+      "P692.lean": "1543076f969a7c5f4b4691c2f7884f83d065666b9f1fadfb7136b7d62a2d8c4b",
+      "build.log": "58af41a57d7a70512962db2a603e99e45bd70d849c1d1f70b7e182ff9328d89b",
+      "check.log": "53227b7ebefdddb8f3362ee6debb3b8f9bd02d97c4b109528fb5bf6344c735af",
+      "visual.log": "91564745ede1be0a9035d9b763f540731570a27c09af3ca12b905399c828bbe2",
+      "proof.zip": "d8fdc09d2db45a2e94be489d2cc13eebfbb6c5acfb4910b8faa255e8adeff9b2",
+      "ZH.md": "94a55e16465f5e053d982385e78afa49f443d44ef658e6395c81c9d6b8d583c4",
+      "EN.md": "5cf550cf37d001fe9d24821602a1c09753e8cc3b10945e7a6b7703d247a2e8bb",
+      "ZH.pdf": "2dd615d918075490a76252b4d3739b701925c1af5c3a52dbae6ff76bd6e1b75a",
+      "EN.pdf": "7bcc7aa4505ef573fc2b02b16aa2087b8728fb9947832dc851d381ebb6ce85a5",
+      "SHA256SUMS": "e1097ff8f65c11ca5b76fe5c769d6d19579d420d93decbc1c7e59d8536eb2f68"
+    }
+  },
+  {
+    "n": "693",
+    "title": [
+      "终点最大度反馈与二十八点覆盖",
+      "Feedback from terminal degree and a 28-vertex cover"
+    ],
+    "pages": [
+      2,
+      9,
+      2,
+      9
+    ],
+    "checks": 4,
+    "sha": "bddb706dc96ee914263397483ad699f755cac278eabdf94df65bab132fd9128f",
+    "blobs": {
+      "P693.lean": "023c02a791229732f27f3ed8ee8af1a3832a341e",
+      "build.log": "4997e161bfbf50a6ed05f7a05684c845a353601f",
+      "check.log": "8fdefa742b68ee73a18711c3625b9d0f35bc3d43",
+      "visual.log": "d61fae9af4135cce6b37d20bae1c99c50df57b36",
+      "proof.zip": "f03353a122839ccd4d2823693900ce4b97386502",
+      "ZH.md": "e234dec347f70e6f3059d07da84c3ee8e2bff641",
+      "EN.md": "fe2bfbbe0833e38e784f460c79590040253437c4",
+      "ZH.pdf": "2dd2e0b88208b18ab6fe7e32cf5e9dac0b378dba",
+      "EN.pdf": "9a3d62cccb4f65115d06f960a40774bc48a32915",
+      "SHA256SUMS": "f4969a53488fb3dc8fcbc156307b7573e2f8de95"
+    },
+    "brief": [
+      "至多820张奇表可由二十八点覆盖。",
+      "At most 820 odd tables admit a cover of size at most 28.",
+      "Lean 核验费用传递、任意轨迹及终点矛盾。",
+      "Lean checks conditional charges, arbitrary trajectories and terminal exclusion."
+    ],
+    "sha256": {
+      "P693.lean": "a7c6ee51b057a1694451e5edee00c6a7bc3fb706cb524d5c4ee7e14c234be47c",
+      "build.log": "7e75d233d7ed449a99fffff22c8d0ad2232b784578ae03b83fc16134f8e92162",
+      "check.log": "f9dd28514cf8cdb1ac0dd83bfd2c3274b35a845bab2b20479ee25c4981724d64",
+      "visual.log": "0b9a21bdfb83443a8146c3adbbd9c9c66bbb1299aeef5628fce62d4296195ef1",
+      "proof.zip": "6a6f906faeaf5453c4944d7afd2690e5e06276b52ea4b9cb1f31ce770fa0ba46",
+      "ZH.md": "0bf4c6a2e2c5a74eb68ac3b1570b7697c9d56ac835afb3eb8928dd06ff6d079f",
+      "EN.md": "d541751a3c96f414874dbea6a7618a5ba8a7b81ecd606a5cd4adca55a45824c5",
+      "ZH.pdf": "e33b4b0c99a996f8087adb6c9f574d45b8c37272e62b1e9578669d87597cbff9",
+      "EN.pdf": "c9a5d9a16f4f47f47c1c1d1ce8d9f99195e9e8fe08ba5003a7b90f14f93ff2d0",
+      "SHA256SUMS": "bddb706dc96ee914263397483ad699f755cac278eabdf94df65bab132fd9128f"
+    }
+  },
+  {
+    "n": "694",
+    "title": [
+      "方向图的二层邻域与互不相交的外部行",
+      "Two layers in the direction graph and disjoint exterior rows"
+    ],
+    "pages": [
+      2,
+      11,
+      2,
+      11
+    ],
+    "checks": 5,
+    "sha": "8f742aec785b4d871c38a0c855236a4355e1915c5d2afaededdbc277163a167a",
+    "blobs": {
+      "P694.lean": "e8c9ee718ecf097d2eeaab497ecd3bc898b6bfc2",
+      "build.log": "7693a7a1dc8bc3d72b8206c6f306b6aa0999ddd2",
+      "check.log": "72723c4acd30e736e0c7bcadb7b04e67ef2fd8d9",
+      "visual.log": "8648bacdcc39870536bcde655adfcf8caed6274d",
+      "proof.zip": "fff580b7b997b5edc25920a7bfe58f8715b28fbb",
+      "ZH.md": "8e1bf6bf2bd103cbcd8835e2c123f73159f0e1f2",
+      "EN.md": "66d7150e5973874a86772cbf0f213079ff4b1a2f",
+      "ZH.pdf": "56d0a99f885dc8d70c46e31dac337f21fa93a7c8",
+      "EN.pdf": "c55408bc347f27e5c103c070232c5fa191716d24",
+      "SHA256SUMS": "6c3ddad7282e551db02065450aeeeacc315cec8b"
+    },
+    "brief": [
+      "方向图二层树可与外部行费用相加，二十七点覆盖下门槛为870。",
+      "Two-layer and exterior costs add, giving 870 under a 27-point cover.",
+      "Lean 核验一般分组下界和有限最小值。",
+      "Lean checks grouped bounds and a finite minimum."
+    ],
+    "sha256": {
+      "P694.lean": "200b0ae5f0847d60cb5efa693f876f1e37086c438126231270d8f9c2902c27e9",
+      "build.log": "20003c8d8f20be7853679884fd4afdb81a38c9a6e039f3431cb07477363dcf8f",
+      "check.log": "a1e0c146e45d4073d73486c2b34ce25feedbdad626b3a43076d6abccde0b08dd",
+      "visual.log": "3f9ef56361a908b3e471899f2bcfee8b1e9d609d4318dc58c3f1b95df79f18da",
+      "proof.zip": "2b275df8ef3688defd2286b9b7d376bfa6ef1193b5ad7ece1759ee196365ef9c",
+      "ZH.md": "f1bc4953dd5b29f217f8abf6aadb2076ec49f25999ebf0e7f2245a5abb83e404",
+      "EN.md": "66b508a495dd79e079f7a07c26fc892fbd4d6fffd785bd38ec007e7527dcd5bb",
+      "ZH.pdf": "d36c6a542be63fdd225e9c3723201377413e04e9f0380906c108f3fdd0720895",
+      "EN.pdf": "8b7ce2f0ce802357c2009fdd3c6c422731e5ea16405628aacf18ffa9c07fa9bc",
+      "SHA256SUMS": "8f742aec785b4d871c38a0c855236a4355e1915c5d2afaededdbc277163a167a"
+    }
+  },
+  {
+    "n": "695",
+    "title": [
+      "按行组恢复偶性与822张奇表下界",
+      "Recovering parity by row groups and the 822 odd-table bound"
+    ],
+    "pages": [
+      2,
+      10,
+      2,
+      10
+    ],
+    "checks": 4,
+    "sha": "92679ffb450c5707d56e995c4905539e14d60d0b5b1fac44b00db685d333d0c4",
+    "blobs": {
+      "P695.lean": "b8c8e33d5420d8f5435a0ff163f163765b833e42",
+      "build.log": "67f5dbdbe1a300cf67f8577df3fb366a0faed9ba",
+      "check.log": "e24d81a92e36b4ef42f703d7f59cd8a930090a4d",
+      "visual.log": "ace061014fb4d8b26b4fcdc6f18876e9babea5d7",
+      "proof.zip": "82a78fe3fa91349e759e725573d32c21fb8f5013",
+      "ZH.md": "4d0dd9a7b47695cf398426234c18f66b7774708f",
+      "EN.md": "4bd8cc65c9b7834c9f04e61aba8135923ee7b73e",
+      "ZH.pdf": "aa4fa5256bfebbe12fd89fcab7f1ccf2a22b85f1",
+      "EN.pdf": "24043aa5fe1580c321af3be5d735c772b12fb116",
+      "SHA256SUMS": "19a33db4cf6e4738848c1e2328e328f6bf73e499"
+    },
+    "brief": [
+      "非零奇表数至少822。",
+      "A positive odd-table count is at least 822.",
+      "Lean 核验偶权取整、有限极值及门槛合成。",
+      "Lean checks even-weight rounding, finite minimization and the threshold implication."
+    ],
+    "sha256": {
+      "P695.lean": "5abc5c3799c70d1c2bfbd40f4777bf6a071fc8619f5812c1d10ca4f53328fc94",
+      "build.log": "6f9fadfccf89d9d720d2a90500620ea4f05001da015a55770d4bd863c8edc2de",
+      "check.log": "7228a06c93795d0db00ad5fcf7b4f41fa242bfc326b45a6f5f68d02abe92c3ef",
+      "visual.log": "15cad6dc05542bc178c9c834ab90830650d55d36072b5d7335d7b4c3f1223879",
+      "proof.zip": "7e8bb9f507cbe5b4d8ed26bc74ed458cec3076971aa1b5166a3648d51a950486",
+      "ZH.md": "af95677d32f308310c0c64f953e9e4d2be15042af4658653c510e075be5b0109",
+      "EN.md": "f24c95968c4cd3e5a60498b5b44447efe34f424676d5a1b4884813c7f61c8d68",
+      "ZH.pdf": "db3fef070e7ead6af09ff6dc10276e8c07bb53c4d736db4a4bb70e50d5d3107f",
+      "EN.pdf": "33f474a4b69738ebe0aa0c401901139a880cb3869ce92002dc1faf281df77437",
+      "SHA256SUMS": "92679ffb450c5707d56e995c4905539e14d60d0b5b1fac44b00db685d333d0c4"
+    }
+  },
+  {
+    "n": "696",
+    "title": [
+      "保留原列的奇邻域并集下界",
+      "An odd-neighbourhood bound retaining the original column"
+    ],
+    "pages": [
+      2,
+      8,
+      3,
+      9
+    ],
+    "checks": 3,
+    "sha": "f560d6b82e2b17dc1bbcba28f1f3c265f1f90acaefa79962c3e80b7fecbe2a9a",
+    "blobs": {
+      "P696.lean": "0337bad1e6272942f7156ca986e2cd60ef110452",
+      "build.log": "59307950fd3d77d1cc37ac9ada058c465c917b7f",
+      "check.log": "8589a828407b0f33c2490ed9507951743dcee8ad",
+      "visual.log": "76d248657196efb258ca6455aa50fe07877e7c1c",
+      "proof.zip": "4cbb627d78464a669d05557f06558c04e1717dea",
+      "ZH.md": "1dda8e38bf0c4765e706064cf029db299eac99b5",
+      "EN.md": "2752f4a906095b8fc88cebdf68b1f15c3e251e1e",
+      "ZH.pdf": "5e3c14791da7df1be9c92b5c78decdb614fc566d",
+      "EN.pdf": "a06bf5aa77c745e935e3e6b5b978ab53dfa5fbb8",
+      "SHA256SUMS": "6b5dbccd863e778b576934af7f4b1a0646893a18"
+    },
+    "brief": [
+      "零方向时每个活动列满足 u 至少为一加 k 乘59减 k 的积。",
+      "With zero directions every active column satisfies u at least 1+k(59-k).",
+      "Lean 核验路数消元和重量禁区。",
+      "Lean checks path-count elimination and forbidden weights."
+    ],
+    "sha256": {
+      "P696.lean": "ef3090c8c966147d180a3a4682bdad2d2d6e7cdea382a67dd05f10c53eb2d339",
+      "build.log": "18390c4d30481080c00cf9b8e9cb1efcee3c807e1dda7ab088c6db6af3e341a7",
+      "check.log": "4d50d3b1757b5685716ed49ae80fac2329dbbedf8b139f52a8b7b14b059f4033",
+      "visual.log": "51241b8915e1a6f7de9a452ef6d0c6d146f5cdee997f3d414f55acd4d315d987",
+      "proof.zip": "7863bd91664fa64ec26ddb274d76587cd319f624360a2bbd8f2efcb91f61763c",
+      "ZH.md": "475f7e41b68e25cc070b1c20cbcb69f2645ecd1f328302a85792616198268099",
+      "EN.md": "0f8b6e2e761b2af27b68132aae1dd09298dbcd8eeb675b0941b0e562ebcce1c8",
+      "ZH.pdf": "303923fb27c6eef2455951fa43eeaec4bded171fcdabf99a911ebf1e3a840ecb",
+      "EN.pdf": "42a077acd950125306255a1e9242ac5f9e4ad99c9bfe2ae68d678b40fd58aeda",
+      "SHA256SUMS": "f560d6b82e2b17dc1bbcba28f1f3c265f1f90acaefa79962c3e80b7fecbe2a9a"
+    },
+    "clean_second_replay": "PASS. Lean, computation log, Markdown, PDF page hashes and PDF bytes identical."
+  },
+  {
+    "n": "697",
+    "title": [
+      "外部中心占用与高列重分支的副本下界",
+      "Exterior centres and a copy bound for heavy columns"
+    ],
+    "pages": [
+      2,
+      6,
+      3,
+      7
+    ],
+    "checks": 5,
+    "sha": "4997323ebf9d82f0b95467b7209d588318afcee783a4e19ce31d266bf7a921b7",
+    "blobs": {
+      "P697.lean": "ad90a53d9273e07759161543a23e45131c684b96",
+      "build.log": "ceacc0b9c90f60f14a7dd35d38ea1c9ef9ad7c75",
+      "check.log": "7378b35166bec6741099f35e6fbd9219f6fe2cc1",
+      "visual.log": "4f647b7d1e67e2e7714f97870ae624249045d0ea",
+      "proof.zip": "beb212043dce1e939fa6a5c519a23ca2b95d95fe",
+      "ZH.md": "a9848307c5908b12b76ff3f502d125667b6bdb6b",
+      "EN.md": "5cb6bae206da02600faf26e29b25783a32da9dc0",
+      "ZH.pdf": "849e3bead2752e599de57106244089ff37a0f18c",
+      "EN.pdf": "699b83e5d947884f545b5dcfcc9c2523ea16b0c7",
+      "SHA256SUMS": "27861819a017b54358d95dd5d9779c024104ea10"
+    },
+    "brief": [
+      "零方向且活动列重至少58时，P 加 m 至少116。",
+      "With zero directions and active weights at least 58, P plus m is at least 116.",
+      "Lean 核验二阶计数及重列、单轻列的最后消元。",
+      "Lean checks second-moment arithmetic and the heavy and single-light eliminations."
+    ],
+    "sha256": {
+      "P697.lean": "8f64321cda5363be3343cffa10fcbee5d4f47c150ebfd502ae4b246228b315b6",
+      "build.log": "5f2d032547e6db823e1dd22a698ef3069fbed5c69cdc214a2840fd89fd5b2805",
+      "check.log": "534569ba7309b69d86df753a4688b0c94c5151071dfd8d4eb02f75d6b1d8fe02",
+      "visual.log": "7148cae4d476ecbde5070d603ef61887ce4d7910d521b684e1ed1ed4fbbec325",
+      "proof.zip": "7f8d6dff710395a8a1ea5d8a563c69510c58d9ab3ccef01e58e574ac4971613c",
+      "ZH.md": "7209b44d4af537a53bf33e6a0507e62d819d5c8f127aa622e79a56b74965494a",
+      "EN.md": "c83d84a1dc0339d2cc95e3ded46f975e0fbc5e2c42b689743d73620d9190ddb8",
+      "ZH.pdf": "1de875e1b6c62d0f49385049aa77021db4aba63b3f7b94148b4ef596df60b623",
+      "EN.pdf": "3a5d3040e794aa7dbd0e5f3103331551a6721f81ece0763c7a90a8b458bf0ee8",
+      "SHA256SUMS": "4997323ebf9d82f0b95467b7209d588318afcee783a4e19ce31d266bf7a921b7"
+    },
+    "clean_second_replay": "PASS. Lean, computation log, Markdown, PDF page hashes and PDF bytes identical."
+  },
+  {
+    "n": "698",
+    "title": [
+      "彼得森副本内的精确分摊上限",
+      "An exact sharing bound inside a Petersen copy"
+    ],
+    "pages": [
+      2,
+      7,
+      2,
+      7
+    ],
+    "checks": 3,
+    "sha": "d4c63b9acc5f5d07a92089c41bd530d26b3ca9332562c26d7a4e1ac25594a5f8",
+    "blobs": {
+      "P698.lean": "766abf5f1a35234e2329f12f1b9de150dc11942c",
+      "build.log": "e514be8f8199d886d140020d040ca1b801183304",
+      "check.log": "9613ed69b2f8b2cd35ce2114fd562dc9830cdf7f",
+      "visual.log": "4741817487d6f98d8bebcb30855aee88a2144edb",
+      "proof.zip": "3c42fdbc717d50874356b593c0f4b3521c332845",
+      "ZH.md": "caafc62119d6e3cd4fd517d3ff11b2c3e5f26793",
+      "EN.md": "574190547d1bb0b61d47c7b7a3111b9abfc1b61b",
+      "ZH.pdf": "03fbd8f458ba07f5860a78b96bb89517330f2182",
+      "EN.pdf": "93118fcbbaf763a9918bbe2e548c371d9a5209fe",
+      "SHA256SUMS": "329c6e08678ab3372c8e74a311caa5308149f02b"
+    },
+    "brief": [
+      "逐副本分摊上限从36降到30。",
+      "The per-copy sharing bound falls from 36 to 30.",
+      "Lean 从四种内部度限制推出上限，复算穷举1024个点集。",
+      "Lean derives the cap from four degree conditions. The replay checks 1024 subsets."
+    ],
+    "sha256": {
+      "P698.lean": "9f037a232beacf6e1b2b1d870004955f6b54e3a9c4639bcdbe6ce54070324f8b",
+      "build.log": "eed245e95c8f9e257e38a835609d46d94b6f297dfd2395e845b3b5d2fdf359f4",
+      "check.log": "5148b26edbaebd5c957fa7045a65b4181f1f092d6c9709824a571384adcb7abf",
+      "visual.log": "916dbae4922e2c1fccbc59d713aee1f46d46326eb292930fb26c17ef49eb0866",
+      "proof.zip": "9fa3796a8ff6f13fac17212872ac77baa2a251eda604b82d7661833ff60322c4",
+      "ZH.md": "81cdb3417ec9bf1297adf8fc652113f46d6d9d75684b0a00e2612286913e8ae9",
+      "EN.md": "32cbcb772e196741b003fb10f9e5524649e8fe956ce61dbb51a12197a2ec248b",
+      "ZH.pdf": "b6ed7d8498b6b4aac6112b8bee2475fc0a7cb70503b8c0523037a1d75515a064",
+      "EN.pdf": "c04b47f11f4130c91b48ed97dc2a0496ab39c68b86264e7074884c75d97ad170",
+      "SHA256SUMS": "d4c63b9acc5f5d07a92089c41bd530d26b3ca9332562c26d7a4e1ac25594a5f8"
+    },
+    "clean_second_replay": "PASS. Lean, computation log, Markdown, PDF page hashes and PDF bytes identical."
+  },
+  {
+    "n": "699",
+    "title": [
+      "零方向奇表图的116界与五圈例外",
+      "A 116 bound for zero directions and the exceptional pentagon"
+    ],
+    "pages": [
+      3,
+      7,
+      4,
+      8
+    ],
+    "checks": 5,
+    "sha": "b4479dbdb7b5ce4446a46b7f4757aedadc55c43456e132a6a7ee4875abc588f9",
+    "blobs": {
+      "P699.lean": "d8403fa6684aadc885dee20815832ba52fea33f2",
+      "build.log": "1d0641f028a5030d3f99883a95e06e2df4e76244",
+      "check.log": "7fef97f5243c6ee9fcb0f946acc39c8c32b1af78",
+      "visual.log": "14f498c5869143fa9ff29e0b86d83da302130182",
+      "proof.zip": "f8344130508f6f38a6ebdd464d088aea9a4d3e4a",
+      "ZH.md": "3c6e933164f69e9467fea11f10e81d642f3550c5",
+      "EN.md": "a804aa37bb2e1763d1a72bcc8531380c9a411405",
+      "ZH.pdf": "8e8e9eb36140db060f42aee38395170ce8e067dc",
+      "EN.pdf": "ba2fc5312e0c7be68b9d5c14cfdb2008c7a3a85e",
+      "SHA256SUMS": "c62541c717cd22188b47b1ed5b4646e2dba08946"
+    },
+    "brief": [
+      "奇表非空且方向全零时，P 加奇修正数至少116。",
+      "With nonempty odd tables and zero directions, P plus the odd correction count is at least 116.",
+      "Lean 核验分段预算、森林和五圈的代价及区间合并。",
+      "Lean checks interval budgets, forest and pentagon costs and interval assembly."
+    ],
+    "sha256": {
+      "P699.lean": "ac4db25e948e5080d750ebd88505c2d00a30df3dd2e83ea06c04f528fb9c3f41",
+      "build.log": "3319ddc22e87fafe4865cb747772222844e5a743a401dba693218c2336c47af8",
+      "check.log": "0c1fdb75080c681cc3141bd8de69a706773108499a34bd8be605aaf0e5cf3c0b",
+      "visual.log": "204e9a6e0c934a9efbb89aa0f713f13cbd929e32ce0da468218cfe63fbf46cd5",
+      "proof.zip": "ac2bc8c0f6325a8ac338dcf8a1e9e53029ad70f0699913939ef2b56eacde298b",
+      "ZH.md": "b1da46038930e9d682a65c1be5e771c712ca277e3843fb995886e6d7e5a6ef50",
+      "EN.md": "e87384e700721f38dcca7c4839469caad1f2eb68fea7dd2b724a05c5ce275815",
+      "ZH.pdf": "e2e925d248e8afe568df67abc837eda95925cc759462d269c645c62a648acb3a",
+      "EN.pdf": "3ab7929acfd283cdc021b21b56a9991c27059a737fb86c0e781817ec5e9a896c",
+      "SHA256SUMS": "b4479dbdb7b5ce4446a46b7f4757aedadc55c43456e132a6a7ee4875abc588f9"
+    },
+    "clean_second_replay": "PASS. Lean, computation log, Markdown, PDF page hashes and PDF bytes identical."
+  },
+  {
+    "n": "700",
+    "title": [
+      "彼得森计数的822界、交换平衡与零副本障碍",
+      "An 822 bound, exchange balance and the obstruction to zero Petersen copies"
+    ],
+    "pages": [
+      3,
+      10,
+      3,
+      10
+    ],
+    "checks": 5,
+    "sha": "715a6351f0208de0e3620760dcf2e60c5929dfdbd45d94fe57636af2bb7343a3",
+    "blobs": {
+      "P700.lean": "2c70aa5384791db1b05f9454aebc2f60b416a9f8",
+      "build.log": "09993e9e023e0729231ca5df58f22beb002b4078",
+      "check.log": "9685632912763cb2b1fe15746050eb71efc279d7",
+      "visual.log": "e90a6e5725fbdfe73df2a6d906e344202d20c076",
+      "proof.zip": "16d7c0ff57fe6bff0506893fecc18ab27a617548",
+      "ZH.md": "26772360e198a9cbc054d59d952fcd2f83e201f3",
+      "EN.md": "bc6e255497b716030fd75fe9ff42e4762d07d11f",
+      "ZH.pdf": "915144dd7db0ac74cda6a7e9c316face8f5189dc",
+      "EN.pdf": "0fe6dea319c3d597d32eba41cf043f0cf82d676f",
+      "SHA256SUMS": "a3f4c7984255d17b1a27176f757384ebfe109267"
+    },
+    "brief": [
+      "全局有30P+d至少822。逐表修正全零时 P 至少116。",
+      "Globally 30P+d is at least 822. With every correction zero P is at least 116.",
+      "Lean 核验逐表恒等式的汇总、条件合并与等号数值限制。",
+      "Lean checks aggregation, conditional synthesis and numerical equality restrictions."
+    ],
+    "sha256": {
+      "P700.lean": "87e80a3df295f606d4b7b277c4ed7214ba79d19a8764f872bf120e5fee097828",
+      "build.log": "70a8ea5250a8d8843ee6bd34a524916560b2144d898c557aac1f52c27bb658ac",
+      "check.log": "8e6a6d3a0baec4d91923d08be892d7b6cae0e5e5516909830070b421fdcc1c25",
+      "visual.log": "b9d6fca9f1bc38931df42c8a789871d4eb3865f7c9615f506a81782b18e8510c",
+      "proof.zip": "7d23a5de6f00546f078060cf3503978a334cb2383cbc78a7e515af7ce5e42f40",
+      "ZH.md": "a6af59f927bc8fefac00315e6b5280c65cf1f041a45b81da50ea5fd03cb542fa",
+      "EN.md": "34c1ab2925f155ef8fab4aab5bff7f2adef614c714e65400b6cd5c97aeccbef6",
+      "ZH.pdf": "3a79d9fefb7db6c2faf83faa2e4db7a47a785210d04385dec8fadadfc5ea004a",
+      "EN.pdf": "7d5073505facc5fb2d1c40f6dff84dd153d1416d61ba4ae225be6c630539c96b",
+      "SHA256SUMS": "715a6351f0208de0e3620760dcf2e60c5929dfdbd45d94fe57636af2bb7343a3"
+    },
+    "clean_second_replay": "PASS. Lean, computation log, Markdown, PDF page hashes and PDF bytes identical."
+  }
+]

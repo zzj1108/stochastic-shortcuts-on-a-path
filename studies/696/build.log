@@ -1,0 +1,3 @@
+'S696.position' depends on axioms: [propext, Quot.sound]
+'S696.gap' does not depend on any axioms
+'S696.alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]

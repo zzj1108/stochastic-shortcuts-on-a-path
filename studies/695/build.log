@@ -1,0 +1,4 @@
+'S695.rounding' depends on axioms: [propext, Quot.sound]
+'S695.blocks' depends on axioms: [propext, Quot.sound]
+'S695.bound' does not depend on any axioms
+'S695.positive' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,5 @@
+'S699.leaves' depends on axioms: [propext, Quot.sound]
+'S699.cycle' depends on axioms: [propext, Quot.sound]
+'S699.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S699.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S699.partition' depends on axioms: [propext, Classical.choice, Quot.sound]

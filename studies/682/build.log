@@ -1,0 +1,4 @@
+'S682.double' depends on axioms: [propext]
+'S682.row' depends on axioms: [propext]
+'S682.transfer' depends on axioms: [propext]
+'S682.lift' depends on axioms: [propext, Quot.sound]

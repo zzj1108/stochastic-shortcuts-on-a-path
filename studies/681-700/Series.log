@@ -1,0 +1,6 @@
+'Bridge.oddBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.evenBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.quietBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]

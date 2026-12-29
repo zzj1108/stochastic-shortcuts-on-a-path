@@ -1,0 +1,4 @@
+'S693.cost' depends on axioms: [propext, Quot.sound]
+'S693.track' depends on axioms: [propext, Quot.sound]
+'S693.cert' does not depend on any axioms
+'S693.stop' depends on axioms: [propext, Quot.sound]
