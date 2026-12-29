@@ -1,0 +1,2 @@
+'S732.point' depends on axioms: [propext, Quot.sound]
+'S732.total' depends on axioms: [propext, Quot.sound]
