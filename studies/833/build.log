@@ -1,0 +1,2 @@
+'S833.localCost' depends on axioms: [propext, Quot.sound]
+'S833.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
