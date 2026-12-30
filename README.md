@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 861 篇 · Latest](papers/861.md)**　[核验与复现 · Verification](studies/861/README.md)　得到 **120P + 26W ≥ 325,113,750**。若全图没有彼得森副本且 W ≤ 13,000,000，则各辅助图的 **9 核超额合计至少为 6,556,875**。尚未证明 W 的所需上界。
+**[第 862 篇 · Latest](papers/862.md)**　[核验与复现 · Verification](studies/862/README.md)　给出 9 核边补全为彼得森图的同排检验。每个 9 核分量至少有 **117** 面旗，且 **1200P + 257W ≥ 3,251,137,500**。尚未证明 W 的所需上界。
+
+**[第 861 篇](papers/861.md)**　[核验与复现 · Verification](studies/861/README.md)　得到 **120P + 26W ≥ 325,113,750**。若全图没有彼得森副本且 W ≤ 13,000,000，则各辅助图的 **9 核超额合计至少为 6,556,875**。尚未证明 W 的所需上界。
 
 **[第 860 篇](papers/860.md)**　[核验与复现 · Verification](studies/860/README.md)　同一负载跨基边配对，得到 **120P + 27W ≥ 322,335,000**。若全图没有彼得森副本，则 **W ≥ 11,938,334**。尚未证明排除零副本所需的上界。
 
