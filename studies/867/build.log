@@ -1,0 +1,94 @@
+'S867.Table.inj' does not depend on any axioms
+'S867.Table.ji' does not depend on any axioms
+'S867.Table.abE' does not depend on any axioms
+'S867.Table.acE' does not depend on any axioms
+'S867.Table.bcE' does not depend on any axioms
+'S867.Table.hb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S867.Table.subsetBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S867.Table.apart' does not depend on any axioms
+'S867.Table.neigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S867.Table.nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S867.Table.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S867.Table.seed' does not depend on any axioms
+'S867.Table.join' does not depend on any axioms
+'S867.Table.right' does not depend on any axioms
+'S867.Table.aligned' does not depend on any axioms
+'S867.Table.shorter' depends on axioms: [Classical.choice]
+'S867.Table.shift' does not depend on any axioms
+'S867.Table.clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S867.Table.half' does not depend on any axioms
+'S867.Table.fromSteps' does not depend on any axioms
+'S867.Table.orbit' does not depend on any axioms
+'S867.Table.splitOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S867.Table.avoid' does not depend on any axioms
+'S867.Table.rotate' does not depend on any axioms
+'S867.Table.prev3' does not depend on any axioms
+'S867.Table.prev2' does not depend on any axioms
+'S867.Table.prevNext' does not depend on any axioms
+'S867.Table.blocked' depends on axioms: [Classical.choice]
+'S867.Table.moveTwo' does not depend on any axioms
+'S867.Table.noReturn' depends on axioms: [Classical.choice]
+'S867.Table.noBackLink' depends on axioms: [Classical.choice]
+'S867.Table.blockEntry' depends on axioms: [Classical.choice]
+'S867.Table.noFirst' depends on axioms: [Classical.choice]
+'S867.Table.paid' does not depend on any axioms
+'S867.Table.crossStage' does not depend on any axioms
+'S867.Table.uniqueCharge' does not depend on any axioms
+'S867.Table.familyBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S867.Table.evenBounds' depends on axioms: [propext, Quot.sound]
+'S867.Flag.first' does not depend on any axioms
+'S867.Flag.second' does not depend on any axioms
+'S867.Flag.apart' does not depend on any axioms
+'S867.Flag.diffRow' does not depend on any axioms
+'S867.Flag.position' does not depend on any axioms
+'S867.Flag.name' does not depend on any axioms
+'S867.Flag.outside' does not depend on any axioms
+'S867.Flag.rowUnique' does not depend on any axioms
+'S867.Flag.nextRow' does not depend on any axioms
+'S867.Flag.meetRow' does not depend on any axioms
+'S867.Flag.Wcell' does not depend on any axioms
+'S867.Flag.Ucell' does not depend on any axioms
+'S867.Flag.Wu' does not depend on any axioms
+'S867.Flag.Uv' does not depend on any axioms
+'S867.Flag.inCol' does not depend on any axioms
+'S867.Flag.inRow' does not depend on any axioms
+'S867.Flag.sigmaEdge' depends on axioms: [Classical.choice]
+'S867.Flag.backEdge' depends on axioms: [Classical.choice]
+'S867.Flag.exactEdge' depends on axioms: [Classical.choice]
+'S867.Flag.backSigma' depends on axioms: [Classical.choice]
+'S867.Flag.sigmaBack' depends on axioms: [Classical.choice]
+'S867.Flag.noFix' depends on axioms: [Classical.choice]
+'S867.Flag.ends' depends on axioms: [Classical.choice]
+'S867.Flag.next' depends on axioms: [Classical.choice]
+'S867.Flag.previous' depends on axioms: [Classical.choice]
+'S867.Flag.stepUnique' does not depend on any axioms
+'S867.Flag.prevUnique' does not depend on any axioms
+'S867.Flag.labelUnique' does not depend on any axioms
+'S867.Flag.cover' depends on axioms: [Classical.choice]
+'S867.Flag.lower' does not depend on any axioms
+'S867.Flag.disjoint' does not depend on any axioms
+'S867.Flag.level' does not depend on any axioms
+'S867.Flag.deep' does not depend on any axioms
+'S867.Flag.distinctTen' depends on axioms: [propext]
+'S867.Flag.embedding' depends on axioms: [propext, Classical.choice]
+'S867.Flag.parent' does not depend on any axioms
+'S867.Flag.forget' does not depend on any axioms
+'S867.Flag.onlyParent' does not depend on any axioms
+'S867.Flag.dualH' depends on axioms: [Classical.choice]
+'S867.Flag.dualV' depends on axioms: [Classical.choice]
+'S867.Flag.adjacentExists' depends on axioms: [Classical.choice]
+'S867.Flag.reverseArc' depends on axioms: [Classical.choice]
+'S867.Flag.reverseCharacterization' depends on axioms: [Classical.choice]
+'S867.Flag.shared' depends on axioms: [Classical.choice]
+'S867.Flag.forceEight' depends on axioms: [Classical.choice]
+'S867.Flag.realized' depends on axioms: [propext, Classical.choice]
+'S867.Flag.sparse' depends on axioms: [propext, Classical.choice]
+'S867.Flag.onePosition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S867.Flag.twoOrbits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S867.Flag.uniqueMeet' does not depend on any axioms
+'S867.Flag.branchMeet' does not depend on any axioms
+'S867.Flag.expandPair' does not depend on any axioms
+'S867.Flag.atVPair' depends on axioms: [Classical.choice]
+'S867.Flag.atUPair' depends on axioms: [Classical.choice]
+'S867.Flag.crossClaw' depends on axioms: [propext, Classical.choice]
+'S867.Witness.certificate' does not depend on any axioms

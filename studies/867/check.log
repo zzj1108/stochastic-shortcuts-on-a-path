@@ -1,0 +1,34 @@
+Lean axiom reports audited 94
+best prior minimum 42
+distinct H records charged 2
+sat H V L (1041, 992, 1220) swaps 2 h0 b0 deg0 steps0 4 4 53 6
+  paths >=4, full, aligned >=4 1 1 1
+  transfers (start, target minimum, period) []
+best prior minimum 42
+distinct H records charged 8
+4_6 H V L (1034, 1001, 1225) swaps 0 h0 b0 deg0 steps0 4 6 43 6
+  paths >=4, full, aligned >=4 4 4 0
+  transfers (start, target minimum, period) [(0, 4, 8)]
+best prior minimum 45
+distinct H records charged 8
+full52 H V L (1079, 1013, 1308) swaps 0 h0 b0 deg0 steps0 4 6 52 6
+  paths >=4, full, aligned >=4 4 4 0
+  transfers (start, target minimum, period) [(0, 4, 4)]
+full52 all three packed projections match Lean, H degrees [52, 52, 52, 52]
+best prior minimum 4
+distinct H records charged 8
+ring1 H V L (35, 52, 38) swaps 1 h0 b0 deg0 steps0 4 4 4 6
+  paths >=4, full, aligned >=4 4 4 4
+  transfers (start, target minimum, period) [(0, 4, 2)]
+best prior minimum 6
+distinct H records charged 24
+ring3 H V L (50, 52, 59) swaps 0 h0 b0 deg0 steps0 4 6 6 6
+  paths >=4, full, aligned >=4 12 12 0
+  transfers (start, target minimum, period) [(0, 4, 4), (4, 8, 4), (8, 0, 4)]
+best prior minimum 6
+distinct H records charged 112
+ring14 H V L (169, 163, 165) swaps 0 h0 b0 deg0 steps0 4 6 7 6
+  paths >=4, full, aligned >=4 56 56 0
+  transfers (start, target minimum, period) [(0, 4, 4), (4, 8, 4), (8, 12, 4), (12, 16, 4), (16, 20, 4), (20, 24, 4), (24, 28, 4), (28, 32, 4), (32, 36, 4), (36, 40, 4), (40, 44, 4), (44, 48, 4), (48, 52, 4), (52, 0, 4)]
+host degree 3 ordered readings 60 records over three views 0 copies 1
+host degree 7 ordered readings 10500 records over three views 0 copies 525
