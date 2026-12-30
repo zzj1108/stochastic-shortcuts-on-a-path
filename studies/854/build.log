@@ -1,0 +1,44 @@
+'S854.minority' depends on axioms: [propext, Quot.sound]
+'S854.coneBound' depends on axioms: [propext, Quot.sound]
+'S854.minorityCut' depends on axioms: [propext, Quot.sound]
+'S854.cutSide' depends on axioms: [propext, Quot.sound]
+'S854.signingSize' depends on axioms: [propext, Quot.sound]
+'S854.noSkew' depends on axioms: [propext, Quot.sound]
+'S854.edgePrice' depends on axioms: [propext, Quot.sound]
+'S854.hexFloor' depends on axioms: [propext, Quot.sound]
+'S854.firstCut' depends on axioms: [propext, Quot.sound]
+'S854.secondCut' depends on axioms: [propext, Quot.sound]
+'S854.thirdCut' depends on axioms: [propext, Quot.sound]
+'S854.parityKernel' depends on axioms: [propext, Quot.sound]
+'S854.finalCut' depends on axioms: [propext, Quot.sound]
+'S854.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S854.Trace.calc0' does not depend on any axioms
+'S854.Trace.calc1' does not depend on any axioms
+'S854.Trace.calc2' does not depend on any axioms
+'S854.Trace.calc3' does not depend on any axioms
+'S854.Trace.calc4' does not depend on any axioms
+'S854.Trace.calc5' does not depend on any axioms
+'S854.Trace.calc6' does not depend on any axioms
+'S854.Trace.calc7' does not depend on any axioms
+'S854.Trace.calc8' does not depend on any axioms
+'S854.Trace.calc9' does not depend on any axioms
+'S854.Trace.calc10' does not depend on any axioms
+'S854.Trace.table' does not depend on any axioms
+'S854.Trace.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S854.Trace.spectrum' depends on axioms: [propext, Quot.sound]
+'S854.lowSpectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S854.switchPrice' depends on axioms: [propext, Quot.sound]
+'S854.midPrice' depends on axioms: [propext, Quot.sound]
+'S854.smallPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S854.newWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S854.rowSplit' depends on axioms: [propext, Quot.sound]
+'S854.correctionMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S854.phase' depends on axioms: [propext]
+'S854.rowHigh' depends on axioms: [propext, Quot.sound]
+'S854.rowLow' depends on axioms: [propext, Quot.sound]
+'S854.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S854.Example.seedSigns' does not depend on any axioms
+'S854.Example.seedCycles' does not depend on any axioms
+'S854.Example.allSquares' does not depend on any axioms
+'S854.Example.commutator' does not depend on any axioms
+'S854.Example.links' does not depend on any axioms

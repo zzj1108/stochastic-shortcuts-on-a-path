@@ -1,0 +1,28 @@
+Lean axiom reports audited 44
+Minimum price at 10 edges 3076700 at 11 to 161 edges 3116960
+K and W upper bounds 6921590500 7772032632
+length, chords, labelled multiplicity, O, six cyclic coefficients
+5 0 1 1664300 11303100 706050 44900 11400 600 100
+6 0 1 1997136 13563720 847332 54048 13860 792 132
+7 0 1 2329964 15824340 988638 63028 16044 840 140
+8 0 1 2662784 18084960 1129968 72032 18336 960 160
+8 1 4 2661968 18084960 1132608 72128 18336 960 160
+8 2 2 2661120 18084960 1135248 72224 18360 960 160
+9 0 1 2995596 20345580 1271322 81036 20628 1080 180
+9 1 9 2994788 20345580 1273962 81192 20676 1092 180
+9 2 9 2993964 20345580 1276602 81324 20724 1104 180
+9 2 9 2993964 20345580 1276602 81348 20736 1104 180
+9 3 3 2993132 20345580 1279242 81444 20772 1116 180
+Artificial signing, degree / length / odd faces 3 5 20
+Artificial signing, degree / length / odd faces 3 6 0
+Artificial signing, degree / length / odd faces 3 8 0
+Artificial signing, degree / length / odd faces 3 9 20
+Artificial signing, degree / length / odd faces 7 5 1300
+Artificial signing, degree / length / odd faces 7 6 1536
+Artificial signing, degree / length / odd faces 7 7 1764
+Artificial signing, degree / length / odd faces 7 8 1968
+Artificial signing, degree / length / odd faces 7 9 2188
+56 local rows, columns, inverse columns verified
+Cycle types comparing images with preimages [((6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 3, 2, 2, 2), 25), ((10, 10, 10, 5, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2), 15), ((10, 10, 10, 6, 5, 2, 2, 2, 2, 2, 2, 2), 6), ((12, 6, 6, 4, 4, 4, 4, 4, 4, 3, 2, 2), 10)]
+Commutator (0, 8, 1) vertices in connected triple family 56
+PASS. Artificial sign tests and one Latin table do not construct a degree-57 host.
