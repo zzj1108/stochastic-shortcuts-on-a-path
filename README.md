@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 862 篇 · Latest](papers/862.md)**　[核验与复现 · Verification](studies/862/README.md)　给出 9 核边补全为彼得森图的同排检验。每个 9 核分量至少有 **117** 面旗，且 **1200P + 257W ≥ 3,251,137,500**。尚未证明 W 的所需上界。
+**[第 863 篇 · Latest](papers/863.md)**　[核验与复现 · Verification](studies/863/README.md)　跨基边的核与彼得森副本。**120P + 23W ≥ 325,113,750**。若 W≤14,135,380，则 P>0。若 P=0 且 W≤14,250,000，则至少 6,026 张定向辅助图各含一个至少 311 面旗的 9 核分量。所需的 W 上界仍待证明。
+
+**[第 862 篇](papers/862.md)**　[核验与复现 · Verification](studies/862/README.md)　给出 9 核边补全为彼得森图的同排检验。每个 9 核分量至少有 **117** 面旗，且 **1200P + 257W ≥ 3,251,137,500**。尚未证明 W 的所需上界。
 
 **[第 861 篇](papers/861.md)**　[核验与复现 · Verification](studies/861/README.md)　得到 **120P + 26W ≥ 325,113,750**。若全图没有彼得森副本且 W ≤ 13,000,000，则各辅助图的 **9 核超额合计至少为 6,556,875**。尚未证明 W 的所需上界。
 
