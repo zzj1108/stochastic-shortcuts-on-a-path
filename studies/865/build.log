@@ -1,0 +1,84 @@
+'S865.Flag.first' does not depend on any axioms
+'S865.Flag.second' does not depend on any axioms
+'S865.Flag.apart' does not depend on any axioms
+'S865.Flag.diffRow' does not depend on any axioms
+'S865.Flag.position' does not depend on any axioms
+'S865.Flag.name' does not depend on any axioms
+'S865.Flag.outside' does not depend on any axioms
+'S865.Flag.rowUnique' does not depend on any axioms
+'S865.Flag.nextRow' does not depend on any axioms
+'S865.Flag.meetRow' does not depend on any axioms
+'S865.Flag.Wcell' does not depend on any axioms
+'S865.Flag.Ucell' does not depend on any axioms
+'S865.Flag.Wu' does not depend on any axioms
+'S865.Flag.Uv' does not depend on any axioms
+'S865.Flag.inCol' does not depend on any axioms
+'S865.Flag.inRow' does not depend on any axioms
+'S865.Flag.sigmaEdge' depends on axioms: [Classical.choice]
+'S865.Flag.backEdge' depends on axioms: [Classical.choice]
+'S865.Flag.exactEdge' depends on axioms: [Classical.choice]
+'S865.Flag.backSigma' depends on axioms: [Classical.choice]
+'S865.Flag.sigmaBack' depends on axioms: [Classical.choice]
+'S865.Flag.noFix' depends on axioms: [Classical.choice]
+'S865.Flag.ends' depends on axioms: [Classical.choice]
+'S865.Flag.next' depends on axioms: [Classical.choice]
+'S865.Flag.previous' depends on axioms: [Classical.choice]
+'S865.Flag.stepUnique' does not depend on any axioms
+'S865.Flag.prevUnique' does not depend on any axioms
+'S865.Flag.labelUnique' does not depend on any axioms
+'S865.Flag.cover' depends on axioms: [Classical.choice]
+'S865.Flag.follow' depends on axioms: [Classical.choice]
+'S865.Flag.precede' depends on axioms: [Classical.choice]
+'S865.Flag.exactTest' depends on axioms: [Classical.choice]
+'S865.Flag.Seen.remaining' depends on axioms: [Classical.choice]
+'S865.Flag.Seen.visible' depends on axioms: [Classical.choice]
+'S865.Flag.Seen.absent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Flag.Seen.kept' depends on axioms: [Classical.choice]
+'S865.Flag.Seen.localForce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Flag.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Flag.noLong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Flag.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Flag.RingOrder.bound' depends on axioms: [propext, Quot.sound]
+'S865.Flag.RingOrder.distinct' depends on axioms: [propext, Quot.sound]
+'S865.Flag.RingOrder.consecutive' depends on axioms: [propext, Quot.sound]
+'S865.Flag.RingOrder.pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Flag.RingOrder.ringForces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Count.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Count.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Count.mapND' depends on axioms: [propext, Quot.sound]
+'S865.Count.parity' depends on axioms: [propext, Quot.sound]
+'S865.Count.evenMono' depends on axioms: [propext, Quot.sound]
+'S865.Flag.listSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Flag.cutMate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Flag.RingOrder.different' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Flag.RingOrder.chordPure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Flag.RingOrder.chordForces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Flag.lower' does not depend on any axioms
+'S865.Flag.disjoint' does not depend on any axioms
+'S865.Flag.level' does not depend on any axioms
+'S865.Flag.deep' does not depend on any axioms
+'S865.Flag.distinctTen' depends on axioms: [propext]
+'S865.Flag.embedding' depends on axioms: [propext, Classical.choice]
+'S865.Flag.recover' depends on axioms: [propext, Classical.choice]
+'S865.Flag.countSplit' depends on axioms: [propext, Quot.sound]
+'S865.Flag.twentyEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Flag.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Flag.ownerUnique' does not depend on any axioms
+'S865.Flag.pairUnique' does not depend on any axioms
+'S865.Flag.assignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Flag.oneSide' depends on axioms: [Classical.choice]
+'S865.Flag.alternatives' depends on axioms: [Classical.choice]
+'S865.subsetBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Flag.Seen.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Flag.Seen.exceptOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Flag.Seen.oneCopy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Flag.Seen.denseCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.capacity' depends on axioms: [propext, Quot.sound]
+'S865.aggregate' depends on axioms: [propext, Quot.sound]
+'S865.Flag.Seen.forward' depends on axioms: [Classical.choice]
+'S865.Flag.Seen.carry' depends on axioms: [Classical.choice]
+'S865.Flag.Seen.outsideSource' depends on axioms: [Classical.choice]
+'S865.Flag.Seen.recoverDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S865.Examples.checkOrder' does not depend on any axioms
+'S865.Examples.twoPaths' does not depend on any axioms
+'S865.Examples.differences' does not depend on any axioms
