@@ -1,0 +1,11 @@
+Lean axiom reports audited 97
+Orders 0 through 515, critical triples 127039
+Bands 37 tail from 2214 minimum chart slack 19/2250
+Ordered marked pairs with even totals 36963
+Deletion and density tests passed at all 489 middle orders
+Degree 3 copies 1 rooted edges 60 chart occurrences 0
+Degree 7 copies 525 rooted edges 31500 chart occurrences 0
+Nonempty local mate model checked
+Five-row exhaustive barrier checks 497664 and 56-row example checked
+120 synthetic paired peelings tested, mixed outcomes 90
+Thresholds and double-survival alternatives verified
