@@ -1,0 +1,95 @@
+'S866.Table.inj' does not depend on any axioms
+'S866.Table.ji' does not depend on any axioms
+'S866.Table.abE' does not depend on any axioms
+'S866.Table.acE' does not depend on any axioms
+'S866.Table.bcE' does not depend on any axioms
+'S866.Table.hf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.hb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.vf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.vb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.wb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.seed' does not depend on any axioms
+'S866.Table.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.locate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.hturn' depends on axioms: [propext]
+'S866.Table.vturn' depends on axioms: [propext]
+'S866.Table.wturn' depends on axioms: [propext]
+'S866.Table.h2' depends on axioms: [propext]
+'S866.Table.v2' depends on axioms: [propext]
+'S866.Table.w2' depends on axioms: [propext]
+'S866.Table.rotateFour' does not depend on any axioms
+'S866.Table.p04578' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.p01234' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.p01567' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.fourTick' does not depend on any axioms
+'S866.Table.lap' does not depend on any axioms
+'S866.Table.shift' does not depend on any axioms
+'S866.Table.transition' does not depend on any axioms
+'S866.Table.ring12' does not depend on any axioms
+'S866.Table.gapGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.gap04578' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.gap01234' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.gap01567' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.tadd' does not depend on any axioms
+'S866.Table.around' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.modular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.rotorGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.fromTurn' depends on axioms: [propext]
+'S866.Table.fromTwo' depends on axioms: [propext]
+'S866.Table.subsetBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.mapND' depends on axioms: [propext, Quot.sound]
+'S866.Table.apart' does not depend on any axioms
+'S866.Table.neigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.localBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.listBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.totalPerm' depends on axioms: [propext, Quot.sound]
+'S866.Table.perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.noSwapBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Table.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Flag.first' does not depend on any axioms
+'S866.Flag.second' does not depend on any axioms
+'S866.Flag.apart' does not depend on any axioms
+'S866.Flag.diffRow' does not depend on any axioms
+'S866.Flag.position' does not depend on any axioms
+'S866.Flag.name' does not depend on any axioms
+'S866.Flag.outside' does not depend on any axioms
+'S866.Flag.rowUnique' does not depend on any axioms
+'S866.Flag.nextRow' does not depend on any axioms
+'S866.Flag.meetRow' does not depend on any axioms
+'S866.Flag.Wcell' does not depend on any axioms
+'S866.Flag.Ucell' does not depend on any axioms
+'S866.Flag.Wu' does not depend on any axioms
+'S866.Flag.Uv' does not depend on any axioms
+'S866.Flag.inCol' does not depend on any axioms
+'S866.Flag.inRow' does not depend on any axioms
+'S866.Flag.sigmaEdge' depends on axioms: [Classical.choice]
+'S866.Flag.backEdge' depends on axioms: [Classical.choice]
+'S866.Flag.exactEdge' depends on axioms: [Classical.choice]
+'S866.Flag.backSigma' depends on axioms: [Classical.choice]
+'S866.Flag.sigmaBack' depends on axioms: [Classical.choice]
+'S866.Flag.noFix' depends on axioms: [Classical.choice]
+'S866.Flag.ends' depends on axioms: [Classical.choice]
+'S866.Flag.next' depends on axioms: [Classical.choice]
+'S866.Flag.previous' depends on axioms: [Classical.choice]
+'S866.Flag.stepUnique' does not depend on any axioms
+'S866.Flag.prevUnique' does not depend on any axioms
+'S866.Flag.labelUnique' does not depend on any axioms
+'S866.Flag.cover' depends on axioms: [Classical.choice]
+'S866.Flag.lower' does not depend on any axioms
+'S866.Flag.disjoint' does not depend on any axioms
+'S866.Flag.level' does not depend on any axioms
+'S866.Flag.deep' does not depend on any axioms
+'S866.Flag.distinctTen' depends on axioms: [propext]
+'S866.Flag.embedding' depends on axioms: [propext, Classical.choice]
+'S866.Flag.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Flag.fivePositions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S866.Flag.fiveDegrees' depends on axioms: [propext, Classical.choice, Quot.sound]
