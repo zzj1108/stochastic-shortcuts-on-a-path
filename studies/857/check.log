@@ -1,0 +1,16 @@
+Lean axiom reports audited 49
+Pair support sizes and frequencies [(43, 2), (44, 8)]
+Agreements for distinct column pairs [(0, 694), (1, 712), (2, 134)]
+Vote histogram by return [((False, 0), 86648), ((False, 1), 71424), ((False, 2), 11328), ((True, 3), 268), ((True, 4), 1424), ((True, 5), 1388)]
+56-cycle, all five mixed, no square return
+size, second moment lower and upper 58 5626 3622
+size, second moment lower and upper 59 5782 4117
+size, second moment lower and upper 60 5940 4612
+size, second moment lower and upper 61 6100 5107
+size, second moment lower and upper 62 6262 5602
+size, second moment lower and upper 63 6426 6097
+size, second moment lower and upper 64 6592 6592
+Host degree, edges, Petersen vertex sets, direct 3 15 1 60
+Auxiliary K relabellings (direct, excess, repeated, support) [((20, 48, 32, 36), 90), ((20, 55, 25, 30), 144), ((36, 36, 18, 36), 80), ((36, 42, 30, 36), 240), ((52, 38, 18, 36), 90), ((52, 44, 20, 36), 45), ((84, 24, 24, 36), 30), ((180, 0, 0, 36), 1)]
+Host degree, edges, Petersen vertex sets, direct 7 175 525 31500
+No degree-57 host constructed or assumed to exist.
