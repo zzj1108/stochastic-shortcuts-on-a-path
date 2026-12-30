@@ -1,0 +1,60 @@
+'S856.sizes' does not depend on any axioms
+'S856.massMoment' depends on axioms: [propext, Quot.sound]
+'S856.disjoint' depends on axioms: [propext, Quot.sound]
+'S856.normalise' does not depend on any axioms
+'S856.floor0' does not depend on any axioms
+'S856.narrow0' does not depend on any axioms
+'S856.floor1' does not depend on any axioms
+'S856.narrow1' does not depend on any axioms
+'S856.floor2' does not depend on any axioms
+'S856.narrow2' does not depend on any axioms
+'S856.shiftSame' depends on axioms: [propext]
+'S856.shiftOpp1' depends on axioms: [propext]
+'S856.shiftOpp3' depends on axioms: [propext]
+'S856.target' does not depend on any axioms
+'S856.wordSize' does not depend on any axioms
+'S856.sumHead' depends on axioms: [propext, Quot.sound]
+'S856.sumTerms' depends on axioms: [propext, Quot.sound]
+'S856.chargeWords' depends on axioms: [propext, Quot.sound]
+'S856.contradictionWords' depends on axioms: [propext, Quot.sound]
+'S856.check0' does not depend on any axioms
+'S856.check1' does not depend on any axioms
+'S856.check2' does not depend on any axioms
+'S856.check3' does not depend on any axioms
+'S856.check4' does not depend on any axioms
+'S856.rejectFive' depends on axioms: [propext, Quot.sound]
+'S856.exceptional' depends on axioms: [propext, Quot.sound]
+'S856.orbit7' does not depend on any axioms
+'S856.zeroTight' depends on axioms: [propext, Quot.sound]
+'S856.equality128' depends on axioms: [propext, Quot.sound]
+'S856.pairCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S856.noHub' depends on axioms: [propext, Quot.sound]
+'S856.restrictX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S856.uncovered' depends on axioms: [propext, Quot.sound]
+'S856.pointCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S856.totalCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S856.deficit' depends on axioms: [propext, Quot.sound]
+'S856.incidenceBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S856.globalTriples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S856.balanced' does not depend on any axioms
+'S856.collisions' does not depend on any axioms
+'S856.atMost' depends on axioms: [propext, Quot.sound]
+'S856.subsetHits' depends on axioms: [propext, Quot.sound]
+'S856.returnHits' depends on axioms: [propext, Quot.sound]
+'S856.fiveTest' depends on axioms: [propext, Quot.sound]
+'S856.pureMiss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S856.permutationDetection' depends on axioms: [propext, Quot.sound]
+'S856.swapCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S856.edgeTally' depends on axioms: [propext, Quot.sound]
+'S856.petersenTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S856.twoPanels' does not depend on any axioms
+'S856.forcedShift' depends on axioms: [propext, Quot.sound]
+'S856.twoSupports' depends on axioms: [propext, Quot.sound]
+'S856.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S856.sevenTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S856.seed' does not depend on any axioms
+'S856.noIntercalate' does not depend on any axioms
+'S856.tweaks' does not depend on any axioms
+'S856.paritySums' does not depend on any axioms
+'S856.noPeriod' does not depend on any axioms
+'S856.swapMajority' depends on axioms: [propext, Classical.choice, Quot.sound]
