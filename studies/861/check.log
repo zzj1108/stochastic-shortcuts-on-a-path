@@ -1,0 +1,7 @@
+Lean axiom reports audited 71
+Orders 0 through 2700 verified, then a linear tail. All critical first-layer sizes verified.
+Paired cases 143055 and all degree changes up to 54 verified.
+104 independent peeling tests on synthetic graphs verified.
+Degree 3 direct closure pairs 30 grid moment tests 15
+Degree 7 direct closure pairs 15750 grid moment tests 175
+Witness, closure and core constants verified. No degree-57 example assumed in the tests.
