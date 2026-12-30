@@ -1,0 +1,68 @@
+'S855.squareNN' depends on axioms: [propext, Quot.sound]
+'S855.normNN' depends on axioms: [propext, Quot.sound]
+'S855.expand' depends on axioms: [propext, Quot.sound]
+'S855.polar' depends on axioms: [propext, Quot.sound]
+'S855.gridEnergy' depends on axioms: [propext, Quot.sound]
+'S855.gap' depends on axioms: [propext, Quot.sound]
+'S855.gapSum' depends on axioms: [propext, Quot.sound]
+'S855.gapRow' depends on axioms: [propext, Quot.sound]
+'S855.costs' does not depend on any axioms
+'S855.smallImpossible' depends on axioms: [propext, Quot.sound]
+'S855.normalized' does not depend on any axioms
+'S855.dilations' does not depend on any axioms
+'S855.tripleTest' does not depend on any axioms
+'S855.noTranslate' depends on axioms: [propext, Quot.sound]
+'S855.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S855.mismatch' depends on axioms: [propext, Quot.sound]
+'S855.translates' does not depend on any axioms
+'S855.histogram' depends on axioms: [propext, Quot.sound]
+'S855.once' depends on axioms: [propext, Quot.sound]
+'S855.partitions' does not depend on any axioms
+'S855.allowed6' does not depend on any axioms
+'S855.sixShifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S855.noAllZero' depends on axioms: [propext, Quot.sound]
+'S855.wordCount' does not depend on any axioms
+'S855.cover123' does not depend on any axioms
+'S855.cover356' does not depend on any axioms
+'S855.cover125' does not depend on any axioms
+'S855.cover126' does not depend on any axioms
+'S855.coverSplit' does not depend on any axioms
+'S855.coverRepeat' does not depend on any axioms
+'S855.coverTwo' does not depend on any axioms
+'S855.coverThree' does not depend on any axioms
+'S855.integrate' depends on axioms: [propext, Quot.sound]
+'S855.totalAdd' depends on axioms: [propext, Quot.sound]
+'S855.totalSub' depends on axioms: [propext, Quot.sound]
+'S855.totalOne' depends on axioms: [propext, Quot.sound]
+'S855.reject123' depends on axioms: [propext, Quot.sound]
+'S855.reject356' depends on axioms: [propext, Quot.sound]
+'S855.reject125' depends on axioms: [propext, Quot.sound]
+'S855.reject126' depends on axioms: [propext, Quot.sound]
+'S855.rejectSplit' depends on axioms: [propext, Quot.sound]
+'S855.rejectRepeat' depends on axioms: [propext, Quot.sound]
+'S855.rejectTwo' depends on axioms: [propext, Quot.sound]
+'S855.rejectThree' depends on axioms: [propext, Quot.sound]
+'S855.noOverlap' depends on axioms: [propext, Quot.sound]
+'S855.routeSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S855.forcedFifth' depends on axioms: [propext, Quot.sound]
+'S855.capacity' depends on axioms: [propext, Quot.sound]
+'S855.spare' depends on axioms: [propext, Quot.sound]
+'S855.sameSide' depends on axioms: [propext, Quot.sound]
+'S855.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S855.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S855.chargeAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S855.floorAll' depends on axioms: [propext, Quot.sound]
+'S855.edgeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S855.tightCut' depends on axioms: [propext, Quot.sound]
+'S855.rooted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S855.seedSigns' does not depend on any axioms
+'S855.seedCycles' does not depend on any axioms
+'S855.trade' depends on axioms: [propext]
+'S855.allSquares' depends on axioms: [propext]
+'S855.isolate' depends on axioms: [propext]
+'S855.commutator' depends on axioms: [propext]
+'S855.links' does not depend on any axioms
+'S855.alternatingExtra' does not depend on any axioms
+'S855.sparePair' does not depend on any axioms
+'S855.cycleBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S855.typeSplit' depends on axioms: [propext, Classical.choice, Quot.sound]

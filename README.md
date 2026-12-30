@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 854 篇 · Latest](papers/854.md)**　[核验与复现 · Verification](studies/854/README.md)　全偶表分支的奇运输数为零或至少 **1,664,300**。在 3,076,700 以下只有十个正整数候选值。零值的单表模型满足三类符号条件并生成交错群 A₅₆。
+**[第 855 篇 · Latest](papers/855.md)**　[核验与复现 · Verification](studies/855/README.md)　每条定向边的网格在任意平衡七元标号下至少有 **128 对混合匹配**。混合度为四的行彼此独立，取等时五度点组成两型均分的偶圈。
+
+**[第 854 篇](papers/854.md)**　[核验与复现 · Verification](studies/854/README.md)　全偶表分支的奇运输数为零或至少 **1,664,300**。在 3,076,700 以下只有十个正整数候选值。零值的单表模型满足三类符号条件并生成交错群 A₅₆。
 
 **[第 853 篇](papers/853.md)**　[核验与复现 · Verification](studies/853/README.md)　真实运输的截断绝对权重总和至多 **6,922,916,000**，未截断总和至多 **7,773,584,000**。奇运输若存在，至少有 338,800 个无序分离三元组为奇，全偶表分支至少 813,000 个。
 
