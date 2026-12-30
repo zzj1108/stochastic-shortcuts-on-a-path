@@ -1,0 +1,85 @@
+'S858.bit_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.tcons' depends on axioms: [propext]
+'S858.tconst' depends on axioms: [propext]
+'S858.tadd' depends on axioms: [propext, Quot.sound]
+'S858.tscale' depends on axioms: [propext]
+'S858.tle' depends on axioms: [propext]
+'S858.teq' depends on axioms: [Quot.sound]
+'S858.singled' depends on axioms: [propext, Quot.sound]
+'S858.swap' depends on axioms: [propext, Quot.sound]
+'S858.adjoint' depends on axioms: [propext, Quot.sound]
+'S858.evenSum' depends on axioms: [propext, Quot.sound]
+'S858.Bundle.reverse' does not depend on any axioms
+'S858.Bundle.separate' does not depend on any axioms
+'S858.Bundle.rowUnique' depends on axioms: [propext]
+'S858.Bundle.noSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.Bundle.noSidePath' depends on axioms: [propext]
+'S858.Panel.changeBase' does not depend on any axioms
+'S858.Panel.cancel' does not depend on any axioms
+'S858.Panel.orient' depends on axioms: [propext]
+'S858.Panel.proper' does not depend on any axioms
+'S858.Panel.onePerTarget' does not depend on any axioms
+'S858.Panel.onePerRow' does not depend on any axioms
+'S858.Panel.squareOrStep' does not depend on any axioms
+'S858.uniform' depends on axioms: [propext]
+'S858.singleOne' depends on axioms: [propext, Quot.sound]
+'S858.delta' depends on axioms: [propext]
+'S858.tleMem' depends on axioms: [propext]
+'S858.Active.diagonal' depends on axioms: [propext, Quot.sound]
+'S858.Active.handshake' depends on axioms: [propext, Quot.sound]
+'S858.Active.codegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.Active.sameRow' depends on axioms: [propext, Quot.sound]
+'S858.Active.coSelf' depends on axioms: [propext, Quot.sound]
+'S858.Active.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.Active.coTotal' depends on axioms: [propext, Quot.sound]
+'S858.Active.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.tangent' depends on axioms: [propext, Quot.sound]
+'S858.aggregate' depends on axioms: [propext, Quot.sound]
+'S858.rowPenalty' depends on axioms: [propext, Quot.sound]
+'S858.localCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.supportBound' depends on axioms: [propext, Quot.sound]
+'S858.rectangleCap' depends on axioms: [propext, Quot.sound]
+'S858.splitDegree' depends on axioms: [propext, Quot.sound]
+'S858.highCount' depends on axioms: [propext, Quot.sound]
+'S858.improvedTangent' depends on axioms: [propext, Quot.sound]
+'S858.lowCost' depends on axioms: [propext, Quot.sound]
+'S858.jointRow' depends on axioms: [propext, Quot.sound]
+'S858.jointRows' depends on axioms: [propext, Quot.sound]
+'S858.Active.localMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.Active.localHigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.Active.heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.Active.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.Active.numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.Active.compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.Frame.smallOfSum' depends on axioms: [propext, Quot.sound]
+'S858.Frame.star' depends on axioms: [propext, Quot.sound]
+'S858.Frame.oneLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.global' depends on axioms: [propext, Quot.sound]
+'S858.concentrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.localConcentrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.spread' depends on axioms: [propext, Quot.sound]
+'S858.rounded' depends on axioms: [propext, Quot.sound]
+'S858.roundedGlobal' depends on axioms: [propext, Quot.sound]
+'S858.adjusted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.edgeCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.allEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.Panel.linkBack' does not depend on any axioms
+'S858.Panel.linkDifferent' does not depend on any axioms
+'S858.Panel.linkMatch' does not depend on any axioms
+'S858.Panel.embedding' does not depend on any axioms
+'S858.Panel.slotInjective' does not depend on any axioms
+'S858.Active.frameBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.matchedSavings' depends on axioms: [propext, Quot.sound]
+'S858.totalSavings' depends on axioms: [propext, Quot.sound]
+'S858.Bundle.sameFibre' does not depend on any axioms
+'S858.Bundle.bitFaithful' does not depend on any axioms
+'S858.Bundle.distinctRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.Bundle.sixTips' does not depend on any axioms
+'S858.Bundle.tenDistinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.Bundle.inducedPetersen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S858.Bundle.mirror' does not depend on any axioms
+'S858.Bundle.forcedOrder' depends on axioms: [propext, Quot.sound]
+'S858.Bundle.twoOrders' depends on axioms: [propext, Quot.sound]
+'S858.regroup' depends on axioms: [propext, Quot.sound]
+'S858.jointStar' depends on axioms: [propext, Quot.sound]
