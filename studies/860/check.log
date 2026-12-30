@@ -1,0 +1,5 @@
+Lean axiom reports audited 67
+Hoffman-Singleton: 350 oriented grids, directed chart pairs 12600
+Degree at least 2 in separate artificial routing test, one orientation per edge 6417
+All 880 paired fee cases and all 2616 finite orders passed, symbolic tail from 2615
+Rectangular charges and global constants passed. No degree-57 graph constructed.
