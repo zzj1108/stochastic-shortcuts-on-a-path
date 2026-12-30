@@ -1,0 +1,8 @@
+Lean axiom reports audited 160
+Policy A orders through 3953 and tail slope 783/50 verified
+Policy B orders through 3123 and tail slope 8535807/500000 verified
+Paired tests 327415 with changes of degree and critical integer residuals verified
+104 independent peeling tests on synthetic graphs verified.
+Degree 3 rooted crossed edges 60 hexagons 10 copies 1
+Degree 7 rooted crossed edges 31500 hexagons 5250 copies 525
+Support, component, global and multiplicity constants verified.
