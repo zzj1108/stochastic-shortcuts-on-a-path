@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 857 篇 · Latest](papers/857.md)**　[核验与复现 · Verification](studies/857/README.md)　若一条基边不在任何彼得森副本中，至少 **65 个重复起点** 构成全支配集，二步路重复总量至少 **1568**。五套标号保证任意两条行匹配至少在三套中同时混合。全局正下界仍待证明。
+**[第 858 篇 · Latest](papers/858.md)**　[核验与复现 · Verification](studies/858/README.md)　用置换平方配对不同基边的二步路。若全图没有彼得森副本，则每个顶点的 57 张辅助图删去孤立点和单边分量后，保留点数各自超过 144 的部分合计至少为 **17**。无条件正下界仍待证明。
+
+**[第 857 篇](papers/857.md)**　[核验与复现 · Verification](studies/857/README.md)　若一条基边不在任何彼得森副本中，至少 **65 个重复起点** 构成全支配集，二步路重复总量至少 **1568**。五套标号保证任意两条行匹配至少在三套中同时混合。全局正下界仍待证明。
 
 **[第 856 篇](papers/856.md)**　[核验与复现 · Verification](studies/856/README.md)　排除 128 对取等，任意平衡七元标号下混合行对至少 **136 对**。五套指定标号中至少三次命中恰好识别二循环起点。彼得森副本的正下界仍待证明。
 

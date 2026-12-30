@@ -1,0 +1,9 @@
+Lean axiom reports audited 85
+Host degree, oriented grids, copies, ambient triangles, directed returns 3 30 1 0 120
+Host degree, oriented grids, copies, ambient triangles, directed returns 7 350 525 42000 63000
+Synthetic grid 11, returns, excess, sizes, retained 0 484 [(0, 484), (1, 242), (2, 484)] 484
+n, triangle-free arithmetic ceiling 143 1549
+n, triangle-free arithmetic ceiling 144 1562
+n, triangle-free arithmetic ceiling 145 1583
+n, triangle-free arithmetic ceiling 160 1850
+Local, global and rounded constants passed. No degree-57 graph constructed.
