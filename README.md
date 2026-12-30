@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 859 篇 · Latest](papers/859.md)**　[核验与复现 · Verification](studies/859/README.md)　同一基边正反两向的投影受到联合限制。若没有彼得森副本经过顶点 z，须有 **Wz ≥ 2,198**。全图满足 **10P + W ≥ 7,143,500**，尚未证明 W 的所需上界。
+**[第 860 篇 · Latest](papers/860.md)**　[核验与复现 · Verification](studies/860/README.md)　同一负载跨基边配对，得到 **120P + 27W ≥ 322,335,000**。若全图没有彼得森副本，则 **W ≥ 11,938,334**。尚未证明排除零副本所需的上界。
+
+**[第 859 篇](papers/859.md)**　[核验与复现 · Verification](studies/859/README.md)　同一基边正反两向的投影受到联合限制。若没有彼得森副本经过顶点 z，须有 **Wz ≥ 2,198**。全图满足 **10P + W ≥ 7,143,500**，尚未证明 W 的所需上界。
 
 **[第 858 篇](papers/858.md)**　[核验与复现 · Verification](studies/858/README.md)　用置换平方配对不同基边的二步路。若全图没有彼得森副本，则每个顶点的 57 张辅助图删去孤立点和单边分量后，保留点数各自超过 144 的部分合计至少为 **17**。无条件正下界仍待证明。
 
