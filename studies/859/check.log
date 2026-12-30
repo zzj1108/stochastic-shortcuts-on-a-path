@@ -1,0 +1,12 @@
+Lean axiom reports audited 68
+350 Hoffman-Singleton grids, both projections of selected crossed subgraphs passed
+56 model: m, B, (order,degree) with counts 43904 100352 [((2, 1), 28224), ((56, 2), 336), ((112, 2), 56), ((3136, 3), 4), ((3136, 4), 2)]
+56 model: m, B, (order,degree) with counts 47040 106624 [((2, 1), 31360), ((28, 2), 112), ((56, 2), 336), ((112, 2), 168), ((3136, 4), 2)]
+m, arithmetic B ceiling 270 3106
+m, arithmetic B ceiling 271 3120
+m, arithmetic B ceiling 272 3134
+m, arithmetic B ceiling 273 3148
+m, arithmetic B ceiling 2339 100386
+m, arithmetic B ceiling 2340 100464
+m, arithmetic B ceiling 2341 100540
+All numerical checks passed. No degree-57 Moore graph assumed as test data.
