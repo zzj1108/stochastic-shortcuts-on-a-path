@@ -1,0 +1,87 @@
+'S863.parameters' does not depend on any axioms
+'S863.simultaneous' does not depend on any axioms
+'S863.zeroSq' depends on axioms: [propext, Quot.sound]
+'S863.cons' depends on axioms: [propext]
+'S863.add' depends on axioms: [propext, Quot.sound]
+'S863.sub' depends on axioms: [propext, Quot.sound]
+'S863.scale' depends on axioms: [propext]
+'S863.constSum' depends on axioms: [propext, Quot.sound]
+'S863.mono' depends on axioms: [propext]
+'S863.diffSq' depends on axioms: [propext, Quot.sound]
+'S863.cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.Grid.residual' depends on axioms: [propext, Quot.sound]
+'S863.Grid.young' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.sqScale' depends on axioms: [propext, Quot.sound]
+'S863.Grid.scLeft' depends on axioms: [propext, Quot.sound]
+'S863.Grid.scRight' depends on axioms: [propext, Quot.sound]
+'S863.Grid.weightedLayer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.prefixWeight' depends on axioms: [propext, Quot.sound]
+'S863.subsetWeight' depends on axioms: [propext, Quot.sound]
+'S863.upperChord' depends on axioms: [propext, Quot.sound]
+'S863.localSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.firstLayer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.refineSum' depends on axioms: [propext, Quot.sound]
+'S863.boundary' depends on axioms: [propext, Quot.sound]
+'S863.extremes' depends on axioms: [propext, Quot.sound]
+'S863.lightEnds' depends on axioms: [propext, Quot.sound]
+'S863.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.capBlock' depends on axioms: [propext, Quot.sound]
+'S863.Reading.symmetry' does not depend on any axioms
+'S863.Reading.transfer' depends on axioms: [propext, Quot.sound]
+'S863.Reading.markProduct' depends on axioms: [propext, Quot.sound]
+'S863.oddNeighbourhood' depends on axioms: [propext, Quot.sound]
+'S863.Sphere.noFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.Sphere.centers' does not depend on any axioms
+'S863.Sphere.complete' does not depend on any axioms
+'S863.Sphere.checkRows' depends on axioms: [propext]
+'S863.smallOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.certificate' depends on axioms: [propext, Quot.sound]
+'S863.getParameters' depends on axioms: [propext, Quot.sound]
+'S863.findBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.allOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.markBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.cheaperSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.fibre' depends on axioms: [propext, Quot.sound]
+'S863.markedEstimate' depends on axioms: [propext, Quot.sound]
+'S863.fromBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.tailTable' does not depend on any axioms
+'S863.tailBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.tailEstimate' depends on axioms: [propext, Quot.sound]
+'S863.fromTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.coverSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.coverList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.lossLocal' depends on axioms: [propext, Quot.sound]
+'S863.pairLoss' depends on axioms: [propext, Quot.sound]
+'S863.rectSum' depends on axioms: [propext, Quot.sound]
+'S863.aggregateLoss' depends on axioms: [propext, Quot.sound]
+'S863.zeroLoss' depends on axioms: [propext, Quot.sound]
+'S863.GridBill.estimate' depends on axioms: [propext, Quot.sound]
+'S863.Around.inverses' does not depend on any axioms
+'S863.Around.twoCycle' does not depend on any axioms
+'S863.Around.permitted' does not depend on any axioms
+'S863.Around.forced' depends on axioms: [propext]
+'S863.Transport.mate' does not depend on any axioms
+'S863.Transport.unionBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.cut' depends on axioms: [propext, Quot.sound]
+'S863.cuts' depends on axioms: [propext]
+'S863.Sphere.swapTurn' does not depend on any axioms
+'S863.Sphere.noFixed' does not depend on any axioms
+'S863.Sphere.turnUnique' does not depend on any axioms
+'S863.Sphere.uniqueMate' does not depend on any axioms
+'S863.Sphere.excludes' does not depend on any axioms
+'S863.Sphere.available' does not depend on any axioms
+'S863.Sphere.forceFromCharts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.scarce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.end310' depends on axioms: [propext, Quot.sound]
+'S863.tinyPiece' depends on axioms: [propext, Quot.sound]
+'S863.smallPieces' depends on axioms: [propext, Quot.sound]
+'S863.peelTo310' depends on axioms: [propext, Quot.sound]
+'S863.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.deleted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.survivor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.shifted' depends on axioms: [propext, Quot.sound]
+'S863.liftChart' depends on axioms: [propext, Quot.sound]
+'S863.mainCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S863.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
