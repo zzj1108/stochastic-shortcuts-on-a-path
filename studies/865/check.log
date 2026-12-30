@@ -1,0 +1,8 @@
+Lean axiom reports audited 84
+two rings 1484 0 0 cycle lengths [28, 28] dense 54
+one ring 1484 28 0 dense 54
+one ring plus a same-parity chord 756 tests
+host degree 3 ordered flags 60 full records 0 copies 1
+host degree 7 ordered flags 10500 full records 0 copies 525
+six rows, derangements 265 families 1680 peeling and cut tests 2560
+histogram (swaps, full records, opposed long pairs) [((1, 2, 8), 360), ((1, 10, 0), 360), ((3, 0, 12), 120), ((3, 4, 8), 360), ((3, 8, 4), 360), ((3, 12, 0), 120)]

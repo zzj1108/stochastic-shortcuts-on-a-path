@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 864 篇 · Latest](papers/864.md)**　[核验与复现 · Verification](studies/864/README.md)　跨基边配对在 9 核中的存活。即使只有一端留在核中，仍可排除两个置换方向。**2400P + 447W ≥ 6,491,160,000**。若 W≤14,521,610，则 P>0。所需的 W 上界仍待证明。
+**[第 865 篇 · Latest](papers/865.md)**　[核验与复现 · Verification](studies/865/README.md)　剩余行图的带标号二因子障碍。**若单旗剩余图包含在一个 56 圈加一条同奇偶位置的弦中，则 P≥28**。给出 1,484 条记录处的单旗零二循环补全判定。判据不依赖 W，尚未证明必有旗触发。
+
+**[第 864 篇](papers/864.md)**　[核验与复现 · Verification](studies/864/README.md)　跨基边配对在 9 核中的存活。即使只有一端留在核中，仍可排除两个置换方向。**2400P + 447W ≥ 6,491,160,000**。若 W≤14,521,610，则 P>0。所需的 W 上界仍待证明。
 
 **[第 863 篇](papers/863.md)**　[核验与复现 · Verification](studies/863/README.md)　跨基边的核与彼得森副本。**120P + 23W ≥ 325,113,750**。若 W≤14,135,380，则 P>0。若 P=0 且 W≤14,250,000，则至少 6,026 张定向辅助图各含一个至少 311 面旗的 9 核分量。所需的 W 上界仍待证明。
 
