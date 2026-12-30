@@ -1,0 +1,7 @@
+Lean axiom reports audited 95
+ordinary transitions 471 of 512, potential range 0 4
+four-orbit test 3137 of 4096 words pass, minimum cost 4
+two simultaneous critical readings, counts H V W (1484, 1484, 35) swaps 0
+local five-position test at 0, counts H V W (1058, 1023, 1229) swaps 2
+host degree 3 ordered readings 60 records over three views 0 copies 1
+host degree 7 ordered readings 10500 records over three views 0 copies 525
