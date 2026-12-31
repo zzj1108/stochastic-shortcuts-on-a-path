@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 868 篇 · Latest](papers/868.md)**　[核验与复现 · Verification](studies/868/README.md)　四循环传递环的跨爪限制与第四分支数。**全图至多四分之一的四循环能完整传向另一四循环**。给出三至十四环的分支数限制与十二张补齐所选分支间匹配的局部图。无条件正下界仍待证明。
+**[第 869 篇 · Latest](papers/869.md)**　[核验与复现 · Verification](studies/869/README.md)　分支匹配的联合恢复与彼得森副本。**任给十支，可选含它们的十八支，由涉及这十八支的全部匹配恢复其余匹配**。十二个指定接法的最后一步至少产生一个副本，且可取等。十六支首轮错误格均值若不超过 684，则该根至少在 3695 个副本中。尚无无条件正下界。
+
+**[第 868 篇](papers/868.md)**　[核验与复现 · Verification](studies/868/README.md)　四循环传递环的跨爪限制与第四分支数。**全图至多四分之一的四循环能完整传向另一四循环**。给出三至十四环的分支数限制与十二张补齐所选分支间匹配的局部图。无条件正下界仍待证明。
 
 **[第 867 篇](papers/867.md)**　[核验与复现 · Verification](studies/867/README.md)　四循环传播与相邻爪的稀疏配对判据。**一处 H 度至少 53 加指定六步，或相邻行标一致加中央四条指定配对，均推出 P≥1**。给出 52 对的单表反例与四循环禁返定理。无条件正下界仍待证明。
 
