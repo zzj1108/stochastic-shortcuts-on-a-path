@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 867 篇 · Latest](papers/867.md)**　[核验与复现 · Verification](studies/867/README.md)　四循环传播与相邻爪的稀疏配对判据。**一处 H 度至少 53 加指定六步，或相邻行标一致加中央四条指定配对，均推出 P≥1**。给出 52 对的单表反例与四循环禁返定理。无条件正下界仍待证明。
+**[第 868 篇 · Latest](papers/868.md)**　[核验与复现 · Verification](studies/868/README.md)　四循环传递环的跨爪限制与第四分支数。**全图至多四分之一的四循环能完整传向另一四循环**。给出三至十四环的分支数限制与十二张补齐所选分支间匹配的局部图。无条件正下界仍待证明。
+
+**[第 867 篇](papers/867.md)**　[核验与复现 · Verification](studies/867/README.md)　四循环传播与相邻爪的稀疏配对判据。**一处 H 度至少 53 加指定六步，或相邻行标一致加中央四条指定配对，均推出 P≥1**。给出 52 对的单表反例与四循环禁返定理。无条件正下界仍待证明。
 
 **[第 866 篇](papers/866.md)**　[核验与复现 · Verification](studies/866/README.md)　同一爪的三种配对与彼得森子图。**若三种读法合计达到 4,425 对，或五个指定位置各有至少 53 对，则 P≥1**。给出正反方向同时达到 1,484 对的抽象零交换模型。尚未证明真实图中必有爪触发。
 

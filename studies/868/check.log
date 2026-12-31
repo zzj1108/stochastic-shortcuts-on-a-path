@@ -1,0 +1,33 @@
+Lean axiom reports audited 81
+entries 24 symmetric triples [(0, 2, 7), (1, 3, 5)] H [(0, 2), (0, 4), (0, 7), (1, 3), (1, 5), (1, 6), (2, 4), (2, 7), (3, 5), (3, 6)]
+blocks 828 432
+covers 109980 109033
+states, edges, covers 66 80 84
+period coefficients [((4, 0), 10), ((4, 2), 12), ((6, 0), 18), ((6, 3), 26)]
+lengths [4, 6, 8, 12]
+length, labels used, peak, vertices, edges, blocked cycles at i, Petersen copies
+3 7 11 119 370 6 0
+4 6 16 154 489 8 0
+5 7 19 191 610 10 0
+6 6 24 226 729 12 0
+7 7 27 263 850 14 0
+8 6 32 298 969 16 0
+9 7 35 335 1090 18 0
+10 7 40 371 1210 20 0
+11 7 43 407 1330 22 0
+12 6 48 442 1449 24 0
+13 7 51 479 1570 26 0
+14 7 56 515 1690 28 0
+complete branch matchings: length, branches, order, edges, Petersen copies
+3 10 571 3090 0
+4 9 514 2529 0
+5 10 571 3090 0
+6 9 514 2529 0
+7 10 571 3090 0
+8 9 514 2529 0
+9 10 571 3090 0
+10 10 571 3090 0
+11 10 571 3090 0
+12 10 571 3090 0
+13 10 571 3090 0
+14 10 571 3090 0
