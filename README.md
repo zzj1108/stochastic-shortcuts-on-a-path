@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 878 篇 · Latest](papers/878.md)**　[核验与复现 · Verification](studies/878/README.md)　双十五共用接收边的权重下界。**同一开放分量在同一五圈上的双十五要求接收边至少重 39**。若无彼得森副本，分量与支撑边的关联总数至多为 474,921,720。尚未证明副本数必为正。
+**[第 879 篇 · Latest](papers/879.md)**　[核验与复现 · Verification](studies/879/README.md)　翻转分量的支撑边与六圈数。**每个开放分量至少使用 117 条边且包含至少 810 个六圈**。给出全局关联下界，双十五共用接收边至少重 40。分量总数达到 3,287,235 即可保证彼得森副本，尚未证明达到该门槛。
+
+**[第 878 篇](papers/878.md)**　[核验与复现 · Verification](studies/878/README.md)　双十五共用接收边的权重下界。**同一开放分量在同一五圈上的双十五要求接收边至少重 39**。若无彼得森副本，分量与支撑边的关联总数至多为 474,921,720。尚未证明副本数必为正。
 
 **[第 877 篇](papers/877.md)**　[核验与复现 · Verification](studies/877/README.md)　两条轻边共用接收边时的彼得森副本。**单张权重 18 的开放表强制三个不同的彼得森副本**。原有三种取等模式只剩双 15 未排除。若无副本，分量与支撑边的关联数至多为 480,295,452。尚未证明副本数必为正。
 

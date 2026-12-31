@@ -1,0 +1,24 @@
+opposite exits 1 1 shortest obstruction 3
+opposite exits 1 2 shortest obstruction 3
+opposite exits 1 3 shortest obstruction 4
+opposite exits 2 1 shortest obstruction 3
+opposite exits 2 2 shortest obstruction 4
+opposite exits 2 3 shortest obstruction 4
+opposite exits 3 1 shortest obstruction 4
+opposite exits 3 2 shortest obstruction 4
+opposite exits 3 3 shortest obstruction 3
+single six-cycles contradicted 6
+row 16 16 12 12 12 4 4 4 4 4 0 0 3 3 disjoint steps
+row 16 16 12 12 12 5 5 4 0 3 3 0 3 6 unequal frontiers
+row 16 16 12 12 12 5 5 4 3 0 0 3 6 3 unequal frontiers
+row 16 16 12 12 12 5 5 4 3 3 0 0 3 3 unequal frontiers
+row 14 16 10 14 14 5 5 5 0 0 0 4 4 6 external 6+8
+row 14 16 14 10 14 5 5 5 0 0 4 0 4 6 external 6+8
+row 14 16 14 10 14 6 5 5 3 0 0 0 3 3 propagated exit
+row 14 16 12 14 12 6 5 6 0 0 0 3 3 6 arc union
+row 14 16 12 12 14 6 6 6 0 0 0 0 3 5 propagated exit
+eliminations [('arc union', 1), ('disjoint steps', 1), ('external 6+8', 2), ('propagated exit', 2), ('unequal frontiers', 3)]
+cyclic 4 by 5 walks checked 20
+six-branch graphs 76
+degree seven: supports 525 edge pairs 15225 far 7875 common multiplicities [(1, 7875), (5, 6300), (15, 1050)]
+degree seven: (copies, omitted internal edges, unused ordered pairs) [(1, 0, 0), (2, 0, 130), (5, 0, 1300), (10, 20, 3178), (25, 40, 8610), (75, 0, 13500), (150, 0, 11250), (300, 0, 6750), (525, 0, 0)]
