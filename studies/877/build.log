@@ -1,0 +1,54 @@
+'S877.Six.edges' depends on axioms: [propext, Quot.sound]
+'S877.Six.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S877.Six.diameter' does not depend on any axioms
+'S877.Six.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S877.Six.nonopposite' does not depend on any axioms
+'S877.Six.separate' depends on axioms: [propext]
+'S877.Six.multiplicity' depends on axioms: [propext, Quot.sound]
+'S877.Corner.five' does not depend on any axioms
+'S877.Corner.six' does not depend on any axioms
+'S877.Corner.blocked' depends on axioms: [propext, Quot.sound]
+'S877.Corner.escape' depends on axioms: [propext, Quot.sound]
+'S877.Corner.long' depends on axioms: [propext, Quot.sound]
+'S877.Corner.mixed' does not depend on any axioms
+'S877.Corner.side' depends on axioms: [propext, Quot.sound]
+'S877.Corner.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S877.Corner.wide' depends on axioms: [propext, Quot.sound]
+'S877.Outside.four' depends on axioms: [propext, Quot.sound]
+'S877.Outside.spill' depends on axioms: [propext, Quot.sound]
+'S877.Outside.sharpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S877.Outside.corners' depends on axioms: [propext, Quot.sound]
+'S877.Five.fourth' depends on axioms: [propext, Quot.sound]
+'S877.Five.propagate' depends on axioms: [propext, Quot.sound]
+'S877.Five.triangle' does not depend on any axioms
+'S877.Five.twoFresh' does not depend on any axioms
+'S877.Five.twoCost' depends on axioms: [propext, Quot.sound]
+'S877.Five.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S877.Five.unpaired' depends on axioms: [propext, Quot.sound]
+'S877.Five.oneTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S877.Five.receiver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S877.Five.oldSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S877.Price.independent5' does not depend on any axioms
+'S877.Price.independent6' does not depend on any axioms
+'S877.Price.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S877.Price.fixed' does not depend on any axioms
+'S877.Price.splitCases' depends on axioms: [propext, Quot.sound]
+'S877.Price.one' depends on axioms: [propext]
+'S877.Price.capacity' depends on axioms: [propext, Quot.sound]
+'S877.Price.endMarks' depends on axioms: [propext, Quot.sound]
+'S877.Price.singleReceiver' depends on axioms: [propext, Quot.sound]
+'S877.Price.largerReceiver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S877.Price.atMostFour' depends on axioms: [propext, Quot.sound]
+'S877.Price.both' depends on axioms: [propext, Quot.sound]
+'S877.Price.noTwelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S877.Price.oneTwelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S877.Price.miss' does not depend on any axioms
+'S877.Width.fiveNames' depends on axioms: [propext]
+'S877.Width.receiver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S877.Width.seven' depends on axioms: [propext, Quot.sound]
+'S877.Width.noOther' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S877.Global.pentagon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S877.Global.sumPent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S877.Global.sumOpen' depends on axioms: [propext, Quot.sound]
+'S877.Global.ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S877.Global.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
