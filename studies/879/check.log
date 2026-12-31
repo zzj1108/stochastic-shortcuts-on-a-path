@@ -1,0 +1,13 @@
+Lean theorem reports 38
+receiver weights 86217
+small-support relaxation 23 shapes [(39, 117), (39, 118), (39, 119), (39, 120), (40, 120)]
+component threshold 3287235 reduction 216266
+defect coefficients 12 36
+incidence cap 93000 mass floor 2662561580 weight floor 85865
+incidence cap 95000 mass floor 2660570000 weight floor 83865
+incidence cap 100000 mass floor 2644784040 weight floor 78865
+incidence cap 110000 mass floor 2566896320 weight floor 68865
+incidence cap 120000 mass floor 2427254220 weight floor 58865
+incidence cap 150000 mass floor 1637801580 weight floor 28865
+two-cover minimum 185250
+conditional incidence minimum at order cap 1000000 4200946
