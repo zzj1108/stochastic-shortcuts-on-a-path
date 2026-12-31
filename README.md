@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 872 篇 · Latest](papers/872.md)**　[核验与复现 · Verification](studies/872/README.md)　六圈翻转与彼得森分量的大小间隙。**彼得森分量恰有 10 点，其余分量至少 270 点且围长至少为 9**。若分量数达到 9,861,704 即可推出彼得森副本存在。尚未证明达到门槛。
+**[第 873 篇 · Latest](papers/873.md)**　[核验与复现 · Verification](studies/873/README.md)　六圈分量的逐边平衡与五圈奇偶性。**开放分量的阶数下界从 270 提高到 600**。若分量总数达到 4,437,767，或某条边被至少 6,952 个分量使用，即有彼得森副本。尚未证明任一门槛必达。
+
+**[第 872 篇](papers/872.md)**　[核验与复现 · Verification](studies/872/README.md)　六圈翻转与彼得森分量的大小间隙。**彼得森分量恰有 10 点，其余分量至少 270 点且围长至少为 9**。若分量数达到 9,861,704 即可推出彼得森副本存在。尚未证明达到门槛。
 
 **[第 871 篇](papers/871.md)**　[核验与复现 · Verification](studies/871/README.md)　摩尔图的删点延拓与局部改动的传播。**任删至多 111 点，指定同构唯一延拓，112 点时可失败**。固定根和父子关系后，指定分支区域从有彼得森副本变为没有，至少 741 个顶点的邻域须改变，涉及至少 30 支。无条件正下界仍待证明。
 
