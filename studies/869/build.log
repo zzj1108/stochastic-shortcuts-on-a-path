@@ -1,0 +1,57 @@
+'S869.Layer.same' does not depend on any axioms
+'S869.Layer.diff' does not depend on any axioms
+'S869.Layer.routeUnique' does not depend on any axioms
+'S869.Layer.reverse' does not depend on any axioms
+'S869.Layer.routeMove' does not depend on any axioms
+'S869.Layer.collision' does not depend on any axioms
+'S869.Layer.path' does not depend on any axioms
+'S869.Layer.interior' does not depend on any axioms
+'S869.Layer.transport' does not depend on any axioms
+'S869.Layer.realPossible' does not depend on any axioms
+'S869.Layer.force' does not depend on any axioms
+'S869.Layer.propagation' depends on axioms: [propext, Quot.sound]
+'S869.Layer.different' does not depend on any axioms
+'S869.Layer.crossing' depends on axioms: [propext]
+'S869.Layer.twoForced' depends on axioms: [propext]
+'S869.Count.integerLine' depends on axioms: [propext, Quot.sound]
+'S869.Count.line' depends on axioms: [propext, Quot.sound]
+'S869.Count.secant' depends on axioms: [propext, Quot.sound]
+'S869.Count.size16' depends on axioms: [propext, Quot.sound]
+'S869.Count.size17' depends on axioms: [propext, Quot.sound]
+'S869.Count.size18' depends on axioms: [propext, Quot.sound]
+'S869.Count.doubleHit' depends on axioms: [propext, Quot.sound]
+'S869.Count.overlap' depends on axioms: [propext, Quot.sound]
+'S869.Count.major' depends on axioms: [propext, Quot.sound]
+'S869.Count.minor' depends on axioms: [propext, Quot.sound]
+'S869.Count.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S869.Count.sumGlobal' depends on axioms: [propext, Quot.sound]
+'S869.Count.globalBound' depends on axioms: [propext, Quot.sound]
+'S869.Count.seed0' depends on axioms: [propext, Quot.sound]
+'S869.Count.seed4' depends on axioms: [propext, Quot.sound]
+'S869.Count.seed8' depends on axioms: [propext, Quot.sound]
+'S869.Count.seed10' depends on axioms: [propext, Quot.sound]
+'S869.Count.threshold16' depends on axioms: [propext, Quot.sound]
+'S869.Count.threshold17' depends on axioms: [propext, Quot.sound]
+'S869.Count.threshold18' depends on axioms: [propext, Quot.sound]
+'S869.Polynomial.free' does not depend on any axioms
+'S869.Polynomial.four' does not depend on any axioms
+'S869.Polynomial.eight' does not depend on any axioms
+'S869.Polynomial.ten' does not depend on any axioms
+'S869.Polynomial.useEntry' depends on axioms: [propext, Quot.sound]
+'S869.Polynomial.cycleRows' depends on axioms: [propext]
+'S869.Polynomial.pathRows' depends on axioms: [propext]
+'S869.Polynomial.minimal' depends on axioms: [propext]
+'S869.Polynomial.envelope' does not depend on any axioms
+'S869.Polynomial.tight' does not depend on any axioms
+'S869.Data.forced3' does not depend on any axioms
+'S869.Data.forced4' does not depend on any axioms
+'S869.Data.forced5' does not depend on any axioms
+'S869.Data.forced6' does not depend on any axioms
+'S869.Data.forced7' does not depend on any axioms
+'S869.Data.forced8' does not depend on any axioms
+'S869.Data.forced9' does not depend on any axioms
+'S869.Data.forced10' does not depend on any axioms
+'S869.Data.forced11' does not depend on any axioms
+'S869.Data.forced12' does not depend on any axioms
+'S869.Data.forced13' does not depend on any axioms
+'S869.Data.forced14' does not depend on any axioms
