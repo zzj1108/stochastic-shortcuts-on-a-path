@@ -1,0 +1,11 @@
+alternating w 30 host vertices 32 orbits [(3, 20)] steps to pair [(99, 20)]
+odd tuples 60 rebased columns 20 forced swaps per row 6 disjoint conflicts per row 3
+line 5 first low at horizontal distance [(1, 3), (2, 3)]
+line 6 first low at horizontal distance [(1, 42), (2, 12)]
+surviving line sums before transposing [((12, 12, 12, 12, 12), 0), ((12, 12, 12, 12, 12), 6)]
+surviving weights after transposing [30]
+seven lines, symbols 4 normalized multisets 0 pairable 0
+seven lines, symbols 5 normalized multisets 5 pairable 0
+seven lines, symbols 6 normalized multisets 0 pairable 0
+seven lines, symbols 7 normalized multisets 0 pairable 0
+square patterns 90 enough partners 72 legal last permutations 0
