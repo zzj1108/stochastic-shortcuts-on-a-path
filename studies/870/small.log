@@ -1,0 +1,7 @@
+degree 7 host, copies 525
+b masks eligible rooted_detections ambiguous_directed_rows
+1 350 15750 0 63000
+2 1050 63000 0 126000
+3 1750 94500 94500 0
+4 1750 63000 63000 0
+5 1050 15750 15750 0
