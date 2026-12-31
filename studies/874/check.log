@@ -1,0 +1,9 @@
+Lean theorem reports 39
+valid oriented words / actual periods 1202
+twelves, score -> multiplicity [((0, 25), 1), ((0, 26), 5), ((0, 27), 10), ((0, 28), 30), ((0, 29), 65), ((0, 30), 61), ((0, 31), 120), ((0, 32), 120), ((0, 33), 20), ((0, 34), 80), ((1, 30), 10), ((1, 31), 30), ((1, 32), 30), ((1, 33), 110), ((1, 34), 120), ((1, 35), 20), ((1, 36), 120), ((2, 35), 25), ((2, 36), 40), ((2, 37), 20), ((2, 38), 85), ((2, 39), 40), ((2, 41), 20), ((3, 40), 10), ((3, 41), 10)]
+equality in label budget (fixed, paired, long) [(0, 52, 3), (1, 54, 0)]
+light shapes after geometric reductions [(3, 4, 12), (3, 5, 15), (3, 6, 18)]
+component floors 760 760 760
+P=0, I, upper bound for one open component 92625 2662660000
+P=0, I, upper bound for one open component 500000000 224087430
+P=0, I, upper bound for one open component 537857320 741000
