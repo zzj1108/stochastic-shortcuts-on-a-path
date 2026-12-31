@@ -1,0 +1,66 @@
+'S870.Layer.same' does not depend on any axioms
+'S870.Layer.diff' does not depend on any axioms
+'S870.Layer.realPossible' does not depend on any axioms
+'S870.Layer.force' does not depend on any axioms
+'S870.Layer.different' does not depend on any axioms
+'S870.Layer.crossing' depends on axioms: [propext]
+'S870.Layer.symK' does not depend on any axioms
+'S870.Layer.initial' does not depend on any axioms
+'S870.Layer.truePass' does not depend on any axioms
+'S870.Layer.only' does not depend on any axioms
+'S870.Layer.twoByTwo' does not depend on any axioms
+'S870.Layer.detect' depends on axioms: [propext]
+'S870.Layer.routeUnique' does not depend on any axioms
+'S870.Layer.reverse' does not depend on any axioms
+'S870.Layer.routeMove' does not depend on any axioms
+'S870.Layer.collision' does not depend on any axioms
+'S870.Layer.path' does not depend on any axioms
+'S870.Layer.interior' does not depend on any axioms
+'S870.Layer.transport' does not depend on any axioms
+'S870.Layer.shadow' depends on axioms: [propext, Quot.sound]
+'S870.Polynomial.useEntry' depends on axioms: [propext, Quot.sound]
+'S870.Polynomial.cycleRows' depends on axioms: [propext]
+'S870.Polynomial.pathRow' depends on axioms: [propext]
+'S870.Polynomial.fit16' does not depend on any axioms
+'S870.Polynomial.fit17' does not depend on any axioms
+'S870.Polynomial.fit18' does not depend on any axioms
+'S870.Polynomial.fit19' does not depend on any axioms
+'S870.Polynomial.fit20' does not depend on any axioms
+'S870.Polynomial.fit21' does not depend on any axioms
+'S870.Polynomial.fit22' does not depend on any axioms
+'S870.Count.major' depends on axioms: [propext, Quot.sound]
+'S870.Count.budget16' depends on axioms: [propext, Quot.sound]
+'S870.Count.detect16' depends on axioms: [propext, Quot.sound]
+'S870.Count.budget17' depends on axioms: [propext, Quot.sound]
+'S870.Count.detect17' depends on axioms: [propext, Quot.sound]
+'S870.Count.budget18' depends on axioms: [propext, Quot.sound]
+'S870.Count.detect18' depends on axioms: [propext, Quot.sound]
+'S870.Count.budget19' depends on axioms: [propext, Quot.sound]
+'S870.Count.detect19' depends on axioms: [propext, Quot.sound]
+'S870.Count.budget20' depends on axioms: [propext, Quot.sound]
+'S870.Count.detect20' depends on axioms: [propext, Quot.sound]
+'S870.Count.budget21' depends on axioms: [propext, Quot.sound]
+'S870.Count.detect21' depends on axioms: [propext, Quot.sound]
+'S870.Count.budget22' depends on axioms: [propext, Quot.sound]
+'S870.Count.detect22' depends on axioms: [propext, Quot.sound]
+'S870.Count.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S870.Count.globalBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S870.Count.claw20' depends on axioms: [propext, Quot.sound]
+'S870.Count.rootLoss' depends on axioms: [propext, Quot.sound]
+'S870.Count.capacity' depends on axioms: [propext, Quot.sound]
+'S870.Count.tenRoots' does not depend on any axioms
+'S870.Count.transpose' depends on axioms: [propext, Quot.sound]
+'S870.Count.fewMisses' depends on axioms: [propext, Quot.sound]
+'S870.Count.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S870.Data.forced3' does not depend on any axioms
+'S870.Data.forced4' does not depend on any axioms
+'S870.Data.forced5' does not depend on any axioms
+'S870.Data.forced6' does not depend on any axioms
+'S870.Data.forced7' does not depend on any axioms
+'S870.Data.forced8' does not depend on any axioms
+'S870.Data.forced9' does not depend on any axioms
+'S870.Data.forced10' does not depend on any axioms
+'S870.Data.forced11' does not depend on any axioms
+'S870.Data.forced12' does not depend on any axioms
+'S870.Data.forced13' does not depend on any axioms
+'S870.Data.forced14' does not depend on any axioms
