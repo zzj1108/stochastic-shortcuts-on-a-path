@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 876 篇 · Latest](papers/876.md)**　[核验与复现 · Verification](studies/876/README.md)　相邻基边上的三步换圈与全局关联上界。**相邻两边权重均至多 35 时，三次换圈内可接上另一五圈的二循环**。若无彼得森副本，分量与原图边的关联总数至多为 514,087,028。尚未证明副本数必为正。
+**[第 877 篇 · Latest](papers/877.md)**　[核验与复现 · Verification](studies/877/README.md)　两条轻边共用接收边时的彼得森副本。**单张权重 18 的开放表强制三个不同的彼得森副本**。原有三种取等模式只剩双 15 未排除。若无副本，分量与支撑边的关联数至多为 480,295,452。尚未证明副本数必为正。
+
+**[第 876 篇](papers/876.md)**　[核验与复现 · Verification](studies/876/README.md)　相邻基边上的三步换圈与全局关联上界。**相邻两边权重均至多 35 时，三次换圈内可接上另一五圈的二循环**。若无彼得森副本，分量与原图边的关联总数至多为 514,087,028。尚未证明副本数必为正。
 
 **[第 875 篇](papers/875.md)**　[核验与复现 · Verification](studies/875/README.md)　三循环的三步传播与连续三条基边的限制。**连续三边权重均至多 32 时，三次换圈以内可接上另一五圈的二循环**。若无彼得森副本，分量与原图边的关联总数至多为 531,708,996。尚未证明副本数必为正。
 

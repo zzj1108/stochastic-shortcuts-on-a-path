@@ -1,0 +1,19 @@
+Lean theorem reports 54
+row ledgers w<=35 before and after two fresh columns 4 0
+words 537824 accepted in relaxation 83843 max score, multiplicity (366, 25)
+short positions 5 independent selections 11
+short positions 6 independent selections 18
+receiver 25 relaxed floor 2404
+receiver 26 relaxed floor 2488
+receiver 27 relaxed floor 2588
+receiver 28 relaxed floor 2688
+receiver 29 relaxed floor 2788
+receiver 30 relaxed floor 2580
+receiver 31 relaxed floor 2666
+receiver 32 relaxed floor 2752
+receiver 33 relaxed floor 2838
+receiver 34 relaxed floor 2924
+receiver 35 relaxed floor 3010
+constant and P coefficient 1152709084800 35064 zero-parameter cap 480295452
+constant and P coefficient 1137372163200 38232 zero-parameter cap 473905068
+hits at I >= 480000000 and P=0 55408473
