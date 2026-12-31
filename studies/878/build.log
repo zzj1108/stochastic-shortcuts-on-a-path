@@ -1,0 +1,33 @@
+'S878.Frame.external' depends on axioms: [propext, Quot.sound]
+'S878.Frame.split' does not depend on any axioms
+'S878.Frame.externalCost' depends on axioms: [propext, Quot.sound]
+'S878.Frame.sixCycle' depends on axioms: [propext, Quot.sound]
+'S878.Frame.freshCosts' depends on axioms: [propext, Quot.sound]
+'S878.Frame.circuits' does not depend on any axioms
+'S878.Frame.allNine' does not depend on any axioms
+'S878.Frame.opposed' depends on axioms: [propext, Quot.sound]
+'S878.Frame.sameSign' depends on axioms: [propext, Quot.sound]
+'S878.Budget.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S878.Budget.fourLink' does not depend on any axioms
+'S878.Budget.intersection' depends on axioms: [propext, Quot.sound]
+'S878.Budget.mismatch' depends on axioms: [propext, Quot.sound]
+'S878.Budget.loose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S878.Budget.lastCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S878.Budget.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S878.Price.marks' depends on axioms: [propext, Quot.sound]
+'S878.Price.residual' depends on axioms: [propext, Quot.sound]
+'S878.Price.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S878.Price.fourMarks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S878.Price.cheap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S878.Price.middle' depends on axioms: [propext, Quot.sound]
+'S878.Price.charged' depends on axioms: [propext, Quot.sound]
+'S878.Price.flat' does not depend on any axioms
+'S878.Price.double' depends on axioms: [propext, Quot.sound]
+'S878.Price.useReceiver' depends on axioms: [propext, Quot.sound]
+'S878.Price.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S878.Price.noTwelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S878.Global.pentagon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S878.Global.sumPent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S878.Global.sumOpen' depends on axioms: [propext, Quot.sound]
+'S878.Global.ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S878.Global.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]

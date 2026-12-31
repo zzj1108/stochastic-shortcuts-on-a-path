@@ -1,0 +1,10 @@
+Lean theorem reports 33
+balanced 334 choices after fixing first triangle on six symbols 9
+weight 15 max marks 2 floor 2406
+weight 18 max marks 3 floor 2412
+weight 21 max marks 3 floor 2400
+five-edge words 759375 admissible in relaxation 203474
+maximum and count (360, 45) maxima by number of twelves [(0, 354), (1, 353), (2, 360)]
+constant, P coefficient, cap 1139812128000 33840 474921720
+constant, P coefficient, cap 1125869472000 36720 469112280
+hits at I >= 474000000 and P=0 48877200
