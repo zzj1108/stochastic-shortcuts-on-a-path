@@ -1,0 +1,10 @@
+mixed20 w 20 host vertices 26 orbits [(2, 8), (3, 8)] steps to pair [(1, 8)]
+cyclic w 12 host vertices 21 orbits [(2, 12)] steps to pair []
+cyclic w 15 host vertices 25 orbits [(2, 15)] steps to pair []
+cyclic w 18 host vertices 29 orbits [(2, 18)] steps to pair []
+cyclic w 20 host vertices 31 orbits [(2, 20)] steps to pair []
+cyclic w 21 host vertices 33 orbits [(2, 21)] steps to pair []
+mixed22 w 22 host vertices 32 orbits [(2, 16), (3, 4)] steps to pair [(1, 4)]
+mixed23 w 23 host vertices 33 orbits [(2, 17), (3, 4)] steps to pair [(1, 4)]
+alternating w 30 host vertices 32 orbits [(3, 20)] steps to pair [(99, 20)]
+swap tests: 60 odd tuples, 1024 assignments, two per single star, zero per distinct pair

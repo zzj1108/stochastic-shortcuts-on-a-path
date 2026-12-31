@@ -1,0 +1,8 @@
+Lean theorem reports 63
+words checked 537824 maximizers [((48, 80, 80, 100, 100), 5), ((50, 58, 100, 100, 100), 10)]
+four cycles, disjoint mates each 6 1
+I floors for positivity, single-base mixing test 531708997 528078097
+I = 530000000 and P = 0: visits >= 153752320, distinct pentagons >= 30750464
+after the three-base test: I >= 527642389 forces local mixing if P = 0
+at I = 530000000, P = 0, at least 33680172 distinct pentagons
+gap at 32: 8 choices x 24 five-cycles excluded
