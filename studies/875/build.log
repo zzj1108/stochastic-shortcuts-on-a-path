@@ -1,0 +1,63 @@
+'S875.Table.undoR' does not depend on any axioms
+'S875.Table.undoS' does not depend on any axioms
+'S875.Table.leftR' does not depend on any axioms
+'S875.Table.leftS' does not depend on any axioms
+'S875.Table.invol' does not depend on any axioms
+'S875.Table.reverseStep' does not depend on any axioms
+'S875.Table.newCell' does not depend on any axioms
+'S875.Table.oldCell' does not depend on any axioms
+'S875.Table.oppositeArc' does not depend on any axioms
+'S875.Table.sameColour' does not depend on any axioms
+'S875.Table.square' does not depend on any axioms
+'S875.Table.commute' does not depend on any axioms
+'S875.Table.defect' does not depend on any axioms
+'S875.Table.nextTriple' does not depend on any axioms
+'S875.Table.otherTarget' does not depend on any axioms
+'S875.Table.fourColumns' does not depend on any axioms
+'S875.Table.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S875.Sparse.cells22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S875.Sparse.cells23' depends on axioms: [propext, Quot.sound]
+'S875.Sparse.atThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S875.Sparse.threeCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S875.Sparse.noFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S875.Sparse.pureMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S875.Sparse.unmixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S875.Sparse.neighbourCount' depends on axioms: [propext, Quot.sound]
+'S875.Score.charge' depends on axioms: [propext, Quot.sound]
+'S875.Score.price22' depends on axioms: [propext, Quot.sound]
+'S875.Score.price23' depends on axioms: [propext, Quot.sound]
+'S875.Score.fourByFour' does not depend on any axioms
+'S875.Score.constantRate' depends on axioms: [propext, Quot.sound]
+'S875.Score.branch75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S875.Score.fourLight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S875.Score.twoHeavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S875.Score.manyHeavy' depends on axioms: [propext, Quot.sound]
+'S875.Radius.lines' depends on axioms: [propext, Quot.sound]
+'S875.Radius.covers' does not depend on any axioms
+'S875.Radius.cycle' does not depend on any axioms
+'S875.Radius.disjoint' does not depend on any axioms
+'S875.Radius.impossible' depends on axioms: [propext]
+'S875.Radius.escape' depends on axioms: [propext, Quot.sound]
+'S875.Radius.baseBound' depends on axioms: [propext, Quot.sound]
+'S875.Radius.fiveBases' depends on axioms: [propext, Quot.sound]
+'S875.Swap.branches' does not depend on any axioms
+'S875.Swap.rows' does not depend on any axioms
+'S875.Swap.obstruction' depends on axioms: [propext, Quot.sound]
+'S875.Swap.cap' does not depend on any axioms
+'S875.Gap.lines32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S875.Gap.noTriangle' does not depend on any axioms
+'S875.Gap.deficit' depends on axioms: [propext, Quot.sound]
+'S875.Ledger.per' depends on axioms: [propext, Quot.sound]
+'S875.Ledger.total' depends on axioms: [propext, Quot.sound]
+'S875.Ledger.lower' depends on axioms: [propext, Quot.sound]
+'S875.Ledger.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S875.Ledger.sharpen' depends on axioms: [propext, Quot.sound]
+'S875.Ledger.reduced' depends on axioms: [propext, Quot.sound]
+'S875.Ledger.mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S875.Local.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S875.Local.sumCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S875.Local.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S875.Local.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S875.Cross.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S875.Cross.tally' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S875.Cross.mainBound' depends on axioms: [propext, Classical.choice, Quot.sound]

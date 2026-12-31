@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 874 篇 · Latest](papers/874.md)**　[核验与复现 · Verification](studies/874/README.md)　五圈联立计数与大型翻转分量的上界。**开放分量的阶数下界从 600 提高到 760**。若分量总数达到 3,503,501，或分量与原图边的关联总数达到 537,857,321，即有彼得森副本。尚未证明任一门槛必达。
+**[第 875 篇 · Latest](papers/875.md)**　[核验与复现 · Verification](studies/875/README.md)　三循环的三步传播与连续三条基边的限制。**连续三边权重均至多 32 时，三次换圈以内可接上另一五圈的二循环**。若无彼得森副本，分量与原图边的关联总数至多为 531,708,996。尚未证明副本数必为正。
+
+**[第 874 篇](papers/874.md)**　[核验与复现 · Verification](studies/874/README.md)　五圈联立计数与大型翻转分量的上界。**开放分量的阶数下界从 600 提高到 760**。若分量总数达到 3,503,501，或分量与原图边的关联总数达到 537,857,321，即有彼得森副本。尚未证明任一门槛必达。
 
 **[第 873 篇](papers/873.md)**　[核验与复现 · Verification](studies/873/README.md)　六圈分量的逐边平衡与五圈奇偶性。**开放分量的阶数下界从 270 提高到 600**。若分量总数达到 4,437,767，或某条边被至少 6,952 个分量使用，即有彼得森副本。尚未证明任一门槛必达。
 
