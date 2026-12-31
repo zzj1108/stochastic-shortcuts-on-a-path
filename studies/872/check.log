@@ -1,0 +1,6 @@
+Lean theorem reports 86
+21 vertices, 44 edges, far pairs 24 no far triple
+degree 4 face-count histogram [(4, 1)]
+degree 5 face-count histogram [(6, 10), (7, 10), (8, 15), (9, 10), (10, 1)]
+states 2662660000 component threshold 9861704
+excluded all positive multiples of ten below 270 for open components
