@@ -1,0 +1,39 @@
+'S874.Geometry.cornerRotation' does not depend on any axioms
+'S874.Geometry.splitParents' does not depend on any axioms
+'S874.Geometry.distinctParents' does not depend on any axioms
+'S874.Geometry.Ring15.noRepeat' depends on axioms: [propext]
+'S874.Geometry.Ring15.adjacent' depends on axioms: [propext]
+'S874.Geometry.Ring15.separate' depends on axioms: [propext]
+'S874.Geometry.Ring15.allDistinct' depends on axioms: [propext]
+'S874.Geometry.Ring15.threeParents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S874.opposite' does not depend on any axioms
+'S874.noTwoSmall' does not depend on any axioms
+'S874.Five.pentagon' does not depend on any axioms
+'S874.Five.cost' depends on axioms: [propext, Quot.sound]
+'S874.Five.perLabel' does not depend on any axioms
+'S874.Five.openSum' depends on axioms: [propext, Quot.sound]
+'S874.Five.atPentagon' depends on axioms: [propext, Quot.sound]
+'S874.Five.across' depends on axioms: [propext, Quot.sound]
+'S874.Five.edgeFloor' depends on axioms: [propext, Quot.sound]
+'S874.Five.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S874.Five.localSum' depends on axioms: [propext, Quot.sound]
+'S874.smallCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S874.charge25' depends on axioms: [propext, Quot.sound]
+'S874.remainder' depends on axioms: [propext, Quot.sound]
+'S874.mean18' depends on axioms: [propext, Quot.sound]
+'S874.mean20' depends on axioms: [propext, Quot.sound]
+'S874.moreParents' depends on axioms: [propext, Quot.sound]
+'S874.shell' depends on axioms: [propext, Quot.sound]
+'S874.density' depends on axioms: [propext, Quot.sound]
+'S874.tiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S874.regularCase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S874.fiveCase' depends on axioms: [propext, Quot.sound]
+'S874.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S874.concentration' depends on axioms: [propext, Quot.sound]
+'S874.saving' depends on axioms: [propext, Quot.sound]
+'S874.largest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S874.exampleLimit' depends on axioms: [propext, Quot.sound]
+'S874.interiorBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S874.componentFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S874.allComponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S874.rotate' depends on axioms: [propext]
