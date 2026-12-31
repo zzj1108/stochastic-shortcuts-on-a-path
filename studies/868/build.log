@@ -1,0 +1,81 @@
+'S868.Table.inj' does not depend on any axioms
+'S868.Table.ji' does not depend on any axioms
+'S868.Table.abE' does not depend on any axioms
+'S868.Table.acE' does not depend on any axioms
+'S868.Table.bcE' does not depend on any axioms
+'S868.Table.seed' does not depend on any axioms
+'S868.Table.join' does not depend on any axioms
+'S868.Table.right' does not depend on any axioms
+'S868.Table.shift' does not depend on any axioms
+'S868.Table.orbit' does not depend on any axioms
+'S868.Table.avoid' does not depend on any axioms
+'S868.Table.rotate' does not depend on any axioms
+'S868.Table.prev3' does not depend on any axioms
+'S868.Table.prev2' does not depend on any axioms
+'S868.Table.prevNext' does not depend on any axioms
+'S868.Table.unpack' does not depend on any axioms
+'S868.Table.triangle' does not depend on any axioms
+'S868.Table.both' does not depend on any axioms
+'S868.Table.extra' does not depend on any axioms
+'S868.Table.blockFirst' does not depend on any axioms
+'S868.Table.blockNext' does not depend on any axioms
+'S868.Table.flip' does not depend on any axioms
+'S868.Table.noTwo' does not depend on any axioms
+'S868.Flag.first' does not depend on any axioms
+'S868.Flag.second' does not depend on any axioms
+'S868.Flag.apart' does not depend on any axioms
+'S868.Flag.diffRow' does not depend on any axioms
+'S868.Flag.position' does not depend on any axioms
+'S868.Flag.name' does not depend on any axioms
+'S868.Flag.outside' does not depend on any axioms
+'S868.Flag.rowUnique' does not depend on any axioms
+'S868.Flag.nextRow' does not depend on any axioms
+'S868.Flag.meetRow' does not depend on any axioms
+'S868.Flag.Wcell' does not depend on any axioms
+'S868.Flag.Ucell' does not depend on any axioms
+'S868.Flag.Wu' does not depend on any axioms
+'S868.Flag.Uv' does not depend on any axioms
+'S868.Flag.inCol' does not depend on any axioms
+'S868.Flag.inRow' does not depend on any axioms
+'S868.Flag.sigmaEdge' depends on axioms: [Classical.choice]
+'S868.Flag.backEdge' depends on axioms: [Classical.choice]
+'S868.Flag.exactEdge' depends on axioms: [Classical.choice]
+'S868.Flag.backSigma' depends on axioms: [Classical.choice]
+'S868.Flag.sigmaBack' depends on axioms: [Classical.choice]
+'S868.Flag.noFix' depends on axioms: [Classical.choice]
+'S868.Flag.ends' depends on axioms: [Classical.choice]
+'S868.Flag.next' depends on axioms: [Classical.choice]
+'S868.Flag.previous' depends on axioms: [Classical.choice]
+'S868.Flag.stepUnique' does not depend on any axioms
+'S868.Flag.prevUnique' does not depend on any axioms
+'S868.Flag.labelUnique' does not depend on any axioms
+'S868.Flag.cover' depends on axioms: [Classical.choice]
+'S868.Flag.lower' does not depend on any axioms
+'S868.Flag.disjoint' does not depend on any axioms
+'S868.Flag.level' does not depend on any axioms
+'S868.Flag.deep' does not depend on any axioms
+'S868.Flag.distinctTen' depends on axioms: [propext]
+'S868.Flag.embedding' depends on axioms: [propext, Classical.choice]
+'S868.Flag.parent' does not depend on any axioms
+'S868.Flag.forget' does not depend on any axioms
+'S868.Flag.onlyParent' does not depend on any axioms
+'S868.Flag.realized' depends on axioms: [propext, Classical.choice]
+'S868.Flag.uniquePair' depends on axioms: [Classical.choice]
+'S868.Flag.crossing' depends on axioms: [Classical.choice]
+'S868.Flag.stopOfFull' depends on axioms: [Classical.choice]
+'S868.Flag.emit' depends on axioms: [Classical.choice]
+'S868.Flag.sameColumn' does not depend on any axioms
+'S868.Flag.uniqueProjection' depends on axioms: [propext, Quot.sound]
+'S868.Flag.sumBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S868.Flag.phaseSum' depends on axioms: [propext, Quot.sound]
+'S868.Flag.oddLoad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S868.Flag.localCopy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S868.Flag.seven' depends on axioms: [propext, Quot.sound]
+'S868.Flag.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S868.Witness.residues' does not depend on any axioms
+'S868.Witness.templates' depends on axioms: [propext]
+'S868.Witness.edgeCheck' does not depend on any axioms
+'S868.Witness.balance' depends on axioms: [propext, Quot.sound]
+'S868.Witness.sum4' depends on axioms: [propext, Quot.sound]
+'S868.Witness.sum6' depends on axioms: [propext, Quot.sound]
+'S868.Witness.period' depends on axioms: [propext, Quot.sound]
