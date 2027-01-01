@@ -1,0 +1,17 @@
+axis sizes, intersection, residual oriented orders
+3 3 3 0
+4 4 4 0
+5 5 5 2
+5 6 5 10
+6 5 5 12
+6 6 5 84
+6 6 6 6
+identical support tests 64
+five common rows and five common columns 11236
+one shared cell passes
+54 original bases, 4 by 6 and 6 by 6 108 432
+occupied cells in those rectangles 18144
+axis 3 3 maximum intersection 1
+axis 5 5 maximum intersection 4
+axis 3 5 maximum intersection 2
+axis 5 3 maximum intersection 2
