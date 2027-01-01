@@ -1,0 +1,9 @@
+Lean theorem reports 17
+cap 882 many rectangles 22360
+cap 876 many rectangles 22521
+cap 874 many rectangles 22575
+second grid test, signatures and normalization agree
+independent support check 5304
+non-pure roots by maximum size [(3, 8), (4, 18), (5, 28), (6, 20)]
+all rooted records with multiplicity 5832
+second search outcomes [('cycle', 32), ('dark', 1604), ('stripe', 1116), ('tiling', 158)]

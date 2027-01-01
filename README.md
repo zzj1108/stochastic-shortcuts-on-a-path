@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 888 篇 · Latest](papers/888.md)**　[核验与复现 · Verification](studies/888/README.md)　闭合矩形的联合匹配补全。无彼得森副本时，每个矩形至多有 876 个伙伴。第 887 篇的 816 个指定单格伙伴至少须删 15 个。若另有五圈长位置最少且 R = 0，则至少 22,521 个矩形各有至少 41 个伙伴。全局正下界仍待证明。
+**[第 889 篇 · Latest](papers/889.md)**　[核验与复现 · Verification](studies/889/README.md)　外部行置换与闭合矩形的伙伴上界。无彼得森副本时，每个矩形至多有 874 个伙伴。若另有五圈长位置最少且 R = 0，则至少 22,575 个矩形各有至少 41 个伙伴。全局正下界仍待证明。
+
+**[第 888 篇](papers/888.md)**　[核验与复现 · Verification](studies/888/README.md)　闭合矩形的联合匹配补全。无彼得森副本时，每个矩形至多有 876 个伙伴。第 887 篇的 816 个指定单格伙伴至少须删 15 个。若另有五圈长位置最少且 R = 0，则至少 22,521 个矩形各有至少 41 个伙伴。全局正下界仍待证明。
 
 **[第 887 篇](papers/887.md)**　[核验与复现 · Verification](studies/887/README.md)　闭合矩形的共同邻域与匹配补全。无彼得森副本时，每个矩形至多有 882 个伙伴，其中共用至少十三格的至多八个。若再有五圈长位置最少且 R = 0，则至少 22,360 个矩形各有至少 41 个伙伴。全局正下界仍待证明。
 
