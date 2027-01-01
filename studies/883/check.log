@@ -1,0 +1,24 @@
+Lean theorem reports 41
+period four, nonconstant partitions 594267
+changes 0 maximum marks 0
+changes 2 maximum marks 0
+changes 3 maximum marks 0
+changes 4 maximum marks 8
+changes 5 maximum marks 5
+changes 6 maximum marks 6
+changes 7 maximum marks 8
+changes 8 maximum marks 6
+changes 9 maximum marks 9
+changes 10 maximum marks 8
+changes 11 maximum marks 8
+changes 12 maximum marks 8
+binary period six, legal 4386 of 262144
+special neighbour patterns 4
+run inequalities tested 90402
+r 4 directed windows at least 3598625334 paired 1799312667
+r 5 directed windows at least 2727209334 paired 1363604667
+r 6 directed windows at least 1855793334 paired 927896667
+r 7 directed windows at least 984377334 paired 492188667
+r 8 directed windows at least 112961334 paired 56480667
+period six only in V: orbits 250128667 paired sides 338884000
+all-long aggregate relaxation survives

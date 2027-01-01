@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 882 篇 · Latest](papers/882.md)**　[核验与复现 · Verification](studies/882/README.md)　长爪位置总量 U 的分段上界。若无彼得森副本且每个五圈恰有一个三循环与 26 个二循环，则**周期至少五的爪位置至少有 2,865,990,400 个**。无条件正下界仍待证明。
+**[第 883 篇 · Latest](papers/883.md)**　[核验与复现 · Verification](studies/883/README.md)　反向匹配连续长度给出 V 的条件上界，周期六出现直接强制彼得森副本的局部判据。若无副本且每个五圈恰有一个三循环与 26 个二循环，**V 的必要下界提高到 3,598,625,334**。全局正下界仍待证明。
+
+**[第 882 篇](papers/882.md)**　[核验与复现 · Verification](studies/882/README.md)　长爪位置总量 U 的分段上界。若无彼得森副本且每个五圈恰有一个三循环与 26 个二循环，则**周期至少五的爪位置至少有 2,865,990,400 个**。无条件正下界仍待证明。
 
 **[第 881 篇](papers/881.md)**　[核验与复现 · Verification](studies/881/README.md)　翻转图开放部分的**九圈与十圈合计至多 2,155,576,760 条**。全支撑单色情形仍要求至少 40% 的爪位置进入长度至少四的轨道。给出彼得森副本正下界的充分条件，尚未证明必然成立。
 

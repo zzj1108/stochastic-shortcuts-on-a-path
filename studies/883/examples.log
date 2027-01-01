@@ -1,0 +1,20 @@
+special chart vertices 21 ordered tests 96
+period-six subgraph order 10 edges 15
+table 6 factor 0 V R breaks 12 12 0 X(4..8) 12 12 12 12 12
+table 6 factor 1 V R breaks 12 12 0 X(4..8) 12 12 12 12 12
+table 6 factor 4 V R breaks 6 6 6 X(4..8) 0 0 0 0 0
+table 8 factor 0 V R breaks 32 32 0 X(4..8) 32 32 32 32 32
+table 8 factor 1 V R breaks 6 6 4 X(4..8) 0 0 0 0 0
+table 8 factor 4 V R breaks 41 36 35 X(4..8) 0 0 0 0 0
+table 12 factor 0 V R breaks 72 72 0 X(4..8) 72 72 72 72 72
+table 12 factor 1 V R breaks 70 70 52 X(4..8) 0 0 0 0 0
+table 12 factor 4 V R breaks 96 81 82 X(4..8) 0 0 0 0 0
+table 16 factor 0 V R breaks 192 192 0 X(4..8) 192 192 192 192 192
+table 16 factor 1 V R breaks 177 177 48 X(4..8) 84 80 80 80 80
+table 16 factor 4 V R breaks 180 175 165 X(4..8) 0 0 0 0 0
+table 28 factor 0 V R breaks 672 672 0 X(4..8) 672 672 672 672 672
+table 28 factor 1 V R breaks 709 709 416 X(4..8) 200 186 176 168 168
+table 28 factor 4 V R breaks 705 670 662 X(4..8) 4 2 0 0 0
+table 56 factor 0 V R breaks 2912 2912 0 X(4..8) 2912 2912 2912 2912 2912
+table 56 factor 1 V R breaks 2782 2772 1974 X(4..8) 560 510 480 454 444
+table 56 factor 4 V R breaks 2939 2909 2871 X(4..8) 0 0 0 0 0
