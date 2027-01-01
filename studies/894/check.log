@@ -1,0 +1,24 @@
+Lean theorem reports 62
+All cycle subsets through size six checked. Marginal rows 18
+Distance profiles 194
+Free pairs per cell, columns 22 23 32
+3 5 0 0 0
+4 5 0 0 0
+4 6 0 1/2 0
+5 5 1 0 0
+5 6 1 1 0
+6 6 1 1 1
+162 quotas agree with exact rational minima
+Three-object nonpartner counts checked, including ties
+scheme 0 pair tests 115992 need path fees 104
+cell tests 13608 least slack 0 factor 64 U 87292 bases 304
+D 87293 excess 1 sites 1 pairs 64 deletions 1
+D 87350 excess 20 sites 2 pairs 1280 deletions 1
+D 87638 excess 116 sites 7 pairs 7424 deletions 5
+D 87808 excess 173 sites 11 pairs 11072 deletions 8
+D 8133216000 excess 15933261 sites 937251 pairs 1019728704 deletions 662746
+No dense base, required cost 286767000
+Split matching and crowding bounds checked
+4096 bipartite matching checks passed
+Avoid 20 rectangles, thresholds [81517, 84541, 87637, 87404] total 190
+All checks passed

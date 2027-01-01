@@ -1,0 +1,62 @@
+'S894.table0' does not depend on any axioms
+'S894.pairTable' depends on axioms: [propext, Quot.sound]
+'S894.unitOK' does not depend on any axioms
+'S894.cellTable' does not depend on any axioms
+'S894.Geometry.mixed' does not depend on any axioms
+'S894.Geometry.threeFree' depends on axioms: [propext, Quot.sound]
+'S894.Geometry.matrix' depends on axioms: [propext, Quot.sound]
+'S894.Bip.size' depends on axioms: [propext, Quot.sound]
+'S894.Bip.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S894.Bip.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S894.Bip.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S894.Sum.billMono' depends on axioms: [propext, Quot.sound]
+'S894.Sum.rawPair' depends on axioms: [propext, Quot.sound]
+'S894.Sum.free' does not depend on any axioms
+'S894.Sum.pair' depends on axioms: [propext, Quot.sound]
+'S894.Sum.pairs' depends on axioms: [propext, Quot.sound]
+'S894.Sum.worst' depends on axioms: [propext, Quot.sound]
+'S894.Sum.regroup' depends on axioms: [propext, Quot.sound]
+'S894.Sum.expand' depends on axioms: [propext, Quot.sound]
+'S894.Sum.zero' does not depend on any axioms
+'S894.Sum.cell' depends on axioms: [propext, Quot.sound]
+'S894.Sum.cells' depends on axioms: [propext, Quot.sound]
+'S894.Sum.funding' depends on axioms: [propext, Quot.sound]
+'S894.Sum.funded' depends on axioms: [propext, Quot.sound]
+'S894.Sum.capped' depends on axioms: [propext]
+'S894.Sum.master' depends on axioms: [propext, Quot.sound]
+'S894.Flow.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S894.Flow.sumLimit' depends on axioms: [propext, Quot.sound]
+'S894.Flow.round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S894.Flow.slotBound' does not depend on any axioms
+'S894.Flow.units' does not depend on any axioms
+'S894.Flow.largeRow' depends on axioms: [propext, Quot.sound]
+'S894.Flow.marks' does not depend on any axioms
+'S894.Flow.odd' depends on axioms: [propext, Quot.sound]
+'S894.Flow.parity' depends on axioms: [propext, Quot.sound]
+'S894.Flow.netBound' depends on axioms: [propext, Quot.sound]
+'S894.Flow.lower' depends on axioms: [propext, Quot.sound]
+'S894.Flow.projectEq' does not depend on any axioms
+'S894.Flow.colBound' depends on axioms: [propext, Quot.sound]
+'S894.Flow.atMiddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S894.Flow.trim' depends on axioms: [propext, Quot.sound]
+'S894.Flow.congestion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S894.Flow.hot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S894.Flow.feePaid' does not depend on any axioms
+'S894.Flow.actual' depends on axioms: [propext, Quot.sound]
+'S894.Flow.monotone' depends on axioms: [propext, Quot.sound]
+'S894.Flow.constants' does not depend on any axioms
+'S894.Flow.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S894.Flow.trade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S894.Flow.splitUpgrade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S894.Flow.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S894.Flow.bottom' depends on axioms: [propext, Quot.sound]
+'S894.Flow.countAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S894.Flow.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S894.Flow.dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S894.Flow.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S894.Flow.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S894.Flow.afterCenters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S894.Flow.alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S894.Flow.noDenseBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S894.Stars.size' depends on axioms: [propext, Quot.sound]
+'S894.Stars.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
