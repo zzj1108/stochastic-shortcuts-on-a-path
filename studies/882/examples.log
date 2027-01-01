@@ -1,0 +1,8 @@
+proposed closures 0 0 pairs with multiple meetings 0
+proposed closures 0 1 pairs with multiple meetings 0
+proposed closures 1 0 pairs with multiple meetings 0
+proposed closures 1 1 pairs with multiple meetings 2
+state words 676 maximal candidate loads [((0, 0, 0), 632), ((0, 0, 1), 24), ((0, 0, 2), 6), ((0, 1, 0), 6), ((1, 0, 0), 8)]
+gap 2 intervening words [(5, 4, 4, 3, 4, 4)]
+gap 3 intervening words [(5, 4, 3, 3, 4, 3), (5, 4, 3, 3, 4, 4), (5, 4, 3, 3, 4, 5)]
+tested 32768 nonconsecutive 1364 max selected 7 max retained 3
