@@ -1,0 +1,21 @@
+Lean theorem reports 39
+disjoint second six-cycles, triple histogram 3 [(2, 36), (3, 24)]
+mixed placements up to rotation and simultaneous reversal, rejected minimum 432 48
+scheme, directed price cases including mixed alternatives, tight 0 1263 69
+scheme, directed price cases including mixed alternatives, tight 1 1263 52
+scheme, directed price cases including mixed alternatives, tight 2 1263 17
+cut, flags tested, least slack, internal minima 40 486 0 [9, 10, 17, 9, 16, 21]
+base bound, deficit, deletion floor, stars, bases, period limit 79997 723493875 10048527 239251 4396 271310203
+cut, flags tested, least slack, internal minima 41 486 0 [9, 10, 17, 9, 17, 21]
+base bound, deficit, deletion floor, stars, bases, period limit 81536 580944000 8068667 187644 3563 217853999
+cut, flags tested, least slack, internal minima 42 486 0 [10, 10, 18, 10, 17, 22]
+base bound, deficit, deletion floor, stars, bases, period limit 83018 443673750 6162136 140049 2746 166377656
+cut, flags tested, least slack, internal minima 43 486 0 [10, 10, 18, 10, 18, 22]
+base bound, deficit, deletion floor, stars, bases, period limit 84555 301309125 4184849 92997 1883 112990921
+cut, flags tested, least slack, internal minima 44 486 0 [10, 10, 18, 10, 18, 23]
+base bound, deficit, deletion floor, stars, bases, period limit 86151 153479625 2131662 46341 969 57554859
+cut, flags tested, least slack, internal minima 45 486 0 [10, 10, 19, 10, 18, 23]
+base bound, deficit, deletion floor, stars, bases, period limit 87687 11207625 155662 3312 72 4202859
+cut, flags tested, least slack, internal minima 36 486 0 [19, 19, 19, 19, 19, 19]
+base bound, deficit, deletion floor, stars, bases, period limit 86244 144865500 2012021 0 915 54324562
+weighted excess and partner pair floors agree
