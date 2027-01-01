@@ -1,0 +1,33 @@
+Lean theorem reports 71
+All cycle subsets through size six checked. Marginal rows 18
+Distance profiles 194
+Free pairs per cell, columns 22 23 32
+3 5 0 0 0
+4 5 0 0 0
+4 6 0 1/2 0
+5 5 1 0 0
+5 6 1 1 0
+6 6 1 1 1
+324 quotas agree with exact rational minima
+Labelled triple patterns 37
+scheme 0 pair tests 115992 need path fees 101
+cell tests 13608 least slack 3/20 factor 64 U 87623 bases 110
+D 87624 excess 1 sites 1 pairs 64 deletions 1
+D 87638 excess 5 sites 1 pairs 320 deletions 1
+D 87808 excess 63 sites 4 pairs 4032 deletions 3
+D 8133216000 excess 5805229 sites 341485 pairs 371534656 deletions 237422
+No dense base, required cost 102813750
+scheme 1 pair tests 115992 need path fees 90
+cell tests 13608 least slack 4/5 factor 64 U 87701 bases 64
+D 87702 excess 1 sites 1 pairs 64 deletions 1
+D 87808 excess 35 sites 3 pairs 2240 deletions 2
+D 8133216000 excess 3234551 sites 190268 pairs 207011264 deletions 137196
+No dense base, required cost 59465250
+Quarter-weight cover bounds checked
+Neighbour placements by 22 pairs 5 5 5 [(0, 10), (5, 5)]
+Neighbour placements by 22 pairs 5 6 5 [(1, 60), (3, 30)]
+Neighbour placements by 22 pairs 6 6 5 [(1, 576), (2, 108), (4, 36)]
+Neighbour placements by 22 pairs 6 6 6 [(2, 18), (6, 6)]
+4096 bipartite matching checks passed
+27 star reservations checked. Both packings have 193 rectangle vertices.
+All checks passed

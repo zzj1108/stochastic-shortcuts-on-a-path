@@ -1,0 +1,71 @@
+'S895.table0' does not depend on any axioms
+'S895.pairTable' depends on axioms: [propext, Quot.sound]
+'S895.unitOK' does not depend on any axioms
+'S895.cellTable' does not depend on any axioms
+'S895.Geometry.mixed' does not depend on any axioms
+'S895.Geometry.threeFree' depends on axioms: [propext, Quot.sound]
+'S895.Geometry.matrix' depends on axioms: [propext, Quot.sound]
+'S895.Bip.size' depends on axioms: [propext, Quot.sound]
+'S895.Bip.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Bip.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Bip.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Sum.billMono' depends on axioms: [propext, Quot.sound]
+'S895.Sum.rawPair' depends on axioms: [propext, Quot.sound]
+'S895.Sum.free' does not depend on any axioms
+'S895.Sum.pair' depends on axioms: [propext, Quot.sound]
+'S895.Sum.pairs' depends on axioms: [propext, Quot.sound]
+'S895.Sum.worst' depends on axioms: [propext, Quot.sound]
+'S895.Sum.regroup' depends on axioms: [propext, Quot.sound]
+'S895.Sum.expand' depends on axioms: [propext, Quot.sound]
+'S895.Sum.zero' does not depend on any axioms
+'S895.Sum.cell' depends on axioms: [propext, Quot.sound]
+'S895.Sum.cells' depends on axioms: [propext, Quot.sound]
+'S895.Sum.funding' depends on axioms: [propext, Quot.sound]
+'S895.Sum.funded' depends on axioms: [propext, Quot.sound]
+'S895.Sum.capped' depends on axioms: [propext]
+'S895.Sum.master' depends on axioms: [propext, Quot.sound]
+'S895.Flow.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Flow.sumLimit' depends on axioms: [propext, Quot.sound]
+'S895.Flow.round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Flow.slotBound' does not depend on any axioms
+'S895.Flow.units' does not depend on any axioms
+'S895.Flow.weights' does not depend on any axioms
+'S895.Flow.marks' does not depend on any axioms
+'S895.Flow.triple' does not depend on any axioms
+'S895.Flow.correction' depends on axioms: [propext, Quot.sound]
+'S895.Flow.lower' depends on axioms: [propext, Quot.sound]
+'S895.Flow.projectEq' does not depend on any axioms
+'S895.Flow.colBound' depends on axioms: [propext, Quot.sound]
+'S895.Flow.atMiddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Flow.trim' depends on axioms: [propext, Quot.sound]
+'S895.Flow.actual' depends on axioms: [propext, Quot.sound]
+'S895.Flow.monotone' depends on axioms: [propext, Quot.sound]
+'S895.Flow.constants' does not depend on any axioms
+'S895.Flow.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Flow.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Flow.bottom' depends on axioms: [propext, Quot.sound]
+'S895.Flow.countAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Flow.twiceMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Flow.twiceLeft' depends on axioms: [propext, Quot.sound]
+'S895.Flow.withFee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Flow.spread18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Flow.feeCheck' does not depend on any axioms
+'S895.Flow.fees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Flow.quarter' depends on axioms: [propext, Quot.sound]
+'S895.Flow.standard19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Flow.doubled19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Flow.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Flow.dense18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Flow.dense19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Flow.findSite' depends on axioms: [propext, Quot.sound]
+'S895.Flow.atBase18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Flow.atBase19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Flow.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Flow.alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Stars.size' depends on axioms: [propext, Quot.sound]
+'S895.Stars.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Stars.reserve37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Stars.owners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Six.antipodes' does not depend on any axioms
+'S895.Six.limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S895.Six.repeated' depends on axioms: [propext, Quot.sound]
