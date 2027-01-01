@@ -1,0 +1,57 @@
+'S884.Phase.lap' does not depend on any axioms
+'S884.Phase.cancel' does not depend on any axioms
+'S884.Phase.winding' depends on axioms: [propext]
+'S884.Phase.faceSum' depends on axioms: [propext, Quot.sound]
+'S884.Phase.seamSum' depends on axioms: [propext, Quot.sound]
+'S884.Phase.rearrange' depends on axioms: [propext, Quot.sound]
+'S884.Phase.joined' depends on axioms: [propext]
+'S884.Phase.balance' depends on axioms: [propext, Quot.sound]
+'S884.Phase.closed' depends on axioms: [propext, Quot.sound]
+'S884.Phase.triple' depends on axioms: [propext, Quot.sound]
+'S884.Boundary.neighbours' depends on axioms: [propext]
+'S884.Boundary.triangle' does not depend on any axioms
+'S884.Boundary.matched' does not depend on any axioms
+'S884.Boundary.residual' depends on axioms: [propext, Quot.sound]
+'S884.Boundary.twice' does not depend on any axioms
+'S884.Overlap.commute' depends on axioms: [propext, Quot.sound]
+'S884.Overlap.propagation' depends on axioms: [propext, Quot.sound]
+'S884.Overlap.extend' depends on axioms: [propext, Quot.sound]
+'S884.Overlap.four' depends on axioms: [propext, Quot.sound]
+'S884.Overlap.square' does not depend on any axioms
+'S884.Overlap.commutes' depends on axioms: [propext, Quot.sound]
+'S884.Overlap.covers' depends on axioms: [propext]
+'S884.Overlap.rotation' depends on axioms: [propext, Quot.sound]
+'S884.Overlap.noFour' depends on axioms: [propext, Quot.sound]
+'S884.Windows.localCost' does not depend on any axioms
+'S884.Windows.crossing' does not depend on any axioms
+'S884.Windows.stateSum' depends on axioms: [propext, Quot.sound]
+'S884.Windows.slotSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S884.Windows.pentSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S884.Windows.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S884.Windows.sharpConditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S884.Six.localMax' depends on axioms: [propext, Quot.sound]
+'S884.Six.nineCase' depends on axioms: [propext, Quot.sound]
+'S884.Six.nineForces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S884.Six.union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S884.Six.last' does not depend on any axioms
+'S884.Six.least' depends on axioms: [propext, Quot.sound]
+'S884.Six.exactList' depends on axioms: [propext, Quot.sound]
+'S884.Six.edgeParity' depends on axioms: [propext, Quot.sound]
+'S884.Six.basic' depends on axioms: [propext, Quot.sound]
+'S884.Six.pairCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S884.Six.minimalSupport' depends on axioms: [propext, Quot.sound]
+'S884.Six.singleSupport' depends on axioms: [propext, Quot.sound]
+'S884.Six.fourCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S884.Six.totals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S884.Six.global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S884.General.localBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S884.General.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S884.General.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S884.General.other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S884.General.pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S884.General.survivingInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S884.Signs.types' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S884.Signs.tetra' does not depend on any axioms
+'S884.Signs.charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S884.Signs.spread' depends on axioms: [propext, Quot.sound]
+'S884.Signs.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
