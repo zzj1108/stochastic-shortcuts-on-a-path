@@ -1,0 +1,29 @@
+'S881.Geometry.head' does not depend on any axioms
+'S881.Geometry.middle' does not depend on any axioms
+'S881.Geometry.flank' does not depend on any axioms
+'S881.Geometry.runThree' does not depend on any axioms
+'S881.Geometry.branch' does not depend on any axioms
+'S881.Geometry.noFour' does not depend on any axioms
+'S881.State.localScore' does not depend on any axioms
+'S881.State.shortTable' does not depend on any axioms
+'S881.State.stateBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S881.Track.ends' depends on axioms: [propext, Quot.sound]
+'S881.Track.step' depends on axioms: [propext, Quot.sound]
+'S881.Track.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S881.Track.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S881.Ledger.under' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S881.Ledger.over' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S881.Ledger.trade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S881.Ledger.longer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S881.Ledger.cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S881.Ledger.oddCover' depends on axioms: [propext, Quot.sound]
+'S881.Ledger.globalCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S881.Ledger.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S881.Ledger.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S881.Ledger.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S881.Ledger.oddSum' depends on axioms: [propext, Quot.sound]
+'S881.Ledger.extreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S881.Ledger.fee' does not depend on any axioms
+'S881.Ledger.feeSum' depends on axioms: [propext, Quot.sound]
+'S881.Ledger.refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S881.Ledger.atCeiling' depends on axioms: [propext, Classical.choice, Quot.sound]
