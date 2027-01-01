@@ -1,0 +1,15 @@
+Lean theorem reports 34
+cap 882 many rectangles 22360
+cap 876 many rectangles 22521
+cap 874 many rectangles 22575
+cap 873 many rectangles 22602
+second grid test, signatures and normalization agree
+independent support check 5304
+all rooted records with multiplicity 37132
+independent union and arc tests [('cycles', 25818), ('edges', 27262)]
+tree size, incidence profiles [(2, 1), (3, 2), (4, 4), (5, 9), (6, 19)]
+open line, possible colour classes, partitions, colours at 1 10 1 3
+degree threshold, legal pairs, tight pairs, cell cases 41 1259 44 162
+excess ceilings [112560, 217120, 574560, 189540, 549540, 1177029] population 203844 K at most 1371027839
+degree threshold, legal pairs, tight pairs, cell cases 42 1259 38 162
+excess ceilings [4248480, 7920504, 22411428, 7081584, 20780790, 46066176] population 79803 K at most 545432289
