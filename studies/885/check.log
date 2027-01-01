@@ -1,0 +1,13 @@
+Lean theorem reports 46
+path histograms [(5, 380), (6, 570)]
+net maxima k 5 a=1..6 [15, 28, 27, 20, 20, 0]
+nonconstant words 5 51
+net maxima k 6 a=1..6 [18, 30, 30, 24, 25, 0]
+nonconstant words 6 202
+weights [45, 40, 48, 50, 60, 72] areas [15, 20, 24, 50, 60, 72]
+gap 2904720000 minimum if R=0 40343334
+m,k,cap,slack at cap and cap+1 54 4 1089 18 -12
+m,k,cap,slack at cap and cap+1 54 6 1924 24 -6
+m,k,cap,slack at cap and cap+1 57 4 1170 12 -18
+m,k,cap,slack at cap and cap+1 57 6 2074 24 -6
+leakage 62566 and 70444, captured at most 17940000

@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 884 篇 · Latest](papers/884.md)**　[核验与复现 · Verification](studies/884/README.md)　完整反向六循环的配对上界。若无彼得森副本，则 **X₈ ≤ X₄ ≤ 15,104,544,000**，双方均为六周期的四步起点至多 13,693,563,000 个。给出 1,296 对完整反配的局部构造，仍未证明全局正下界。
+**[第 885 篇 · Latest](papers/885.md)**　[核验与复现 · Verification](studies/885/README.md)　相邻中心的匹配与分块补全。无彼得森副本、五圈长位置最少时，周期至少七的爪位置数 R 和闭合矩形数 G 满足 **R + 24G ≥ 968,240,000**。第 884 篇构造若能补全，原 54 条分支间至少 62,566 条新增边跨块。全局正下界仍待证明。
+
+**[第 884 篇](papers/884.md)**　[核验与复现 · Verification](studies/884/README.md)　完整反向六循环的配对上界。若无彼得森副本，则 **X₈ ≤ X₄ ≤ 15,104,544,000**，双方均为六周期的四步起点至多 13,693,563,000 个。给出 1,296 对完整反配的局部构造，仍未证明全局正下界。
 
 **[第 883 篇](papers/883.md)**　[核验与复现 · Verification](studies/883/README.md)　反向匹配连续长度给出 V 的条件上界，周期六出现直接强制彼得森副本的局部判据。若无副本且每个五圈恰有一个三循环与 26 个二循环，**V 的必要下界提高到 3,598,625,334**。全局正下界仍待证明。
 
