@@ -1,0 +1,19 @@
+Lean theorem reports 44
+All cycle subsets through size six checked. Marginal rows 18
+Distance profiles 194
+Free pairs per cell, columns 22 23 32
+3 5 0 0 0
+4 5 0 0 0
+4 6 0 1/2 0
+5 5 1 0 0
+5 6 1 1 0
+6 6 1 1 1
+cut 0 pair checks 115992 need path fees 216 cell checks 324 U 86932 local 13 global 1126938 20490 515 K 486836999
+cut 1 pair checks 115992 need path fees 172 cell checks 324 U 84010 local 53 global 4885969 95804 2191 K 2110738499
+cut 2 pair checks 115992 need path fees 161 cell checks 324 U 80077 local 108 global 9945610 221014 4353 K 4296503249
+cut 3 pair checks 115992 need path fees 205 cell checks 324 U 87264 local 8 global 699834 14580 321 K 302327999
+cut 4 pair checks 115992 need path fees 171 cell checks 324 U 83376 local 62 global 5701584 114032 2547 K 2463083999
+cut 5 pair checks 115992 need path fees 162 cell checks 324 U 76604 local 156 global 14413480 360337 6178 K 6226622999
+chain [54, 49, 44, 39] order 190 cuts [86932, 87336, 87637, 87404] bases 101 K 95033249
+chain [47, 50, 44, 39] order 184 cuts [87264, 87466, 87205, 86972] bases 202 K 190066499
+chain [50, 50, 44, 39] order 187 cuts [84010, 87682, 87421, 87188] bases 75 K 70024499

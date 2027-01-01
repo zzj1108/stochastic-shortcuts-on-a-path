@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 891 篇 · Latest](papers/891.md)**　[核验与复现 · Verification](studies/891/README.md)　闭合矩形的加权核心与删除下界。无彼得森副本且 D ≥ 28C 时，至少 **155,662** 个矩形各有至少 46 个内部伙伴，伙伴图中至少有 **2,012,021** 个矩形留在 19 核。彼得森副本的全局正下界仍待证明。
+**[第 892 篇 · Latest](papers/892.md)**　[核验与复现 · Verification](studies/892/README.md)　十九核内同一基边上的四颗星。无彼得森副本且 D ≥ 28C 时，至少 **101** 条基边各能在 19 核内选出 **54、49、44、39** 叶的四颗顶点不交星。另有从 24 核出发的选法。彼得森副本的全局正下界仍待证明。
+
+**[第 891 篇](papers/891.md)**　[核验与复现 · Verification](studies/891/README.md)　闭合矩形的加权核心与删除下界。无彼得森副本且 D ≥ 28C 时，至少 **155,662** 个矩形各有至少 46 个内部伙伴，伙伴图中至少有 **2,012,021** 个矩形留在 19 核。彼得森副本的全局正下界仍待证明。
 
 **[第 890 篇](papers/890.md)**　[核验与复现 · Verification](studies/890/README.md)　关联树与至少四十二个伙伴的矩形。无彼得森副本时，伙伴上界降至 **873**。若另有五圈长位置最少且 R = 0，至少 **203,844** 个矩形有至少 41 个伙伴，其中至少 **79,803** 个有至少 42 个伙伴。彼得森副本的全局正下界仍待证明。
 
