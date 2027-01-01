@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 886 篇 · Latest](papers/886.md)**　[核验与复现 · Verification](studies/886/README.md)　闭合矩形的换序与支撑重叠。无彼得森副本且每个五圈的长位置最少时，**R + 24G ≥ 2,711,072,000**。若再有 R = 0，至少有 1,065,064,000 对矩形在同一基边相遇且行列集合都不同。尚未证明全局正下界。
+**[第 887 篇 · Latest](papers/887.md)**　[核验与复现 · Verification](studies/887/README.md)　闭合矩形的共同邻域与匹配补全。无彼得森副本时，每个矩形至多有 882 个伙伴，其中共用至少十三格的至多八个。若再有五圈长位置最少且 R = 0，则至少 22,360 个矩形各有至少 41 个伙伴。全局正下界仍待证明。
+
+**[第 886 篇](papers/886.md)**　[核验与复现 · Verification](studies/886/README.md)　闭合矩形的换序与支撑重叠。无彼得森副本且每个五圈的长位置最少时，**R + 24G ≥ 2,711,072,000**。若再有 R = 0，至少有 1,065,064,000 对矩形在同一基边相遇且行列集合都不同。尚未证明全局正下界。
 
 **[第 885 篇](papers/885.md)**　[核验与复现 · Verification](studies/885/README.md)　相邻中心的匹配与分块补全。无彼得森副本、五圈长位置最少时，周期至少七的爪位置数 R 和闭合矩形数 G 满足 **R + 24G ≥ 968,240,000**。第 884 篇构造若能补全，原 54 条分支间至少 62,566 条新增边跨块。全局正下界仍待证明。
 
