@@ -1,0 +1,17 @@
+Lean theorem reports 39
+legal masks 49
+state 000000 u 6 a 6 scores 0 0 0 0
+state 000001 u 5 a 4 scores -4 -4 -4 -8
+state 000011 u 4 a 3 scores -6 -6 -4 -16
+state 000101 u 4 a 2 scores -8 -2 0 2
+state 000111 u 3 a 2 scores -12 -6 -4 -6
+state 001001 u 4 a 2 scores 0 0 0 -16
+state 001011 u 3 a 1 scores 6 3 1 -6
+state 001111 u 2 a 1 scores 2 0 -2 4
+state 011011 u 2 a 0 scores 20 8 4 4
+cyclic binary pairs tested 262144 admissible 18565 by child count [(0, 367), (1, 2772), (2, 7038), (3, 6660), (4, 1728)]
+coordinate maxima 0 0 0 0
+P=0 floors U, A, S 6390384000 3195192000 1597596000
+P=0, minimum L: V floor 2865990400 ratio 296/275
+if all tail orbits have period five: count at least 199027112
+aggregate relaxation passes all-long totals, no graph inferred

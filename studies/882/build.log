@@ -1,0 +1,39 @@
+'S882.Geometry.block' depends on axioms: [propext, Quot.sound]
+'S882.Geometry.closure' does not depend on any axioms
+'S882.Geometry.noFour' does not depend on any axioms
+'S882.State.localScore' does not depend on any axioms
+'S882.State.runs' does not depend on any axioms
+'S882.Track.ends' depends on axioms: [propext, Quot.sound]
+'S882.Track.step' depends on axioms: [propext, Quot.sound]
+'S882.Track.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S882.Track.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S882.Tail.conflict' does not depend on any axioms
+'S882.Tail.middle' does not depend on any axioms
+'S882.Tail.exclusive' does not depend on any axioms
+'S882.Tail.scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S882.Tail.spacing' depends on axioms: [propext, Quot.sound]
+'S882.Tail.gapTwo' does not depend on any axioms
+'S882.Tail.gapThree' does not depend on any axioms
+'S882.Tail.limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S882.Tail.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S882.Tail.floorFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S882.Tail.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S882.Ledger.under' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S882.Ledger.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S882.Ledger.over' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S882.Ledger.trade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S882.Ledger.paired' depends on axioms: [propext, Quot.sound]
+'S882.Ledger.balance' depends on axioms: [propext, Quot.sound]
+'S882.Ledger.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S882.Ledger.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S882.Ledger.copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S882.Ledger.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S882.Ledger.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S882.Ledger.Local.every' does not depend on any axioms
+'S882.Ledger.Local.extract' depends on axioms: [propext]
+'S882.Ledger.Local.capacity' depends on axioms: [propext]
+'S882.Ledger.room' depends on axioms: [propext, Quot.sound]
+'S882.Ledger.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S882.Ledger.newBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S882.Ledger.minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S882.Ledger.fiveOnly' depends on axioms: [propext, Classical.choice, Quot.sound]
