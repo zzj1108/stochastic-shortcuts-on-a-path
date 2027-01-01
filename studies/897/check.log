@@ -1,0 +1,31 @@
+Lean theorem reports 90
+All cycle subsets through size six checked. Marginal rows 18
+Distance profiles 194
+Free pairs per cell, columns 22 23 32
+3 5 0 0 0
+4 5 0 0 0
+4 6 0 1/2 0
+5 5 1 0 0
+5 6 1 1 0
+6 6 1 1 1
+324 quotas agree with exact rational minima
+Rebate checks for realized modes 749
+Per-cell unused distance degrees verified
+scheme 0 pair tests 115992 need path fees 127
+Mixed multisets through six 18564
+cell tests 109620 least slack 3/4 factor 64 U 84801 bases 1743
+D 84802 excess 1 sites 1 mixed pairs 64 blocking 2 packs 1 sites at cap 19 1
+D 85072 excess 91 sites 6 mixed pairs 5824 blocking 543 packs 29 sites at cap 19 181
+D 87538 excess 914 sites 54 mixed pairs 58496 blocking 5479 packs 289 sites at cap 19 1827
+D 87754 excess 986 sites 58 mixed pairs 63104 blocking 5911 packs 312 sites at cap 19 1971
+D 87808 excess 1004 sites 60 mixed pairs 64256 blocking 6019 packs 317 sites at cap 19 2007
+D 8133216000 excess 92913951 sites 5465527 mixed pairs 5946492864 blocking 557483702 packs 29341248 sites at cap 19 185827901
+No qualifying base, required cost 1671140250
+Strict floor 84801 bases 1743
+Strict floor 87537 bases 160
+Strict floor 87753 bases 33
+Strict floor 87764 bases 26
+Sender padding checks 125
+All 38 star reservations and both deletion thresholds checked
+4096 bipartite matching checks passed
+All checks passed
