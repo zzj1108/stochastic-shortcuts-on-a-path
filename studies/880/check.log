@@ -1,0 +1,23 @@
+Lean theorem reports 52
+closed component: all 225 ordered edge pairs
+outside budget 1000000: one omission 2492, two 8200 17110 17434
+third smallest weight floor 597
+no copies: all edge loads at least 2907
+line eigenvalue 112 Gram eigenvalue 125220480
+line eigenvalue 62 Gram eigenvalue 32473980
+line eigenvalue 47 Gram eigenvalue 21059280
+line eigenvalue -2 Gram eigenvalue 12061116
+missing 1 previous 57350 new 110850
+missing 10 previous 573440 new 1108140
+missing 100 previous 5731580 new 11050720
+missing 1000 previous 57037900 new 107532190
+missing 5000 previous 279014040 new 480205400
+missing 10000 previous 542589480 new 847238720
+missing 20000 previous 1023424570 new 1371297780
+missing 50000 previous 2095403510 new 2180573230
+degree cap 1 missing 1000 loss 266087360
+degree cap 10 missing 10000 loss 1346601810
+degree cap 7 missing 10000 loss 1450438510
+outside 1000000 spectral cap on omitted edges 9
+outside 10000000 spectral cap on omitted edges 90
+outside 100000000 spectral cap on omitted edges 927
