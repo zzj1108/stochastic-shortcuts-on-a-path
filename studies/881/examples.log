@@ -1,0 +1,4 @@
+charts by chord count [(0, 1), (1, 6), (2, 15), (3, 18), (4, 9)]
+closure subsets tried on fixed charts 3136 passing girth 1507
+maximum number of closed ten-step paths by chord count [6, 6, 6, 4, 3]
+pentagons and complementary star cycles in Petersen 12

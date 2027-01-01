@@ -1,0 +1,16 @@
+Lean theorem reports 29
+compatible state masks 1603
+state 000000 minimum long 0 scores 0 0 0
+state 000001 minimum long 0 scores -12 -8 -8
+state 000011 minimum long 2 scores -32 -24 -16
+state 000101 minimum long 0 scores 0 0 2
+state 000111 minimum long 3 scores -19 -10 -6
+state 001001 minimum long 0 scores 0 0 -16
+state 001011 minimum long 2 scores -3 -6 -6
+state 001111 minimum long 3 scores 10 8 4
+state 011011 minimum long 4 scores 0 4 4
+cyclic binary pairs tested 262144 admissible 18565 by child count [(0, 367), (1, 2772), (2, 7038), (3, 6660), (4, 1728)]
+coordinate maxima 0 0 0
+odd minimum for P zero 871416000 combined numerator 562605534400 penalty 328
+A+B cap 2155576760 remainder 40
+minimum odd branch: A cap 645122360 U floor 10169858760
