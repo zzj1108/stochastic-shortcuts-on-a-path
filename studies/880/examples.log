@@ -1,0 +1,7 @@
+possible extra edges on 18 [(12, 14), (12, 16), (13, 15), (13, 17), (14, 16), (15, 17)]
+18-point patches by chord count [(0, 1), (1, 6), (2, 15), (3, 18), (4, 9)]
+degree seven states 5250 ordered pairs 30625
+class 0 CC CT TT 180 0 180 pairs 175
+class 1 CC CT TT 30 30 15 pairs 2100
+class 2 CC CT TT 5 10 5 pairs 12600
+class 3 CC CT TT 2 0 4 pairs 15750

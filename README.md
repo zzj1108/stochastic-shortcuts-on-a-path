@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 879 篇 · Latest](papers/879.md)**　[核验与复现 · Verification](studies/879/README.md)　翻转分量的支撑边与六圈数。**每个开放分量至少使用 117 条边且包含至少 810 个六圈**。给出全局关联下界，双十五共用接收边至少重 40。分量总数达到 3,287,235 即可保证彼得森副本，尚未证明达到该门槛。
+**[第 880 篇 · Latest](papers/880.md)**　[核验与复现 · Verification](studies/880/README.md)　超大型翻转分量与远边对的颜色集中度。若分量外至多有一百万个六圈，则至多漏两条边。**漏掉一条边即强制至少 2,492 个彼得森副本**。给出任意分量族的颜色方差与漏边损失界，尚未证明必有漏边。
+
+**[第 879 篇](papers/879.md)**　[核验与复现 · Verification](studies/879/README.md)　翻转分量的支撑边与六圈数。**每个开放分量至少使用 117 条边且包含至少 810 个六圈**。给出全局关联下界，双十五共用接收边至少重 40。分量总数达到 3,287,235 即可保证彼得森副本，尚未证明达到该门槛。
 
 **[第 878 篇](papers/878.md)**　[核验与复现 · Verification](studies/878/README.md)　双十五共用接收边的权重下界。**同一开放分量在同一五圈上的双十五要求接收边至少重 39**。若无彼得森副本，分量与支撑边的关联总数至多为 474,921,720。尚未证明副本数必为正。
 
