@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 895 篇 · Latest](papers/895.md)**　[核验与复现 · Verification](studies/895/README.md)　十九个端点能否分散到不同接收方。无彼得森副本且 D ≥ 28C 时，至少 **110** 条基边各有十八核的 **19** 组端点匹配与十九核的四颗星，合用 **193** 个不同矩形。十九核中另有五端点集中判据。全局正下界仍待证明。
+**[第 896 篇 · Latest](papers/896.md)**　[核验与复现 · Verification](studies/896/README.md)　十九核中的十九组端点匹配。无彼得森副本且 D ≥ 28C 时，至少 **403** 条基边各有十九核内的 **19** 组匹配和四颗星。至少 **22** 条基边在先删任意九个矩形并重算十九核后仍有这样的选择。全局正下界仍待证明。
+
+**[第 895 篇](papers/895.md)**　[核验与复现 · Verification](studies/895/README.md)　十九个端点能否分散到不同接收方。无彼得森副本且 D ≥ 28C 时，至少 **110** 条基边各有十八核的 **19** 组端点匹配与十九核的四颗星，合用 **193** 个不同矩形。十九核中另有五端点集中判据。全局正下界仍待证明。
 
 **[第 894 篇](papers/894.md)**　[核验与复现 · Verification](studies/894/README.md)　十组伙伴配对与十九个端点。无彼得森副本且 D ≥ 28C 时，至少 **304** 条基边各有一个中间点，允许 **10** 组伙伴配对，全部记录覆盖至少 **19** 个端点。给出不同接收方数量与内部混合路径数的联合限制。全局正下界仍待证明。
 
