@@ -1,0 +1,7 @@
+chart 253 vertices 72 six-faces 0 unpaired sides residue 0
+chart 253 vertices 70 six-faces 4 unpaired sides residue 2
+chart 40 vertices 2 six-faces 6 unpaired sides residue 4
+all invariant masks passed
+Petersen control 1, three partial graphs 0 each
+3250 vertices, degrees 57:58 7:3024 1:168, no triangles, quadrangles or Petersen
+root matched pairs 162 triples 108 six-faces 864 full pairs 1296 free 0
