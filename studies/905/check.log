@@ -1,0 +1,14 @@
+Lean theorem reports P904.lean 73
+Lean theorem reports P905.lean 41
+Lean theorem reports Bridge.lean 3
+Actual graph, degree, pentagons, (turn bit, odd table count) 3 12 {(0, 5): 12}
+Actual graph, degree, pentagons, (turn bit, odd table count) 7 1260 {(0, 5): 1260}
+Order 55 affine array, consistent holes (0, 2)
+Order 55 independent reference maps, sign test only {(0, 0): 1, (0, 2): 10, (0, 4): 5, (1, 1): 3, (1, 3): 11, (1, 5): 2}
+Overlap and common-neighbour tests, degree and selections 3 26
+Overlap and common-neighbour tests, degree and selections 7 26
+Root marking tests 32768
+Near-full five-table profiles 1024
+Compatible table counts 45472
+U, even triples, S cap, high-load cap, J cap 45904 22746 95072254 56552056 15689400726
+Recomputed bounds 1040034996000 12857207936
