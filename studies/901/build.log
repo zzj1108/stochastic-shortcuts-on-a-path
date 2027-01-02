@@ -1,0 +1,61 @@
+'S901.distinct' does not depend on any axioms
+'S901.disjoint' does not depend on any axioms
+'S901.incompatible' does not depend on any axioms
+'S901.away' does not depend on any axioms
+'S901.split' does not depend on any axioms
+'S901.clean' does not depend on any axioms
+'S901.mate' does not depend on any axioms
+'S901.offDiag' does not depend on any axioms
+'S901.third' does not depend on any axioms
+'S901.reverse' depends on axioms: [propext]
+'S901.spacing' does not depend on any axioms
+'S901.noThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S901.permSum' depends on axioms: [propext, Quot.sound]
+'S901.windowSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S901.strideBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S901.mergeMiddle' does not depend on any axioms
+'S901.nineBan' does not depend on any axioms
+'S901.flat' does not depend on any axioms
+'S901.twoSteps' does not depend on any axioms
+'S901.antipodal' depends on axioms: [propext]
+'S901.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S901.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S901.strideTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S901.adjacentMisses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S901.smallerPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S901.largerPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S901.forcedGap' depends on axioms: [propext, Quot.sound]
+'S901.boundary' depends on axioms: [propext]
+'S901.compareList' depends on axioms: [propext, Quot.sound]
+'S901.compareCycle' depends on axioms: [propext, Quot.sound]
+'S901.Charts.tenPaths' does not depend on any axioms
+'S901.Charts.ninePath' does not depend on any axioms
+'S901.Charts.allFour' does not depend on any axioms
+'S901.Charts.allSix' does not depend on any axioms
+'S901.Charts.residualCycles' does not depend on any axioms
+'S901.fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S901.offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S901.nodupSource' depends on axioms: [propext, Quot.sound]
+'S901.gapsFit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S901.independent12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S901.otherBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S901.faceCharge' depends on axioms: [propext, Quot.sound]
+'S901.sumCharge' depends on axioms: [propext, Quot.sound]
+'S901.countSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S901.concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S901.degree57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S901.agreement' depends on axioms: [propext]
+'S901.blockedArm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S901.noThreeChords' does not depend on any axioms
+'S901.contacts' depends on axioms: [propext, Quot.sound]
+'S901.maxThrees' depends on axioms: [propext, Quot.sound]
+'S901.grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S901.atLeastFour' depends on axioms: [propext, Quot.sound]
+'S901.manyTriples' depends on axioms: [propext, Quot.sound]
+'S901.Charts.pathEdges' depends on axioms: [propext, Quot.sound]
+'S901.Charts.runHits' depends on axioms: [propext, Quot.sound]
+'S901.Charts.awayFromParent' does not depend on any axioms
+'S901.Charts.otherMate' does not depend on any axioms
+'S901.Charts.openEight' does not depend on any axioms
+'S901.Charts.excludeSide' does not depend on any axioms
+'S901.Charts.sevenEnds' does not depend on any axioms
