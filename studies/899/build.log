@@ -1,0 +1,47 @@
+'S899.loseOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S899.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S899.prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S899.trimmed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S899.uniqueBridge' does not depend on any axioms
+'S899.distinct' does not depend on any axioms
+'S899.adjacentEmpty' does not depend on any axioms
+'S899.sharedLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S899.transfer' does not depend on any axioms
+'S899.disjoint' does not depend on any axioms
+'S899.incompatible' does not depend on any axioms
+'S899.away' does not depend on any axioms
+'S899.split' does not depend on any axioms
+'S899.clean' does not depend on any axioms
+'S899.mate' does not depend on any axioms
+'S899.offDiag' does not depend on any axioms
+'S899.third' does not depend on any axioms
+'S899.reverse' depends on axioms: [propext]
+'S899.differentBranches' depends on axioms: [propext]
+'S899.manyTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S899.tableTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S899.endpoint' depends on axioms: [propext, Quot.sound]
+'S899.endSum' depends on axioms: [propext, Quot.sound]
+'S899.hub' depends on axioms: [propext, Quot.sound]
+'S899.hubSum' depends on axioms: [propext, Quot.sound]
+'S899.sameEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S899.simpleKeys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S899.fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S899.edgeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S899.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S899.bigProduct' depends on axioms: [propext, Quot.sound]
+'S899.smallProduct' depends on axioms: [propext, Quot.sound]
+'S899.cutProduct' depends on axioms: [propext, Quot.sound]
+'S899.anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S899.noCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S899.hexagon' depends on axioms: [propext]
+'S899.tips' depends on axioms: [propext]
+'S899.oneCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S899.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S899.adjacentCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S899.monoTwice' does not depend on any axioms
+'S899.frontier' does not depend on any axioms
+'S899.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S899.rowBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S899.farPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S899.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S899.global' depends on axioms: [propext, Classical.choice, Quot.sound]
