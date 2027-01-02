@@ -1,0 +1,18 @@
+Lean theorem reports 79
+Reconstructed pentagon slides and inverses 12
+Core mark / long-edge patterns 4096
+Period 3 partitions and internal mark masks 3425 76
+Six letters with a distinguished colour 877
+Potential from 64 arcs, rounds and reserved slack 5 78
+Cyclic masks before any further host restrictions 12 625
+Cyclic masks before any further host restrictions 15 9327
+Cyclic masks before any further host restrictions 18 58081
+Four-track load 9 masks 4 per chart [('closed', 1), ('run', 3)]
+Four-track load 10 masks 12 per chart [('closed', 2), ('run', 2)]
+Four-track load 12 masks 1 per chart [('closed', 4)]
+Lower supporting line, equality data (k, h, changes) [(56, 14, 12), (56, 19, 9)]
+N, minimum L at P=0, before the 55-row improvement 15975960000 871416000 1780870000 9578314200
+Compulsory misses, gain over Study 901 6397645800 184772466
+Period partitions including closed cycles 75547
+Low scores, (h, changes) [(14, 12), (19, 9), (20, 9)]
+Coupled bound H+2L+60P, implied minimum H at P=0 and L minimum 3527160000 1784328000

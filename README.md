@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 901 篇 · Latest](papers/901.md)**　[核验与复现 · Verification](studies/901/README.md)　反向配对中的分支复用上界。在无彼得森假设下，逐轨选择最高频分支，全图覆盖率至多 **11/18**。十八个指标取满 48 次时，剩余六个指标必成单个六循环。全局正下界仍待证明。
+**[第 902 篇 · Latest](papers/902.md)**　[核验与复现 · Verification](studies/902/README.md)　反向配对与五圈的双边界。无彼得森假设下，逐轨最高频分支的总覆盖上界降至 **9,578,314,200**。55 行联合计数给出 **H + 2L + 60P ≥ 3,527,160,000**。全局正下界仍待证明。
+
+**[第 901 篇](papers/901.md)**　[核验与复现 · Verification](studies/901/README.md)　反向配对中的分支复用上界。在无彼得森假设下，逐轨选择最高频分支，全图覆盖率至多 **11/18**。十八个指标取满 48 次时，剩余六个指标必成单个六循环。全局正下界仍待证明。
 
 **[第 900 篇](papers/900.md)**　[核验与复现 · Verification](studies/900/README.md)　第三个尖点与十八个配对指标。在无彼得森假设下，三批匹配的联合下界 **T + E 从 506 提高到 520**。取等强制三个尖点全部入选，第三尖点所在分支保持十八个指标。同一外部分支至多占据 168 个反向位置中的 156 个。全局正下界仍待证明。
 
