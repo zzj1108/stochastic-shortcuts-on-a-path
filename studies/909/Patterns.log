@@ -1,0 +1,4 @@
+'Four909.finite' does not depend on any axioms
+'Four909.classify' depends on axioms: [propext, Quot.sound]
+'Four909.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four909.listBound' depends on axioms: [propext, Classical.choice, Quot.sound]

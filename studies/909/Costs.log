@@ -1,0 +1,8 @@
+'Costs908.clients' depends on axioms: [propext, Quot.sound]
+'Costs908.pool' depends on axioms: [propext, Quot.sound]
+'Costs908.budget' depends on axioms: [propext, Quot.sound]
+'Costs908.compare' depends on axioms: [propext, Quot.sound]
+'Costs908.charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Costs908.item' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Costs908.addUp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Costs908.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]

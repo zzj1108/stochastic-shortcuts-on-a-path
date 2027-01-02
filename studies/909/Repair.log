@@ -1,0 +1,13 @@
+'Repair908.needs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair908.oneClient' depends on axioms: [propext, Quot.sound]
+'Repair908.demand' depends on axioms: [propext, Quot.sound]
+'Repair908.fourRows' depends on axioms: [propext, Quot.sound]
+'Repair908.classify' does not depend on any axioms
+'Repair908.cut' depends on axioms: [propext, Quot.sound]
+'Repair908.holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair908.stronger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair908.partialFloor' depends on axioms: [propext, Quot.sound]
+'Repair908.shorter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair908.readyAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair908.serve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair908.siteLoss' depends on axioms: [propext, Classical.choice, Quot.sound]

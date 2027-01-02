@@ -1,0 +1,6 @@
+'Coupled909.complement' depends on axioms: [propext, Quot.sound]
+'Coupled909.paired' depends on axioms: [propext, Quot.sound]
+'Coupled909.masks' depends on axioms: [propext, Quot.sound]
+'Coupled909.two' depends on axioms: [propext, Quot.sound]
+'Coupled909.coupled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled909.main' depends on axioms: [propext, Classical.choice, Quot.sound]
