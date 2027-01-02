@@ -6,6 +6,8 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
+**[第 253 篇 · 第三部分 | Study 253 · Part III](papers/253-III.md)**　[独立核验与复现 · Verification](studies/253/part-iii/README.md)　**射影空间参数下的超平面数最优间隙**。对每个整数 $q\ge 2$、$n\ge 3$，由点线设计公理证明 $N=v_n$ 或 $N+2q^{n-1}\le v_n$。当 $q\ge 3$ 时另证取等递降。
+
 **[第 253 篇 · 第二部分 | Study 253 · Part II](papers/253-II.md)**　[独立目录与复现 · Verification](studies/253/part-ii/README.md)　**三维射影空间参数下的平面数最优间隙**。对所有整数 q ≥ 2，从点线设计公理证明 N = v 或 N ≤ v − 2q²。素数幂时结合 Jungnickel 的已知构造得到非经典最大值。
 
 **[第 908 篇 · Latest](papers/908.md)**　[核验与复现 · Verification](studies/908/README.md)　全偶匹配表的联合补全障碍。第 907 篇具体表的 1,485 组匹配至多填满 **1,460** 组。任改四行仍无法补全，只改五行至少要改变 **126** 格位移。彼得森子图数量的全局正下界待证。
@@ -624,6 +626,7 @@ For components of order 112, Papers 202 and 203 identify and realize the remaini
 | 252 | [两条轴线上逐点排除补全的七元精确覆盖](papers/252.md)<br>[Seven-element exact covers exclude completion at every point of two axes](papers/252.md) | [中文](studies/252/ZH.pdf) · [EN](studies/252/EN.pdf) | [Lean](studies/252/Main.lean) · [ZIP](studies/252/proof.zip) | [v1](studies/252/build.log) |
 | 253 | [四百点八元设计的平面数间隙与可达的 302 上界](papers/253.md)<br>[A gap in the plane count of Steiner 2-(400,8,1) designs and the attainable bound 302](papers/253.md) | [中文](studies/253/ZH.pdf) · [EN](studies/253/EN.pdf) | [Lean](studies/253/Main.lean) · [ZIP](studies/253/proof.zip) | [v1](studies/253/build.log) |
 | 253 · II | [三维射影空间参数下点线设计的平面数最优间隙](papers/253-II.md)<br>[A sharp gap in the plane count for the parameters of PG(3,q)](studies/253/part-ii/EN.md) | [中文](studies/253/part-ii/ZH.pdf) · [EN](studies/253/part-ii/EN.pdf) |
+| 253 · III | [射影空间参数下的超平面数最优间隙](papers/253-III.md)<br>[A sharp gap in hyperplane counts for the parameters of PG(n,q)](studies/253/part-iii/EN.md) | [中文](studies/253/part-iii/ZH.pdf) · [EN](studies/253/part-iii/EN.pdf) |
 | 254 | [302 个平面取等时的唯一轴线与缺数分布](papers/254.md)<br>[The unique axis and deficiency distribution at 302 planes](papers/254.md) | [中文](studies/254/ZH.pdf) · [EN](studies/254/EN.pdf) | [Lean](studies/254/Main.lean) · [ZIP](studies/254/proof.zip) | [v1](studies/254/build.log) |
 | 255 | [恰有 302 个平面的设计有五个同构类型](papers/255.md)<br>[Five isomorphism types of designs with exactly 302 planes](papers/255.md) | [中文](studies/255/ZH.pdf) · [EN](studies/255/EN.pdf) | [Lean](studies/255/Main.lean) · [ZIP](studies/255/proof.zip) | [v1](studies/255/build.log) |
 | 256 | [闭邻域划分排除全部五类 302 平面设计](papers/256.md)<br>[Closed-neighbourhood partitions exclude all five designs with 302 planes](papers/256.md) | [中文](studies/256/ZH.pdf) · [EN](studies/256/EN.pdf) | [Lean](studies/256/Main.lean) · [ZIP](studies/256/proof.zip) | [v1](studies/256/build.log) |

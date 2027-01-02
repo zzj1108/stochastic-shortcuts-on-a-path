@@ -1,0 +1,21 @@
+Study 253, Part III | HyperGap.lean
+Lean Web | https://live.lean-lang.org/ | MathlibDemo | Latest Mathlib
+Verification session: 2027-01-02 UTC
+Source loaded from disk as FullGap1780.lean and distributed byte-for-byte as HyperGap.lean.
+SHA-256  90269603e3173575f92a6a28770efe2ea9c00f5cd27efd7e59fce43f48219273
+1780 lines. Infoview All Messages: 0 errors, 0 warnings, 12 information messages.
+Transcription of the final Infoview diagnostics, with spacing normalized.
+This is an interactive Lean Web check, not a terminal log or a local Lake build.
+
+1769:0 "4.38.0-rc2"
+1770:0 'PlaneGap.Design.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+1771:0 'HyperGap.Net.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+1772:0 'HyperGap.Net.obstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+1773:0 'HyperGap.Net.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+1774:0 'HyperGap.Net.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+1775:0 'HyperGap.Net.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+1776:0 'HyperGap.Net.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+1777:0 'HyperGap.hyperplane_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+1778:0 'HyperGap.Net.descent_traces' depends on axioms: [propext, Classical.choice, Quot.sound]
+1779:0 'HyperGap.vol_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+1780:0 'HyperGap.nonfull_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
