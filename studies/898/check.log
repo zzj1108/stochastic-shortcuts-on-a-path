@@ -1,0 +1,34 @@
+Lean theorem reports 108
+All cycle subsets through size six checked. Marginal rows 18
+Distance profiles 194
+Free pairs per cell, columns 22 23 32
+3 5 0 0 0
+4 5 0 0 0
+4 6 0 1/2 0
+5 5 1 0 0
+5 6 1 1 0
+6 6 1 1 1
+324 quotas agree with exact rational minima
+Rebate checks for realized modes 756
+Per-cell unused distance degrees verified
+scheme 0 pair tests 115992 need path fees 142
+Mixed multisets through six 18564
+cell tests 109620 least slack 1 factor 56 U 81263 bases 3712
+D 81264 excess 1 sites 1 packs 1 mixed floor 56
+D 82066 excess 278 sites 16 packs 98 mixed floor 15568
+D 82336 excess 371 sites 21 packs 131 mixed floor 20776
+D 84802 excess 1223 sites 68 packs 432 mixed floor 68488
+D 85072 excess 1317 sites 74 packs 465 mixed floor 73752
+D 87808 excess 2262 sites 126 packs 799 mixed floor 126672
+No 17-batch anywhere, required cost 3637383750
+Strict floor 81263 bases 3712
+Strict floor 84801 bases 1743
+Strict floor 86916 bases 524
+Strict floor 87537 bases 160
+Strict floor 87764 bases 26
+900 sender combinations and 54 star reservations checked
+Fresh-edge masks with 0/1/2 uses 34 12 18
+Local charge profiles 1304
+Reversed route graph identified with KG(5,2)
+4096 bipartite matching checks passed
+All checks passed
