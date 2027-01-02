@@ -1,0 +1,4 @@
+'Trade908.replacement' depends on axioms: [propext, Quot.sound]
+'Trade908.partitions' does not depend on any axioms
+'Trade908.counts' depends on axioms: [propext, Quot.sound]
+'Trade908.distances' does not depend on any axioms

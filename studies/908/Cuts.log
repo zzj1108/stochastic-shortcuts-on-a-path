@@ -1,0 +1,4 @@
+'Cut908.dichotomy' depends on axioms: [propext]
+'Cut908.numbers' depends on axioms: [propext, Quot.sound]
+'Cut908.rounded' depends on axioms: [propext, Quot.sound]
+'Cut908.attained' does not depend on any axioms
