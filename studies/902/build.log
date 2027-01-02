@@ -1,0 +1,79 @@
+'S902.distinct' does not depend on any axioms
+'S902.disjoint' does not depend on any axioms
+'S902.incompatible' does not depend on any axioms
+'S902.away' does not depend on any axioms
+'S902.split' does not depend on any axioms
+'S902.clean' does not depend on any axioms
+'S902.mate' does not depend on any axioms
+'S902.offDiag' does not depend on any axioms
+'S902.third' does not depend on any axioms
+'S902.reverse' depends on axioms: [propext]
+'S902.spacing' does not depend on any axioms
+'S902.noThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S902.permSum' depends on axioms: [propext, Quot.sound]
+'S902.windowSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S902.strideBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S902.mergeMiddle' does not depend on any axioms
+'S902.nineBan' does not depend on any axioms
+'S902.flat' does not depend on any axioms
+'S902.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S902.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S902.childClash' does not depend on any axioms
+'S902.forcedLink' does not depend on any axioms
+'S902.childCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S902.filled' depends on axioms: [propext, Quot.sound]
+'S902.threePrice' depends on axioms: [propext, Quot.sound]
+'S902.Slide.six' does not depend on any axioms
+'S902.Slide.payments' depends on axioms: [propext, Quot.sound]
+'S902.Slide.allSlots' depends on axioms: [propext, Quot.sound]
+'S902.Slide.turnBound' depends on axioms: [propext, Quot.sound]
+'S902.Binary.potential' does not depend on any axioms
+'S902.Binary.eightSlack' does not depend on any axioms
+'S902.Binary.walk' depends on axioms: [propext, Quot.sound]
+'S902.Binary.cycle' depends on axioms: [propext, Quot.sound]
+'S902.Colour.sideCost' depends on axioms: [propext, Quot.sound]
+'S902.Colour.bothEnds' depends on axioms: [propext, Quot.sound]
+'S902.Colour.splitCost' depends on axioms: [propext, Quot.sound]
+'S902.ordinaryPrice' depends on axioms: [propext, Quot.sound]
+'S902.highProfiles' does not depend on any axioms
+'S902.longEnds' depends on axioms: [propext, Quot.sound]
+'S902.tenPrice' depends on axioms: [propext, Quot.sound]
+'S902.ninePrice' depends on axioms: [propext, Quot.sound]
+'S902.specialPrice' does not depend on any axioms
+'S902.lengths' depends on axioms: [propext, Quot.sound]
+'S902.shortSide' depends on axioms: [propext, Quot.sound]
+'S902.sideBound' depends on axioms: [propext, Quot.sound]
+'S902.lowerTrack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S902.trackPrice' depends on axioms: [propext, Quot.sound]
+'S902.lowSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S902.priceSum' depends on axioms: [propext, Quot.sound]
+'S902.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S902.oddLabels' depends on axioms: [propext, Quot.sound]
+'S902.minPositions' depends on axioms: [propext, Quot.sound]
+'S902.degree57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S902.distribution' depends on axioms: [propext, Quot.sound]
+'S902.pentagonDeficit' depends on axioms: [propext, Quot.sound]
+'S902.pencil' depends on axioms: [propext, Quot.sound]
+'S902.copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S902.positiveTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S902.twoDirections' depends on axioms: [propext, Quot.sound]
+'S902.tripleAtFour' depends on axioms: [propext, Quot.sound]
+'S902.fourGap' depends on axioms: [propext, Quot.sound]
+'S902.gapSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S902.margin' depends on axioms: [propext, Quot.sound]
+'S902.Joint.supportingLines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S902.Joint.splitSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S902.Joint.splitTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S902.Joint.threeRuns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S902.Joint.fourRuns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S902.Joint.incident' depends on axioms: [propext, Quot.sound]
+'S902.Joint.oddRegular' depends on axioms: [propext, Quot.sound]
+'S902.Joint.sameDegrees' depends on axioms: [propext, Quot.sound]
+'S902.Joint.twoRows' depends on axioms: [propext, Quot.sound]
+'S902.Joint.fiveUnits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S902.Joint.pairSum' depends on axioms: [propext, Quot.sound]
+'S902.Joint.lower57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S902.Joint.partialLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S902.Joint.damagedPair' depends on axioms: [propext, Quot.sound]
+'S902.Joint.recover' depends on axioms: [propext, Quot.sound]
+'S902.Joint.reverseTest' depends on axioms: [propext, Classical.choice, Quot.sound]
