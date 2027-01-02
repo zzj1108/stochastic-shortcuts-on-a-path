@@ -1,0 +1,18 @@
+Lean theorem reports 73
+Arc sign and fixed points, order and table count 4 4
+Arc sign and fixed points, order and table count 5 56
+Arc sign and fixed points, order and table count 6 9408
+Order 56 sign checks, cyclic table and seeded completions 1 26
+All rooted readings of five matches on three labels 7776
+Root sign assignments up to switching, order 7 32768
+Pentagon cycle types 451276
+Colour words, period, alphabet and count 3 4 65536
+Colour words, period, alphabet and count 4 3 177147
+Colour words, period, alphabet and count 5 2 16384
+Nonconstant lap profiles 504378
+Period partitions including transpositions 75547
+Below 351 without a transposition or a single lap [(3, 53), (4, 52), (5, 51), (6, 50)]
+Below 342, small and large periods, large h and changes [(3, 53, 18, 9), (4, 52, 13, 12), (4, 52, 18, 9), (5, 51, 17, 9)]
+Inherited profiles [(50, 0, 3), (51, 0, 3), (52, 0, 3), (52, 4, 0), (53, 0, 3)]
+Minimum isolated population and turn count 11 176
+N, tables, minimal L, threshold, minimal-case bound 95095000 5187000 871416000 129405276000 2069613000
