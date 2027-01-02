@@ -1,0 +1,53 @@
+'S900.distinct' does not depend on any axioms
+'S900.disjoint' does not depend on any axioms
+'S900.incompatible' does not depend on any axioms
+'S900.away' does not depend on any axioms
+'S900.split' does not depend on any axioms
+'S900.clean' does not depend on any axioms
+'S900.mate' does not depend on any axioms
+'S900.offDiag' does not depend on any axioms
+'S900.third' does not depend on any axioms
+'S900.reverse' depends on axioms: [propext]
+'S900.differentBranches' depends on axioms: [propext]
+'S900.endpoint' depends on axioms: [propext, Quot.sound]
+'S900.endSum' depends on axioms: [propext, Quot.sound]
+'S900.hub' depends on axioms: [propext, Quot.sound]
+'S900.hubSum' depends on axioms: [propext, Quot.sound]
+'S900.sameEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.simpleKeys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.edgeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.tipMatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.part' depends on axioms: [propext, Quot.sound]
+'S900.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.noThird' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.findTip' depends on axioms: [propext, Quot.sound]
+'S900.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.fullList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.repeated' does not depend on any axioms
+'S900.permutation' does not depend on any axioms
+'S900.longCycles' depends on axioms: [propext]
+'S900.spareRoute' does not depend on any axioms
+'S900.outsideOnly' does not depend on any axioms
+'S900.atTip' does not depend on any axioms
+'S900.spacing' does not depend on any axioms
+'S900.noThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.permSum' depends on axioms: [propext, Quot.sound]
+'S900.windowSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.reuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.tests' depends on axioms: [propext, Quot.sound]
+'S900.differentReturn' depends on axioms: [propext]
+'S900.fullLabels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S900.twoArms' does not depend on any axioms
+'S900.globalTests' depends on axioms: [propext, Quot.sound]

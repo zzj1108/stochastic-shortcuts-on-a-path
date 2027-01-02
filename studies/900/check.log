@@ -1,0 +1,10 @@
+Lean theorem reports 53
+Endpoint profiles 17446
+Hub profiles 576
+Column profiles 2648 tight non-tip and tip 11 1
+Hexagon cost relaxation without / with third tip 521 520
+Missing-intersection profiles 42284 minimum in size relaxation 531
+Block 18 partitions 33 maximum 48 maximizing partitions [(3, 3, 4, 4, 4), (4, 4, 4, 6)]
+Block 38 partitions 1284 maximum 108 maximizing partitions [(3, 3, 4, 4, 4, 4, 4, 4, 4, 4), (4, 4, 4, 4, 4, 4, 4, 4, 6)]
+All cyclic indexing checks passed
+Near equality label profiles 11
