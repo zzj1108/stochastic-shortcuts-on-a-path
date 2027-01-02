@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 902 篇 · Latest](papers/902.md)**　[核验与复现 · Verification](studies/902/README.md)　反向配对与五圈的双边界。无彼得森假设下，逐轨最高频分支的总覆盖上界降至 **9,578,314,200**。55 行联合计数给出 **H + 2L + 60P ≥ 3,527,160,000**。全局正下界仍待证明。
+**[第 903 篇 · Latest](papers/903.md)**　[核验与复现 · Verification](studies/903/README.md)　换色点与反向匹配表。每张表的总分下界从 2,040 提高到 **2,068**，全图得到 **H + 2L + 60P ≥ 3,575,572,000**。全局正下界仍待证明。
+
+**[第 902 篇](papers/902.md)**　[核验与复现 · Verification](studies/902/README.md)　反向配对与五圈的双边界。无彼得森假设下，逐轨最高频分支的总覆盖上界降至 **9,578,314,200**。55 行联合计数给出 **H + 2L + 60P ≥ 3,527,160,000**。全局正下界仍待证明。
 
 **[第 901 篇](papers/901.md)**　[核验与复现 · Verification](studies/901/README.md)　反向配对中的分支复用上界。在无彼得森假设下，逐轨选择最高频分支，全图覆盖率至多 **11/18**。十八个指标取满 48 次时，剩余六个指标必成单个六循环。全局正下界仍待证明。
 
