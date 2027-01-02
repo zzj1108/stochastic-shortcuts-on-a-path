@@ -1,0 +1,36 @@
+Lean theorem reports P903.lean 55
+Lean theorem reports P904.lean 73
+Lean theorem reports P905.lean 41
+Lean theorem reports Bridge.lean 3
+Lean theorem reports P906.lean 41
+Lean theorem reports Cert.lean 5
+Lean theorem reports Rank.lean 15
+Lean theorem reports Model.lean 11
+Lean theorem reports P907.lean 17
+Lean theorem reports Bounds.lean 1
+Lean theorem reports Joint.lean 18
+mode 0 unordered pairs 1653 minimum slack and pair (5, 20, 19)
+order 827 rank lower before rounding 21655953/160000
+mode 1 unordered pairs 1653 minimum slack and pair (2, 33, 33)
+order 1454 rank lower before rounding 30893807/200000
+order 1494 rank lower before rounding 31706397/200000
+order 1500 rank lower before rounding 509151/3200
+order 1522 rank lower before rounding 16115709/100000
+order 1544 rank lower before rounding 65237269/400000
+order 1568 rank lower before rounding 66031321/400000
+order 1594 rank lower before rounding 522123/3125
+order 1612 rank lower before rounding 67349451/400000
+order 1680 rank lower before rounding 2761449/16000
+order 1688 rank lower before rounding 69206701/400000
+Direct pivot tests over 161280 orders
+Degree 3 paired projections 24
+Degree 7 paired projections 24
+Six-point supports 32768 one-heavy equality cases, smallest-index tie break 120 new equality cases, minimum crossings 360
+Partial root, no triangles or squares. Row profiles {(7, 7, 7, 7, 7, 7, 7, 7): 6, (14, 14, 14, 14): 49}
+Turn profiles {(2, 2, 2, 7, 7, 7, 7, 7, 7, 7): 56} Missing branch pair matchings 1485
+E, S, J, track bound, tail bound 46636 95048364 15688062432 13275681724 139908
+These tests do not complete the partial graph or prove Petersen positivity.
+Potential 0 47 maximum 272 at 360 edges 118
+Potential 6 2 maximum 1203 at 360 edges 8
+Joint bounds E, S, J, track bound, tail bound 50300 95044700 15687857256 13275714700 150900
+Petersen positivity is still open.
