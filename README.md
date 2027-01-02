@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 904 篇 · Latest](papers/904.md)**　[核验与复现 · Verification](studies/904/README.md)　从五个根读出的置换奇偶性。无彼得森且五圈长位置最少时，所有三元组的置换都分裂，H 的下界提高至 **2,069,613,000**。全局正下界仍待证明。
+**[第 905 篇 · Latest](papers/905.md)**　[核验与复现 · Verification](studies/905/README.md)　一个五圈约束五张匹配表。单个 56 循环的带根三元组数满足 **3S ≤ 715Z**，原系数为 815。至少 **22,746** 个带根三元组的置换为偶。全局正下界仍待证明。
+
+**[第 904 篇](papers/904.md)**　[核验与复现 · Verification](studies/904/README.md)　从五个根读出的置换奇偶性。无彼得森且五圈长位置最少时，所有三元组的置换都分裂，H 的下界提高至 **2,069,613,000**。全局正下界仍待证明。
 
 **[第 903 篇](papers/903.md)**　[核验与复现 · Verification](studies/903/README.md)　换色点与反向匹配表。每张表的总分下界从 2,040 提高到 **2,068**，全图得到 **H + 2L + 60P ≥ 3,575,572,000**。全局正下界仍待证明。
 
