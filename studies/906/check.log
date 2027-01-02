@@ -1,0 +1,13 @@
+Lean theorem reports P904.lean 73
+Lean theorem reports P905.lean 41
+Lean theorem reports Bridge.lean 3
+Lean theorem reports P906.lean 41
+degree 3 dimension of formal mark space 0
+degree 3 projection rank 4 switched factorizations 20
+degree 7 dimension of formal mark space 288
+degree 7 projection rank 28 switched factorizations 192
+All 32768 six-vertex supports extended to 57 vertices passed
+Reverse peel, exact degree check and relaxed recurrence at 65 770 785
+E floor, S ceiling, K floor, R ceiling, U ceiling at floor, J ceiling, score
+43616 95051384 47288 56536832 88024 15688231656 12857541856
+The small sign systems are algebraic tests only. No degree-57 host is supplied.
