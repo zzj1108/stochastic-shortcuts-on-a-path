@@ -1,0 +1,7 @@
+Lean theorem reports 47
+Endpoint profiles 17446
+Hub profiles 576
+Trim and matching profiles 20928 minimum guaranteed cost 506
+Relaxed product minima at (506, 507, 512, 520, 523, 528, 529) [293, 252, 152, 56, 31, 3, 0]
+Degree 3 reversal tests 30 equal branches 30 distinct copies 1
+Degree 7 reversal tests 15750 equal branches 15750 distinct copies 525
