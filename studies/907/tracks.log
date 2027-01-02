@@ -1,0 +1,55 @@
+'S903.Arcs.backward' does not depend on any axioms
+'S903.Arcs.uniqueTurn' does not depend on any axioms
+'S903.Arcs.fixed' does not depend on any axioms
+'S903.Arcs.opposite' does not depend on any axioms
+'S903.Arcs.two' does not depend on any axioms
+'S903.Arcs.snoc' does not depend on any axioms
+'S903.Arcs.reversePath' does not depend on any axioms
+'S903.Arcs.tri' does not depend on any axioms
+'S903.Arcs.noThird' does not depend on any axioms
+'S903.Arcs.neighbourFour' depends on axioms: [propext, Quot.sound]
+'S903.Arcs.digon' does not depend on any axioms
+'S903.Arcs.notShort' does not depend on any axioms
+'S903.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.arms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.First.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.First.green' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.First.amber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.First.short' depends on axioms: [propext, Quot.sound]
+'S903.First.neutral' depends on axioms: [propext, Quot.sound]
+'S903.First.other' depends on axioms: [propext, Quot.sound]
+'S903.Second.partialLengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.Second.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.Second.redistribute' depends on axioms: [propext, Quot.sound]
+'S903.runLengths' depends on axioms: [propext, Quot.sound]
+'S903.trackBound' depends on axioms: [propext, Quot.sound]
+'S903.aggregate' depends on axioms: [propext, Quot.sound]
+'S903.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.rowLines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.oddBudget' depends on axioms: [propext, Quot.sound]
+'S903.slots' depends on axioms: [propext, Quot.sound]
+'S903.billSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.tableLines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.exc14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.constant14' depends on axioms: [propext, Quot.sound]
+'S903.fourteenFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.smallRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.billCost' depends on axioms: [propext, Quot.sound]
+'S903.tightCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.parity' depends on axioms: [propext, Quot.sound]
+'S903.oddBlock' depends on axioms: [propext, Quot.sound]
+'S903.improve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.allTables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.rooted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.edgeCase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.Joint.distinctNames' depends on axioms: [propext, Quot.sound]
+'S903.Joint.sideLoad' depends on axioms: [propext, Quot.sound]
+'S903.Joint.sideWide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.Joint.recipient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.Joint.pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S903.Joint.extremal' depends on axioms: [propext, Classical.choice, Quot.sound]

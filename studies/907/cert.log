@@ -1,0 +1,5 @@
+'C907.exactScan' does not depend on any axioms
+'C907.half' depends on axioms: [propext, Quot.sound]
+'C907.price' depends on axioms: [propext, Quot.sound]
+'C907.priority' depends on axioms: [propext, Quot.sound]
+'C907.funds' depends on axioms: [propext, Quot.sound]

@@ -6,7 +6,9 @@
 
 **[整合论文 · Integrated papers I–XIII](integrated/README.md)**　·　[随机捷径 I–IV](integrated/01/README.md)　·　[摩尔图 V–XIII](integrated/05/README.md)　·　[542 点门槛](integrated/13/README.md)　·　[原稿 1–580 对照表](integrated/source-index.csv)
 
-**[第 906 篇 · Latest](papers/906.md)**　[核验与复现 · Verification](studies/906/README.md)　五圈匹配表的二元秩限制。至少 **43,616** 个带根三元组给出偶置换，至少 **47,288** 张表含有偶行。尚未证明彼得森子图数量为正。
+**[第 907 篇 · Latest](papers/907.md)**　[核验与复现 · Verification](studies/907/README.md)　星心改选与五圈匹配表。任意切换后的顶点覆盖至少 **828** 点，偶置换三元组至少 **50,300** 个。单表全偶仍可没有行内二循环。彼得森子图数量的全局正下界待证。
+
+**[第 906 篇](papers/906.md)**　[核验与复现 · Verification](studies/906/README.md)　五圈匹配表的二元秩限制。至少 **43,616** 个带根三元组给出偶置换，至少 **47,288** 张表含有偶行。尚未证明彼得森子图数量为正。
 
 **[第 905 篇](papers/905.md)**　[核验与复现 · Verification](studies/905/README.md)　一个五圈约束五张匹配表。单个 56 循环的带根三元组数满足 **3S ≤ 715Z**，原系数为 815。至少 **22,746** 个带根三元组的置换为偶。全局正下界仍待证明。
 

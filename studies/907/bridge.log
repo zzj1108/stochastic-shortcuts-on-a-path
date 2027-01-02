@@ -1,0 +1,3 @@
+'S905.link' depends on axioms: [propext, Quot.sound]
+'S905.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S905.trigger' depends on axioms: [propext, Classical.choice, Quot.sound]
