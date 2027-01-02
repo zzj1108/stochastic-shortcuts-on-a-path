@@ -1,0 +1,28 @@
+Model theorem reports 11
+Star theorem reports 15
+Repair theorem reports 13
+Costs theorem reports 8
+Joint theorem reports 10
+Sums theorem reports 11
+Frame theorem reports 8
+Pairs theorem reports 8
+Coupled theorem reports 6
+Unique theorem reports 3
+Four theorem reports 11
+Patterns theorem reports 4
+Equality theorem reports 8
+Witness theorem reports 3
+Total reports 119
+Pairs needed, two-step cap, direct cap, shortfall 384 336 16 32
+Four-row profile (10, 10, 18, 18) individual bounds for F 80 90
+Four-row profile (10, 14, 16, 16) individual bounds for F 84 90
+Four-row profile (12, 12, 16, 16) individual bounds for F 84 96
+Four-row profile (12, 14, 14, 16) individual bounds for F 84 96
+Four-row profile (14, 14, 14, 14) individual bounds for F 84 98
+Sorted even quadruples checked 249
+Surviving multisets by class {'zero': 7, 'repeat': 28, 'distinct': 21}
+Joint five-row bound 129
+Marginal test costs [68, 76, 76, 68, 80, 72, 76]
+Allowed local tuples, required count, upper bound 40 51 47
+Conditional client censuses [(19, 36, 0, 0, 1), (18, 37, 0, 1, 0), (19, 35, 2, 0, 0)]
+No global realization, universal exclusion of 129, or positive Petersen count certified.

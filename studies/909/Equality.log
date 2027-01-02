@@ -1,0 +1,8 @@
+'Equality909.hasZero' depends on axioms: [propext, Quot.sound]
+'Equality909.repeated' depends on axioms: [propext, Quot.sound]
+'Equality909.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality909.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality909.oneTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality909.localShapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality909.census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equality909.exampleCounts' does not depend on any axioms

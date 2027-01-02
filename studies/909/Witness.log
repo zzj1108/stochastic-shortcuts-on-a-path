@@ -1,0 +1,3 @@
+'Witness909.box' depends on axioms: [propext]
+'Witness909.inequality' depends on axioms: [propext, Quot.sound]
+'Witness909.reject' depends on axioms: [propext, Quot.sound]
