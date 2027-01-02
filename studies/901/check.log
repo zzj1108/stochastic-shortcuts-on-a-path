@@ -1,0 +1,10 @@
+Lean theorem reports 61
+Period 3 legal partitions by maximum [(1, 1), (2, 1122), (3, 1978), (4, 324)]
+Period 4 legal binary masks [(0, 1), (1, 12), (2, 54), (3, 112), (4, 117), (5, 108), (6, 114), (7, 36), (8, 54), (9, 4), (10, 12), (12, 1)]
+Four-track load 9 masks 4 per chart [('closed', 1), ('run', 3)]
+Four-track load 10 masks 12 per chart [('closed', 2), ('run', 2)]
+Four-track load 12 masks 1 per chart [('closed', 4)]
+Period 6 tight masks 9 after obstruction 6 residual cycles 12 + 12, fifth branch <= 12
+Long-track price checks 308832
+Triples, slots, floor, compulsory misses, grouped cap 95095000 15975960000 9763086666 6212873334 26501884
+Triples with at most 102 hits, guaranteed count 320186
