@@ -1,0 +1,13 @@
+Study 253, Part II | Gap.lean
+Lean Web (https://live.lean-lang.org/) | MathlibDemo | Latest Mathlib
+Transcription of the Infoview messages, 2 January 2027.
+Source loaded from disk as PlaneGap3.lean, distributed byte-for-byte as Gap.lean.
+SHA-256  80e616945929cc03076bf6250432edcc5d47eb4ff145c857b0e69a665c08f0a3
+All Messages: 0 errors, 0 warnings, 6 information messages.
+
+753:0 "4.38.0-rc2"
+754:0 'PlaneGap.Design.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+755:0 'PlaneGap.Design.localGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+756:0 'PlaneGap.Design.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+757:0 'PlaneGap.Design.nonfull' depends on axioms: [propext, Classical.choice, Quot.sound]
+758:0 'PlaneGap.Design.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
