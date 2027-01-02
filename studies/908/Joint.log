@@ -1,0 +1,10 @@
+'Joint908.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint908.splitFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint908.same' depends on axioms: [propext, Quot.sound]
+'Joint908.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint908.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint908.tight' does not depend on any axioms
+'Joint908.weights' does not depend on any axioms
+'Joint908.patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint908.weightSum' depends on axioms: [propext, Quot.sound]
+'Joint908.profileAtEquality' depends on axioms: [propext, Classical.choice, Quot.sound]
